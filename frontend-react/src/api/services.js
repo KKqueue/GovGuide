@@ -1,4 +1,5 @@
-const API_BASE = (import.meta.env.VITE_API_BASE || "") + "/api/v1";
+const DEFAULT_API = import.meta.env.DEV ? "" : "https://govguide-13b1.onrender.com";
+const API_BASE = (import.meta.env.VITE_API_BASE || DEFAULT_API) + "/api/v1";
 
 export async function fetchServices() {
   const res = await fetch(`${API_BASE}/services`);
