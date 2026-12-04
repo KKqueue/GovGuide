@@ -6,14 +6,16 @@
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
   "jurisdiction": "CENTRAL",
-  "title": "Labour License under Contract Labour (Regulation and Abolition) Act, 1970",
-  "purpose": "To obtain a licence for engaging contract labour or supplying contract labour under the Contract Labour (Regulation and Abolition) Act, 1970, ensuring regulation of working conditions and welfare of contract workers.",
-  "shortDescription": "Licence for principal employers engaging 20 or more contract workers, or for contractors supplying contract labour, under the CLRA Act 1970.",
-  "authority": {
-    "name": "Labour Commissioner / Chief Labour Commissioner (Central)",
-    "department": "Ministry of Labour and Employment / State Labour Department",
-    "level": "CENTRAL"
+  "name": {
+    "en": "Labour License under Contract Labour (Regulation and Abolition) Act, 1970"
   },
+  "title": "Labour License under Contract Labour (Regulation and Abolition) Act, 1970",
+  "authority": "Labour Commissioner / Chief Labour Commissioner (Central), Ministry of Labour and Employment / State Labour Department",
+  "description": {
+    "en": "Licence for principal employers engaging 20 or more contract workers, or for contractors supplying contract labour, under the CLRA Act 1970."
+  },
+  "shortDescription": "Licence for principal employers engaging 20 or more contract workers, or for contractors supplying contract labour, under the CLRA Act 1970.",
+  "purpose": "To obtain a licence for engaging contract labour or supplying contract labour under the Contract Labour (Regulation and Abolition) Act, 1970, ensuring regulation of working conditions and welfare of contract workers.",
   "legalBasis": [
     {
       "law": "Contract Labour (Regulation and Abolition) Act, 1970",

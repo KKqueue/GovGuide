@@ -5,14 +5,16 @@
   "category": "NON_CREAMY_LAYER",
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
-  "title": "Non-Creamy Layer Certificate for OBC Candidates",
-  "shortDescription": "Obtain a Non-Creamy Layer Certificate required by Other Backward Classes (OBC) candidates to avail reservation benefits in government jobs, educational institutions, and other government schemes. The certificate certifies that the applicant's family income does not exceed the prescribed annual limit.",
   "jurisdiction": "STATE",
-  "authority": {
-    "name": "Sub-Divisional Magistrate (SDM) / Tehsildar / District Magistrate",
-    "portalUrl": null,
-    "contactInfo": "Contact the local Tehsil or Sub-Divisional Magistrate office"
+  "name": {
+    "en": "Non-Creamy Layer Certificate for OBC Candidates"
   },
+  "title": "Non-Creamy Layer Certificate for OBC Candidates",
+  "authority": "Sub-Divisional Magistrate (SDM) / Tehsildar / District Magistrate",
+  "description": {
+    "en": "Obtain a Non-Creamy Layer Certificate required by Other Backward Classes (OBC) candidates to avail reservation benefits in government jobs, educational institutions, and other government schemes. The certificate certifies that the applicant's family income does not exceed the prescribed annual limit."
+  },
+  "shortDescription": "Obtain a Non-Creamy Layer Certificate required by Other Backward Classes (OBC) candidates to avail reservation benefits in government jobs, educational institutions, and other government schemes. The certificate certifies that the applicant's family income does not exceed the prescribed annual limit.",
   "legalBasis": [
     "Constitution of India — Articles 15(4), 16(4) (Reservation for backward classes)",
     "National Commission for Backward Classes Act, 1993",

@@ -6,14 +6,16 @@
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
   "jurisdiction": "STATE",
-  "title": "Registration of Power of Attorney",
-  "purpose": "To register a Power of Attorney (General or Special) under the Registration Act, 1908, granting legal authority to an agent to act on behalf of the principal in specified or general matters.",
-  "shortDescription": "Registration of General or Special Power of Attorney under the Registration Act, 1908, at the office of the Sub-Registrar of Assurances.",
-  "authority": {
-    "name": "Sub-Registrar of Assurances",
-    "department": "Department of Registration and Stamps / Inspector General of Registration",
-    "level": "STATE"
+  "name": {
+    "en": "Registration of Power of Attorney"
   },
+  "title": "Registration of Power of Attorney",
+  "authority": "Sub-Registrar of Assurances, Department of Registration and Stamps / Inspector General of Registration",
+  "description": {
+    "en": "Registration of General or Special Power of Attorney under the Registration Act, 1908, at the office of the Sub-Registrar of Assurances."
+  },
+  "shortDescription": "Registration of General or Special Power of Attorney under the Registration Act, 1908, at the office of the Sub-Registrar of Assurances.",
+  "purpose": "To register a Power of Attorney (General or Special) under the Registration Act, 1908, granting legal authority to an agent to act on behalf of the principal in specified or general matters.",
   "legalBasis": [
     {
       "law": "Registration Act, 1908",

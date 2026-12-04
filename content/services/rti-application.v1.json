@@ -1,18 +1,20 @@
 {
   "serviceCode": "RTI_APPLICATION",
   "version": 1,
-  "locale": "en-IN",
-  "title": "Right to Information (RTI) Application",
-  "shortDescription": "File an RTI application under the Right to Information Act, 2005 to seek information from any public authority at the Central or State level.",
   "category": "RTI_APPLICATION",
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
   "jurisdiction": "CENTRAL",
-  "authority": {
-    "name": "Central Public Information Officer (CPIO) / State Public Information Officer (SPIO)",
-    "department": "Department of Personnel and Training (DoPT) / Respective State Government Departments",
-    "level": "CENTRAL_AND_STATE"
+  "name": {
+    "en": "Right to Information (RTI) Application"
   },
+  "title": "Right to Information (RTI) Application",
+  "authority": "Central Public Information Officer (CPIO) / State Public Information Officer (SPIO), Department of Personnel and Training (DoPT) / Respective State Government Departments",
+  "description": {
+    "en": "File an RTI application under the Right to Information Act, 2005 to seek information from any public authority at the Central or State level."
+  },
+  "shortDescription": "File an RTI application under the Right to Information Act, 2005 to seek information from any public authority at the Central or State level.",
+  "locale": "en-IN",
   "legalBasis": [
     {
       "law": "Right to Information Act, 2005",

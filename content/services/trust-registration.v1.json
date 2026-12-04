@@ -1,18 +1,20 @@
 {
   "serviceCode": "TRUST_REGISTRATION",
   "version": 1,
-  "locale": "en-IN",
-  "title": "Registration of Public or Private Trust",
-  "shortDescription": "Register a public or private trust under the Indian Trusts Act, 1882 or applicable state-level trust acts with the Charity Commissioner or Sub-Registrar.",
   "category": "TRUST_REGISTRATION",
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
   "jurisdiction": "STATE",
-  "authority": {
-    "name": "Charity Commissioner / Sub-Registrar of Assurances",
-    "department": "Charity Commissioner's Office / Department of Registration (varies by state)",
-    "level": "STATE"
+  "name": {
+    "en": "Registration of Public or Private Trust"
   },
+  "title": "Registration of Public or Private Trust",
+  "authority": "Charity Commissioner / Sub-Registrar of Assurances, Charity Commissioner's Office / Department of Registration (varies by state)",
+  "description": {
+    "en": "Register a public or private trust under the Indian Trusts Act, 1882 or applicable state-level trust acts with the Charity Commissioner or Sub-Registrar."
+  },
+  "shortDescription": "Register a public or private trust under the Indian Trusts Act, 1882 or applicable state-level trust acts with the Charity Commissioner or Sub-Registrar.",
+  "locale": "en-IN",
   "legalBasis": [
     {
       "law": "Indian Trusts Act, 1882",

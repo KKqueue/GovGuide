@@ -1,18 +1,20 @@
 {
   "serviceCode": "SOCIETY_REGISTRATION",
   "version": 1,
-  "locale": "en-IN",
-  "title": "Registration of a Society under the Societies Registration Act, 1860",
-  "shortDescription": "Register a society for charitable, literary, scientific, or social welfare purposes under the Societies Registration Act, 1860 with the Registrar of Societies.",
   "category": "SOCIETY_REGISTRATION",
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
   "jurisdiction": "STATE",
-  "authority": {
-    "name": "Registrar of Societies",
-    "department": "Department of Stamps and Registration / Revenue Department (varies by state)",
-    "level": "STATE"
+  "name": {
+    "en": "Registration of a Society under the Societies Registration Act, 1860"
   },
+  "title": "Registration of a Society under the Societies Registration Act, 1860",
+  "authority": "Registrar of Societies, Department of Stamps and Registration / Revenue Department (varies by state)",
+  "description": {
+    "en": "Register a society for charitable, literary, scientific, or social welfare purposes under the Societies Registration Act, 1860 with the Registrar of Societies."
+  },
+  "shortDescription": "Register a society for charitable, literary, scientific, or social welfare purposes under the Societies Registration Act, 1860 with the Registrar of Societies.",
+  "locale": "en-IN",
   "legalBasis": [
     {
       "law": "Societies Registration Act, 1860",

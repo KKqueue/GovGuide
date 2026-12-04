@@ -5,14 +5,16 @@
   "category": "NGO_SECTION8",
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
-  "title": "Registration of NGO as Section 8 Company",
-  "shortDescription": "Register a non-profit organization as a Section 8 Company under the Companies Act, 2013 for promoting commerce, art, science, sports, education, research, social welfare, religion, charity, protection of the environment, or any other similar objective.",
   "jurisdiction": "CENTRAL",
-  "authority": {
-    "name": "Registrar of Companies (ROC) / Ministry of Corporate Affairs (MCA)",
-    "portalUrl": "https://www.mca.gov.in",
-    "contactInfo": "MCA Helpdesk: 0120-4832500"
+  "name": {
+    "en": "Registration of NGO as Section 8 Company"
   },
+  "title": "Registration of NGO as Section 8 Company",
+  "authority": "Registrar of Companies (ROC) / Ministry of Corporate Affairs (MCA)",
+  "description": {
+    "en": "Register a non-profit organization as a Section 8 Company under the Companies Act, 2013 for promoting commerce, art, science, sports, education, research, social welfare, religion, charity, protection of the environment, or any other similar objective."
+  },
+  "shortDescription": "Register a non-profit organization as a Section 8 Company under the Companies Act, 2013 for promoting commerce, art, science, sports, education, research, social welfare, religion, charity, protection of the environment, or any other similar objective.",
   "legalBasis": [
     "Companies Act, 2013 — Section 8",
     "Companies (Incorporation) Rules, 2014 — Rule 19",

@@ -5,14 +5,16 @@
   "category": "EPF_WITHDRAWAL",
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
-  "title": "EPF (Employee Provident Fund) Withdrawal / Settlement",
-  "shortDescription": "Apply for partial withdrawal (advance), full settlement, or transfer of Employee Provident Fund (EPF) accumulations through the EPFO Unified Portal. Covers various withdrawal types including housing, medical, education, marriage, retirement, and unemployment.",
   "jurisdiction": "CENTRAL",
-  "authority": {
-    "name": "Employees' Provident Fund Organisation (EPFO)",
-    "portalUrl": "https://unifiedportal-mem.epfindia.gov.in",
-    "contactInfo": "EPFO Helpline: 1800-118-005 (toll-free)"
+  "name": {
+    "en": "EPF (Employee Provident Fund) Withdrawal / Settlement"
   },
+  "title": "EPF (Employee Provident Fund) Withdrawal / Settlement",
+  "authority": "Employees' Provident Fund Organisation (EPFO)",
+  "description": {
+    "en": "Apply for partial withdrawal (advance), full settlement, or transfer of Employee Provident Fund (EPF) accumulations through the EPFO Unified Portal. Covers various withdrawal types including housing, medical, education, marriage, retirement, and unemployment."
+  },
+  "shortDescription": "Apply for partial withdrawal (advance), full settlement, or transfer of Employee Provident Fund (EPF) accumulations through the EPFO Unified Portal. Covers various withdrawal types including housing, medical, education, marriage, retirement, and unemployment.",
   "legalBasis": [
     "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
     "Employees' Provident Funds Scheme, 1952 — Paragraphs 68J, 68K, 68L, 68M, 68N, 68NN, 68NNN",

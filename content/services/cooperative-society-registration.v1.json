@@ -6,14 +6,16 @@
   "status": "REVIEW",
   "publicationReadiness": "EVIDENCE_REVIEWED",
   "jurisdiction": "STATE",
-  "title": "Registration of Co-operative Society",
-  "purpose": "To register a new co-operative society under the state Co-operative Societies Act, enabling members to collectively carry out economic or social activities with legal recognition and limited liability protection.",
-  "shortDescription": "Registration of a co-operative society under the state Co-operative Societies Act for collective economic or social benefit.",
-  "authority": {
-    "name": "Registrar of Co-operative Societies",
-    "department": "Department of Co-operation",
-    "level": "STATE"
+  "name": {
+    "en": "Registration of Co-operative Society"
   },
+  "title": "Registration of Co-operative Society",
+  "authority": "Registrar of Co-operative Societies, Department of Co-operation",
+  "description": {
+    "en": "Registration of a co-operative society under the state Co-operative Societies Act for collective economic or social benefit."
+  },
+  "shortDescription": "Registration of a co-operative society under the state Co-operative Societies Act for collective economic or social benefit.",
+  "purpose": "To register a new co-operative society under the state Co-operative Societies Act, enabling members to collectively carry out economic or social activities with legal recognition and limited liability protection.",
   "legalBasis": [
     {
       "law": "State Co-operative Societies Act",

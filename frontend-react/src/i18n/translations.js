@@ -1,5 +1,8 @@
 export const translations = {
   en: {
+    // App
+    app_name: "Government Guide",
+
     // Navigation
     services: "Services",
     about: "About",
@@ -284,6 +287,9 @@ export const translations = {
   },
 
   hi: {
+    // App
+    app_name: "सरकारी मार्गदर्शक",
+
     // Navigation
     services: "सेवाएं",
     about: "जानकारी",
