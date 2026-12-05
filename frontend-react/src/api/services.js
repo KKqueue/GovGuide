@@ -38,7 +38,10 @@ export async function verifyCredentials(username, password) {
   const res = await fetch(`${API_BASE}/auth/verify`, {
     headers: { Authorization: header },
   });
-  return res.ok ? header : null;
+  if (res.status === 429) throw new Error("Too many attempts. Please wait a few minutes and try again.");
+  if (!res.ok) return null;
+  const body = await res.json().catch(() => ({}));
+  return { header, admin: body.admin === true };
 }
 
 export async function fetchTask(taskId, authHeader) {
@@ -50,23 +53,16 @@ export async function fetchTask(taskId, authHeader) {
   return json.data || json;
 }
 
-export function getSavedTaskIds() {
-  try {
-    return JSON.parse(localStorage.getItem("govguide-tasks") || "[]");
-  } catch { return []; }
-}
-
-export function saveTaskId(taskId, serviceCode) {
-  try {
-    let tasks = getSavedTaskIds();
-    const existing = tasks.findIndex(t => t.serviceCode === serviceCode);
-    if (existing !== -1) {
-      tasks[existing] = { taskId, serviceCode };
-    } else {
-      tasks.push({ taskId, serviceCode });
-    }
-    localStorage.setItem("govguide-tasks", JSON.stringify(tasks));
-  } catch {}
+// The signed-in person's checklists, most complete first. Throws when the server cannot answer,
+// so callers never mistake "could not read" for "has none".
+export async function fetchMyTasks(authHeader, serviceCode) {
+  const query = serviceCode ? `?serviceCode=${encodeURIComponent(serviceCode)}` : "";
+  const res = await fetch(`${API_BASE}/tasks${query}`, {
+    headers: { Authorization: authHeader },
+  });
+  if (!res.ok) throw new Error(`Failed to load checklists: ${res.status}`);
+  const json = await res.json();
+  return json.data || [];
 }
 
 export async function createTask(serviceCode, authHeader) {

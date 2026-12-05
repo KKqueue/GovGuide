@@ -13,7 +13,7 @@
     "en": "FCRA Registration under the Foreign Contribution (Regulation) Act, 2010 is mandatory for any association, society, or NGO in India that wishes to receive foreign contribution (donations, grants, or aid) from foreign sources. The registration is granted by the Ministry of Home Affairs through the FCRA Online portal (fcraonline.nic.in). Once registered, the organization can receive foreign contributions in a designated FCRA bank account maintained at the State Bank of India, New Delhi Main Branch, and utilize the funds for the purposes for which it was registered."
   },
   "officialLinks": {
-    "application": "https://fcraonline.nic.in/",
+    "application": "https://fcraonline.gov.in/",
     "informationPortal": "https://www.mha.gov.in/en/divisionofmha/foreigners-division/foreign-contribution-regulation-act"
   },
   "eligibility": {
@@ -317,7 +317,7 @@
   "sources": [
     {
       "sourceCode": "SRC-FCRA-PORTAL-2026-10-28",
-      "url": "https://fcraonline.nic.in/",
+      "url": "https://fcraonline.gov.in/",
       "title": "FCRA Online Portal — Foreign Contribution Regulation",
       "publisher": "Ministry of Home Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -339,7 +339,7 @@
     },
     {
       "sourceCode": "SRC-FCRA-ACT-2010-2026-10-28",
-      "url": "https://www.mha.gov.in/sites/default/files/FCRA2010-Act_1.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/496570",
       "title": "Foreign Contribution (Regulation) Act, 2010 (as amended in 2020)",
       "publisher": "Ministry of Home Affairs, Government of India",
       "jurisdiction": "CENTRAL",

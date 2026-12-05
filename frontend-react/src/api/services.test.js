@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
-import { fetchServices, fetchService, registerUser, verifyCredentials } from "./services";
+import { fetchServices, fetchService, registerUser, verifyCredentials, fetchMyTasks } from "./services";
 
 const mockFetch = vi.fn();
 global.fetch = mockFetch;
@@ -66,11 +66,37 @@ describe("registerUser", () => {
   });
 });
 
+describe("fetchMyTasks", () => {
+  it("asks the server for this person's checklists for one service", async () => {
+    const data = [{ taskId: "t1", serviceCode: "PAN" }];
+    mockFetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ data }) });
+    const result = await fetchMyTasks("Basic abc", "PAN");
+    expect(result).toEqual(data);
+    expect(mockFetch).toHaveBeenCalledWith("/api/v1/tasks?serviceCode=PAN", { headers: { Authorization: "Basic abc" } });
+  });
+
+  it("throws when the server cannot answer, so a failed read is never taken for 'no checklist'", async () => {
+    mockFetch.mockResolvedValue({ ok: false, status: 503 });
+    await expect(fetchMyTasks("Basic abc", "PAN")).rejects.toThrow("Failed to load checklists: 503");
+  });
+});
+
 describe("verifyCredentials", () => {
-  it("returns auth header on success", async () => {
-    mockFetch.mockResolvedValue({ ok: true });
+  it("returns auth header and admin flag on success", async () => {
+    mockFetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ authenticated: true, admin: true }) });
     const result = await verifyCredentials("user", "pass");
-    expect(result).toBe("Basic " + btoa("user:pass"));
+    expect(result).toEqual({ header: "Basic " + btoa("user:pass"), admin: true });
+  });
+
+  it("treats a missing admin flag as not admin", async () => {
+    mockFetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ authenticated: true }) });
+    const result = await verifyCredentials("user", "pass");
+    expect(result.admin).toBe(false);
+  });
+
+  it("explains a temporary block instead of saying the password is wrong", async () => {
+    mockFetch.mockResolvedValue({ ok: false, status: 429 });
+    await expect(verifyCredentials("user", "pass")).rejects.toThrow("Too many attempts");
   });
 
   it("returns null on failure", async () => {

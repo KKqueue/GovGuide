@@ -14,9 +14,9 @@
   },
   "officialLinks": {
     "application": "https://pmaymis.gov.in/",
-    "informationPortal": "https://pmayg.nic.in/",
+    "informationPortal": "https://pmayg.dord.gov.in/",
     "urbanPortal": "https://pmaymis.gov.in/",
-    "ruralPortal": "https://pmayg.nic.in/"
+    "ruralPortal": "https://pmayg.dord.gov.in/"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -314,7 +314,7 @@
     },
     {
       "sourceCode": "SRC-PMAY-RURAL-2026-10-28",
-      "url": "https://pmayg.nic.in/",
+      "url": "https://pmayg.dord.gov.in/",
       "title": "PMAY-Gramin (AwaasSoft) Portal",
       "publisher": "Ministry of Rural Development, Government of India",
       "jurisdiction": "CENTRAL",

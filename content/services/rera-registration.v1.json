@@ -13,7 +13,7 @@
     "en": "Registration of real estate projects with the State Real Estate Regulatory Authority (RERA) is mandatory under the Real Estate (Regulation and Development) Act, 2016 for projects with land area exceeding 500 sq. metres or more than 8 apartments. Promoters cannot advertise, market, book, sell, or offer for sale any plot, apartment, or building without RERA registration. The Act aims to protect homebuyer interests, ensure transparency, and promote fair practices in the real estate sector."
   },
   "officialLinks": {
-    "application": "https://rera.gov.in/",
+    "application": "https://rera.mohua.gov.in/",
     "informationPortal": "https://mohua.gov.in/cms/rera.php"
   },
   "eligibility": {
@@ -296,7 +296,7 @@
     },
     {
       "sourceCode": "SRC-RERA-PORTAL-2026-10-28",
-      "url": "https://rera.gov.in/",
+      "url": "https://rera.mohua.gov.in/",
       "title": "RERA Portal — Real Estate Regulatory Authority",
       "publisher": "Ministry of Housing and Urban Affairs, Government of India",
       "jurisdiction": "CENTRAL",

@@ -9,12 +9,12 @@ import com.govguide.persistence.TaskPersistence;
 import com.govguide.persistence.TaskRecord;
 import com.govguide.validation.DependencyEvaluator;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.UUID;
-import java.util.regex.Pattern;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.stereotype.Service;
 
@@ -23,7 +23,12 @@ public class ChecklistTaskService {
     private static final String NOT_REVIEWED = "NOT_REVIEWED";
     private static final String NEEDS_VERIFICATION = "NEEDS_VERIFICATION";
     private static final String COMPLETED = "COMPLETED";
+    private static final String AVAILABLE = "AVAILABLE";
+    private static final String NOT_APPLICABLE = "NOT_APPLICABLE";
+    private static final String SERVICE_ROUTE = "workflow.selectedServiceRoute";
     private static final int MAX_TASK_DEPTH = 16;
+    private static final int MAX_CONTEXT_ENTRIES = 20;
+    private static final int MAX_CONTEXT_TEXT = 200;
     private final ServiceCatalogueService catalogueService;
     private final TaskPersistence persistence;
 
@@ -34,6 +39,7 @@ public class ChecklistTaskService {
 
     @Transactional
     public TaskResponse createTask(CreateTaskRequest request, String ownerId) {
+        requireShortAnswers(request.context());
         JsonNode service = catalogueService.getService(request.serviceCode());
         return createTask(request.serviceCode(), request.context(), null, null, 0, ownerId, service);
     }
@@ -45,9 +51,9 @@ public class ChecklistTaskService {
         JsonNode requirement = findRequirement(parentService, request.checklistItemId());
         List<DependencyRef> candidates = applicableDependencies(parentService, requirement, parent.context);
         if (candidates.isEmpty()) {
-            DependencyRef inferred = inferServiceFromRequirement(request.checklistItemId(), parent.serviceCode);
-            if (inferred != null) {
-                candidates = List.of(inferred);
+            DependencyRef listed = listedPrerequisite(parent.serviceCode, request.checklistItemId());
+            if (listed != null) {
+                candidates = List.of(listed);
             } else {
                 throw new NoSuchElementException("No verified applicable prerequisite dependency for checklist item: " + request.checklistItemId());
             }
@@ -58,7 +64,10 @@ public class ChecklistTaskService {
         String existingChildId = parent.childTaskIds.get(dependency.dependencyCode());
         if (existingChildId != null) return getTask(existingChildId, ownerId);
         JsonNode childService = catalogueService.getService(dependency.targetServiceCode());
-        TaskResponse response = createTask(dependency.targetServiceCode(), parent.context, parentTaskId, request.checklistItemId(), parent.depth + 1, ownerId, childService);
+        // The subtask is a checklist for its own service, so its route is that service, not the parent's.
+        Map<String, Object> childContext = new LinkedHashMap<>(parent.context);
+        childContext.put(SERVICE_ROUTE, dependency.targetServiceCode());
+        TaskResponse response = createTask(dependency.targetServiceCode(), childContext, parentTaskId, request.checklistItemId(), parent.depth + 1, ownerId, childService);
         TaskState child = requireTask(response.taskId(), ownerId);
         child.dependencyCode = dependency.dependencyCode();
         save(child);
@@ -73,6 +82,24 @@ public class ChecklistTaskService {
         return toResponse(taskId, task, catalogueService.getService(task.serviceCode));
     }
 
+    /** The person's own checklists (not their subtasks), the most complete first. */
+    public List<TaskResponse> listTasks(String ownerId, String serviceCode) {
+        List<TaskResponse> tasks = new ArrayList<>();
+        for (TaskRecord record : persistence.findByOwner(ownerId)) {
+            if (record.parentTaskId() != null) continue;
+            if (serviceCode != null && !serviceCode.equals(record.serviceCode())) continue;
+            JsonNode service;
+            try {
+                service = catalogueService.getService(record.serviceCode());
+            } catch (NoSuchElementException removedService) {
+                continue;
+            }
+            tasks.add(toResponse(record.taskId(), fromRecord(record), service));
+        }
+        tasks.sort(Comparator.comparingInt(TaskResponse::progressPercentage).reversed());
+        return tasks;
+    }
+
     public TaskResponse getParentTask(String taskId, String ownerId) {
         TaskState child = requireTask(taskId, ownerId);
         if (child.parentTaskId == null) throw new NoSuchElementException("Task has no parent: " + taskId);
@@ -84,7 +111,7 @@ public class ChecklistTaskService {
         TaskState task = requireTask(taskId, ownerId);
         JsonNode service = catalogueService.getService(task.serviceCode);
         JsonNode requirement = findRequirement(service, itemId);
-        if (COMPLETED.equals(request.state()) && !dependenciesSatisfied(task, requirement)) {
+        if (isDone(request.state()) && !dependenciesSatisfied(task, requirement)) {
             throw new IllegalArgumentException("Checklist item has unresolved prerequisite dependencies: " + itemId);
         }
         task.checklistStates.put(itemId, request.state());
@@ -106,6 +133,20 @@ public class ChecklistTaskService {
         return toResponse(taskId, task, service);
     }
 
+    /** The context is a handful of short answers (a route, an age, yes/no), never nested or bulky data. */
+    private static void requireShortAnswers(Map<String, Object> context) {
+        if (context.size() > MAX_CONTEXT_ENTRIES) {
+            throw new IllegalArgumentException("context can hold at most " + MAX_CONTEXT_ENTRIES + " answers");
+        }
+        context.forEach((field, answer) -> {
+            boolean shortAnswer = answer instanceof Boolean || answer instanceof Number
+                    || (answer instanceof String text && text.length() <= MAX_CONTEXT_TEXT);
+            if (field == null || field.isBlank() || field.length() > MAX_CONTEXT_TEXT || !shortAnswer) {
+                throw new IllegalArgumentException("context answers must be short text, a number or true/false");
+            }
+        });
+    }
+
     private void completeParentRequirement(TaskState child) {
         if (child.parentTaskId == null || !isReady(child, catalogueService.getService(child.serviceCode))) return;
         TaskState parent = requireTask(child.parentTaskId, child.ownerId);
@@ -119,13 +160,45 @@ public class ChecklistTaskService {
     }
 
     private boolean isReady(TaskState task, JsonNode service) {
-        int blockingItems = 0;
+        return progress(task, service).ready();
+    }
+
+    /**
+     * The one rule behind the percentage, the "ready" state shown on the page and profile, the stored
+     * status and subtask roll-up. An item counts when it applies and is not marked "not applicable";
+     * it is done when marked "completed" or "available". Ready means every counted item is done.
+     */
+    private Progress progress(TaskState task, JsonNode service) {
+        Map<String, String> shown = new LinkedHashMap<>();
+        int total = 0;
+        int done = 0;
+        int blocking = 0;
+        int blockingDone = 0;
         for (JsonNode requirement : service.path("requirements")) {
-            if (!requirement.path("blocking").asBoolean(false) || !isRequirementApplicable(service, requirement, task.context)) continue;
-            blockingItems++;
-            if (!COMPLETED.equals(task.checklistStates.get(requirement.path("requirementCode").asText())) || !dependenciesSatisfied(task, requirement)) return false;
+            if (!isRequirementApplicable(service, requirement, task.context)) continue;
+            String code = requirement.path("requirementCode").asText();
+            String state = task.checklistStates.getOrDefault(code, NOT_REVIEWED);
+            shown.put(code, state);
+            if (NOT_APPLICABLE.equals(state)) continue;
+            boolean itemDone = isDone(state) && dependenciesSatisfied(task, requirement);
+            total++;
+            if (itemDone) done++;
+            if (requirement.path("blocking").asBoolean(false)) {
+                blocking++;
+                if (itemDone) blockingDone++;
+            }
         }
-        return blockingItems > 0;
+        return new Progress(shown, total, done, blocking, blockingDone);
+    }
+
+    private static boolean isDone(String state) {
+        return COMPLETED.equals(state) || AVAILABLE.equals(state);
+    }
+
+    private record Progress(Map<String, String> shown, int total, int done, int blocking, int blockingDone) {
+        boolean ready() {
+            return total > 0 && done == total;
+        }
     }
 
     private boolean dependenciesSatisfied(TaskState task, JsonNode requirement) {
@@ -160,15 +233,34 @@ public class ChecklistTaskService {
         return dependencies;
     }
 
-    private boolean conditionMatches(JsonNode service, String code, Map<String, Object> context) {
+    private enum Match { YES, NO, UNKNOWN }
+
+    /** UNKNOWN when the checklist was never told the fact the condition asks about, or cannot evaluate it. */
+    private Match conditionState(JsonNode service, String code, Map<String, Object> context) {
         for (JsonNode condition : service.path("conditions")) {
-            if (code.equals(condition.path("conditionCode").asText())) {
-                return DependencyEvaluator.evaluateCondition(new DependencyEvaluator.Condition(condition.path("field").asText(), condition.path("operator").asText(), jsonValue(condition.get("value"))), context);
+            if (!code.equals(condition.path("conditionCode").asText())) continue;
+            String field = condition.path("field").asText();
+            if (context.get(field) == null) return Match.UNKNOWN;
+            try {
+                boolean matches = DependencyEvaluator.evaluateCondition(
+                        new DependencyEvaluator.Condition(field, condition.path("operator").asText(), jsonValue(condition.get("value"))), context);
+                return matches ? Match.YES : Match.NO;
+            } catch (IllegalArgumentException notEvaluable) {
+                return Match.UNKNOWN;
             }
         }
-        return false;
+        return Match.UNKNOWN;
     }
 
+    /** Strict form used for prerequisite dependencies: they open only when the condition is known to hold. */
+    private boolean conditionMatches(JsonNode service, String code, Map<String, Object> context) {
+        return conditionState(service, code, context) == Match.YES;
+    }
+
+    /**
+     * A requirement is left out only when the answers the checklist was given rule it out. A condition
+     * nobody answered does not hide the item: the person sees it and can mark it "not applicable".
+     */
     private boolean isRequirementApplicable(JsonNode service, JsonNode requirement, Map<String, Object> context) {
         JsonNode expression = requirement.path("appliesWhen");
         if (expression.isMissingNode() || expression.isNull()) return true;
@@ -176,9 +268,13 @@ public class ChecklistTaskService {
             if (expression.has(type)) {
                 JsonNode codes = expression.path(type);
                 if (!codes.isArray() || codes.isEmpty()) return false;
-                List<Boolean> results = new ArrayList<>();
-                for (JsonNode code : codes) results.add(conditionMatches(service, code.asText(), context));
-                return "all".equals(type) ? results.stream().allMatch(Boolean::booleanValue) : results.stream().anyMatch(Boolean::booleanValue);
+                boolean anyRuledOut = false;
+                boolean allRuledOut = true;
+                for (JsonNode code : codes) {
+                    if (conditionState(service, code.asText(), context) == Match.NO) anyRuledOut = true;
+                    else allRuledOut = false;
+                }
+                return "all".equals(type) ? !anyRuledOut : !allRuledOut;
             }
         }
         return false;
@@ -233,32 +329,11 @@ public class ChecklistTaskService {
     }
 
     private TaskResponse toResponse(String taskId, TaskState task, JsonNode service) {
-        int blocking = 0;
-        int completed = 0;
-        int totalItems = 0;
-        int completedItems = 0;
-        for (JsonNode requirement : service.path("requirements")) {
-            boolean applicable = isRequirementApplicable(service, requirement, task.context);
-            String state = task.checklistStates.get(requirement.path("requirementCode").asText());
-            if (!applicable || "NOT_APPLICABLE".equals(state)) continue;
-            totalItems++;
-            if (isProgressComplete(task, service, requirement)) completedItems++;
-            if (requirement.path("blocking").asBoolean(false)) {
-                blocking++;
-                if (COMPLETED.equals(state) && dependenciesSatisfied(task, requirement)) completed++;
-            }
-        }
-        int remainingItems = totalItems - completedItems;
-        int progressPercentage = totalItems == 0 ? 0 : (int) Math.round((completedItems * 100.0) / totalItems);
-        String state = blocking > 0 && completed == blocking ? "READY_TO_APPLY" : "PREPARING_DOCUMENTS";
-        return new TaskResponse(taskId, task.serviceCode, service.path("status").asText(), service.path("publicationReadiness").asText(), state, completed, blocking, Map.copyOf(task.checklistStates), persistence.persistenceLabel(), task.parentTaskId, task.parentChecklistItemId, task.rootTaskId, Map.copyOf(task.childTaskIds), completedItems, totalItems, remainingItems, progressPercentage, estimate(service));
-    }
-
-    private boolean isProgressComplete(TaskState task, JsonNode service, JsonNode requirement) {
-        String evidenceStatus = requirement.path("evidenceStatus").asText("");
-        return COMPLETED.equals(task.checklistStates.get(requirement.path("requirementCode").asText()))
-                && (evidenceStatus.isBlank() || "VERIFIED".equals(evidenceStatus))
-                && dependenciesSatisfied(task, requirement);
+        Progress progress = progress(task, service);
+        int progressPercentage = progress.total() == 0 ? 0 : (int) Math.round((progress.done() * 100.0) / progress.total());
+        String state = progress.ready() ? "READY_TO_APPLY" : "PREPARING_DOCUMENTS";
+        // checklistStates lists the items that apply, in the service's order, so what is shown is what is counted.
+        return new TaskResponse(taskId, task.serviceCode, service.path("status").asText(), service.path("publicationReadiness").asText(), state, progress.blockingDone(), progress.blocking(), progress.shown(), persistence.persistenceLabel(), task.parentTaskId, task.parentChecklistItemId, task.rootTaskId, Map.copyOf(task.childTaskIds), progress.done(), progress.total(), progress.total() - progress.done(), progressPercentage, estimate(service));
     }
 
     private TaskResponse.EstimateResponse estimate(JsonNode service) {
@@ -287,109 +362,19 @@ public class ChecklistTaskService {
         return value.asText();
     }
 
-    private static final Pattern REQ_PREFIX = Pattern.compile("^[A-Z0-9_]+?_REQ_");
-
-    private static final LinkedHashMap<String, String> INFERRED_SERVICE_MAP = new LinkedHashMap<>();
-    static {
-        INFERRED_SERVICE_MAP.put("AADHAAR_CARD", "AADHAAR_NEW_ENROLLMENT");
-        INFERRED_SERVICE_MAP.put("AADHAAR", "AADHAAR_NEW_ENROLLMENT");
-        INFERRED_SERVICE_MAP.put("PAN_CARD", "PAN_INSTANT_EPAN");
-        INFERRED_SERVICE_MAP.put("EPAN", "PAN_INSTANT_EPAN");
-        INFERRED_SERVICE_MAP.put("PAN", "PAN_INSTANT_EPAN");
-        INFERRED_SERVICE_MAP.put("BIRTH_CERTIFICATE", "BIRTH_CERTIFICATE_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("PROOF_OF_DOB", "BIRTH_CERTIFICATE_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("DATE_OF_BIRTH", "BIRTH_CERTIFICATE_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("DEATH_CERTIFICATE", "DEATH_CERTIFICATE_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("VOTER_ID", "VOTER_ID_NEW_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("RATION_CARD", "RATION_CARD_NEW_APPLICATION");
-        INFERRED_SERVICE_MAP.put("DRIVING_LICENSE", "DRIVING_LICENSE_FRESH");
-        INFERRED_SERVICE_MAP.put("INCOME_CERTIFICATE", "INCOME_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("INCOME_TAX", "INCOME_TAX_RETURN_FILING");
-        INFERRED_SERVICE_MAP.put("ITR", "INCOME_TAX_RETURN_FILING");
-        INFERRED_SERVICE_MAP.put("CASTE_CERTIFICATE", "CASTE_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("SC_ST_CERTIFICATE", "SC_ST_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("OBC_CERTIFICATE", "OBC_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("EWS_CERTIFICATE", "EWS_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("NON_CREAMY_LAYER", "NON_CREAMY_LAYER");
-        INFERRED_SERVICE_MAP.put("DOMICILE_CERTIFICATE", "DOMICILE_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("MARRIAGE_CERTIFICATE", "MARRIAGE_CERTIFICATE_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("PASSPORT", "PASSPORT_FRESH_ORDINARY");
-        INFERRED_SERVICE_MAP.put("GST_REGISTRATION", "GST_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("GST", "GST_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("FSSAI", "FSSAI_FOOD_LICENSE");
-        INFERRED_SERVICE_MAP.put("MSME", "MSME_UDYAM_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("UDYAM", "MSME_UDYAM_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("POLICE_VERIFICATION", "POLICE_CLEARANCE_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("POLICE_CLEARANCE", "POLICE_CLEARANCE_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("DISABILITY_CERTIFICATE", "DISABILITY_CERTIFICATE_UDID");
-        INFERRED_SERVICE_MAP.put("UDID", "DISABILITY_CERTIFICATE_UDID");
-        INFERRED_SERVICE_MAP.put("DIGILOCKER", "DIGILOCKER_ACCOUNT");
-        INFERRED_SERVICE_MAP.put("ABHA", "ABHA_HEALTH_ID");
-        INFERRED_SERVICE_MAP.put("HEALTH_ID", "ABHA_HEALTH_ID");
-        INFERRED_SERVICE_MAP.put("VEHICLE_REGISTRATION", "VEHICLE_REGISTRATION_NEW");
-        INFERRED_SERVICE_MAP.put("RC_TRANSFER", "RC_TRANSFER");
-        INFERRED_SERVICE_MAP.put("PUC_CERTIFICATE", "PUC_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("PUC", "PUC_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("PROPERTY_REGISTRATION", "LAND_REGISTRATION_PROPERTY_SALE");
-        INFERRED_SERVICE_MAP.put("ENCUMBRANCE", "ENCUMBRANCE_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("SHOP_ESTABLISHMENT", "SHOP_ESTABLISHMENT_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("TRADE_LICENSE", "TRADE_LICENSE");
-        INFERRED_SERVICE_MAP.put("FIRE_NOC", "FIRE_SAFETY_NOC");
-        INFERRED_SERVICE_MAP.put("FIRE_SAFETY", "FIRE_SAFETY_NOC");
-        INFERRED_SERVICE_MAP.put("EPF", "EPF_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("ESI", "ESI_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("TAN", "TAN_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("TRADEMARK", "TRADEMARK_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("DIGITAL_SIGNATURE", "DIGITAL_SIGNATURE");
-        INFERRED_SERVICE_MAP.put("DSC", "DIGITAL_SIGNATURE");
-        INFERRED_SERVICE_MAP.put("POWER_OF_ATTORNEY", "POWER_OF_ATTORNEY");
-        INFERRED_SERVICE_MAP.put("CHARACTER_CERTIFICATE", "CHARACTER_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("LEGAL_HEIR", "LEGAL_HEIR_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("SENIOR_CITIZEN", "SENIOR_CITIZEN_CARD");
-        INFERRED_SERVICE_MAP.put("NREGA", "NREGA_JOB_CARD");
-        INFERRED_SERVICE_MAP.put("E_SHRAM", "E_SHRAM_CARD");
-        INFERRED_SERVICE_MAP.put("PPF", "PPF_ACCOUNT");
-        INFERRED_SERVICE_MAP.put("NPS", "NPS_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("SOIL_HEALTH", "SOIL_HEALTH_CARD");
-        INFERRED_SERVICE_MAP.put("OCI", "OCI_CARD");
-        INFERRED_SERVICE_MAP.put("BUILDING_PLAN", "BUILDING_PLAN_APPROVAL");
-        INFERRED_SERVICE_MAP.put("OCCUPANCY_CERTIFICATE", "OCCUPANCY_CERTIFICATE");
-        INFERRED_SERVICE_MAP.put("ENVIRONMENT_CLEARANCE", "ENVIRONMENT_CLEARANCE");
-        INFERRED_SERVICE_MAP.put("RERA", "RERA_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("STAMP_DUTY", "STAMP_DUTY_PAYMENT");
-        INFERRED_SERVICE_MAP.put("IEC", "IEC_IMPORT_EXPORT_CODE");
-        INFERRED_SERVICE_MAP.put("IMPORT_EXPORT", "IEC_IMPORT_EXPORT_CODE");
-        INFERRED_SERVICE_MAP.put("LLP", "LLP_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("COMPANY_REGISTRATION", "COMPANY_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("STARTUP", "STARTUP_INDIA_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("FCRA", "FCRA_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("COPYRIGHT", "COPYRIGHT_REGISTRATION");
-        INFERRED_SERVICE_MAP.put("PATENT", "PATENT_FILING");
-        INFERRED_SERVICE_MAP.put("ARMS_LICENSE", "ARMS_LICENSE");
-        INFERRED_SERVICE_MAP.put("DRUG_LICENSE", "DRUG_LICENSE");
-        INFERRED_SERVICE_MAP.put("LABOUR_LICENSE", "LABOUR_LICENSE");
-        INFERRED_SERVICE_MAP.put("FACTORY_LICENSE", "FACTORY_LICENSE");
-        INFERRED_SERVICE_MAP.put("KISAN_CREDIT", "KISAN_CREDIT_CARD");
-        INFERRED_SERVICE_MAP.put("RTI", "RTI_APPLICATION");
-        INFERRED_SERVICE_MAP.put("PROFESSIONAL_TAX", "PROFESSIONAL_TAX");
-        INFERRED_SERVICE_MAP.put("JAN_DHAN", "JAN_DHAN_ACCOUNT");
-    }
-
-    private DependencyRef inferServiceFromRequirement(String requirementCode, String parentServiceCode) {
-        String core = REQ_PREFIX.matcher(requirementCode).replaceFirst("");
-        for (Map.Entry<String, String> entry : INFERRED_SERVICE_MAP.entrySet()) {
-            if (core.contains(entry.getKey())) {
-                String target = entry.getValue();
-                if (target.equals(parentServiceCode)) continue;
-                try {
-                    catalogueService.getService(target);
-                    return new DependencyRef("INFERRED_" + requirementCode, target, "INFERRED");
-                } catch (Exception e) {
-                    continue;
-                }
-            }
+    /**
+     * Optional subtasks: for a requirement listed in requirement-prerequisites.json, the service that issues
+     * the document it asks for. Unlike a declared dependency, a listed prerequisite never blocks the item.
+     */
+    private DependencyRef listedPrerequisite(String serviceCode, String requirementCode) {
+        String target = PrerequisiteLinks.targetFor(serviceCode, requirementCode);
+        if (target == null) return null;
+        try {
+            catalogueService.getService(target);
+        } catch (NoSuchElementException removedService) {
+            return null;
         }
-        return null;
+        return new DependencyRef("INFERRED_" + requirementCode, target, "INFERRED");
     }
 
     private record DependencyRef(String dependencyCode, String targetServiceCode, String kind) { }

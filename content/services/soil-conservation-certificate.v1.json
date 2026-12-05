@@ -13,8 +13,8 @@
     "en": "A Soil Conservation or Land Use Certificate is issued by the state Soil Conservation Department or Agriculture Department certifying the soil condition, land use classification, and suitability for specific purposes such as agriculture, horticulture, or construction. It is often required for land conversion applications, bank loans for agricultural development, and government scheme eligibility."
   },
   "officialLinks": {
-    "application": "https://agricoop.nic.in/",
-    "informationPortal": "https://agricoop.nic.in/"
+    "application": "https://agriwelfare.gov.in/",
+    "informationPortal": "https://agriwelfare.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -202,7 +202,7 @@
   "sources": [
     {
       "sourceCode": "SRC-AGRI-STATE-2026-10-28",
-      "url": "https://agricoop.nic.in/",
+      "url": "https://agriwelfare.gov.in/",
       "title": "Department of Agriculture & Farmers Welfare — State Agriculture Departments",
       "publisher": "Department of Agriculture & Farmers Welfare, Ministry of Agriculture and Farmers Welfare, Government of India",
       "jurisdiction": "STATE",

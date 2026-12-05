@@ -30,6 +30,7 @@ export default function Admin() {
   const [feedback, setFeedback] = useState(null);
   const [reviews, setReviews] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [denied, setDenied] = useState(false);
 
   useEffect(() => {
     if (!user) { navigate("/auth"); return; }
@@ -41,7 +42,7 @@ export default function Admin() {
     if (!authHeader) return;
     setLoading(true);
     Promise.all([
-      fetchAdminStats(authHeader).catch(() => null),
+      fetchAdminStats(authHeader).catch((e) => { if (e.message.includes("403")) setDenied(true); return null; }),
       fetchAdminUsers(authHeader).catch(() => null),
       fetchAdminFeedback(authHeader).catch(() => null),
       fetchAdminReviews(authHeader).catch(() => null),
@@ -94,6 +95,13 @@ export default function Admin() {
           <div className="admin-loading">
             <div className="admin-spinner" />
             <p>Loading dashboard data...</p>
+          </div>
+        )}
+
+        {!loading && denied && (
+          <div className="state-panel state-error" role="alert">
+            <strong>Admin access required</strong>
+            <p>This account is not an administrator, so this page has nothing to show.</p>
           </div>
         )}
 

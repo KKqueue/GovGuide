@@ -11,7 +11,7 @@
   "officialLinks": [
     {
       "name": "PMKVY Official Portal",
-      "url": "https://pmkvyofficial.org",
+      "url": "https://www.skillindiadigital.gov.in/offline-scheme-courses/courses/pmkvy",
       "description": "Official portal for PMKVY scheme information, training centre locator, and candidate registration"
     },
     {
@@ -104,7 +104,7 @@
   "requirements": [
     {
       "name": "Aadhaar Card",
-      "description": "Valid Aadhaar card for identity verification and biometric authentication during enrolment and assessment.",
+      "claim": "Valid Aadhaar card for identity verification and biometric authentication during enrolment and assessment.",
       "evidenceStatus": "VERIFIED",
       "sourceRefs": [
         "PMKVY_OFFICIAL_PORTAL"
@@ -113,7 +113,7 @@
     },
     {
       "name": "Identity Proof",
-      "description": "Government-issued identity proof such as Aadhaar, Voter ID, or PAN card.",
+      "claim": "Government-issued identity proof such as Aadhaar, Voter ID, or PAN card.",
       "evidenceStatus": "VERIFIED",
       "sourceRefs": [
         "PMKVY_OFFICIAL_PORTAL"
@@ -122,7 +122,7 @@
     },
     {
       "name": "Address Proof",
-      "description": "Valid address proof document such as Aadhaar card, utility bill, or ration card.",
+      "claim": "Valid address proof document such as Aadhaar card, utility bill, or ration card.",
       "evidenceStatus": "VERIFIED",
       "sourceRefs": [
         "PMKVY_OFFICIAL_PORTAL"
@@ -131,13 +131,13 @@
     },
     {
       "name": "Educational Certificates",
-      "description": "Relevant educational certificates as applicable for the chosen job role (some roles may have minimum education requirements).",
+      "claim": "Relevant educational certificates as applicable for the chosen job role (some roles may have minimum education requirements).",
       "evidenceStatus": "NEEDS_REVIEW",
       "requirementCode": "PMKVY_TRAINING_REQ_3"
     },
     {
       "name": "Passport-size Photographs",
-      "description": "Recent passport-size photographs for enrolment and certification purposes.",
+      "claim": "Recent passport-size photographs for enrolment and certification purposes.",
       "evidenceStatus": "VERIFIED",
       "sourceRefs": [
         "PMKVY_OFFICIAL_PORTAL"
@@ -146,7 +146,7 @@
     },
     {
       "name": "Bank Account Details",
-      "description": "Active bank account details for disbursement of any applicable rewards or stipends upon successful certification.",
+      "claim": "Active bank account details for disbursement of any applicable rewards or stipends upon successful certification.",
       "evidenceStatus": "NEEDS_REVIEW",
       "requirementCode": "PMKVY_TRAINING_REQ_5"
     }
@@ -241,7 +241,7 @@
   "sources": [
     {
       "sourceCode": "PMKVY_OFFICIAL_PORTAL",
-      "url": "https://pmkvyofficial.org",
+      "url": "https://www.skillindiadigital.gov.in/offline-scheme-courses/courses/pmkvy",
       "title": "PMKVY Official Portal",
       "publisher": "Official PMKVY portal with scheme guidelines, training centre information, and candidate registration details",
       "jurisdiction": "CENTRAL",
@@ -253,7 +253,7 @@
       "evidenceExcerpt": "Official PMKVY portal with scheme guidelines, training centre information, and candidate registration details",
       "reusePolicy": "LINK_AND_SUMMARIZE",
       "claimsSupported": [],
-      "uncertainty": "State-level implementations may vary."
+      "uncertainty": "State-level implementations may vary. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SKILL_INDIA_PORTAL",

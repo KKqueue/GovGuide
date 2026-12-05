@@ -13,8 +13,8 @@
     "en": "Application for a new water supply connection from the municipal corporation, jal board, or public health engineering department. Covers domestic and commercial water connections in municipal areas. The process and fees vary by city and state, with connections typically managed by the local urban body or state water supply authority."
   },
   "officialLinks": {
-    "application": "https://www.india.gov.in/topics/housing",
-    "informationPortal": "https://www.india.gov.in/topics/housing"
+    "application": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water",
+    "informationPortal": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -227,7 +227,7 @@
   "sources": [
     {
       "sourceCode": "SRC-INDIA-GOV-HOUSING",
-      "url": "https://www.india.gov.in/topics/housing",
+      "url": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water",
       "title": "Housing & Urban Affairs - National Portal of India",
       "publisher": "National Portal of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -243,11 +243,11 @@
         "New connection requires property ownership proof and identity documents.",
         "Eligibility requires property within municipal jurisdiction."
       ],
-      "uncertainty": "State and municipality-specific processes are not detailed on the central portal."
+      "uncertainty": "State and municipality-specific processes are not detailed on the central portal. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-MUNICIPAL-WATER-PORTAL",
-      "url": "https://www.india.gov.in/topics/housing",
+      "url": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water",
       "title": "Municipal Water Supply Services (representative municipal portals)",
       "publisher": "Various Municipal Corporations and Jal Boards",
       "jurisdiction": "STATE",
@@ -264,7 +264,7 @@
         "Connection charges and security deposit structure.",
         "Processing timeline of 15-30 days."
       ],
-      "uncertainty": "Each municipality has its own fee schedule and process; this source represents general practices across major urban bodies."
+      "uncertainty": "Each municipality has its own fee schedule and process; this source represents general practices across major urban bodies. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

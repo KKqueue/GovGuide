@@ -14,9 +14,9 @@
   },
   "officialLinks": {
     "application": "https://eportal.incometax.gov.in/iec/foservices/#/login",
-    "informationPortal": "https://incometax.gov.in/iec/foportal/",
-    "itrForms": "https://incometax.gov.in/iec/foportal/help/individual/return-applicable-702702702702",
-    "taxCalculator": "https://incometax.gov.in/iec/foportal/help/tax-calculator"
+    "informationPortal": "https://www.incometax.gov.in/iec/foportal/",
+    "itrForms": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "taxCalculator": "https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -265,7 +265,7 @@
   "sources": [
     {
       "sourceCode": "SRC-EFILING-PORTAL",
-      "url": "https://incometax.gov.in/iec/foportal/",
+      "url": "https://www.incometax.gov.in/iec/foportal/",
       "title": "Income Tax e-Filing Portal",
       "publisher": "Central Board of Direct Taxes (CBDT), Ministry of Finance, Government of India",
       "jurisdiction": "CENTRAL",
@@ -287,7 +287,7 @@
     },
     {
       "sourceCode": "SRC-INCOME-TAX-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2490",
+      "url": "https://indiacode.gov.in/handle/123456789/620179",
       "title": "The Income-tax Act, 1961",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -305,11 +305,11 @@
         "Section 234F: Late filing fee.",
         "Deduction sections (80C, 80D, 24b, etc.)."
       ],
-      "uncertainty": "The Act is amended via Finance Acts annually; latest provisions should be verified."
+      "uncertainty": "The Act is amended via Finance Acts annually; latest provisions should be verified. India Code lists this Act as repealed by Act 30 of 2025; the rules described here need review."
     },
     {
       "sourceCode": "SRC-CBDT-NOTIFICATION",
-      "url": "https://incometax.gov.in/iec/foportal/help/individual/return-applicable-702702702702",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
       "title": "CBDT Notifications and Circulars",
       "publisher": "Central Board of Direct Taxes, Ministry of Finance, Government of India",
       "jurisdiction": "CENTRAL",
@@ -327,11 +327,11 @@
         "Refund processing guidelines.",
         "Mandatory filing conditions beyond income threshold."
       ],
-      "uncertainty": "Notifications are issued periodically; deadlines and thresholds may change."
+      "uncertainty": "Notifications are issued periodically; deadlines and thresholds may change. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-TIN-NSDL",
-      "url": "https://tin.tin.nsdl.com/oltas/refund-status-pan.html",
+      "url": "https://tin.tin.proteantech.in/oltas/refund-status-pan.html",
       "title": "TIN-NSDL - Tax Information Network",
       "publisher": "National Securities Depository Limited (NSDL), authorized by CBDT",
       "jurisdiction": "CENTRAL",

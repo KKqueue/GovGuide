@@ -15,7 +15,7 @@
   "officialLinks": {
     "application": "https://sarathi.parivahan.gov.in/",
     "informationPortal": "https://parivahan.gov.in/parivahan/",
-    "motorVehicleAct": "https://www.indiacode.nic.in/handle/123456789/1798"
+    "motorVehicleAct": "https://indiacode.gov.in/handle/123456789/619305"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -250,7 +250,7 @@
     },
     {
       "sourceCode": "SRC-MOTOR-VEHICLE-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1798",
+      "url": "https://indiacode.gov.in/handle/123456789/619305",
       "title": "The Motor Vehicles Act, 1988",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",

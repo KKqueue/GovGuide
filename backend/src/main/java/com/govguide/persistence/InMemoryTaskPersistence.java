@@ -46,6 +46,11 @@ public class InMemoryTaskPersistence implements TaskPersistence {
     }
 
     @Override
+    public List<TaskRecord> findByOwner(String ownerId) {
+        return records.values().stream().filter(record -> record.ownerId().equals(ownerId)).map(InMemoryTaskPersistence::copy).toList();
+    }
+
+    @Override
     public TaskRecord save(TaskRecord task) {
         TaskRecord saved = records.compute(task.taskId(), (id, current) -> {
             if (current != null && current.revision() != task.revision()) {

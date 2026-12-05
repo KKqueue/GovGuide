@@ -50,6 +50,16 @@ public class JdbcTaskPersistence implements TaskPersistence {
     }
 
     @Override
+    public List<TaskRecord> findByOwner(String ownerId) {
+        return jdbc.query("""
+                SELECT task_id, username, service_code, service_version, parent_task_id,
+                       parent_requirement_code, root_task_id, dependency_code, depth,
+                       status, context_json, checklist_json, child_tasks_json, revision
+                  FROM user_task
+                 WHERE username = ?""", this::mapTask, ownerId);
+    }
+
+    @Override
     @Transactional
     public TaskRecord save(TaskRecord task) {
         String context = writeJson(task.context());

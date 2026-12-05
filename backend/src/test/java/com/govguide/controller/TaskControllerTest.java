@@ -45,6 +45,26 @@ class TaskControllerTest {
 
     @Test
     @WithMockUser(username = "test-user")
+    void listsTheSignedInPersonsChecklistsForOneService() throws Exception {
+        org.mockito.Mockito.when(taskService.listTasks("test-user", "PAN_INSTANT_EPAN"))
+                .thenReturn(java.util.List.of(new TaskResponse("task-1", "PAN_INSTANT_EPAN", "REVIEW", "LIMITED_ROUTE_CANDIDATE",
+                        "PREPARING_DOCUMENTS", 0, 2, Map.of(), "IN_MEMORY_PROTOTYPE")));
+
+        mockMvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get("/api/v1/tasks")
+                        .param("serviceCode", "PAN_INSTANT_EPAN"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.length()").value(1))
+                .andExpect(jsonPath("$.data[0].taskId").value("task-1"));
+    }
+
+    @Test
+    void listingChecklistsRequiresSignIn() throws Exception {
+        mockMvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get("/api/v1/tasks"))
+                .andExpect(status().isUnauthorized());
+    }
+
+    @Test
+    @WithMockUser(username = "test-user")
     void checklistUpdateRejectsUnsupportedState() throws Exception {
         mockMvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.patch(
                         "/api/v1/tasks/task-1/checklist-items/EPAN_REQ_VALID_AADHAAR")

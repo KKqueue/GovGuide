@@ -13,7 +13,7 @@
     "en": "TAN (Tax Deduction and Collection Account Number) is a 10-character alphanumeric number issued by the Income Tax Department to persons who are required to deduct or collect tax at source (TDS/TCS). All persons responsible for deducting or collecting tax at source under the Income Tax Act, 1961 are required to apply for and obtain TAN."
   },
   "officialLinks": {
-    "application": "https://www.tin-nsdl.com/",
+    "application": "https://tinpan.proteantech.in/services/tan/tan-introduction",
     "informationPortal": "https://www.incometax.gov.in/"
   },
   "eligibility": {
@@ -249,7 +249,7 @@
     },
     {
       "sourceCode": "SRC-TIN-NSDL-2026-10-28",
-      "url": "https://www.tin-nsdl.com/",
+      "url": "https://tinpan.proteantech.in/services/tan/tan-introduction",
       "title": "TIN-NSDL — TAN Application Services",
       "publisher": "NSDL e-Governance Infrastructure Limited (authorized by Income Tax Department)",
       "jurisdiction": "CENTRAL",

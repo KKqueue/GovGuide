@@ -1,6 +1,6 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { useParams, Link, useNavigate, useLocation } from "react-router-dom";
-import { fetchService, createTask, fetchTask, fetchTaskApplication, updateChecklistItem, createChildTask, saveTaskId, getSavedTaskIds, checkReview } from "../api/services";
+import { fetchService, createTask, fetchTask, fetchMyTasks, fetchTaskApplication, updateChecklistItem, createChildTask, checkReview } from "../api/services";
 import { useAuth } from "../hooks/useAuth";
 import { useLanguage } from "../hooks/useLanguage";
 import { useToast } from "../components/Toast";
@@ -56,6 +56,21 @@ function formatCode(code, stripPrefix) {
     .join(" ");
 }
 
+// Some services number their requirements (…_REQ_0) and carry the readable label in `name`.
+function itemLabel(req, code, serviceCode) {
+  return req?.name || formatCode(code, serviceCode);
+}
+
+function ItemBadges({ req, tl }) {
+  if (!req) return null;
+  return (
+    <>
+      {req.kind && <span className={`checklist-badge checklist-badge--${req.kind.toLowerCase()}`}>{req.kind === "MANDATORY" ? tl("required") : tl("optional")}</span>}
+      {req.unverified && <span className="checklist-badge checklist-badge--unverified" title={tl("not_yet_verified_hint")}>{tl("not_yet_verified")}</span>}
+    </>
+  );
+}
+
 function serviceName(record, lang) {
   if (lang === "hi") {
     const hi = getServiceNameHi(record.serviceCode);
@@ -103,9 +118,25 @@ function getActionGuidance(state, code, claim, tl) {
   return null;
 }
 
+function SaveError({ save, onRetry, tl }) {
+  if (!save?.failed) return null;
+  return (
+    <p className="checklist-save-error" role="alert">
+      {tl("item_not_saved")}
+      <button type="button" className="checklist-save-retry" onClick={onRetry}>{tl("try_again")}</button>
+    </p>
+  );
+}
+
+// The one fee shown in the summary card.
+function primaryFee(fees) {
+  if (!fees || !Array.isArray(fees) || fees.length === 0) return null;
+  return fees.find(f => f.amount === 0) || fees[0];
+}
+
 function feesSummary(fees, tl) {
-  if (!fees || !Array.isArray(fees) || fees.length === 0) return tl("varies");
-  const primary = fees.find(f => f.amount === 0) || fees[0];
+  const primary = primaryFee(fees);
+  if (!primary) return tl("varies");
   if (primary.amount === 0) return tl("free");
   if (primary.amount == null) return tl("varies");
   const currency = primary.currency && primary.currency !== "INR" ? ` ${primary.currency}` : "";
@@ -153,6 +184,8 @@ export default function ServiceDetail() {
   const [subtaskErrors, setSubtaskErrors] = useState({});
   const [expandedSubtasks, setExpandedSubtasks] = useState(new Set());
   const [subtaskServices, setSubtaskServices] = useState({});
+  const [itemSaves, setItemSaves] = useState({});
+  const saveQueue = useRef(Promise.resolve());
 
   const loadService = useCallback(async () => {
     setLoading(true);
@@ -174,6 +207,15 @@ export default function ServiceDetail() {
     window.scrollTo(0, 0);
   }, [loadService]);
 
+  // A checklist on screen belongs to whoever was signed in when it was opened.
+  useEffect(() => {
+    setTask(null);
+    setApplication(null);
+    setSubtasks({});
+    setExpandedSubtasks(new Set());
+    setItemSaves({});
+  }, [user]);
+
   async function handleStartChecklist() {
     if (!user) {
       navigate("/auth", { state: { returnTo: location.pathname } });
@@ -182,16 +224,10 @@ export default function ServiceDetail() {
     setChecklistLoading(true);
     setChecklistError(null);
     try {
-      const saved = getSavedTaskIds();
-      const existing = saved.find(s => s.serviceCode === record.serviceCode);
-      let taskData = null;
-      if (existing) {
-        taskData = await fetchTask(existing.taskId, authHeader);
-      }
-      if (!taskData) {
-        taskData = await createTask(record.serviceCode, authHeader);
-        saveTaskId(taskData.taskId, record.serviceCode);
-      }
+      // The server knows which checklist this person already has. A new one is created only when
+      // it answers "none"; if it cannot answer, this throws and nothing is created.
+      const mine = await fetchMyTasks(authHeader, record.serviceCode);
+      const taskData = mine[0] || await createTask(record.serviceCode, authHeader);
       setTask(taskData);
       showToast(tl("checklist_started_toast"), "success");
       try {
@@ -211,39 +247,60 @@ export default function ServiceDetail() {
     }
   }
 
-  async function handleChecklistChange(requirementCode, state) {
-    if (!task) return;
+  // Saves one choice. Until the server confirms it, the choice stays on screen; if saving fails
+  // it is marked "not saved" with a retry, instead of silently snapping back.
+  async function saveItem(taskId, requirementCode, state) {
+    const key = `${taskId}:${requirementCode}`;
+    setItemSaves(prev => ({ ...prev, [key]: { state, failed: false } }));
+    // One save at a time, in the order chosen: the server refuses a save that overlaps another
+    // on the same checklist, and answers arriving out of order would show an older list.
+    const save = saveQueue.current.then(() => updateChecklistItem(taskId, requirementCode, state, authHeader));
+    saveQueue.current = save.catch(() => {});
     try {
-      const updated = await updateChecklistItem(task.taskId, requirementCode, state, authHeader);
-      if (updated) {
-        setTask(updated);
-        if (updated.progressPercentage === 100 && !reviewDone) {
-          checkReview(updated.taskId, authHeader).then(r => {
-            if (!r.reviewed) setShowReview(true);
-            else setReviewDone(true);
-          }).catch(() => {});
-        }
+      const updated = await save;
+      setItemSaves(prev => {
+        if (prev[key]?.state !== state) return prev;
+        const next = { ...prev };
+        delete next[key];
+        return next;
+      });
+      return updated;
+    } catch (e) {
+      if (e.message.includes("401")) {
+        signOut();
+        navigate("/auth", { state: { returnTo: location.pathname, sessionExpired: true } });
+        return null;
       }
-    } catch {}
+      setItemSaves(prev => (prev[key]?.state === state ? { ...prev, [key]: { state, failed: true } } : prev));
+      showToast(tl("item_not_saved_toast"), "error");
+      return null;
+    }
   }
 
-  async function handleOpenSubtask(requirementCode) {
+  function applyMainTask(updated) {
+    setTask(updated);
+    if (updated.state === "READY_TO_APPLY" && !reviewDone) {
+      checkReview(updated.taskId, authHeader).then(r => {
+        if (!r.reviewed) setShowReview(true);
+        else setReviewDone(true);
+      }).catch(() => {});
+    }
+  }
+
+  async function handleChecklistChange(requirementCode, state) {
+    if (!task) return;
+    const updated = await saveItem(task.taskId, requirementCode, state);
+    if (updated) applyMainTask(updated);
+  }
+
+  // ownerTaskId is the checklist the requirement belongs to: the main one, or an open subtask.
+  async function handleOpenSubtask(requirementCode, ownerTaskId = task?.taskId) {
     if (!task || !authHeader) return;
     setSubtaskLoading(prev => ({ ...prev, [requirementCode]: true }));
     setSubtaskErrors(prev => ({ ...prev, [requirementCode]: null }));
     try {
-      const existingChildId = task.childTaskIds?.[requirementCode];
-      let childTask;
-      if (existingChildId) {
-        childTask = await fetchTask(existingChildId, authHeader);
-      }
-      if (!childTask) {
-        childTask = await createChildTask(task.taskId, requirementCode, null, authHeader);
-        setTask(prev => ({
-          ...prev,
-          childTaskIds: { ...prev.childTaskIds, [requirementCode]: childTask.taskId },
-        }));
-      }
+      // The server returns the existing subtask when this one was opened before.
+      const childTask = await createChildTask(ownerTaskId, requirementCode, null, authHeader);
       setSubtasks(prev => ({ ...prev, [requirementCode]: childTask }));
       setExpandedSubtasks(prev => { const next = new Set(prev); next.add(requirementCode); return next; });
       if (!subtaskServices[childTask.serviceCode]) {
@@ -262,23 +319,33 @@ export default function ServiceDetail() {
   }
 
   async function handleSubtaskChecklistChange(parentReqCode, childTaskId, childReqCode, state) {
+    const updated = await saveItem(childTaskId, childReqCode, state);
+    if (!updated) return;
+    setSubtasks(prev => ({ ...prev, [parentReqCode]: updated }));
+    if (updated.state !== "READY_TO_APPLY") return;
+    showToast(tl("subtask_complete"), "success");
+    // The server has already ticked the item this subtask belongs to; show what it stored.
     try {
-      const updated = await updateChecklistItem(childTaskId, childReqCode, state, authHeader);
-      if (updated) {
-        setSubtasks(prev => ({ ...prev, [parentReqCode]: updated }));
-        if (updated.progressPercentage === 100) {
-          await handleChecklistChange(parentReqCode, "COMPLETED");
-          showToast(tl("subtask_complete"), "success");
+      const main = await fetchTask(task.taskId, authHeader);
+      if (main) applyMainTask(main);
+      if (updated.parentTaskId && updated.parentTaskId !== task.taskId) {
+        const parent = await fetchTask(updated.parentTaskId, authHeader);
+        if (parent) {
+          setSubtasks(prev => Object.fromEntries(
+            Object.entries(prev).map(([reqCode, shown]) => [reqCode, shown.taskId === parent.taskId ? parent : shown])
+          ));
         }
       }
-    } catch {}
+    } catch {
+      // The tick is saved; only this refresh failed. The list catches up on the next change or reload.
+    }
   }
 
   useEffect(() => {
     if (record) {
       const name = serviceName(record, lang);
       document.title = `${name} — ${tl("govt_guide")}`;
-      const desc = extractEn(record.description) || `Complete requirements, fees, and documents needed for ${name}. Source-verified guide.`;
+      const desc = extractEn(record.description) || `Complete requirements, fees, and documents needed for ${name}, with links to the official sources.`;
       let metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute("content", desc);
       let ogTitle = document.querySelector('meta[property="og:title"]');
@@ -363,6 +430,9 @@ export default function ServiceDetail() {
                     {tl("service_fee")}
                   </span>
                   <span className="glance-value">{feesSummary(record.fees, tl)}</span>
+                  {primaryFee(record.fees)?.unverified && primaryFee(record.fees).amount != null && (
+                    <span className="glance-note" title={tl("not_yet_verified_hint")}>{tl("not_yet_verified")}</span>
+                  )}
                 </div>
                 <div className="glance-item">
                   <span className="glance-label">
@@ -438,8 +508,9 @@ export default function ServiceDetail() {
                       return pa - pb;
                     });
                     const needsAction = sorted.filter(([, s]) => s === "MISSING" || s === "UPDATE_REQUIRED" || s === "IN_PROGRESS");
-                    const notReviewed = sorted.filter(([, s]) => !s || s === "NOT_REVIEWED");
                     const done = sorted.filter(([, s]) => s === "AVAILABLE" || s === "COMPLETED" || s === "NOT_APPLICABLE");
+                    // Everything else (not reviewed, or waiting on a subtask) stays visible here.
+                    const notReviewed = sorted.filter(item => !needsAction.includes(item) && !done.includes(item));
                     const groups = [];
                     if (needsAction.length > 0) groups.push({ label: tl("needs_attention"), items: needsAction, className: "checklist-group--action" });
                     if (notReviewed.length > 0) groups.push({ label: tl("not_yet_reviewed"), items: notReviewed, className: "checklist-group--pending" });
@@ -454,9 +525,9 @@ export default function ServiceDetail() {
                             <div key={code} className={`checklist-item${state && state !== "NOT_REVIEWED" ? " checklist-item--" + state.toLowerCase() : ""}`}>
                               <div className="checklist-item-top">
                                 <select
-                                  value={state || "NOT_REVIEWED"}
+                                  value={itemSaves[`${task.taskId}:${code}`]?.state || state || "NOT_REVIEWED"}
                                   onChange={(e) => handleChecklistChange(code, e.target.value)}
-                                  aria-label={`${tl("status_guide")} ${formatCode(code)}`}
+                                  aria-label={`${tl("status_guide")} ${itemLabel(req, code, record?.serviceCode)}`}
                                 >
                                   <option value="NOT_REVIEWED">{tl("status_not_reviewed")}</option>
                                   <option value="AVAILABLE">{tl("status_available")}</option>
@@ -467,8 +538,8 @@ export default function ServiceDetail() {
                                   <option value="NOT_APPLICABLE">{tl("status_not_applicable")}</option>
                                 </select>
                                 <div className="checklist-item-info">
-                                  <span className="checklist-label">{formatCode(code, record?.serviceCode)}</span>
-                                  {req && <span className={`checklist-badge checklist-badge--${(req.kind || "").toLowerCase()}`}>{req.kind === "MANDATORY" ? tl("required") : tl("optional")}</span>}
+                                  <span className="checklist-label">{itemLabel(req, code, record?.serviceCode)}</span>
+                                  <ItemBadges req={req} tl={tl} />
                                 </div>
                                 <button
                                   type="button"
@@ -483,6 +554,11 @@ export default function ServiceDetail() {
                                   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                                 </button>
                               </div>
+                              <SaveError
+                                save={itemSaves[`${task.taskId}:${code}`]}
+                                onRetry={() => handleChecklistChange(code, itemSaves[`${task.taskId}:${code}`].state)}
+                                tl={tl}
+                              />
                               {isExpanded && (
                                 <div className="checklist-details">
                                   {req?.claim && <p className="checklist-description">{req.claim}</p>}
@@ -503,7 +579,7 @@ export default function ServiceDetail() {
                                       </div>
                                     );
                                   })()}
-                                  {(state === "MISSING" || state === "UPDATE_REQUIRED" || state === "IN_PROGRESS") && !expandedSubtasks.has(code) && (
+                                  {req?.prerequisiteServiceCode && (state === "MISSING" || state === "UPDATE_REQUIRED" || state === "IN_PROGRESS") && !expandedSubtasks.has(code) && (
                                     <div className="subtask-actions">
                                       <button
                                         type="button"
@@ -557,9 +633,9 @@ export default function ServiceDetail() {
                                               <div key={childCode} className={`subtask-item${childState && childState !== "NOT_REVIEWED" ? " subtask-item--" + childState.toLowerCase() : ""}`}>
                                                 <div className="subtask-item-top">
                                                   <select
-                                                    value={childState || "NOT_REVIEWED"}
+                                                    value={itemSaves[`${child.taskId}:${childCode}`]?.state || childState || "NOT_REVIEWED"}
                                                     onChange={(e) => handleSubtaskChecklistChange(code, child.taskId, childCode, e.target.value)}
-                                                    aria-label={`${tl("status_guide")} ${formatCode(childCode, child.serviceCode)}`}
+                                                    aria-label={`${tl("status_guide")} ${itemLabel(childReq, childCode, child.serviceCode)}`}
                                                   >
                                                     <option value="NOT_REVIEWED">{tl("status_not_reviewed")}</option>
                                                     <option value="AVAILABLE">{tl("status_available")}</option>
@@ -570,17 +646,22 @@ export default function ServiceDetail() {
                                                     <option value="NOT_APPLICABLE">{tl("status_not_applicable")}</option>
                                                   </select>
                                                   <div className="subtask-item-info">
-                                                    <span className="subtask-label">{formatCode(childCode, child.serviceCode)}</span>
-                                                    {childReq && <span className={`checklist-badge checklist-badge--${(childReq.kind || "").toLowerCase()}`}>{childReq.kind === "MANDATORY" ? tl("required") : tl("optional")}</span>}
+                                                    <span className="subtask-label">{itemLabel(childReq, childCode, child.serviceCode)}</span>
+                                                    <ItemBadges req={childReq} tl={tl} />
                                                   </div>
                                                 </div>
+                                                <SaveError
+                                                  save={itemSaves[`${child.taskId}:${childCode}`]}
+                                                  onRetry={() => handleSubtaskChecklistChange(code, child.taskId, childCode, itemSaves[`${child.taskId}:${childCode}`].state)}
+                                                  tl={tl}
+                                                />
                                                 {childReq?.claim && <p className="subtask-item-claim">{childReq.claim}</p>}
-                                                {(childState === "MISSING" || childState === "UPDATE_REQUIRED") && !childSubExpanded && (
+                                                {childReq?.prerequisiteServiceCode && (childState === "MISSING" || childState === "UPDATE_REQUIRED") && !childSubExpanded && (
                                                   <div className="subtask-actions subtask-actions--nested">
                                                     <button
                                                       type="button"
                                                       className="subtask-link-btn subtask-link-btn--sm"
-                                                      onClick={() => handleOpenSubtask(childCode)}
+                                                      onClick={() => handleOpenSubtask(childCode, child.taskId)}
                                                       disabled={subtaskLoading[childCode]}
                                                     >
                                                       <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
@@ -613,7 +694,7 @@ export default function ServiceDetail() {
                                                         {grandchild.checklistStates && Object.entries(grandchild.checklistStates).map(([gcCode, gcState]) => (
                                                           <div key={gcCode} className={`subtask-item${gcState && gcState !== "NOT_REVIEWED" ? " subtask-item--" + gcState.toLowerCase() : ""}`}>
                                                             <div className="subtask-item-top">
-                                                              <select value={gcState || "NOT_REVIEWED"} onChange={(e) => handleSubtaskChecklistChange(childCode, grandchild.taskId, gcCode, e.target.value)}>
+                                                              <select value={itemSaves[`${grandchild.taskId}:${gcCode}`]?.state || gcState || "NOT_REVIEWED"} onChange={(e) => handleSubtaskChecklistChange(childCode, grandchild.taskId, gcCode, e.target.value)}>
                                                                 <option value="NOT_REVIEWED">{tl("status_not_reviewed")}</option>
                                                                 <option value="AVAILABLE">{tl("status_available")}</option>
                                                                 <option value="IN_PROGRESS">{tl("status_in_progress")}</option>
@@ -623,9 +704,14 @@ export default function ServiceDetail() {
                                                                 <option value="NOT_APPLICABLE">{tl("status_not_applicable")}</option>
                                                               </select>
                                                               <div className="subtask-item-info">
-                                                                <span className="subtask-label">{formatCode(gcCode, grandchild.serviceCode)}</span>
+                                                                <span className="subtask-label">{itemLabel(grandSvc?.requirements?.find(r => r.requirementCode === gcCode), gcCode, grandchild.serviceCode)}</span>
                                                               </div>
                                                             </div>
+                                                            <SaveError
+                                                              save={itemSaves[`${grandchild.taskId}:${gcCode}`]}
+                                                              onRetry={() => handleSubtaskChecklistChange(childCode, grandchild.taskId, gcCode, itemSaves[`${grandchild.taskId}:${gcCode}`].state)}
+                                                              tl={tl}
+                                                            />
                                                           </div>
                                                         ))}
                                                       </div>
@@ -636,7 +722,7 @@ export default function ServiceDetail() {
                                             );
                                           })}
                                         </div>
-                                        {child.progressPercentage === 100 && (
+                                        {child.state === "READY_TO_APPLY" && (
                                           <div className="subtask-complete-msg">
                                             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                                             {tl("subtask_complete")}
@@ -646,7 +732,7 @@ export default function ServiceDetail() {
                                     );
                                   })()}
                                   {(state !== "MISSING" && state !== "UPDATE_REQUIRED" && state !== "IN_PROGRESS") && (!state || state === "NOT_REVIEWED") && (
-                                    <Link to={`/?search=${encodeURIComponent(formatCode(code))}`} className="checklist-find-link">
+                                    <Link to={`/?search=${encodeURIComponent(itemLabel(req, code, record?.serviceCode))}`} className="checklist-find-link">
                                       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                                       {tl("find_related")}
                                     </Link>
@@ -673,11 +759,7 @@ export default function ServiceDetail() {
                   <p className="checklist-progress">
                     {task.completedItems || 0} {tl("of_total")} {task.totalItems || 0} {tl("items_completed")} ({task.progressPercentage || 0}%)
                   </p>
-                  {(task.progressPercentage === 100 || (() => {
-                    if (!task.checklistStates) return false;
-                    const vals = Object.values(task.checklistStates);
-                    return vals.length > 0 && vals.every(s => s === "COMPLETED" || s === "AVAILABLE" || s === "NOT_APPLICABLE");
-                  })()) && (
+                  {task.state === "READY_TO_APPLY" && (
                     <div className="checklist-complete-banner">
                       <div className="checklist-complete-icon">
                         <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
@@ -702,11 +784,7 @@ export default function ServiceDetail() {
               ) : null}
             </div>
 
-            {record.officialLinks?.application && !(task && (task.progressPercentage === 100 || (() => {
-              if (!task?.checklistStates) return false;
-              const vals = Object.values(task.checklistStates);
-              return vals.length > 0 && vals.every(s => s === "COMPLETED" || s === "AVAILABLE" || s === "NOT_APPLICABLE");
-            })())) && (
+            {record.officialLinks?.application && task?.state !== "READY_TO_APPLY" && (
               <a className="button button-primary button--official" href={record.officialLinks.application} target="_blank" rel="noopener noreferrer">
                 {tl("open_official")}
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

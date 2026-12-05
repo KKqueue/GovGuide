@@ -13,9 +13,9 @@
     "en": "Registration of a property sale deed (conveyance deed) at the Sub-Registrar's office. This process is mandatory for all immovable property transfers above Rs. 100 in value under the Registration Act, 1908. The process involves stamp duty payment, document preparation, and registration at the jurisdictional Sub-Registrar office."
   },
   "officialLinks": {
-    "registrationAct": "https://www.indiacode.nic.in/handle/123456789/2318",
-    "stampAct": "https://www.indiacode.nic.in/handle/123456789/2392",
-    "informationPortal": "https://www.india.gov.in/topics/law-justice/property-registration"
+    "registrationAct": "https://indiacode.gov.in/handle/123456789/496068",
+    "stampAct": "https://indiacode.gov.in/handle/123456789/496294",
+    "informationPortal": "https://ngdrs.gov.in/NGDRS_Website/"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -265,7 +265,7 @@
   "sources": [
     {
       "sourceCode": "SRC-REGISTRATION-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2318",
+      "url": "https://indiacode.gov.in/handle/123456789/496068",
       "title": "The Registration Act, 1908",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -287,7 +287,7 @@
     },
     {
       "sourceCode": "SRC-TRANSFER-PROPERTY-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2338",
+      "url": "https://indiacode.gov.in/handle/123456789/496421",
       "title": "The Transfer of Property Act, 1882",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -307,7 +307,7 @@
     },
     {
       "sourceCode": "SRC-INDIAN-STAMP-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2392",
+      "url": "https://indiacode.gov.in/handle/123456789/496294",
       "title": "The Indian Stamp Act, 1899",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -345,7 +345,7 @@
     },
     {
       "sourceCode": "SRC-INDIA-GOV-PROPERTY",
-      "url": "https://www.india.gov.in/topics/law-justice/property-registration",
+      "url": "https://ngdrs.gov.in/NGDRS_Website/",
       "title": "Property Registration - National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -361,7 +361,7 @@
         "Links to state-specific registration portals.",
         "Mutation process information."
       ],
-      "uncertainty": "State-specific details may be more current on respective state portals."
+      "uncertainty": "State-specific details may be more current on respective state portals. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-INCOME-TAX-PAN-REQUIREMENT",

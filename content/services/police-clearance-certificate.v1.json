@@ -13,9 +13,9 @@
     "en": "Application for a Police Clearance Certificate (PCC) which certifies that the applicant has no criminal record in India. PCC is typically required for employment abroad, immigration, visa applications, and foreign residency. It can be obtained through the Passport Seva portal (for passport holders) or through the state police department (for general purposes)."
   },
   "officialLinks": {
-    "application": "https://www.passportindia.gov.in/AppOnlineProject/welcomeLink",
-    "informationPortal": "https://www.passportindia.gov.in/AppOnlineProject/online/pccOnlineApp",
-    "statePolice": "https://www.india.gov.in/topics/law-justice"
+    "application": "https://www.passportindia.gov.in/psp",
+    "informationPortal": "https://www.passportindia.gov.in/psp/ApplyPCC",
+    "statePolice": "https://www.india.gov.in/category/justice-law-grievances"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -243,7 +243,7 @@
   "sources": [
     {
       "sourceCode": "SRC-PASSPORT-INDIA-PCC",
-      "url": "https://www.passportindia.gov.in/AppOnlineProject/online/pccOnlineApp",
+      "url": "https://www.passportindia.gov.in/psp/ApplyPCC",
       "title": "Police Clearance Certificate - Passport Seva Portal",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -264,7 +264,7 @@
     },
     {
       "sourceCode": "SRC-INDIA-GOV-POLICE",
-      "url": "https://www.india.gov.in/topics/law-justice",
+      "url": "https://www.india.gov.in/category/justice-law-grievances",
       "title": "Law & Justice - National Portal of India",
       "publisher": "National Portal of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -280,11 +280,11 @@
         "Process varies by state.",
         "Identity and address proof requirements."
       ],
-      "uncertainty": "Each state police department has its own process, fees, and terminology for PCC."
+      "uncertainty": "Each state police department has its own process, fees, and terminology for PCC. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-STATE-POLICE-WEBSITES",
-      "url": "https://www.india.gov.in/topics/law-justice",
+      "url": "https://www.india.gov.in/category/justice-law-grievances",
       "title": "State Police Websites (accessed via National Portal links)",
       "publisher": "Various State Police Departments",
       "jurisdiction": "STATE",
@@ -300,7 +300,7 @@
         "State-specific fees and timelines.",
         "Background verification procedures."
       ],
-      "uncertainty": "Processes vary significantly across states. Some states have digitized the process while others still require in-person applications."
+      "uncertainty": "Processes vary significantly across states. Some states have digitized the process while others still require in-person applications. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

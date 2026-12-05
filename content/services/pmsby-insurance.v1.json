@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://jansuraksha.gov.in/Forms-PMSBY.aspx",
-    "informationPortal": "https://financialservices.gov.in/insurance-divisions/Government-Sponsored-Socially-Oriented-Insurance-Schemes/Pradhan-Mantri-Suraksha-Bima-Yojana(PMSBY)"
+    "informationPortal": "https://financialservices.gov.in/pradhan-mantri-suraksha-bima-yojana-pmsby"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -213,7 +213,7 @@
     },
     {
       "sourceCode": "SRC-PMSBY-DFS-2026-10-28",
-      "url": "https://financialservices.gov.in/insurance-divisions/Government-Sponsored-Socially-Oriented-Insurance-Schemes/Pradhan-Mantri-Suraksha-Bima-Yojana(PMSBY)",
+      "url": "https://financialservices.gov.in/pradhan-mantri-suraksha-bima-yojana-pmsby",
       "title": "Department of Financial Services — PMSBY Information",
       "publisher": "Department of Financial Services, Ministry of Finance, Government of India",
       "jurisdiction": "CENTRAL",

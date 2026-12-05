@@ -14,8 +14,8 @@
   },
   "officialLinks": {
     "shcilPortal": "https://www.shcilestamp.com/",
-    "stampActLegislation": "https://www.indiacode.nic.in/handle/123456789/2392",
-    "informationPortal": "https://www.india.gov.in/topics/law-justice/property-registration"
+    "stampActLegislation": "https://indiacode.gov.in/handle/123456789/496294",
+    "informationPortal": "https://ngdrs.gov.in/NGDRS_Website/"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -203,7 +203,7 @@
   "sources": [
     {
       "sourceCode": "SRC-INDIAN-STAMP-ACT-1899",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2392",
+      "url": "https://indiacode.gov.in/handle/123456789/496294",
       "title": "The Indian Stamp Act, 1899",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",

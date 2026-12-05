@@ -13,7 +13,7 @@
     "en": "The Indira Gandhi National Old Age Pension Scheme (IGNOAPS) is a non-contributory pension scheme under the National Social Assistance Programme (NSAP), administered by the Ministry of Rural Development. It provides monthly pension to destitute senior citizens belonging to Below Poverty Line (BPL) households. The Central Government provides Rs. 200 per month for beneficiaries aged 60-79 years and Rs. 500 per month for beneficiaries aged 80 years and above. State Governments supplement this with additional top-up amounts that vary from state to state. The scheme is implemented through State/UT Social Welfare Departments and pension is disbursed through Direct Benefit Transfer (DBT) to the beneficiary's bank or post office account."
   },
   "officialLinks": {
-    "application": "https://nsap.nic.in/",
+    "application": "https://nsap.dord.gov.in/",
     "informationPortal": "https://rural.gov.in/en/nsap"
   },
   "eligibility": {
@@ -249,7 +249,7 @@
   "sources": [
     {
       "sourceCode": "SRC-NSAP-PORTAL-2026-10-28",
-      "url": "https://nsap.nic.in/",
+      "url": "https://nsap.dord.gov.in/",
       "title": "National Social Assistance Programme (NSAP) Portal",
       "publisher": "Ministry of Rural Development, Government of India",
       "jurisdiction": "CENTRAL",

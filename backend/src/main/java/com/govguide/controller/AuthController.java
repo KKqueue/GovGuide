@@ -1,5 +1,6 @@
 package com.govguide.controller;
 
+import com.govguide.config.AdminUsers;
 import com.govguide.dto.RegisterRequest;
 import jakarta.validation.Valid;
 import java.security.Principal;
@@ -22,15 +23,18 @@ public class AuthController {
 
     private final GovGuideUserManager userDetailsManager;
     private final PasswordEncoder passwordEncoder;
+    private final AdminUsers adminUsers;
 
-    public AuthController(GovGuideUserManager userDetailsManager, PasswordEncoder passwordEncoder) {
+    public AuthController(GovGuideUserManager userDetailsManager, PasswordEncoder passwordEncoder, AdminUsers adminUsers) {
         this.userDetailsManager = userDetailsManager;
         this.passwordEncoder = passwordEncoder;
+        this.adminUsers = adminUsers;
     }
 
     @GetMapping("/verify")
     public Map<String, Object> verify(Principal principal) {
-        return Map.of("authenticated", true, "username", principal.getName());
+        return Map.of("authenticated", true, "username", principal.getName(),
+                "admin", adminUsers.contains(principal.getName()));
     }
 
     @PostMapping("/register")

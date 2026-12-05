@@ -24,7 +24,7 @@
   "sources": [
     {
       "sourceCode": "SRC_DOPT_NCL_OM",
-      "url": "https://dopt.gov.in/sites/default/files/36012_22_93-Estt.pdf",
+      "url": "https://documents.doptcirculars.nic.in/D2/D02adm/Compendium.pdf",
       "title": "DOPT Office Memorandum on Non-Creamy Layer criteria for OBC",
       "publisher": "Department of Personnel and Training, Government of India",
       "jurisdiction": "CENTRAL",
@@ -44,7 +44,7 @@
     },
     {
       "sourceCode": "SRC_NCBC_CENTRAL_LIST",
-      "url": "https://ncbc.nic.in/User/statelistview.aspx",
+      "url": "https://www.dosje.gov.in/organisation/national-commission-for-backward-classes-ncbc/",
       "title": "Central List of Other Backward Classes — State-wise",
       "publisher": "National Commission for Backward Classes",
       "jurisdiction": "CENTRAL",
@@ -59,7 +59,7 @@
         "REQ_OBC_CASTE_CERTIFICATE",
         "COND_BELONGS_TO_OBC_CENTRAL_LIST"
       ],
-      "uncertainty": "None"
+      "uncertainty": "None The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC_STATE_REVENUE_DEPT",
@@ -81,11 +81,11 @@
         "PROC_SUBMIT_APPLICATION",
         "PROC_VERIFICATION"
       ],
-      "uncertainty": "Procedures may vary across states. Applicants should check with their specific state revenue department."
+      "uncertainty": "Procedures may vary across states. Applicants should check with their specific state revenue department. This address does not exist (checked 2026-12-06) and no official page was found to replace it; the claims that rely on this source need review."
     },
     {
       "sourceCode": "SRC_DOPT_INCOME_REVISION",
-      "url": "https://dopt.gov.in/sites/default/files/36033_1_2013-Estt-Res.pdf",
+      "url": "https://documents.doptcirculars.nic.in/D2/D02adm/36033_1_2013-Estt-Res.pdf",
       "title": "Revision of Income Criteria for Creamy Layer — DOPT OM",
       "publisher": "Department of Personnel and Training, Government of India",
       "jurisdiction": "CENTRAL",
@@ -108,7 +108,7 @@
       "conditionCode": "COND_BELONGS_TO_OBC_CENTRAL_LIST",
       "field": "applicant.belongsToOBCCentralList",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Applicant's caste/community must be in the Central List of Other Backward Classes for their state",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -116,7 +116,7 @@
       "conditionCode": "COND_FAMILY_INCOME_BELOW_LIMIT",
       "field": "applicant.familyAnnualIncomeInLakhs",
       "operator": "LESS_THAN",
-      "value": "8",
+      "value": 8,
       "label": "Applicant's family gross annual income (excluding agricultural income) must not exceed Rs. 8 lakh per annum",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -124,7 +124,7 @@
       "conditionCode": "COND_PARENTS_NOT_CONSTITUTIONAL_POST",
       "field": "applicant.parentsHoldConstitutionalPost",
       "operator": "EQUALS",
-      "value": "false",
+      "value": false,
       "label": "Neither parent should hold or have held a constitutional post (President, Vice President, Governor, Judge of Supreme Court/High Court, etc.)",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -132,7 +132,7 @@
       "conditionCode": "COND_PARENTS_NOT_GROUP_A_OFFICER",
       "field": "applicant.parentsAreGroupAOfficer",
       "operator": "EQUALS",
-      "value": "false",
+      "value": false,
       "label": "Neither parent should be a Group A or Group B officer in Central or State government services (or equivalent in PSUs)",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -156,7 +156,7 @@
       "conditionCode": "COND_IS_INDIAN_CITIZEN",
       "field": "applicant.isIndianCitizen",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Applicant must be an Indian citizen",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     }
@@ -289,7 +289,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_GATHER_DOCUMENTS",
       "classification": "PROCESS_INFORMATION",
@@ -349,14 +349,19 @@
     }
   ],
   "processingTime": {
-    "minimum": "7 days",
-    "maximum": "30 days",
-    "note": "Processing time varies by state and district. Online applications through e-District portals may be processed faster. Field verification may add additional time.",
-    "timelineCode": "NON_CREAMY_LAYER_TIMELINE"
+    "timelineCode": "NON_CREAMY_LAYER_TIMELINE",
+    "minimumDuration": 7,
+    "maximumDuration": 30,
+    "unit": "DAYS",
+    "claim": "Processing time varies by state and district. Online applications through e-District portals may be processed faster. Field verification may add additional time."
   },
   "metadata": {
     "createdAt": "2026-10-28T00:00:00Z",
     "updatedAt": "2026-10-28T00:00:00Z",
     "createdBy": "GovGuide Content Team"
+  },
+  "review": {
+    "lastVerifiedDate": "2026-10-15",
+    "reviewStatus": "EVIDENCE_REVIEWED"
   }
 }

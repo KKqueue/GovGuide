@@ -13,7 +13,7 @@
     "en": "An Encumbrance Certificate (EC) is an official document that certifies whether a particular immovable property is free from any legal or monetary liability such as mortgages, liens, or pending litigation. It is issued by the Sub-Registrar's Office for a specified period and is essential for property transactions, home loans, and title verification."
   },
   "officialLinks": {
-    "application": "https://igrs.ap.gov.in/",
+    "application": "https://registration.ap.gov.in/igrs/EClandingPage",
     "informationPortal": "https://tnreginet.gov.in/"
   },
   "eligibility": {
@@ -188,7 +188,7 @@
   "sources": [
     {
       "sourceCode": "SRC-IGRS-AP-2026-10-28",
-      "url": "https://igrs.ap.gov.in/",
+      "url": "https://registration.ap.gov.in/igrs/EClandingPage",
       "title": "IGRS Andhra Pradesh — Encumbrance Certificate Services",
       "publisher": "Inspector General of Registration and Stamps, Government of Andhra Pradesh",
       "jurisdiction": "STATE",

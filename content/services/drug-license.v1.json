@@ -13,7 +13,7 @@
     "en": "A Drug License is mandatory for manufacturing, selling, stocking, or distributing drugs and cosmetics in India. Issued under the Drugs and Cosmetics Act, 1940, the license is required for retail pharmacies, wholesale drug distributors, and drug manufacturers. The State Drug Controller issues licenses for retail and wholesale operations, while CDSCO handles manufacturing licenses for certain categories."
   },
   "officialLinks": {
-    "application": "https://sugam.cdsco.gov.in/",
+    "application": "https://cdscoonline.gov.in/CDSCO/homepage",
     "informationPortal": "https://cdscoonline.gov.in/"
   },
   "eligibility": {
@@ -255,7 +255,7 @@
     },
     {
       "sourceCode": "SRC-DRUG-SUGAM-2026-10-28",
-      "url": "https://sugam.cdsco.gov.in/",
+      "url": "https://cdscoonline.gov.in/CDSCO/homepage",
       "title": "SUGAM — Online Portal for CDSCO License Applications",
       "publisher": "Central Drugs Standard Control Organisation, Government of India",
       "jurisdiction": "CENTRAL",

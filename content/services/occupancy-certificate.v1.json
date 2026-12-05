@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "modelBuildingByelaws": "https://mohua.gov.in/cms/model-building-bye-laws.php",
-    "reraInformation": "https://rera.gov.in/"
+    "reraInformation": "https://rera.mohua.gov.in/"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -385,7 +385,7 @@
     },
     {
       "sourceCode": "SRC-RERA-ACT",
-      "url": "https://rera.gov.in/",
+      "url": "https://rera.mohua.gov.in/",
       "title": "Real Estate (Regulation and Development) Act, 2016",
       "publisher": "Ministry of Housing and Urban Affairs, Government of India",
       "jurisdiction": "CENTRAL",

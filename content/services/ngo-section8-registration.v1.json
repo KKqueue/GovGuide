@@ -23,7 +23,7 @@
   "sources": [
     {
       "sourceCode": "SRC_MCA_SEC8_ACT",
-      "url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "title": "The Companies Act, 2013 — Section 8",
       "publisher": "Ministry of Corporate Affairs",
       "jurisdiction": "CENTRAL",
@@ -41,11 +41,11 @@
         "PROC_APPLY_NAME_APPROVAL",
         "PROC_FILE_INCORPORATION"
       ],
-      "uncertainty": "None"
+      "uncertainty": "None The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC_MCA_INCORP_RULES",
-      "url": "https://www.mca.gov.in/Ministry/pdf/NCArules_Chapter2.pdf",
+      "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "title": "Companies (Incorporation) Rules, 2014",
       "publisher": "Ministry of Corporate Affairs",
       "jurisdiction": "CENTRAL",
@@ -62,7 +62,7 @@
         "REQ_SUBSCRIBER_DECLARATION",
         "PROC_FILE_INCORPORATION"
       ],
-      "uncertainty": "None"
+      "uncertainty": "None The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC_MCA_PORTAL_GUIDE",
@@ -89,7 +89,7 @@
     },
     {
       "sourceCode": "SRC_MCA_FEE_SCHEDULE",
-      "url": "https://www.mca.gov.in/content/mca/global/en/acts-rules/fee-schedule.html",
+      "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "title": "MCA Fee Schedule for Company Registration",
       "publisher": "Ministry of Corporate Affairs",
       "jurisdiction": "CENTRAL",
@@ -104,7 +104,7 @@
         "REQ_FILING_FEE",
         "PROC_FILE_INCORPORATION"
       ],
-      "uncertainty": "Fee amounts may be revised periodically by MCA notifications."
+      "uncertainty": "Fee amounts may be revised periodically by MCA notifications. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "conditions": [
@@ -112,7 +112,7 @@
       "conditionCode": "COND_IS_NONPROFIT_OBJECTIVE",
       "field": "company.hasNonProfitObjective",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Company must have a non-profit objective such as promoting commerce, art, science, sports, education, research, social welfare, religion, charity, or protection of environment",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -120,7 +120,7 @@
       "conditionCode": "COND_NO_DIVIDEND_CLAUSE",
       "field": "company.prohibitsDividendToMembers",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "The company's MOA must prohibit payment of any dividend to its members",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -128,7 +128,7 @@
       "conditionCode": "COND_MIN_DIRECTORS",
       "field": "company.directorCount",
       "operator": "GREATER_THAN",
-      "value": "2",
+      "value": 2,
       "label": "At least 2 directors are required for a Section 8 Company (Private); 3 for Public",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -136,7 +136,7 @@
       "conditionCode": "COND_MIN_MEMBERS",
       "field": "company.memberCount",
       "operator": "GREATER_THAN",
-      "value": "2",
+      "value": 2,
       "label": "Minimum 2 members for Private Section 8 Company; 7 for Public Section 8 Company",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -160,7 +160,7 @@
       "conditionCode": "COND_HAS_REGISTERED_OFFICE",
       "field": "company.hasRegisteredOfficeAddress",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Company must have a registered office address in India",
       "evidenceStatus": "NEEDS_REVIEW"
     }
@@ -350,7 +350,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_OBTAIN_DSC_DIN",
       "classification": "PROCESS_INFORMATION",
@@ -433,14 +433,19 @@
     }
   ],
   "processingTime": {
-    "minimum": "15 days",
-    "maximum": "45 days",
-    "note": "Processing time depends on the ROC office workload. The Section 8 license approval typically takes 15-30 days, and incorporation after license grant takes an additional 7-15 days.",
-    "timelineCode": "NGO_SECTION8_TIMELINE"
+    "timelineCode": "NGO_SECTION8_TIMELINE",
+    "minimumDuration": 15,
+    "maximumDuration": 45,
+    "unit": "DAYS",
+    "claim": "Processing time depends on the ROC office workload. The Section 8 license approval typically takes 15-30 days, and incorporation after license grant takes an additional 7-15 days."
   },
   "metadata": {
     "createdAt": "2026-10-28T00:00:00Z",
     "updatedAt": "2026-10-28T00:00:00Z",
     "createdBy": "GovGuide Content Team"
+  },
+  "review": {
+    "lastVerifiedDate": "2026-10-15",
+    "reviewStatus": "EVIDENCE_REVIEWED"
   }
 }

@@ -15,8 +15,8 @@
   "officialLinks": {
     "application": "https://scholarships.gov.in/",
     "informationPortal": "https://scholarships.gov.in/",
-    "schemesList": "https://scholarships.gov.in/public/schemeList",
-    "freshRegistration": "https://scholarships.gov.in/fresh/newstudentregistration"
+    "schemesList": "https://scholarships.gov.in/All-Scholarships",
+    "freshRegistration": "https://scholarships.gov.in/Students"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",

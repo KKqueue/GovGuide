@@ -7,12 +7,14 @@ import com.govguide.dto.CreateTaskRequest;
 import com.govguide.dto.TaskResponse;
 import com.govguide.service.ChecklistTaskService;
 import jakarta.validation.Valid;
+import java.util.List;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.security.core.Authentication;
 
@@ -29,6 +31,13 @@ public class TaskController {
     @PostMapping
     public ApiResponse<TaskResponse> createTask(Authentication authentication, @Valid @RequestBody CreateTaskRequest request) {
         return ApiResponse.ok(taskService.createTask(request, authentication.getName()));
+    }
+
+    @GetMapping
+    public ApiResponse<List<TaskResponse>> listTasks(
+            Authentication authentication,
+            @RequestParam(required = false) String serviceCode) {
+        return ApiResponse.ok(taskService.listTasks(authentication.getName(), serviceCode));
     }
 
     @PostMapping("/{taskId}/children")

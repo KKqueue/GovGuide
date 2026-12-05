@@ -13,7 +13,7 @@
     "en": "A Digital Signature Certificate (DSC) is the electronic equivalent of a physical signature, used to authenticate the identity of the sender of an electronic document. DSCs are issued by licensed Certifying Authorities (CAs) under the Controller of Certifying Authorities (CCA). They are required for e-filing of income tax returns, company filings on MCA portal, e-tendering, GST registration, patent and trademark filings, and other government and business transactions."
   },
   "officialLinks": {
-    "application": "https://cca.gov.in/licensed-ca.html",
+    "application": "https://cca.gov.in/licensed_ca.html",
     "informationPortal": "https://cca.gov.in/"
   },
   "eligibility": {

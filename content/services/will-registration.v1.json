@@ -13,8 +13,8 @@
     "en": "Registration of a Will (testament) under Section 18 of the Indian Registration Act 1908. While registration of a Will is optional under Indian law, it is strongly recommended as it provides legal presumption of authenticity and reduces the likelihood of the Will being challenged. The testator must appear in person before the Sub-Registrar of Assurances along with two witnesses to register the Will."
   },
   "officialLinks": {
-    "indianRegistrationAct": "https://www.indiacode.nic.in/handle/123456789/2319",
-    "indianSuccessionAct": "https://www.indiacode.nic.in/handle/123456789/2390"
+    "indianRegistrationAct": "https://indiacode.gov.in/handle/123456789/496068",
+    "indianSuccessionAct": "https://indiacode.gov.in/handle/123456789/496435"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -319,7 +319,7 @@
   "sources": [
     {
       "sourceCode": "SRC-INDIAN-REGISTRATION-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2319",
+      "url": "https://indiacode.gov.in/handle/123456789/496068",
       "title": "The Indian Registration Act, 1908 (Act No. 16 of 1908)",
       "publisher": "Government of India, Ministry of Law and Justice, Legislative Department",
       "jurisdiction": "CENTRAL",
@@ -342,7 +342,7 @@
     },
     {
       "sourceCode": "SRC-INDIAN-SUCCESSION-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2390",
+      "url": "https://indiacode.gov.in/handle/123456789/496435",
       "title": "The Indian Succession Act, 1925 (Act No. 39 of 1925)",
       "publisher": "Government of India, Ministry of Law and Justice, Legislative Department",
       "jurisdiction": "CENTRAL",
@@ -366,7 +366,7 @@
     },
     {
       "sourceCode": "SRC-INDIA-GOV-WILL-REGISTRATION",
-      "url": "https://www.india.gov.in/topics/law-justice",
+      "url": "https://www.india.gov.in/category/justice-law-grievances",
       "title": "Will Registration - National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -384,7 +384,7 @@
         "Registration fee information (varies by state).",
         "Certified copy fee information."
       ],
-      "uncertainty": "State-specific procedures, fee amounts, and online portal availability may differ from general information."
+      "uncertainty": "State-specific procedures, fee amounts, and online portal availability may differ from general information. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

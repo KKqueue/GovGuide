@@ -13,8 +13,8 @@
     "en": "A liquor or bar license is issued by the State Excise Department authorizing the sale, serving, or manufacture of alcoholic beverages. The licensing regime varies enormously by state — some states have complete prohibition, while others have multiple license categories (FL-I for hotels, FL-II for retail shops, FL-III for bars and restaurants, FL-IV for clubs). The license is a prerequisite for legally operating any establishment that sells or serves alcohol."
   },
   "officialLinks": {
-    "application": "https://excise.maharashtra.gov.in/",
-    "informationPortal": "https://excise.maharashtra.gov.in/"
+    "application": "https://exciseservices.mahaonline.gov.in/",
+    "informationPortal": "https://exciseservices.mahaonline.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -237,7 +237,7 @@
   "sources": [
     {
       "sourceCode": "SRC-EXCISE-STATE-2026-10-28",
-      "url": "https://excise.maharashtra.gov.in/",
+      "url": "https://exciseservices.mahaonline.gov.in/",
       "title": "State Excise Department (representative: Maharashtra Excise Department)",
       "publisher": "State Excise Departments, Government of India",
       "jurisdiction": "STATE",

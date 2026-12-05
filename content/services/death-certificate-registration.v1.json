@@ -15,7 +15,7 @@
   "officialLinks": {
     "application": "https://crsorgi.gov.in/",
     "informationPortal": "https://censusindia.gov.in/",
-    "actText": "https://www.indiacode.nic.in/handle/123456789/1444"
+    "actText": "https://indiacode.gov.in/handle/123456789/496581"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -189,7 +189,7 @@
   "sources": [
     {
       "sourceCode": "SRC-RBD-ACT-1969",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1444",
+      "url": "https://indiacode.gov.in/handle/123456789/496581",
       "title": "The Registration of Births and Deaths Act, 1969",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -252,7 +252,7 @@
     },
     {
       "sourceCode": "SRC-INDIA-GOV-DEATH",
-      "url": "https://www.india.gov.in/topics/health/death-certificate",
+      "url": "https://dc.crsorgi.gov.in/crs/",
       "title": "Death Certificate - National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -268,7 +268,7 @@
         "Cremation/burial certificate as supporting document.",
         "Overview of registration process."
       ],
-      "uncertainty": "Information is aggregated and may not reflect the latest state-specific changes."
+      "uncertainty": "Information is aggregated and may not reflect the latest state-specific changes. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-CENSUS-INDIA",

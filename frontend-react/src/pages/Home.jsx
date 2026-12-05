@@ -120,7 +120,7 @@ export default function Home() {
                 <span className="hero-stat-label">{t("hero_stat_categories")}</span>
               </div>
               <div className="hero-stat">
-                <span className="hero-stat-number">100%</span>
+                <span className="hero-stat-number">240+</span>
                 <span className="hero-stat-label">{t("hero_stat_verified")}</span>
               </div>
             </div>

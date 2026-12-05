@@ -17,9 +17,12 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
+import org.springframework.security.authentication.AnonymousAuthenticationToken;
+import org.springframework.security.authorization.AuthorizationDecision;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.core.Authentication;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import com.govguide.persistence.FileBackedUserDetailsManager;
@@ -72,7 +75,12 @@ public class SecurityConfig {
     }
 
     @Bean
-    SecurityFilterChain securityFilterChain(HttpSecurity http, ObjectMapper objectMapper, RateLimitingFilter rateLimitingFilter, GovGuideUserManager userManager) throws Exception {
+    AdminUsers adminUsers(@Value("${app.admin.usernames:}") String configured) {
+        return AdminUsers.parse(configured);
+    }
+
+    @Bean
+    SecurityFilterChain securityFilterChain(HttpSecurity http, ObjectMapper objectMapper, RateLimitingFilter rateLimitingFilter, GovGuideUserManager userManager, AdminUsers adminUsers) throws Exception {
         http
                 .csrf(csrf -> csrf.disable())
                 .cors(cors -> cors.configurationSource(corsConfigurationSource()))
@@ -95,11 +103,15 @@ public class SecurityConfig {
                 })
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers(request -> !request.getRequestURI().startsWith("/api/")).permitAll()
-                        .requestMatchers("/api/v1/services/_reload").authenticated()
+                        .requestMatchers("/api/v1/services/_reload", "/api/v1/admin/**").access((authentication, context) -> {
+                            Authentication user = authentication.get();
+                            return new AuthorizationDecision(user != null && user.isAuthenticated()
+                                    && !(user instanceof AnonymousAuthenticationToken) && adminUsers.contains(user.getName()));
+                        })
                         .requestMatchers("/api/v1/health", "/api/v1/services", "/api/v1/services/**", "/api/v1/offices", "/api/v1/offices/**", "/api/v1/auth/register").permitAll()
                         .requestMatchers("/api/v1/feedback/service/**", "/api/v1/reviews/service/**").permitAll()
                         .requestMatchers("/api/v1/auth/**", "/api/v1/tasks/**", "/api/v1/applications/**",
-                                "/api/v1/feedback/**", "/api/v1/reviews/**", "/api/v1/admin/**").authenticated()
+                                "/api/v1/feedback/**", "/api/v1/reviews/**").authenticated()
                         .anyRequest().authenticated())
                 .userDetailsService(userManager)
                 .httpBasic(basic -> basic.authenticationEntryPoint(apiErrorEntryPoint(objectMapper)))
