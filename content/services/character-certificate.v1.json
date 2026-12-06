@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://uppolice.gov.in/",
-    "informationPortal": "https://police.gov.in/"
+    "informationPortal": "https://digitalpolice.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -204,7 +204,7 @@
   "sources": [
     {
       "sourceCode": "SRC-CHAR-POLICE-2026-10-28",
-      "url": "https://police.gov.in/",
+      "url": "https://digitalpolice.gov.in/",
       "title": "Bureau of Police Research and Development / State Police Portals",
       "publisher": "Bureau of Police Research and Development (BPR&D), Ministry of Home Affairs / State Police Departments",
       "jurisdiction": "STATE",
@@ -222,7 +222,7 @@
         "Processing time is typically 7-21 days.",
         "Fees vary by state, typically Rs. 50-200."
       ],
-      "uncertainty": "Each state has its own police portal and procedures. A single representative source cannot cover all state variations."
+      "uncertainty": "Each state has its own police portal and procedures. A single representative source cannot cover all state variations. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

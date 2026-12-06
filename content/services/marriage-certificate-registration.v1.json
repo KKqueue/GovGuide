@@ -13,9 +13,9 @@
     "en": "Registration of marriage and issuance of a Marriage Certificate under the Hindu Marriage Act 1955, Special Marriage Act 1954, or respective state-level Registration of Marriages Acts. Marriage registration is compulsory in most Indian states and can be done online or at the Sub-Registrar / Municipal office."
   },
   "officialLinks": {
-    "informationPortal": "https://www.india.gov.in/topics/law-justice/marriage",
-    "hinduMarriageAct": "https://www.indiacode.nic.in/handle/123456789/1560",
-    "specialMarriageAct": "https://www.indiacode.nic.in/handle/123456789/1387"
+    "informationPortal": "https://www.india.gov.in/category/welfare-of-families",
+    "hinduMarriageAct": "https://indiacode.gov.in/handle/123456789/496388",
+    "specialMarriageAct": "https://indiacode.gov.in/handle/123456789/496400"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -266,7 +266,7 @@
   "sources": [
     {
       "sourceCode": "SRC-HINDU-MARRIAGE-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1560",
+      "url": "https://indiacode.gov.in/handle/123456789/496388",
       "title": "The Hindu Marriage Act, 1955",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -287,7 +287,7 @@
     },
     {
       "sourceCode": "SRC-SPECIAL-MARRIAGE-ACT",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1387",
+      "url": "https://indiacode.gov.in/handle/123456789/496400",
       "title": "The Special Marriage Act, 1954",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -309,7 +309,7 @@
     },
     {
       "sourceCode": "SRC-REGISTRATION-OF-MARRIAGES",
-      "url": "https://www.india.gov.in/topics/law-justice/marriage",
+      "url": "https://www.india.gov.in/category/welfare-of-families",
       "title": "Registration of Marriages - Legal Framework",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -326,11 +326,11 @@
         "Marriage certificate as legal proof.",
         "Late registration fee applicability."
       ],
-      "uncertainty": "State-specific portals and requirements may differ."
+      "uncertainty": "State-specific portals and requirements may differ. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-INDIA-GOV-MARRIAGE",
-      "url": "https://www.india.gov.in/topics/law-justice/marriage",
+      "url": "https://www.india.gov.in/category/welfare-of-families",
       "title": "Marriage Registration - National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -347,11 +347,11 @@
         "Fee information (varies by state).",
         "Aadhaar requirement."
       ],
-      "uncertainty": "State-specific requirements may differ from the general information."
+      "uncertainty": "State-specific requirements may differ from the general information. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-SC-MANDATORY-REGISTRATION",
-      "url": "https://main.sci.gov.in/",
+      "url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India - Seema vs. Ashwani Kumar (2006)",
       "publisher": "Supreme Court of India",
       "jurisdiction": "CENTRAL",

@@ -33,12 +33,31 @@ export async function registerUser(username, password) {
   return res.json();
 }
 
-export async function verifyCredentials(username, password) {
-  const header = "Basic " + btoa(username.toLowerCase() + ":" + password);
-  const res = await fetch(`${API_BASE}/auth/verify`, {
-    headers: { Authorization: header },
+// UTF-8 first: btoa alone throws on Hindi and other non-English letters in a password.
+export function passwordHeader(username, password) {
+  const bytes = new TextEncoder().encode(username.toLowerCase() + ":" + password);
+  return "Basic " + btoa(String.fromCharCode(...bytes));
+}
+
+// Trades a password header for a session token, so the browser keeps the token, never the password.
+// Returns null when the password is wrong.
+export async function createSession(authorization) {
+  const res = await fetch(`${API_BASE}/auth/session`, {
+    method: "POST",
+    headers: { Authorization: authorization },
   });
-  return res.ok ? header : null;
+  if (res.status === 429) throw new Error("Too many attempts. Please wait a few minutes and try again.");
+  if (res.status === 401) return null;
+  if (!res.ok) throw new Error(`Sign-in failed (${res.status}). Please try again.`);
+  const body = await res.json();
+  return { header: `Bearer ${body.token}`, admin: body.admin === true };
+}
+
+// Ends this browser's session on the server. Best effort: signing out never waits for it.
+export async function endSession(authHeader) {
+  try {
+    await fetch(`${API_BASE}/auth/session`, { method: "DELETE", headers: { Authorization: authHeader } });
+  } catch {}
 }
 
 export async function fetchTask(taskId, authHeader) {
@@ -50,23 +69,16 @@ export async function fetchTask(taskId, authHeader) {
   return json.data || json;
 }
 
-export function getSavedTaskIds() {
-  try {
-    return JSON.parse(localStorage.getItem("govguide-tasks") || "[]");
-  } catch { return []; }
-}
-
-export function saveTaskId(taskId, serviceCode) {
-  try {
-    let tasks = getSavedTaskIds();
-    const existing = tasks.findIndex(t => t.serviceCode === serviceCode);
-    if (existing !== -1) {
-      tasks[existing] = { taskId, serviceCode };
-    } else {
-      tasks.push({ taskId, serviceCode });
-    }
-    localStorage.setItem("govguide-tasks", JSON.stringify(tasks));
-  } catch {}
+// The signed-in person's checklists, most complete first. Throws when the server cannot answer,
+// so callers never mistake "could not read" for "has none".
+export async function fetchMyTasks(authHeader, serviceCode) {
+  const query = serviceCode ? `?serviceCode=${encodeURIComponent(serviceCode)}` : "";
+  const res = await fetch(`${API_BASE}/tasks${query}`, {
+    headers: { Authorization: authHeader },
+  });
+  if (!res.ok) throw new Error(`Failed to load checklists: ${res.status}`);
+  const json = await res.json();
+  return json.data || [];
 }
 
 export async function createTask(serviceCode, authHeader) {

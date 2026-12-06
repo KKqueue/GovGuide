@@ -14,6 +14,9 @@
   "description": {
     "en": "Licence for principal employers engaging 20 or more contract workers, or for contractors supplying contract labour, under the CLRA Act 1970."
   },
+  "officialLinks": {
+    "application": "https://shramsuvidha.gov.in/"
+  },
   "shortDescription": "Licence for principal employers engaging 20 or more contract workers, or for contractors supplying contract labour, under the CLRA Act 1970.",
   "purpose": "To obtain a licence for engaging contract labour or supplying contract labour under the Contract Labour (Regulation and Abolition) Act, 1970, ensuring regulation of working conditions and welfare of contract workers.",
   "legalBasis": [
@@ -119,7 +122,7 @@
   "conditions": [
     {
       "conditionCode": "COND_LABOUR_PRINCIPAL_EMPLOYER",
-      "field": "workflow.selectedServiceRoute",
+      "field": "workflow.labourLicenceRoute",
       "operator": "EQUALS",
       "value": "PRINCIPAL_EMPLOYER_REGISTRATION",
       "label": "Applicant is a principal employer seeking registration",
@@ -127,7 +130,7 @@
     },
     {
       "conditionCode": "COND_LABOUR_CONTRACTOR",
-      "field": "workflow.selectedServiceRoute",
+      "field": "workflow.labourLicenceRoute",
       "operator": "EQUALS",
       "value": "CONTRACTOR_LICENCE",
       "label": "Applicant is a contractor seeking licence to supply contract labour",
@@ -137,7 +140,7 @@
       "conditionCode": "COND_LABOUR_WORKER_THRESHOLD",
       "field": "establishment.contractWorkerCount",
       "operator": "GREATER_THAN",
-      "value": "20",
+      "value": 20,
       "label": "Establishment engages or proposes to engage 20 or more contract workers",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -145,7 +148,7 @@
       "conditionCode": "COND_LABOUR_CENTRAL_SPHERE",
       "field": "establishment.isCentralSphere",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Establishment falls under the Central sphere (railways, mines, oilfields, major ports, etc.)",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -153,13 +156,13 @@
       "conditionCode": "COND_LABOUR_STATE_SPHERE",
       "field": "establishment.isCentralSphere",
       "operator": "EQUALS",
-      "value": "false",
+      "value": false,
       "label": "Establishment falls under the State sphere",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
     {
       "conditionCode": "COND_LABOUR_RENEWAL",
-      "field": "workflow.selectedServiceRoute",
+      "field": "workflow.labourLicenceRoute",
       "operator": "EQUALS",
       "value": "LICENCE_RENEWAL",
       "label": "Applicant is applying for renewal of an existing licence",
@@ -308,7 +311,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_LABOUR_REGISTRATION_APPLY",
       "classification": "PROCESS_INFORMATION",
@@ -363,5 +366,9 @@
         "SRC_CLRA_RULES"
       ]
     }
-  ]
+  ],
+  "review": {
+    "lastVerifiedDate": "2026-09-20",
+    "reviewStatus": "EVIDENCE_REVIEWED"
+  }
 }

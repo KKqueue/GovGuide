@@ -13,8 +13,8 @@
     "en": "Atal Pension Yojana (APY) is a government-backed pension scheme targeted at workers in the unorganized sector. Subscribers receive a guaranteed minimum pension of Rs. 1,000 to Rs. 5,000 per month after attaining the age of 60, depending on the contribution amount and age of joining. The scheme is administered by PFRDA through the National Pension System (NPS) architecture."
   },
   "officialLinks": {
-    "application": "https://enps.nsdl.com/eNPS/NationalPensionSystem.html",
-    "informationPortal": "https://www.pfrda.org.in/MyAuth/Admin/showimg.cshtml?ID=2156"
+    "application": "https://enps.nps-proteantech.in/eNPS/NationalPensionSystem.html",
+    "informationPortal": "https://www.pfrda.org.in/schemes/atal-pension-yojana-apy"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -182,7 +182,7 @@
   "sources": [
     {
       "sourceCode": "SRC-PFRDA-APY-2026-10-28",
-      "url": "https://www.pfrda.org.in/MyAuth/Admin/showimg.cshtml?ID=2156",
+      "url": "https://www.pfrda.org.in/schemes/atal-pension-yojana-apy",
       "title": "Atal Pension Yojana — PFRDA Official Information",
       "publisher": "Pension Fund Regulatory and Development Authority, Government of India",
       "jurisdiction": "CENTRAL",
@@ -203,7 +203,7 @@
     },
     {
       "sourceCode": "SRC-ENPS-PORTAL-2026-10-28",
-      "url": "https://enps.nsdl.com/eNPS/NationalPensionSystem.html",
+      "url": "https://enps.nps-proteantech.in/eNPS/NationalPensionSystem.html",
       "title": "eNPS Portal — Online APY Enrollment",
       "publisher": "NSDL e-Governance Infrastructure Limited (CRA for NPS/APY)",
       "jurisdiction": "CENTRAL",

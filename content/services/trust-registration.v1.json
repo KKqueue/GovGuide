@@ -71,7 +71,7 @@
       "conditionCode": "MINIMUM_TRUSTEES_MET",
       "field": "applicant.trusteeCount",
       "operator": "GREATER_THAN",
-      "value": "2",
+      "value": 2,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -79,7 +79,7 @@
       "conditionCode": "TRUST_PROPERTY_EXISTS",
       "field": "applicant.hasTrustProperty",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -95,7 +95,7 @@
       "conditionCode": "TRUST_INVOLVES_IMMOVABLE_PROPERTY",
       "field": "applicant.involvesImmovableProperty",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -103,7 +103,7 @@
       "conditionCode": "STATE_HAS_CHARITY_COMMISSIONER",
       "field": "workflow.stateHasCharityCommissioner",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ROUTE_SELECTION",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -111,7 +111,7 @@
       "conditionCode": "STATE_USES_SUB_REGISTRAR",
       "field": "workflow.stateUsesSubRegistrar",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ROUTE_SELECTION",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     }
@@ -119,7 +119,7 @@
   "sources": [
     {
       "sourceCode": "SRC_INDIAN_TRUSTS_ACT_1882",
-      "url": "https://legislative.gov.in/sites/default/files/A1882-02.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/496420",
       "title": "The Indian Trusts Act, 1882 (Act II of 1882)",
       "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
       "jurisdiction": "CENTRAL",
@@ -139,7 +139,7 @@
     },
     {
       "sourceCode": "SRC_REGISTRATION_ACT_1908",
-      "url": "https://legislative.gov.in/sites/default/files/A1908-16.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/496068",
       "title": "The Indian Registration Act, 1908",
       "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
       "jurisdiction": "CENTRAL",
@@ -158,7 +158,7 @@
     },
     {
       "sourceCode": "SRC_BOMBAY_PUBLIC_TRUSTS_ACT",
-      "url": "https://charity.maharashtra.gov.in/acts-and-rules",
+      "url": "https://indiacode.gov.in/handle/123456789/567983",
       "title": "The Bombay Public Trusts Act, 1950",
       "publisher": "Charity Commissioner's Office, Government of Maharashtra",
       "jurisdiction": "STATE",
@@ -174,7 +174,7 @@
         "Application must contain trust property details, trustee names, and trust objects",
         "Charity Commissioner handles public trust registration in Maharashtra and Gujarat"
       ],
-      "uncertainty": "This Act applies only to Maharashtra and Gujarat. Other states have separate legislation or no specific public trust legislation."
+      "uncertainty": "This Act applies only to Maharashtra and Gujarat. Other states have separate legislation or no specific public trust legislation. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC_INCOME_TAX_TRUST_12A",
@@ -328,7 +328,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_TRUST_CHOOSE_NAME",
       "classification": "PROCESS_INFORMATION",
@@ -443,14 +443,19 @@
     }
   ],
   "processingTime": {
-    "standard": "15 to 90 days",
-    "expedited": null,
-    "notes": "Trust deed registration at the Sub-Registrar typically takes 7-15 days. Public trust registration with the Charity Commissioner may take an additional 30-90 days depending on the state.",
-    "timelineCode": "TRUST_REGISTRATION_TIMELINE"
+    "timelineCode": "TRUST_REGISTRATION_TIMELINE",
+    "minimumDuration": 15,
+    "maximumDuration": 90,
+    "unit": "DAYS",
+    "claim": "Standard: 15 to 90 days. Trust deed registration at the Sub-Registrar typically takes 7-15 days. Public trust registration with the Charity Commissioner may take an additional 30-90 days depending on the state."
   },
   "metadata": {
     "createdAt": "2025-05-01T00:00:00Z",
     "updatedAt": "2025-05-01T00:00:00Z",
     "reviewedBy": "GovGuide Content Team"
+  },
+  "review": {
+    "lastVerifiedDate": "2025-04-10",
+    "reviewStatus": "EVIDENCE_REVIEWED"
   }
 }

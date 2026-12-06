@@ -15,7 +15,7 @@
   "officialLinks": {
     "application": "https://ewaybillgst.gov.in/",
     "informationPortal": "https://docs.ewaybillgst.gov.in/",
-    "apiDocumentation": "https://ewaybillgst.gov.in/Others/EWBApi"
+    "apiDocumentation": "https://docs.ewaybillgst.gov.in/apidocs/index.html"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -237,7 +237,7 @@
     },
     {
       "sourceCode": "SRC-CBIC-EWB-RULES-2026-10-28",
-      "url": "https://cbic-gst.gov.in/e-way-bill.html",
+      "url": "https://docs.ewaybillgst.gov.in/",
       "title": "e-Way Bill Rules — CBIC GST Portal",
       "publisher": "Central Board of Indirect Taxes and Customs (CBIC), Government of India",
       "jurisdiction": "CENTRAL",

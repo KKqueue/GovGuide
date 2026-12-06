@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 import { AuthProvider } from "./hooks/useAuth";
 import { LanguageProvider } from "./hooks/useLanguage";
 import Header from "./components/Header";
@@ -22,6 +22,33 @@ function PageFallback() {
   return <div className="loading-bar" aria-hidden="true" />;
 }
 
+const SITE_URL = "https://govguide.pages.dev";
+
+function headTag(selector, create) {
+  let tag = document.head.querySelector(selector);
+  if (!tag) {
+    tag = create();
+    document.head.appendChild(tag);
+  }
+  return tag;
+}
+
+// Gives every page its own address for search engines and link previews, instead of all pages
+// claiming to be the home page.
+function PageAddress() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const address = SITE_URL + (pathname.startsWith("/service/") ? pathname.toLowerCase() : pathname);
+    headTag('link[rel="canonical"]', () => Object.assign(document.createElement("link"), { rel: "canonical" })).href = address;
+    headTag('meta[property="og:url"]', () => {
+      const meta = document.createElement("meta");
+      meta.setAttribute("property", "og:url");
+      return meta;
+    }).content = address;
+  }, [pathname]);
+  return null;
+}
+
 export default function App({ onReady }) {
   useEffect(() => {
     if (onReady) onReady();
@@ -31,6 +58,7 @@ export default function App({ onReady }) {
     <LanguageProvider>
     <AuthProvider>
       <ToastProvider>
+      <PageAddress />
       <a className="skip-link" href="#main-content">Skip to main content</a>
       <OfflineIndicator />
       <Header />

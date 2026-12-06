@@ -241,7 +241,7 @@
     },
     {
       "sourceCode": "SRC-ESI-ACT-1948",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1372",
+      "url": "https://indiacode.gov.in/handle/123456789/490206",
       "title": "The Employees' State Insurance Act, 1948",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",
@@ -259,7 +259,7 @@
         "Benefits covered under ESI scheme.",
         "Exemption from employee contribution for low-wage workers."
       ],
-      "uncertainty": "Wage ceiling and contribution rates are revised periodically by the Central Government through notifications. Employee threshold varies by state notification."
+      "uncertainty": "Wage ceiling and contribution rates are revised periodically by the Central Government through notifications. Employee threshold varies by state notification. India Code lists this Act as repealed by Act 36 of 2020; the rules described here need review."
     }
   ],
   "limitations": [

@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://labour.gov.in/trade-unions",
-    "informationPortal": "https://labour.gov.in/sites/default/files/Trade_Unions_Act_1926.pdf"
+    "informationPortal": "https://indiacode.gov.in/handle/123456789/489689"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -56,7 +56,7 @@
       "conditionCode": "TU_ROUTE_SELECTED",
       "field": "workflow.selectedServiceRoute",
       "operator": "EQUALS",
-      "value": "TRADE_UNION_REGISTRATION",
+      "value": "TRADE_UNION",
       "classification": "ROUTE_SELECTION",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -291,7 +291,7 @@
   "sources": [
     {
       "sourceCode": "SRC-TU-ACT-1926-2026-10-28",
-      "url": "https://labour.gov.in/sites/default/files/Trade_Unions_Act_1926.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/489689",
       "title": "The Trade Unions Act, 1926 (as amended)",
       "publisher": "Ministry of Labour and Employment, Government of India",
       "jurisdiction": "CENTRAL",
@@ -310,7 +310,7 @@
         "At least half the office bearers must be employed in the industry.",
         "60-day timeline for Registrar to process the application."
       ],
-      "uncertainty": "The Trade Unions Act is proposed to be subsumed under the Industrial Relations Code, 2020. State-specific rules and forms may vary. Registration fee amounts are set by state governments."
+      "uncertainty": "The Trade Unions Act is proposed to be subsumed under the Industrial Relations Code, 2020. State-specific rules and forms may vary. Registration fee amounts are set by state governments. India Code lists this Act as repealed by Act 35 of 2020; the rules described here need review."
     },
     {
       "sourceCode": "SRC-TU-LABOUR-PORTAL-2026-10-28",

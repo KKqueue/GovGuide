@@ -13,11 +13,11 @@
     "en": "Application for a fresh ordinary passport through the Passport Seva portal. Covers both 36-page and 60-page booklets for Indian citizens who have not held a passport before or whose previous passport was issued more than three years before the current application."
   },
   "officialLinks": {
-    "application": "https://www.passportindia.gov.in/AppOnlineProject/welcomeLink",
-    "informationPortal": "https://www.passportindia.gov.in/AppOnlineProject/docAdvisor/attachmentAdvFreshInp",
-    "appointmentBooking": "https://www.passportindia.gov.in/AppOnlineProject/welcomeLink",
-    "feeCalculator": "https://www.passportindia.gov.in/AppOnlineProject/docAdvisor/attachmentAdvFreshInp",
-    "citizensCharter": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/Citizen_Charter.pdf"
+    "application": "https://www.passportindia.gov.in/psp",
+    "informationPortal": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp",
+    "appointmentBooking": "https://www.passportindia.gov.in/psp",
+    "feeCalculator": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp",
+    "citizensCharter": "https://www.passportindia.gov.in/psp"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -272,7 +272,7 @@
   "sources": [
     {
       "sourceCode": "SRC-PASSPORT-SEVA-PORTAL",
-      "url": "https://www.passportindia.gov.in/AppOnlineProject/welcomeLink",
+      "url": "https://www.passportindia.gov.in/psp",
       "title": "Passport Seva Online Portal",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -292,7 +292,7 @@
     },
     {
       "sourceCode": "SRC-PASSPORT-SEVA-DOC-ADVISOR",
-      "url": "https://www.passportindia.gov.in/AppOnlineProject/docAdvisor/attachmentAdvFreshInp",
+      "url": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp",
       "title": "Document Advisor - Fresh Passport",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -312,7 +312,7 @@
     },
     {
       "sourceCode": "SRC-PASSPORT-SEVA-CHARTER",
-      "url": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/Citizen_Charter.pdf",
+      "url": "https://www.passportindia.gov.in/psp",
       "title": "Citizen's Charter - Passport Services",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -329,11 +329,11 @@
         "Tatkaal surcharge amount.",
         "Passport validity periods."
       ],
-      "uncertainty": "Fees and timelines may be revised; the charter version should be confirmed."
+      "uncertainty": "Fees and timelines may be revised; the charter version should be confirmed. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-PASSPORT-SEVA-FEE-FAQ",
-      "url": "https://www.passportindia.gov.in/AppOnlineProject/online/faqPayment",
+      "url": "https://www.passportindia.gov.in/psp/FaqFeePayment",
       "title": "FAQ - Fee Payment",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -352,7 +352,7 @@
     },
     {
       "sourceCode": "SRC-MEA-PASSPORT-RULES",
-      "url": "https://www.mea.gov.in/passport-cpv.htm",
+      "url": "https://www.mea.gov.in/passport-services.htm",
       "title": "Passport & Visa Services - MEA",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -367,11 +367,11 @@
         "Indian citizenship is required for an ordinary passport.",
         "Passport impoundment and revocation provisions under the Passports Act."
       ],
-      "uncertainty": "Detailed rules depend on individual circumstances."
+      "uncertainty": "Detailed rules depend on individual circumstances. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-MEA-AADHAAR-MANDATE",
-      "url": "https://www.passportindia.gov.in/AppOnlineProject/online/faqAadhaar",
+      "url": "https://www.passportindia.gov.in/psp/faqs",
       "title": "FAQ - Aadhaar for Passport",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -385,7 +385,7 @@
       "claimsSupported": [
         "Aadhaar card is mandatory for passport applications."
       ],
-      "uncertainty": "Exemptions may apply in specific cases as per MEA guidelines."
+      "uncertainty": "Exemptions may apply in specific cases as per MEA guidelines. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

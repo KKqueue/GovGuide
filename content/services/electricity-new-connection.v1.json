@@ -13,8 +13,8 @@
     "en": "Application for a new electricity connection from the state electricity distribution company (DISCOM). Covers domestic, commercial, industrial, and agricultural connection categories. The process, fees, and timelines are regulated by the respective State Electricity Regulatory Commission under the Electricity Act 2003."
   },
   "officialLinks": {
-    "application": "https://www.india.gov.in/topics/power-energy",
-    "informationPortal": "https://www.india.gov.in/topics/power-energy"
+    "application": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water",
+    "informationPortal": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -191,7 +191,7 @@
   "sources": [
     {
       "sourceCode": "SRC-INDIA-GOV-POWER",
-      "url": "https://www.india.gov.in/topics/power-energy",
+      "url": "https://www.india.gov.in/category/housing-local-services/subcategory/electricity-lpg-water",
       "title": "Power & Energy - National Portal of India",
       "publisher": "National Portal of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -207,11 +207,11 @@
         "Documents required for new connection.",
         "Connection categories (domestic, commercial, industrial, agricultural)."
       ],
-      "uncertainty": "State-specific DISCOM processes and fees are not detailed on the central portal."
+      "uncertainty": "State-specific DISCOM processes and fees are not detailed on the central portal. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-ELECTRICITY-ACT-2003",
-      "url": "https://powermin.gov.in/en/content/electricity-act-2003",
+      "url": "https://indiacode.gov.in/handle/123456789/496082",
       "title": "Electricity Act 2003 - Ministry of Power",
       "publisher": "Ministry of Power, Government of India",
       "jurisdiction": "CENTRAL",

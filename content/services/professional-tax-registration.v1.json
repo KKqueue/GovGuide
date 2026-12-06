@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://mahagst.gov.in/",
-    "informationPortal": "https://gst.kar.nic.in/"
+    "informationPortal": "https://gst.karnataka.gov.in/Profession_tax.aspx"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -286,7 +286,7 @@
     },
     {
       "sourceCode": "SRC-PT-KARNATAKA-2026-10-28",
-      "url": "https://gst.kar.nic.in/",
+      "url": "https://gst.karnataka.gov.in/Profession_tax.aspx",
       "title": "Karnataka Commercial Taxes Department — Professional Tax",
       "publisher": "Commercial Taxes Department, Government of Karnataka",
       "jurisdiction": "STATE",

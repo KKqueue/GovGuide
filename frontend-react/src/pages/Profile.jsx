@@ -2,15 +2,17 @@ import { useEffect, useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
 import { useLanguage } from "../hooks/useLanguage";
-import { fetchTask, getSavedTaskIds } from "../api/services";
+import { fetchMyTasks } from "../api/services";
 import { codeToName } from "../utils/serviceNames";
 import { getServiceNameHi } from "../i18n/serviceNames";
 
 export default function Profile() {
-  const { user, authHeader, signOut } = useAuth();
+  const { user, authHeader, isAdmin, signOut } = useAuth();
   const navigate = useNavigate();
   const [tasks, setTasks] = useState([]);
   const [loadingTasks, setLoadingTasks] = useState(true);
+  const [tasksError, setTasksError] = useState(false);
+  const [reload, setReload] = useState(0);
 
   useEffect(() => {
     if (!user) {
@@ -24,41 +26,32 @@ export default function Profile() {
   useEffect(() => {
     if (!authHeader) return;
     setLoadingTasks(true);
-    const saved = getSavedTaskIds();
-    if (saved.length === 0) {
-      setLoadingTasks(false);
-      return;
-    }
-    Promise.all(
-      saved.map(({ taskId, serviceCode }) =>
-        fetchTask(taskId, authHeader)
-          .then(t => t ? { ...t, serviceCode: t.serviceCode || serviceCode } : null)
-          .catch(() => null)
-      )
-    ).then(results => {
-      const valid = results.filter(Boolean);
-      const byService = new Map();
-      for (const t of valid) {
-        byService.set(t.serviceCode, t);
-      }
-      setTasks([...byService.values()]);
-      setLoadingTasks(false);
-    });
-  }, [authHeader]);
+    setTasksError(false);
+    fetchMyTasks(authHeader)
+      .then(mine => {
+        // One row per service: the list arrives most complete first, so keep the first.
+        const byService = new Map();
+        for (const t of mine) {
+          if (!byService.has(t.serviceCode)) byService.set(t.serviceCode, t);
+        }
+        setTasks([...byService.values()]);
+      })
+      .catch(() => setTasksError(true))
+      .finally(() => setLoadingTasks(false));
+  }, [authHeader, reload]);
 
   const { lang, t } = useLanguage();
 
   if (!user) return null;
 
-  const completed = tasks.filter(t => t.progressPercentage === 100).length;
-  const inProgress = tasks.filter(t => t.progressPercentage > 0 && t.progressPercentage < 100).length;
-  const notStarted = tasks.filter(t => !t.progressPercentage || t.progressPercentage === 0).length;
+  const completed = tasks.filter(t => t.state === "READY_TO_APPLY").length;
+  const inProgress = tasks.filter(t => t.state !== "READY_TO_APPLY" && t.progressPercentage > 0).length;
   const totalItems = tasks.reduce((sum, t) => sum + (t.totalItems || 0), 0);
   const completedItems = tasks.reduce((sum, t) => sum + (t.completedItems || 0), 0);
 
   function taskStatus(task) {
     const p = task.progressPercentage || 0;
-    if (p === 100) return { label: t("profile_completed"), cls: "profile-task-status--done" };
+    if (task.state === "READY_TO_APPLY") return { label: t("profile_completed"), cls: "profile-task-status--done" };
     if (p > 0) return { label: t("profile_in_progress"), cls: "profile-task-status--active" };
     return { label: t("status_not_reviewed"), cls: "profile-task-status--new" };
   }
@@ -140,7 +133,15 @@ export default function Profile() {
             </div>
           )}
 
-          {!loadingTasks && tasks.length === 0 && (
+          {!loadingTasks && tasksError && (
+            <div className="profile-section">
+              <h3>{t("your_checklists")}</h3>
+              <p className="profile-empty" role="alert">{t("checklists_load_error")}</p>
+              <button className="button button-secondary" type="button" onClick={() => setReload(n => n + 1)}>{t("try_again")}</button>
+            </div>
+          )}
+
+          {!loadingTasks && !tasksError && tasks.length === 0 && (
             <div className="profile-section">
               <h3>{t("your_checklists")}</h3>
               <p className="profile-empty">{t("no_checklists")} <Link to="/">{t("services")}</Link></p>
@@ -165,9 +166,11 @@ export default function Profile() {
             </div>
           </div>
 
-          <Link to="/admin" className="button button-primary" style={{ marginBottom: "1rem", display: "inline-block" }}>
-            {t("admin_dashboard")}
-          </Link>
+          {isAdmin && (
+            <Link to="/admin" className="button button-primary" style={{ marginBottom: "1rem", display: "inline-block" }}>
+              {t("admin_dashboard")}
+            </Link>
+          )}
 
           <button
             className="button button-secondary profile-signout"

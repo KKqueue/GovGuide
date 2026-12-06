@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { fetchServices } from "../api/services";
 import { codeToName } from "../utils/serviceNames";
+import { searchServices } from "../utils/searchServices";
 import { useLanguage } from "../hooks/useLanguage";
 import { getServiceNameHi } from "../i18n/serviceNames";
 
@@ -57,33 +58,7 @@ export default function SearchOverlay({ open, onClose }) {
     return () => window.removeEventListener("keydown", trapFocus);
   }, [open]);
 
-  const results = query.trim()
-    ? services
-        .map(s => {
-          const name = (s.name || codeToName(s.serviceCode)).toLowerCase();
-          const cat = (s.category || "").toLowerCase().replace(/_/g, " ");
-          const code = s.serviceCode.toLowerCase().replace(/_/g, " ");
-          const q = query.toLowerCase();
-          const wordBoundary = new RegExp("\\b" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b");
-          const wordStart = new RegExp("\\b" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-          let score = 0;
-          if (name === q) score = 100;
-          else if (wordBoundary.test(name)) score = 90;
-          else if (wordStart.test(name)) score = 70;
-          else if (name.includes(q)) score = 40;
-          else if (wordBoundary.test(code) || wordStart.test(code)) score = 50;
-          else if (code.includes(q)) score = 30;
-          else if (cat.includes(q)) score = 20;
-          if (score === 0 && lang === "hi") {
-            const hi = getServiceNameHi(s.serviceCode);
-            if (hi && hi.toLowerCase().includes(q)) score = 40;
-          }
-          return { ...s, _score: score };
-        })
-        .filter(s => s._score > 0)
-        .sort((a, b) => b._score - a._score)
-        .slice(0, 8)
-    : [];
+  const results = query.trim() ? searchServices(services, query).slice(0, 8) : [];
 
   const handleSelect = useCallback((service) => {
     onClose();

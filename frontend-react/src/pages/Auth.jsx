@@ -34,9 +34,11 @@ export default function Auth({ tab: initialTab = "signin" }) {
   const { t } = useLanguage();
   const returnTo = location.state?.returnTo || "/";
   const sessionExpired = location.state?.sessionExpired;
+  // Tells the service page to open the checklist the person was trying to open.
+  const returnState = location.state?.startChecklist ? { startChecklist: true } : undefined;
 
   useEffect(() => {
-    if (user) { navigate(returnTo, { replace: true }); return; }
+    if (user) { navigate(returnTo, { replace: true, state: returnState }); return; }
     document.title = activeTab === "signup" ? `${t("auth_sign_up")} — ${t("app_name")}` : `${t("auth_sign_in")} — ${t("app_name")}`;
     if (sessionExpired && activeTab === "signin" && !status) setStatus(t("session_expired_msg"));
     return () => { document.title = t("app_name"); };
@@ -49,7 +51,7 @@ export default function Auth({ tab: initialTab = "signin" }) {
     try {
       await signIn(username, password);
       showToast(t("signed_in_toast"), "success");
-      navigate(returnTo, { replace: true });
+      navigate(returnTo, { replace: true, state: returnState });
     } catch (err) {
       setStatus(err.message);
     } finally {
@@ -76,7 +78,7 @@ export default function Auth({ tab: initialTab = "signin" }) {
     try {
       await signUp(username, password);
       showToast(t("account_created_toast"), "success");
-      navigate(returnTo, { replace: true });
+      navigate(returnTo, { replace: true, state: returnState });
     } catch (err) {
       setStatus(err.message);
     } finally {
@@ -169,6 +171,7 @@ export default function Auth({ tab: initialTab = "signin" }) {
                     autoComplete="new-password"
                     required
                     minLength={8}
+                    maxLength={72}
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                   />
@@ -201,6 +204,7 @@ export default function Auth({ tab: initialTab = "signin" }) {
                     autoComplete="new-password"
                     required
                     minLength={8}
+                    maxLength={72}
                     value={confirm}
                     onChange={(e) => setConfirm(e.target.value)}
                   />

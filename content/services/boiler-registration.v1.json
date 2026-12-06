@@ -13,7 +13,7 @@
     "en": "Boiler Registration and Certification is mandatory for any person or establishment operating a steam boiler or steam pipe in India. Under the Indian Boilers Act 1923, every boiler must be registered with the state's Chief Inspector of Boilers and must obtain a certificate of fitness before operation. The registration ensures safety standards for boiler operation, preventing accidents from high-pressure steam equipment."
   },
   "officialLinks": {
-    "informationPortal": "https://dipp.gov.in/"
+    "informationPortal": "https://www.dpiit.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -195,7 +195,7 @@
   "sources": [
     {
       "sourceCode": "SRC-BOILERS-ACT-2026-10-28",
-      "url": "https://dipp.gov.in/",
+      "url": "https://www.dpiit.gov.in/",
       "title": "Indian Boilers Act 1923 and Indian Boiler Regulations 1950",
       "publisher": "Department for Promotion of Industry and Internal Trade, Ministry of Commerce and Industry / State Chief Inspectors of Boilers",
       "jurisdiction": "CENTRAL",

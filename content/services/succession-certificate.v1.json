@@ -13,7 +13,7 @@
     "en": "A Succession Certificate is a legal document issued by a competent civil court that establishes the legal heir(s) of a deceased person for the purpose of inheriting debts and securities. It is required to claim bank deposits, shares, mutual funds, insurance proceeds, provident fund, gratuity, and other financial assets of the deceased. The certificate is granted under Part X of the Indian Succession Act, 1925."
   },
   "officialLinks": {
-    "application": "https://districts.ecourts.gov.in/",
+    "application": "https://ecourts.gov.in/ecourts2.0/?p=dist_court",
     "informationPortal": "https://www.indiacode.nic.in/"
   },
   "eligibility": {
@@ -269,7 +269,7 @@
   "sources": [
     {
       "sourceCode": "SRC-SUCC-ISA-2026-10-28",
-      "url": "https://www.indiacode.nic.in/handle/123456789/2376",
+      "url": "https://indiacode.gov.in/handle/123456789/496435",
       "title": "Indian Succession Act, 1925 — Part X (Sections 370-390)",
       "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
       "jurisdiction": "CENTRAL",
@@ -290,7 +290,7 @@
     },
     {
       "sourceCode": "SRC-SUCC-ECOURTS-2026-10-28",
-      "url": "https://districts.ecourts.gov.in/",
+      "url": "https://ecourts.gov.in/ecourts2.0/?p=dist_court",
       "title": "e-Courts Services — District Courts of India",
       "publisher": "e-Committee, Supreme Court of India",
       "jurisdiction": "CENTRAL",

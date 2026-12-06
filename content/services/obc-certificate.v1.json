@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://edistrict.up.gov.in/",
-    "informationPortal": "https://ncbc.nic.in/"
+    "informationPortal": "https://www.dosje.gov.in/organisation/national-commission-for-backward-classes-ncbc/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -249,7 +249,7 @@
   "sources": [
     {
       "sourceCode": "SRC-NCBC-PORTAL-2026-10-28",
-      "url": "https://ncbc.nic.in/",
+      "url": "https://www.dosje.gov.in/organisation/national-commission-for-backward-classes-ncbc/",
       "title": "National Commission for Backward Classes — Official Portal",
       "publisher": "National Commission for Backward Classes, Government of India",
       "jurisdiction": "CENTRAL",
@@ -265,7 +265,7 @@
         "Communities must be listed in the Central or State list to be eligible for OBC certificate.",
         "Creamy layer/non-creamy layer distinction applies for central government benefits."
       ],
-      "uncertainty": "The central and state OBC lists are updated periodically. Some communities may be added or removed through government notifications."
+      "uncertainty": "The central and state OBC lists are updated periodically. Some communities may be added or removed through government notifications. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-OBC-DOPT-2026-10-28",

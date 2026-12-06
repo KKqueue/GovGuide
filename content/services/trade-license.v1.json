@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://www.india.gov.in/",
-    "informationPortal": "https://www.india.gov.in/topics/governance-administration/municipal-corporation"
+    "informationPortal": "https://www.india.gov.in/category/housing-local-services"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -346,7 +346,7 @@
     },
     {
       "sourceCode": "SRC-MUNICIPAL-GENERAL-2026-10-28",
-      "url": "https://www.india.gov.in/topics/governance-administration/municipal-corporation",
+      "url": "https://www.india.gov.in/category/housing-local-services",
       "title": "Municipal Corporation — Governance and Administration",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "STATE",
@@ -362,7 +362,7 @@
         "Many municipal corporations now offer online application facilities.",
         "Each municipal corporation has its own fee schedule and processing procedures."
       ],
-      "uncertainty": "Individual municipal corporation procedures and requirements may differ from the general framework described."
+      "uncertainty": "Individual municipal corporation procedures and requirements may differ from the general framework described. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

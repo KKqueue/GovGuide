@@ -13,8 +13,8 @@
     "en": "Application for mutation of property records (khata transfer) to reflect change of ownership due to sale, inheritance, gift, or partition. Mutation updates the revenue records and municipal tax records to the new owner's name. The process and terminology vary by state (mutation, khata transfer, patta transfer, naam kharij)."
   },
   "officialLinks": {
-    "application": "https://www.india.gov.in/topics/land-resources",
-    "informationPortal": "https://www.india.gov.in/topics/land-resources"
+    "application": "https://www.dolr.gov.in/",
+    "informationPortal": "https://www.dolr.gov.in/"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -245,7 +245,7 @@
   "sources": [
     {
       "sourceCode": "SRC-INDIA-GOV-LAND",
-      "url": "https://www.india.gov.in/topics/land-resources",
+      "url": "https://www.dolr.gov.in/",
       "title": "Land Resources - National Portal of India",
       "publisher": "National Portal of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -261,7 +261,7 @@
         "Documents required include sale deed, identity proof, and property tax receipts.",
         "Mutation fee varies by state."
       ],
-      "uncertainty": "State-specific processes and fees are not detailed on the central portal."
+      "uncertainty": "State-specific processes and fees are not detailed on the central portal. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-STATE-REVENUE-PORTAL",

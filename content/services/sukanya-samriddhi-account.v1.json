@@ -13,8 +13,8 @@
     "en": "Sukanya Samriddhi Yojana (SSY) is a government-backed savings scheme for the girl child, offering one of the highest interest rates among small savings instruments with tax benefits under Section 80C. The account can be opened at any post office or authorized bank for a girl child below 10 years of age."
   },
   "officialLinks": {
-    "application": "https://www.indiapost.gov.in/Financial/pages/content/post-office-saving-schemes.aspx",
-    "informationPortal": "https://www.india.gov.in/sukanya-samriddhi-yojna",
+    "application": "https://www.indiapost.gov.in/banking-services/savings",
+    "informationPortal": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
     "nsiPortal": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89"
   },
   "eligibility": {
@@ -274,7 +274,7 @@
   "sources": [
     {
       "sourceCode": "SRC-SSY-RULES-2026-10-28",
-      "url": "https://www.india.gov.in/sukanya-samriddhi-yojna",
+      "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
       "title": "Sukanya Samriddhi Yojana — National Portal of India",
       "publisher": "Ministry of Finance, Department of Economic Affairs, Government of India",
       "jurisdiction": "CENTRAL",

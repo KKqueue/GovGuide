@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://www.apprenticeshipindia.gov.in/",
-    "informationPortal": "https://msde.gov.in/en/schemes-initiatives/apprenticeship-training"
+    "informationPortal": "https://www.apprenticeshipindia.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -213,7 +213,7 @@
     },
     {
       "sourceCode": "SRC-APPRENTICES-ACT-2026-10-28",
-      "url": "https://labour.gov.in/sites/default/files/act.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/496706",
       "title": "The Apprentices Act, 1961 (as amended)",
       "publisher": "Ministry of Labour and Employment, Government of India",
       "jurisdiction": "CENTRAL",

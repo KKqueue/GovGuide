@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://pmfby.gov.in/",
-    "informationPortal": "https://agricoop.nic.in/"
+    "informationPortal": "https://agriwelfare.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -281,7 +281,7 @@
     },
     {
       "sourceCode": "SRC-AGRICOOP-2026-10-28",
-      "url": "https://agricoop.nic.in/",
+      "url": "https://agriwelfare.gov.in/",
       "title": "Department of Agriculture & Farmers Welfare — Crop Insurance",
       "publisher": "Ministry of Agriculture & Farmers Welfare, Government of India",
       "jurisdiction": "CENTRAL",

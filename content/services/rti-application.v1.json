@@ -40,7 +40,7 @@
       "conditionCode": "IS_INDIAN_CITIZEN",
       "field": "applicant.isIndianCitizen",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -64,7 +64,7 @@
       "conditionCode": "IS_BPL_APPLICANT",
       "field": "applicant.isBelowPovertyLine",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -108,7 +108,7 @@
     },
     {
       "sourceCode": "SRC_RTI_ACT_2005",
-      "url": "https://legislative.gov.in/sites/default/files/A2005-22.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/496169",
       "title": "The Right to Information Act, 2005",
       "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
       "jurisdiction": "CENTRAL",
@@ -129,7 +129,7 @@
     },
     {
       "sourceCode": "SRC_DOPT_RTI_RULES",
-      "url": "https://dopt.gov.in/sites/default/files/RTI_Rules_2012.pdf",
+      "url": "https://cic.gov.in/node/80",
       "title": "Right to Information Rules, 2012",
       "publisher": "Department of Personnel and Training, Government of India",
       "jurisdiction": "CENTRAL",
@@ -246,7 +246,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_RTI_IDENTIFY_AUTHORITY",
       "classification": "PROCESS_INFORMATION",
@@ -337,14 +337,19 @@
     }
   ],
   "processingTime": {
-    "standard": "30 days",
-    "expedited": "48 hours (matters involving life or liberty)",
-    "notes": "If the CPIO/SPIO transfers the application to another authority, the 30-day period starts from the date of receipt by the transferee authority.",
-    "timelineCode": "RTI_APPLICATION_TIMELINE"
+    "timelineCode": "RTI_APPLICATION_TIMELINE",
+    "minimumDuration": null,
+    "maximumDuration": 30,
+    "unit": "DAYS",
+    "claim": "Standard: 30 days. Expedited: 48 hours (matters involving life or liberty). If the CPIO/SPIO transfers the application to another authority, the 30-day period starts from the date of receipt by the transferee authority."
   },
   "metadata": {
     "createdAt": "2025-05-01T00:00:00Z",
     "updatedAt": "2025-05-01T00:00:00Z",
     "reviewedBy": "GovGuide Content Team"
+  },
+  "review": {
+    "lastVerifiedDate": "2025-04-15",
+    "reviewStatus": "EVIDENCE_REVIEWED"
   }
 }

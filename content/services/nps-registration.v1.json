@@ -13,7 +13,7 @@
     "en": "The National Pension System (NPS) is a voluntary, defined-contribution retirement savings scheme regulated by PFRDA. It offers two types of accounts: Tier I (mandatory pension account with restrictions on withdrawal) and Tier II (voluntary savings with flexible withdrawal). NPS provides market-linked returns through professionally managed pension funds investing in equity, corporate bonds, government securities, and alternative assets."
   },
   "officialLinks": {
-    "application": "https://enps.nsdl.com/eNPS/NationalPensionSystem.html",
+    "application": "https://enps.nps-proteantech.in/eNPS/NationalPensionSystem.html",
     "informationPortal": "https://www.pfrda.org.in/"
   },
   "eligibility": {
@@ -275,7 +275,7 @@
   "sources": [
     {
       "sourceCode": "SRC-NPS-PFRDA-2026-10-28",
-      "url": "https://www.pfrda.org.in/index1.cshtml?lsid=1070",
+      "url": "https://www.pfrda.org.in/schemes/national-pension-system/about-nps",
       "title": "PFRDA — National Pension System",
       "publisher": "Pension Fund Regulatory and Development Authority, Government of India",
       "jurisdiction": "CENTRAL",
@@ -297,7 +297,7 @@
     },
     {
       "sourceCode": "SRC-NPS-ENPS-2026-10-28",
-      "url": "https://enps.nsdl.com/eNPS/NationalPensionSystem.html",
+      "url": "https://enps.nps-proteantech.in/eNPS/NationalPensionSystem.html",
       "title": "eNPS — Online NPS Registration Portal",
       "publisher": "NSDL e-Governance Infrastructure Limited (CRA for NPS)",
       "jurisdiction": "CENTRAL",

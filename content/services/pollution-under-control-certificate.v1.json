@@ -222,7 +222,7 @@
     },
     {
       "sourceCode": "SRC-PUC-MVA-2026-10-28",
-      "url": "https://morth.nic.in/",
+      "url": "https://indiacode.gov.in/handle/123456789/619305",
       "title": "Motor Vehicles Act, 1988 and Central Motor Vehicles Rules, 1989",
       "publisher": "Ministry of Road Transport and Highways, Government of India",
       "jurisdiction": "CENTRAL",
@@ -239,7 +239,7 @@
         "Penalty for no PUC: first offence Rs. 10,000; subsequent Rs. 10,000.",
         "Testing procedure measures CO, HC for petrol; smoke density for diesel."
       ],
-      "uncertainty": "Emission norms are periodically tightened. The transition from BS-IV to BS-VI norms may affect testing thresholds."
+      "uncertainty": "Emission norms are periodically tightened. The transition from BS-IV to BS-VI norms may affect testing thresholds. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

@@ -13,7 +13,7 @@
     "en": "Patent filing in India is governed by the Patents Act, 1970 (amended 2005). An applicant files a patent application with the Indian Patent Office to protect a novel invention that involves an inventive step and is capable of industrial application. The process involves filing a provisional or complete specification, examination, publication, and grant."
   },
   "officialLinks": {
-    "application": "https://ipindiaonline.gov.in/epatentfiling/goForFiling/goForFiling",
+    "application": "https://ipindia.gov.in/patents-e-services-comprehensive-e-filing-services",
     "informationPortal": "https://ipindia.gov.in/"
   },
   "eligibility": {
@@ -346,7 +346,7 @@
     },
     {
       "sourceCode": "SRC-PATENT-ACT-2026-10-28",
-      "url": "https://ipindia.gov.in/writereaddata/Portal/IPOAct/1_31_1_patent-act-1970-11march2015.pdf",
+      "url": "https://ipindia.gov.in/resource/patents-resources-act",
       "title": "The Patents Act, 1970 (as amended)",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",

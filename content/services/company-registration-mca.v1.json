@@ -13,7 +13,7 @@
     "en": "Incorporation of a company (Private Limited, Public Limited, One Person Company, or Limited Liability Partnership) through the MCA21 portal using the SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus) integrated form."
   },
   "officialLinks": {
-    "application": "https://www.mca.gov.in/content/mca/global/en/mca/spice-plus.html",
+    "application": "https://www.mca.gov.in/content/mca/global/en/home.html",
     "informationPortal": "https://www.mca.gov.in/"
   },
   "eligibility": {
@@ -335,7 +335,7 @@
     },
     {
       "sourceCode": "SRC-COMPANIES-ACT-2013",
-      "url": "https://www.mca.gov.in/Ministry/pdf/CompaniesAct2013.pdf",
+      "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "title": "Companies Act, 2013",
       "publisher": "Ministry of Corporate Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -355,7 +355,7 @@
         "Certificate of Incorporation is conclusive evidence of incorporation under Section 7(2).",
         "Professional declaration is required under Section 7(1)(b)."
       ],
-      "uncertainty": "The Act has been amended multiple times. Rules and notifications issued thereunder may modify specific procedures."
+      "uncertainty": "The Act has been amended multiple times. Rules and notifications issued thereunder may modify specific procedures. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

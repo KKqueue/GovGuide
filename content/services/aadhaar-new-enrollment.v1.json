@@ -13,9 +13,9 @@
     "en": "New Aadhaar enrollment for Indian residents who have not been assigned an Aadhaar number. Aadhaar is a 12-digit unique identification number issued by UIDAI based on biometric and demographic data."
   },
   "officialLinks": {
-    "application": "https://appointments.uidai.gov.in/",
-    "informationPortal": "https://uidai.gov.in/en/my-aadhaar/get-aadhaar.html",
-    "enrollmentCentreLocator": "https://appointments.uidai.gov.in/easearch.aspx",
+    "application": "https://bookappointment.uidai.gov.in/",
+    "informationPortal": "https://uidai.gov.in/en/my-aadhaar",
+    "enrollmentCentreLocator": "https://bhuvan-app3.nrsc.gov.in/aadhaar/",
     "statusCheck": "https://myaadhaar.uidai.gov.in/CheckAadhaarStatus"
   },
   "eligibility": {
@@ -178,7 +178,7 @@
   "sources": [
     {
       "sourceCode": "SRC-UIDAI-AADHAAR-ACT",
-      "url": "https://uidai.gov.in/en/legal-framework/aadhaar-act.html",
+      "url": "https://uidai.gov.in/en/aadhaar-act",
       "title": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
       "publisher": "Unique Identification Authority of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -198,7 +198,7 @@
     },
     {
       "sourceCode": "SRC-UIDAI-FAQ",
-      "url": "https://uidai.gov.in/en/contact-support/have-any-question.html",
+      "url": "https://uidai.gov.in/en/faq",
       "title": "UIDAI FAQ",
       "publisher": "Unique Identification Authority of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -219,7 +219,7 @@
     },
     {
       "sourceCode": "SRC-UIDAI-VALID-DOCS",
-      "url": "https://uidai.gov.in/en/my-aadhaar/get-aadhaar/valid-documents.html",
+      "url": "https://uidai.gov.in/en/enrolment-and-updates",
       "title": "Valid Documents for Aadhaar Enrollment",
       "publisher": "Unique Identification Authority of India, Government of India",
       "jurisdiction": "CENTRAL",
@@ -239,7 +239,7 @@
     },
     {
       "sourceCode": "SRC-UIDAI-ENROLLMENT-PROCESS",
-      "url": "https://uidai.gov.in/en/my-aadhaar/get-aadhaar.html",
+      "url": "https://uidai.gov.in/en/my-aadhaar",
       "title": "Get Aadhaar - Enrollment Process",
       "publisher": "Unique Identification Authority of India, Government of India",
       "jurisdiction": "CENTRAL",

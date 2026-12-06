@@ -8,11 +8,12 @@ vi.mock("./api/services", () => ({
     { serviceCode: "PAN_INSTANT_EPAN", category: "PAN_CARD", publicationReadiness: "PUBLISHED" },
     { serviceCode: "AADHAAR_NEW_ENROLLMENT", category: "AADHAAR_SERVICES", publicationReadiness: "PUBLISHED" },
   ]),
-  verifyCredentials: vi.fn(),
+  passwordHeader: vi.fn(),
+  createSession: vi.fn(),
+  endSession: vi.fn(),
   registerUser: vi.fn(),
   fetchTask: vi.fn(),
-  getSavedTaskIds: vi.fn().mockReturnValue([]),
-  saveTaskId: vi.fn(),
+  fetchMyTasks: vi.fn().mockResolvedValue([]),
   createTask: vi.fn(),
   fetchTaskApplication: vi.fn(),
   updateChecklistItem: vi.fn(),
@@ -34,6 +35,13 @@ describe("App", () => {
   it("shows 404 for unknown routes", async () => {
     renderWithProviders(<App />, { route: "/unknown-page" });
     expect(await screen.findByText("Page not found")).toBeInTheDocument();
+  });
+
+  it("gives each page its own address for search engines and link previews", () => {
+    renderWithProviders(<App />, { route: "/service/PAN_INSTANT_EPAN" });
+    const address = "https://govguide.pages.dev/service/pan_instant_epan";
+    expect(document.head.querySelector('link[rel="canonical"]').href).toBe(address);
+    expect(document.head.querySelector('meta[property="og:url"]').content).toBe(address);
   });
 
   it("has skip to main content link", () => {

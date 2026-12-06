@@ -14,9 +14,9 @@
   },
   "officialLinks": {
     "application": "https://beneficiary.nha.gov.in/",
-    "informationPortal": "https://pmjay.gov.in/",
-    "eligibilityCheck": "https://mera.pmjay.gov.in/search/login",
-    "hospitalLocator": "https://pmjay.gov.in/hospital"
+    "informationPortal": "https://nha.gov.in/",
+    "eligibilityCheck": "https://beneficiary.nha.gov.in/",
+    "hospitalLocator": "https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -193,7 +193,7 @@
   "sources": [
     {
       "sourceCode": "SRC-PMJAY-PORTAL-2026-10-28",
-      "url": "https://pmjay.gov.in/",
+      "url": "https://nha.gov.in/",
       "title": "Ayushman Bharat PM-JAY Official Portal",
       "publisher": "National Health Authority (NHA), Ministry of Health and Family Welfare, Government of India",
       "jurisdiction": "CENTRAL",
@@ -213,7 +213,7 @@
         "Aadhaar is required for card generation.",
         "Eligibility can be checked on the portal."
       ],
-      "uncertainty": "State-specific expansions beyond SECC data and hospital empanelment details are not fully covered."
+      "uncertainty": "State-specific expansions beyond SECC data and hospital empanelment details are not fully covered. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC-NHA-GUIDELINES-2026-10-28",

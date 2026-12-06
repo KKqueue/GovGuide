@@ -30,8 +30,34 @@ public class ServiceCatalogueService {
     private static final Set<String> INTERNAL_FIELDS = Set.of("sourceRefs", "evidenceStatus");
 
     public JsonNode getServiceForApi(String serviceCode) {
-        JsonNode original = getService(serviceCode);
-        return stripInternalFields(original.deepCopy());
+        JsonNode copy = getService(serviceCode).deepCopy();
+        for (JsonNode requirement : copy.path("requirements")) {
+            // evidenceStatus stays internal, but people should still see which checklist items
+            // have not been confirmed against a source yet.
+            String evidence = requirement.path("evidenceStatus").asText("");
+            if (!evidence.isBlank() && !"VERIFIED".equals(evidence)) {
+                ((ObjectNode) requirement).put("unverified", true);
+            }
+            // Tells the page which items can open a checklist for the service that issues the document.
+            String prerequisite = PrerequisiteLinks.targetFor(
+                    copy.path("serviceCode").asText(), requirement.path("requirementCode").asText());
+            if (prerequisite != null && hasService(prerequisite)) {
+                ((ObjectNode) requirement).put("prerequisiteServiceCode", prerequisite);
+            }
+        }
+        // A fee counts as confirmed only when its own status (or, failing that, its evidence) says so.
+        for (JsonNode fee : copy.path("fees")) {
+            String status = fee.path("status").asText(fee.path("evidenceStatus").asText(""));
+            if (fee.isObject() && !"VERIFIED".equals(status)) {
+                ((ObjectNode) fee).put("unverified", true);
+            }
+        }
+        return stripInternalFields(copy);
+    }
+
+    private boolean hasService(String serviceCode) {
+        return contentRepository.findAll().stream()
+                .anyMatch(record -> serviceCode.equals(record.path("serviceCode").asText()));
     }
 
     private static JsonNode stripInternalFields(JsonNode node) {

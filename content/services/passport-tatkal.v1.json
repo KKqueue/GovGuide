@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://www.passportindia.gov.in/",
-    "informationPortal": "https://www.passportindia.gov.in/AppOnlineProject/online/faqTatkal"
+    "informationPortal": "https://www.passportindia.gov.in/psp/FaqTatkaalPassports"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -291,7 +291,7 @@
     },
     {
       "sourceCode": "SRC-MEA-PASSPORT-INFO-2026-10-28",
-      "url": "https://www.mea.gov.in/passport.htm",
+      "url": "https://www.mea.gov.in/passport-services.htm",
       "title": "Ministry of External Affairs — Passport Information and Policies",
       "publisher": "Ministry of External Affairs, Government of India",
       "jurisdiction": "CENTRAL",
@@ -307,7 +307,7 @@
         "Police verification may be conducted post-issuance for Tatkal.",
         "Annexure F and Annexure I are prescribed verification documents for Tatkal."
       ],
-      "uncertainty": "Passport rules are subject to amendment through MEA circulars and office memoranda."
+      "uncertainty": "Passport rules are subject to amendment through MEA circulars and office memoranda. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

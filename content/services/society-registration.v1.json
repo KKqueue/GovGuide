@@ -41,7 +41,7 @@
       "conditionCode": "MINIMUM_MEMBERS_MET",
       "field": "applicant.memberCount",
       "operator": "GREATER_THAN",
-      "value": "7",
+      "value": 7,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -49,7 +49,7 @@
       "conditionCode": "SOCIETY_PURPOSE_ELIGIBLE",
       "field": "applicant.societyPurposeIsEligible",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "classification": "ELIGIBILITY",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -81,7 +81,7 @@
   "sources": [
     {
       "sourceCode": "SRC_SOCIETIES_ACT_1860",
-      "url": "https://legislative.gov.in/sites/default/files/A1860-21.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/496118",
       "title": "The Societies Registration Act, 1860 (Act XXI of 1860)",
       "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
       "jurisdiction": "CENTRAL",
@@ -101,7 +101,7 @@
     },
     {
       "sourceCode": "SRC_NITI_SOCIETY_GUIDE",
-      "url": "https://www.niti.gov.in/ngo-darpan",
+      "url": "https://ngodarpan.gov.in/",
       "title": "NGO Darpan - NITI Aayog",
       "publisher": "NITI Aayog, Government of India",
       "jurisdiction": "CENTRAL",
@@ -120,7 +120,7 @@
     },
     {
       "sourceCode": "SRC_STATE_ROS_GENERAL",
-      "url": "https://estamp.nic.in",
+      "url": "https://www.shcilestamp.com/",
       "title": "e-Stamp and Registration Services",
       "publisher": "National Informatics Centre / State Registration Departments",
       "jurisdiction": "STATE",
@@ -135,7 +135,7 @@
         "State registration departments handle society registration",
         "Fees and specific requirements vary by state"
       ],
-      "uncertainty": "Portal availability and specific procedures differ significantly across states."
+      "uncertainty": "Portal availability and specific procedures differ significantly across states. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "requirements": [
@@ -251,7 +251,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_SOCIETY_NAME_AVAILABILITY",
       "classification": "PROCESS_INFORMATION",
@@ -334,14 +334,19 @@
     }
   ],
   "processingTime": {
-    "standard": "30 to 60 days",
-    "expedited": null,
-    "notes": "Processing time varies by state. Some states with online systems process applications within 15-30 days, while others may take up to 60 days.",
-    "timelineCode": "SOCIETY_REGISTRATION_TIMELINE"
+    "timelineCode": "SOCIETY_REGISTRATION_TIMELINE",
+    "minimumDuration": 30,
+    "maximumDuration": 60,
+    "unit": "DAYS",
+    "claim": "Standard: 30 to 60 days. Processing time varies by state. Some states with online systems process applications within 15-30 days, while others may take up to 60 days."
   },
   "metadata": {
     "createdAt": "2025-05-01T00:00:00Z",
     "updatedAt": "2025-05-01T00:00:00Z",
     "reviewedBy": "GovGuide Content Team"
+  },
+  "review": {
+    "lastVerifiedDate": "2025-04-12",
+    "reviewStatus": "EVIDENCE_REVIEWED"
   }
 }

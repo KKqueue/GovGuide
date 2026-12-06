@@ -14,6 +14,9 @@
   "description": {
     "en": "Apply for partial withdrawal (advance), full settlement, or transfer of Employee Provident Fund (EPF) accumulations through the EPFO Unified Portal. Covers various withdrawal types including housing, medical, education, marriage, retirement, and unemployment."
   },
+  "officialLinks": {
+    "application": "https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
+  },
   "shortDescription": "Apply for partial withdrawal (advance), full settlement, or transfer of Employee Provident Fund (EPF) accumulations through the EPFO Unified Portal. Covers various withdrawal types including housing, medical, education, marriage, retirement, and unemployment.",
   "legalBasis": [
     "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
@@ -24,7 +27,7 @@
   "sources": [
     {
       "sourceCode": "SRC_EPF_ACT_1952",
-      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFAct1952.pdf",
+      "url": "https://www.epfo.gov.in/epf-mp-act-1952/",
       "title": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
       "publisher": "Employees' Provident Fund Organisation",
       "jurisdiction": "CENTRAL",
@@ -40,11 +43,11 @@
         "REQ_KYC_LINKED",
         "PROC_LOGIN_UNIFIED_PORTAL"
       ],
-      "uncertainty": "None"
+      "uncertainty": "None India Code lists this Act as repealed by Act 36 of 2020; the rules described here need review."
     },
     {
       "sourceCode": "SRC_EPF_SCHEME_1952",
-      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+      "url": "https://www.epfo.gov.in/epf-scheme/",
       "title": "Employees' Provident Funds Scheme, 1952 — Advance/Withdrawal Provisions",
       "publisher": "Employees' Provident Fund Organisation",
       "jurisdiction": "CENTRAL",
@@ -91,7 +94,7 @@
     },
     {
       "sourceCode": "SRC_EPFO_FAQ",
-      "url": "https://www.epfindia.gov.in/site_en/FAQ.php",
+      "url": "https://www.epfo.gov.in/faq-epfo/",
       "title": "EPFO FAQs — Withdrawal and Settlement",
       "publisher": "Employees' Provident Fund Organisation",
       "jurisdiction": "CENTRAL",
@@ -164,7 +167,7 @@
       "conditionCode": "COND_IS_EPF_MEMBER",
       "field": "employee.isEPFMember",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Applicant must be a registered EPF member with an active UAN",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -172,7 +175,7 @@
       "conditionCode": "COND_AADHAAR_LINKED",
       "field": "employee.isAadhaarLinkedToUAN",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Aadhaar must be linked and verified against UAN for online claims",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -180,7 +183,7 @@
       "conditionCode": "COND_CURRENTLY_UNEMPLOYED",
       "field": "employee.isCurrentlyUnemployed",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Member is currently not employed (required for full settlement or 75% partial withdrawal)",
       "evidenceStatus": "NEEDS_REVIEW"
     }
@@ -345,7 +348,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_LOGIN_UNIFIED_PORTAL",
       "classification": "PROCESS_INFORMATION",
@@ -410,14 +413,19 @@
     }
   ],
   "processingTime": {
-    "minimum": "3 days",
-    "maximum": "20 days",
-    "note": "Online Aadhaar-based claims are typically processed within 3-10 days. Non-Aadhaar claims requiring employer attestation may take 10-20 days. Processing may be delayed if there are discrepancies in KYC details or if additional documents are required.",
-    "timelineCode": "EPF_WITHDRAWAL_TIMELINE"
+    "timelineCode": "EPF_WITHDRAWAL_TIMELINE",
+    "minimumDuration": 3,
+    "maximumDuration": 20,
+    "unit": "DAYS",
+    "claim": "Online Aadhaar-based claims are typically processed within 3-10 days. Non-Aadhaar claims requiring employer attestation may take 10-20 days. Processing may be delayed if there are discrepancies in KYC details or if additional documents are required."
   },
   "metadata": {
     "createdAt": "2026-10-28T00:00:00Z",
     "updatedAt": "2026-10-28T00:00:00Z",
     "createdBy": "GovGuide Content Team"
+  },
+  "review": {
+    "lastVerifiedDate": "2026-10-15",
+    "reviewStatus": "EVIDENCE_REVIEWED"
   }
 }

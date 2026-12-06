@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://pmmvy.wcd.gov.in/",
-    "informationPortal": "https://wcd.gov.in/schemes/pradhan-mantri-matru-vandana-yojana"
+    "informationPortal": "https://pmmvy.wcd.gov.in/"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -282,7 +282,7 @@
     },
     {
       "sourceCode": "SRC-WCD-PMMVY-2026-10-28",
-      "url": "https://wcd.gov.in/schemes/pradhan-mantri-matru-vandana-yojana",
+      "url": "https://pmmvy.wcd.gov.in/",
       "title": "Ministry of Women and Child Development — PMMVY Scheme Details",
       "publisher": "Ministry of Women and Child Development, Government of India",
       "jurisdiction": "CENTRAL",
@@ -299,7 +299,7 @@
         "Pregnancy registration and antenatal check-ups are mandatory milestones for installments.",
         "Child birth registration and vaccination are required for the third installment."
       ],
-      "uncertainty": "The NFSA mandates Rs. 6,000; the balance Rs. 1,000 is provided under JSY, and integration between the two schemes may vary."
+      "uncertainty": "The NFSA mandates Rs. 6,000; the balance Rs. 1,000 is provided under JSY, and integration between the two schemes may vary. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

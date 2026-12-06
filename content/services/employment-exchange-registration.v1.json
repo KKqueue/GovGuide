@@ -52,7 +52,7 @@
       "conditionCode": "EMPEX_ROUTE_SELECTED",
       "field": "workflow.selectedServiceRoute",
       "operator": "EQUALS",
-      "value": "EMPLOYMENT_EXCHANGE_REGISTRATION",
+      "value": "EMPLOYMENT_EXCHANGE",
       "classification": "ROUTE_SELECTION",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -243,7 +243,7 @@
     },
     {
       "sourceCode": "SRC-EMPEX-ACT-1959-2026-10-28",
-      "url": "https://labour.gov.in/sites/default/files/TheEmploymentExchanges.pdf",
+      "url": "https://indiacode.gov.in/handle/123456789/490714",
       "title": "Employment Exchanges (Compulsory Notification of Vacancies) Act, 1959",
       "publisher": "Ministry of Labour and Employment, Government of India",
       "jurisdiction": "CENTRAL",
@@ -260,7 +260,7 @@
         "Framework for sponsoring registered candidates to notified vacancies.",
         "Registration and renewal procedures for job seekers."
       ],
-      "uncertainty": "The Act has been proposed for repeal under labour code consolidation. State-level implementation may vary. Some states have enacted their own employment exchange rules with additional provisions."
+      "uncertainty": "The Act has been proposed for repeal under labour code consolidation. State-level implementation may vary. Some states have enacted their own employment exchange rules with additional provisions. India Code lists this Act as repealed by Act 36 of 2020; the rules described here need review."
     }
   ],
   "limitations": [

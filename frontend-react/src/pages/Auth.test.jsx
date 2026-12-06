@@ -8,7 +8,7 @@ describe("Auth page", () => {
     renderWithProviders(<Auth />, { route: "/auth" });
     expect(screen.getByRole("heading", { name: "Sign In" })).toBeInTheDocument();
     expect(screen.getByLabelText(/username/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/password/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/^password$/i)).toBeInTheDocument();
   });
 
   it("switches to sign up form", () => {

@@ -18,10 +18,10 @@ export const translations = {
     hero_label: "Your guide to Indian government services",
     hero_title: "Know exactly what you need before you apply.",
     hero_lede_prefix: "Requirements, fees, processing times, and official sources for",
-    hero_lede_suffix: "government services — from Aadhaar to GST registration. Every claim traced to its official source.",
+    hero_lede_suffix: "government services — from Aadhaar to GST registration. Each guide links to the official sources it is based on.",
     hero_stat_services: "Services",
     hero_stat_categories: "Categories",
-    hero_stat_verified: "Source-verified",
+    hero_stat_verified: "Official sources cited",
     explore_services: "Explore services",
 
     // Auth
@@ -45,7 +45,7 @@ export const translations = {
     pw_strong: "Strong",
 
     // Service detail
-    verified_glance: "Verified at a glance",
+    verified_glance: "At a glance",
     jurisdiction: "Jurisdiction",
     service_fee: "Service fee",
     processing: "Processing",
@@ -54,6 +54,7 @@ export const translations = {
     your_checklist: "Your document checklist",
     checklist_subtitle: "Track which documents you have and which you still need.",
     start_checklist: "Start checklist",
+    continue_checklist: "Continue checklist",
     starting: "Starting...",
     status_guide: "Status guide",
     status_not_reviewed: "Not reviewed",
@@ -109,13 +110,13 @@ export const translations = {
     footer_create_account: "Create account",
 
     footer_disclaimer: "Always confirm current details on the official source before applying.",
-    footer_meta: "All information sourced from official government portals.",
+    footer_meta: "Information is drawn from official government portals.",
 
     // About
     how_to_use: "How to use this guide",
     clarity_before: "Clarity before commitment.",
-    about_verified: "Source-verified",
-    about_verified_desc: "Every fact traced to its official government source",
+    about_verified: "Source-linked",
+    about_verified_desc: "Each guide lists the official government sources it is based on",
     about_privacy: "Privacy-first",
     about_privacy_desc: "No Aadhaar, OTPs, passwords or biometrics collected",
     about_transparent: "Transparent",
@@ -181,7 +182,7 @@ export const translations = {
 
     // About paragraphs
     about_p1: "Government rules can vary by applicant, route, and circumstance. This guide separates verified information from questions that still need confirmation.",
-    about_p2: "Every requirement, fee, and processing time is traced to its official government source. When information comes from non-government sources, it is clearly labelled.",
+    about_p2: "Requirements, fees and processing times are checked against official government sources. Anything we have not confirmed yet is labelled \"Not yet verified\".",
     about_p3: "Covers identity documents, business registrations, social welfare schemes, property services, insurance, pensions, intellectual property, utilities, and more — with new services added regularly.",
 
     // Not Found / Error
@@ -215,6 +216,11 @@ export const translations = {
     still_unresolved: "Still unresolved",
     checklist_started_toast: "Checklist started — track your progress below.",
     checklist_error_toast: "Could not start checklist. Please try again.",
+    item_not_saved: "Not saved — your choice is not stored yet.",
+    item_not_saved_toast: "That change was not saved. Check your connection and try again.",
+    not_yet_verified: "Not yet verified",
+    not_yet_verified_hint: "We have not confirmed this item against an official source yet. Check it on the official website before you apply.",
+    checklists_load_error: "Could not load your checklists.",
     up_to: "Up to",
     of_total: "of",
 
@@ -284,6 +290,21 @@ export const translations = {
     status_needs_review: "Needs Review",
     status_in_review: "In Review",
     service_guidance_available: "Service guidance available.",
+
+    // Review dialog
+    review_dialog_label: "Rate this service",
+    review_title: "Rate your experience",
+    review_subtitle: "You completed all checklist items. Please rate this service to help others.",
+    review_rating_label: "Rating",
+    review_star: "star",
+    review_stars: "stars",
+    review_select_rating: "Please select a rating",
+    review_feedback_label: "Your feedback",
+    review_placeholder: "How was your experience? Any suggestions to improve?",
+    review_submitting: "Submitting...",
+    review_submit: "Submit review",
+    review_sent_toast: "Review submitted. Thank you!",
+    review_error_toast: "Could not submit review. Please try again.",
   },
 
   hi: {
@@ -305,10 +326,10 @@ export const translations = {
     hero_label: "भारतीय सरकारी सेवाओं का मार्गदर्शक",
     hero_title: "आवेदन से पहले जानें कि आपको क्या चाहिए।",
     hero_lede_prefix: "आवश्यकताएं, शुल्क, प्रसंस्करण समय और आधिकारिक स्रोत —",
-    hero_lede_suffix: "सरकारी सेवाओं के लिए — आधार से लेकर GST पंजीकरण तक। हर जानकारी आधिकारिक स्रोत से सत्यापित।",
+    hero_lede_suffix: "सरकारी सेवाओं के लिए — आधार से लेकर GST पंजीकरण तक। हर गाइड में उसके आधिकारिक स्रोतों के लिंक दिए गए हैं।",
     hero_stat_services: "सेवाएं",
     hero_stat_categories: "श्रेणियां",
-    hero_stat_verified: "स्रोत-सत्यापित",
+    hero_stat_verified: "आधिकारिक स्रोत",
     explore_services: "सेवाएं देखें",
 
     // Auth
@@ -332,7 +353,7 @@ export const translations = {
     pw_strong: "मज़बूत",
 
     // Service detail
-    verified_glance: "एक नज़र में सत्यापित",
+    verified_glance: "एक नज़र में",
     jurisdiction: "क्षेत्राधिकार",
     service_fee: "सेवा शुल्क",
     processing: "प्रसंस्करण समय",
@@ -341,6 +362,7 @@ export const translations = {
     your_checklist: "आपकी दस्तावेज़ चेकलिस्ट",
     checklist_subtitle: "ट्रैक करें कि आपके पास कौन से दस्तावेज़ हैं और कौन से अभी चाहिए।",
     start_checklist: "चेकलिस्ट शुरू करें",
+    continue_checklist: "चेकलिस्ट जारी रखें",
     starting: "शुरू हो रहा है...",
     status_guide: "स्थिति मार्गदर्शिका",
     status_not_reviewed: "जांचा नहीं गया",
@@ -396,13 +418,13 @@ export const translations = {
     footer_create_account: "खाता बनाएं",
 
     footer_disclaimer: "आवेदन करने से पहले हमेशा आधिकारिक स्रोत पर वर्तमान विवरण की पुष्टि करें।",
-    footer_meta: "सभी जानकारी आधिकारिक सरकारी पोर्टल से ली गई है।",
+    footer_meta: "जानकारी आधिकारिक सरकारी पोर्टल से ली गई है।",
 
     // About
     how_to_use: "इस गाइड का उपयोग कैसे करें",
     clarity_before: "प्रतिबद्धता से पहले स्पष्टता।",
-    about_verified: "स्रोत-सत्यापित",
-    about_verified_desc: "हर तथ्य आधिकारिक सरकारी स्रोत से सत्यापित",
+    about_verified: "स्रोत-आधारित",
+    about_verified_desc: "हर गाइड में उसके आधिकारिक सरकारी स्रोत सूचीबद्ध हैं",
     about_privacy: "गोपनीयता-प्रथम",
     about_privacy_desc: "कोई आधार, OTP, पासवर्ड या बायोमेट्रिक्स एकत्र नहीं किया जाता",
     about_transparent: "पारदर्शी",
@@ -468,7 +490,7 @@ export const translations = {
 
     // About paragraphs
     about_p1: "सरकारी नियम आवेदक, मार्ग और परिस्थिति के अनुसार भिन्न हो सकते हैं। यह गाइड सत्यापित जानकारी को उन प्रश्नों से अलग करता है जिनकी अभी पुष्टि होनी बाकी है।",
-    about_p2: "प्रत्येक आवश्यकता, शुल्क और प्रसंस्करण समय का स्रोत आधिकारिक सरकारी पोर्टल है। जब जानकारी गैर-सरकारी स्रोतों से आती है, तो इसे स्पष्ट रूप से चिह्नित किया जाता है।",
+    about_p2: "आवश्यकताओं, शुल्क और प्रसंस्करण समय का मिलान आधिकारिक सरकारी स्रोतों से किया जाता है। जिस जानकारी की पुष्टि अभी नहीं हुई है, उस पर \"अभी सत्यापित नहीं\" लिखा होता है।",
     about_p3: "पहचान दस्तावेज़, व्यापार पंजीकरण, सामाजिक कल्याण योजनाएं, संपत्ति सेवाएं, बीमा, पेंशन, बौद्धिक संपदा, उपयोगिताएं और बहुत कुछ — नई सेवाएं नियमित रूप से जोड़ी जाती हैं।",
 
     // Not Found / Error
@@ -502,6 +524,11 @@ export const translations = {
     still_unresolved: "अभी भी अनसुलझा",
     checklist_started_toast: "चेकलिस्ट शुरू — नीचे अपनी प्रगति ट्रैक करें।",
     checklist_error_toast: "चेकलिस्ट शुरू नहीं हो सकी। कृपया पुनः प्रयास करें।",
+    item_not_saved: "सहेजा नहीं गया — आपका चयन अभी दर्ज नहीं हुआ है।",
+    item_not_saved_toast: "यह बदलाव सहेजा नहीं गया। अपना कनेक्शन जांचें और पुनः प्रयास करें।",
+    not_yet_verified: "अभी सत्यापित नहीं",
+    not_yet_verified_hint: "हमने इस बिंदु की पुष्टि अभी आधिकारिक स्रोत से नहीं की है। आवेदन से पहले आधिकारिक वेबसाइट पर जांच लें।",
+    checklists_load_error: "आपकी चेकलिस्ट लोड नहीं हो सकीं।",
     up_to: "अधिकतम",
     of_total: "में से",
 
@@ -571,6 +598,21 @@ export const translations = {
     status_needs_review: "समीक्षा आवश्यक",
     status_in_review: "समीक्षाधीन",
     service_guidance_available: "सेवा मार्गदर्शन उपलब्ध है।",
+
+    // Review dialog
+    review_dialog_label: "इस सेवा को रेटिंग दें",
+    review_title: "अपने अनुभव को रेटिंग दें",
+    review_subtitle: "आपने चेकलिस्ट के सभी आइटम पूरे कर लिए हैं। दूसरों की मदद के लिए कृपया इस सेवा को रेटिंग दें।",
+    review_rating_label: "रेटिंग",
+    review_star: "स्टार",
+    review_stars: "स्टार",
+    review_select_rating: "कृपया रेटिंग चुनें",
+    review_feedback_label: "आपकी प्रतिक्रिया",
+    review_placeholder: "आपका अनुभव कैसा रहा? सुधार के लिए कोई सुझाव?",
+    review_submitting: "भेजा जा रहा है...",
+    review_submit: "समीक्षा भेजें",
+    review_sent_toast: "समीक्षा भेज दी गई। धन्यवाद!",
+    review_error_toast: "समीक्षा नहीं भेजी जा सकी। कृपया पुनः प्रयास करें।",
   },
 };
 

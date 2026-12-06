@@ -15,7 +15,7 @@
   "officialLinks": {
     "ociPortal": "https://ociservices.gov.in/",
     "mhaOciPage": "https://www.mha.gov.in/en/divisionofmha/foreigners-division/overseas-citizen-of-india-oci-cardholder",
-    "citizenshipAct": "https://www.indiacode.nic.in/handle/123456789/1522",
+    "citizenshipAct": "https://indiacode.gov.in/handle/123456789/496576",
     "boiPortal": "https://boi.gov.in/"
   },
   "eligibility": {
@@ -247,7 +247,7 @@
   "sources": [
     {
       "sourceCode": "SRC-CITIZENSHIP-ACT-1955",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1522",
+      "url": "https://indiacode.gov.in/handle/123456789/496576",
       "title": "The Citizenship Act, 1955 (as amended by the Citizenship Amendment Act, 2015)",
       "publisher": "Government of India, Ministry of Law and Justice",
       "jurisdiction": "CENTRAL",

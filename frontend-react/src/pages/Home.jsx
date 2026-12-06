@@ -5,8 +5,8 @@ import ServiceCard from "../components/ServiceCard";
 import CategoryFilter, { extractCategories, getDisplayCategory } from "../components/CategoryFilter";
 import { SkeletonGrid } from "../components/LoadingSpinner";
 import { codeToName } from "../utils/serviceNames";
+import { searchServices } from "../utils/searchServices";
 import { useLanguage } from "../hooks/useLanguage";
-import { getServiceNameHi } from "../i18n/serviceNames";
 
 export default function Home() {
   const [services, setServices] = useState([]);
@@ -16,7 +16,7 @@ export default function Home() {
   const [activeCategory, setActiveCategory] = useState("All");
   const servicesRef = useRef(null);
   const location = useLocation();
-  const { lang, t } = useLanguage();
+  const { t } = useLanguage();
 
   useEffect(() => {
     loadServices();
@@ -76,20 +76,8 @@ export default function Home() {
     if (activeCategory !== "All") {
       list = list.filter((s) => getDisplayCategory(s.category) === activeCategory);
     }
-    if (search.trim()) {
-      const q = search.toLowerCase();
-      list = list.filter((s) => {
-        const enName = (s.name || codeToName(s.serviceCode)).toLowerCase();
-        if (enName.includes(q)) return true;
-        if (lang === "hi") {
-          const hiName = getServiceNameHi(s.serviceCode);
-          if (hiName && hiName.toLowerCase().includes(q)) return true;
-        }
-        return false;
-      });
-    }
-    return list;
-  }, [sorted, activeCategory, search, lang]);
+    return searchServices(list, search);
+  }, [sorted, activeCategory, search]);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
@@ -120,7 +108,7 @@ export default function Home() {
                 <span className="hero-stat-label">{t("hero_stat_categories")}</span>
               </div>
               <div className="hero-stat">
-                <span className="hero-stat-number">100%</span>
+                <span className="hero-stat-number">240+</span>
                 <span className="hero-stat-label">{t("hero_stat_verified")}</span>
               </div>
             </div>

@@ -14,8 +14,8 @@
   },
   "officialLinks": {
     "application": "https://voters.eci.gov.in/",
-    "informationPortal": "https://ecisveep.eci.gov.in/",
-    "voterHelpline": "https://voterportal.eci.gov.in/",
+    "informationPortal": "https://ecisveep.nic.in/",
+    "voterHelpline": "https://voters.eci.gov.in/",
     "electoralSearch": "https://electoralsearch.eci.gov.in/"
   },
   "eligibility": {
@@ -220,7 +220,7 @@
   "sources": [
     {
       "sourceCode": "SRC-ECI-VOTER-GUIDE",
-      "url": "https://ecisveep.eci.gov.in/",
+      "url": "https://ecisveep.nic.in/",
       "title": "Systematic Voters' Education and Electoral Participation (SVEEP)",
       "publisher": "Election Commission of India",
       "jurisdiction": "CENTRAL",
@@ -298,7 +298,7 @@
     },
     {
       "sourceCode": "SRC-OPEN-INDIA-GOV",
-      "url": "https://www.india.gov.in/topics/governance-administration/election",
+      "url": "https://voters.eci.gov.in/",
       "title": "Elections - National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -312,7 +312,7 @@
       "claimsSupported": [
         "General processing timeline information for voter registration."
       ],
-      "uncertainty": "Timelines are indicative and vary by revision cycle."
+      "uncertainty": "Timelines are indicative and vary by revision cycle. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

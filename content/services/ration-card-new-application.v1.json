@@ -320,7 +320,7 @@
     },
     {
       "sourceCode": "SRC-INDIA-GOV-RATION",
-      "url": "https://www.india.gov.in/topics/food-public-distribution",
+      "url": "https://nfsa.gov.in/",
       "title": "Food & Public Distribution — National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -335,7 +335,7 @@
         "General processing timeline information.",
         "Links to state-specific portals."
       ],
-      "uncertainty": "Timelines are indicative; state portals are authoritative."
+      "uncertainty": "Timelines are indicative; state portals are authoritative. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

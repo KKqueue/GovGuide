@@ -58,7 +58,7 @@
     },
     {
       "sourceCode": "SRC_COOP_REGISTRATION_GUIDE",
-      "url": "https://cooperation.gov.in/registration-guidelines",
+      "url": "https://crcs.gov.in/checklist",
       "title": "Guidelines for Registration of Co-operative Societies",
       "publisher": "Ministry of Co-operation, Government of India",
       "jurisdiction": "CENTRAL",
@@ -75,11 +75,11 @@
         "REQ_COOP_MEETING_MINUTES",
         "PROC_COOP_VERIFICATION"
       ],
-      "uncertainty": "State-level variations in documentation requirements may apply."
+      "uncertainty": "State-level variations in documentation requirements may apply. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     },
     {
       "sourceCode": "SRC_COOP_FEE_SCHEDULE",
-      "url": "https://cooperation.gov.in/fee-schedule",
+      "url": "https://crcs.gov.in/",
       "title": "Fee Schedule for Registration of Co-operative Societies",
       "publisher": "State Registrar of Co-operative Societies",
       "jurisdiction": "STATE",
@@ -93,7 +93,7 @@
       "claimsSupported": [
         "REQ_COOP_FEE_PAYMENT"
       ],
-      "uncertainty": "Fee amounts vary significantly across states and are subject to periodic revision."
+      "uncertainty": "Fee amounts vary significantly across states and are subject to periodic revision. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "conditions": [
@@ -101,7 +101,7 @@
       "conditionCode": "COND_COOP_INDIAN_RESIDENT",
       "field": "applicant.isIndianResident",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Applicant is a resident of India",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -109,7 +109,7 @@
       "conditionCode": "COND_COOP_MIN_AGE",
       "field": "applicant.age",
       "operator": "GREATER_THAN",
-      "value": "18",
+      "value": 18,
       "label": "Applicant is at least 18 years of age",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -117,7 +117,7 @@
       "conditionCode": "COND_COOP_MEMBER_COUNT",
       "field": "company.memberCount",
       "operator": "GREATER_THAN",
-      "value": "10",
+      "value": 10,
       "label": "Society has at least 10 proposed members",
       "evidenceStatus": "NEEDS_REVIEW"
     },
@@ -125,7 +125,7 @@
       "conditionCode": "COND_COOP_COMMON_OBJECTIVE",
       "field": "company.hasCommonObjective",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Members share a common economic or social objective",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -133,7 +133,7 @@
       "conditionCode": "COND_COOP_AREA_OF_OPERATION",
       "field": "company.operatesWithinState",
       "operator": "EQUALS",
-      "value": "true",
+      "value": true,
       "label": "Proposed area of operation is within a single state",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     },
@@ -141,7 +141,7 @@
       "conditionCode": "COND_COOP_SERVICE_ROUTE_NEW",
       "field": "workflow.selectedServiceRoute",
       "operator": "EQUALS",
-      "value": "NEW_REGISTRATION",
+      "value": "COOPERATIVE_SOCIETY",
       "label": "Applicant is applying for new registration",
       "evidenceStatus": "INTERNAL_WORKFLOW"
     }
@@ -285,7 +285,7 @@
       ]
     }
   ],
-  "process": [
+  "processInformation": [
     {
       "processCode": "PROC_COOP_FORMATION_MEETING",
       "classification": "PROCESS_INFORMATION",
@@ -331,5 +331,9 @@
         "SRC_COOP_REGISTRATION_GUIDE"
       ]
     }
-  ]
+  ],
+  "review": {
+    "lastVerifiedDate": "2026-09-20",
+    "reviewStatus": "EVIDENCE_REVIEWED"
+  }
 }

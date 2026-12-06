@@ -14,7 +14,7 @@
   },
   "officialLinks": {
     "application": "https://www.mca.gov.in/content/mca/global/en/home.html",
-    "informationPortal": "https://llp.mca.gov.in/"
+    "informationPortal": "https://www.mca.gov.in/content/mca/global/en/home.html"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -319,7 +319,7 @@
     },
     {
       "sourceCode": "SRC-LLP-ACT-2026-10-28",
-      "url": "https://www.mca.gov.in/content/mca/global/en/acts-rules/limited-liability-partnerships.html",
+      "url": "https://indiacode.gov.in/handle/123456789/496127",
       "title": "Limited Liability Partnership Act, 2008",
       "publisher": "Ministry of Corporate Affairs, Government of India",
       "jurisdiction": "CENTRAL",

@@ -30,8 +30,9 @@ public class FileBackedUserDetailsManager extends InMemoryUserDetailsManager imp
         initialized = true;
     }
 
+    // Synchronized so two sign-ups for the same name cannot both pass the "user should not exist" check.
     @Override
-    public void createUser(UserDetails user) {
+    public synchronized void createUser(UserDetails user) {
         super.createUser(user);
         if (initialized) {
             appendToFile(user);

@@ -13,8 +13,8 @@
     "en": "Consent to Establish (CTE) and Consent to Operate (CTO) from the State Pollution Control Board under the Water (Prevention and Control of Pollution) Act, 1974 and the Air (Prevention and Control of Pollution) Act, 1981. Required for all industrial units, factories, manufacturing facilities, hospitals, hotels, and other establishments that generate pollutants or effluents. The process involves a two-stage consent: CTE must be obtained before construction or installation of the unit, and CTO must be obtained before commencing operations. The consent is subject to conditions regarding emission standards, effluent treatment, and waste management."
   },
   "officialLinks": {
-    "application": "https://cpcb.nic.in/",
-    "informationPortal": "https://cpcb.nic.in/consent-management/"
+    "application": "https://cpcb.gov.in/",
+    "informationPortal": "https://cpcb.gov.in/spcbs-pccs"
   },
   "eligibility": {
     "status": "PARTIALLY_VERIFIED",
@@ -338,7 +338,7 @@
   "sources": [
     {
       "sourceCode": "SRC-CPCB-CATEGORIZATION-2026-10-28",
-      "url": "https://cpcb.nic.in/",
+      "url": "https://cpcb.gov.in/",
       "title": "Central Pollution Control Board — Official Portal and Industry Categorization",
       "publisher": "Central Pollution Control Board, Ministry of Environment, Forest and Climate Change, Government of India",
       "jurisdiction": "CENTRAL",
@@ -360,7 +360,7 @@
     },
     {
       "sourceCode": "SRC-WATER-ACT-1974",
-      "url": "https://cpcb.nic.in/water-act/",
+      "url": "https://cpcb.gov.in/water-pollution",
       "title": "Water (Prevention and Control of Pollution) Act, 1974 and Air (Prevention and Control of Pollution) Act, 1981",
       "publisher": "Ministry of Environment, Forest and Climate Change, Government of India",
       "jurisdiction": "CENTRAL",
@@ -379,7 +379,7 @@
         "Consent is issued with conditions and for a specified validity period.",
         "Application form with details of effluent and emission is required."
       ],
-      "uncertainty": "The Water Act and Air Act have been supplemented by numerous rules, notifications, and SPCB-specific guidelines that vary across states."
+      "uncertainty": "The Water Act and Air Act have been supplemented by numerous rules, notifications, and SPCB-specific guidelines that vary across states. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

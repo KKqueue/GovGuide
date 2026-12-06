@@ -13,8 +13,8 @@
     "en": "Solemnization and registration of marriage under the Special Marriage Act 1954. This Act provides for civil marriage irrespective of religion or caste of the parties. Either party must give notice to the Marriage Officer of the district where at least one party has resided for a minimum of 30 days. After a mandatory 30-day notice period for public objections, the Marriage Officer solemnizes and registers the marriage."
   },
   "officialLinks": {
-    "specialMarriageAct": "https://www.indiacode.nic.in/handle/123456789/1387",
-    "informationPortal": "https://www.india.gov.in/topics/law-justice/marriage"
+    "specialMarriageAct": "https://indiacode.gov.in/handle/123456789/496400",
+    "informationPortal": "https://www.india.gov.in/category/welfare-of-families"
   },
   "eligibility": {
     "status": "VERIFIED",
@@ -280,7 +280,7 @@
   "sources": [
     {
       "sourceCode": "SRC-SPECIAL-MARRIAGE-ACT-1954",
-      "url": "https://www.indiacode.nic.in/handle/123456789/1387",
+      "url": "https://indiacode.gov.in/handle/123456789/496400",
       "title": "The Special Marriage Act, 1954 (Act No. 43 of 1954)",
       "publisher": "Government of India, Ministry of Law and Justice, Legislative Department",
       "jurisdiction": "CENTRAL",
@@ -305,7 +305,7 @@
     },
     {
       "sourceCode": "SRC-INDIA-GOV-COURT-MARRIAGE",
-      "url": "https://www.india.gov.in/topics/law-justice/marriage",
+      "url": "https://www.india.gov.in/category/welfare-of-families",
       "title": "Court Marriage / Special Marriage - National Portal of India",
       "publisher": "National Informatics Centre, Government of India",
       "jurisdiction": "CENTRAL",
@@ -324,7 +324,7 @@
         "Affidavit requirements.",
         "Divorce decree or death certificate for previously married applicants."
       ],
-      "uncertainty": "State-specific portal URLs, fee amounts, and procedural nuances may differ from the general information provided."
+      "uncertainty": "State-specific portal URLs, fee amounts, and procedural nuances may differ from the general information provided. The page originally cited was removed; since 2026-12-06 this link opens the closest current official page, which has not been re-read against these claims."
     }
   ],
   "limitations": [

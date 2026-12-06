@@ -17,7 +17,7 @@ import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.core.userdetails.User;
-import org.springframework.security.core.userdetails.UserDetailsService;
+import com.govguide.persistence.GovGuideUserManager;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.context.annotation.Import;
@@ -33,7 +33,7 @@ class AuthenticationAuthorizationTest {
     private ChecklistTaskService taskService;
 
     @MockitoBean
-    private UserDetailsService userDetailsService;
+    private GovGuideUserManager userDetailsService;
 
     @Autowired
     private PasswordEncoder passwordEncoder;
