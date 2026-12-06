@@ -6,6 +6,23 @@
   },
   "checkedOn": "2026-12-06",
   "services": {
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Commissioner of Prohibition and Excise (CPE) is the licensing authority for FL licences; Collector for some other licences",
+        "sourceUrl": "https://cpe.tn.gov.in/pdf/P_and_E_Fees_structure%20.pdf",
+        "quote": "Licence for the grant of privilege of retail sale of bottled Indian-Made Foreign Spirits CPE"
+      },
+      "fees": [
+        {
+          "amount": 25000,
+          "unit": "INR",
+          "covers": "FL3 bar licence for star hotels, licence fee (privilege fee is separate and rises with star category)",
+          "sourceUrl": "https://cpe.tn.gov.in/pdf/P_and_E_Fees_structure%20.pdf",
+          "quote": "Bar Licence for Star Hotels 25,000/-"
+        }
+      ]
+    },
     "BIRTH_CERTIFICATE_REGISTRATION": {
       "scope": "STATE",
       "apply": [
@@ -14,6 +31,12 @@
           "label": "Local registrar of the area where the birth occurred (Sanitary Inspector in corporation/municipality, Village Administrative Officer in village panchayat)",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "Village Panchayats | Village Administrative Officer"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Village birth/death registers are also kept at Sub-Registrar offices, which issue extracts",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Births and Deaths registers in respect of Villages are preserved in the Sub-Registrar Offices concerned"
         }
       ],
       "office": {
@@ -49,6 +72,13 @@
           "covers": "late fee, after 1 year (needs order of an Executive Magistrate)",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "on payment of late fee of Rs. 500/-."
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extract (certified copy) of village birth records at a Sub-Registrar office; search fee Rs 100 extra",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "3. Extract fees Rs.200"
         }
       ]
     },
@@ -184,8 +214,82 @@
         }
       ]
     },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application to the Electrical Licensing Board, Guindy, Chennai (fees by demand draft)",
+          "url": "https://tnelb.gov.in/Forms/FrmEAen.pdf",
+          "sourceUrl": "https://tnelb.gov.in/Forms/FrmEAen.pdf",
+          "quote": "Fees for the issue of 'EA' Contractor licence from 01.01.2024 onwards Rs.30,000/-"
+        }
+      ],
+      "office": {
+        "text": "Tamil Nadu Electrical Licencing Board, Guindy, Chennai",
+        "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
+        "quote": "Tamilnadu Electrical Licencing Board, Guindy, Chennai - 600 032"
+      },
+      "fees": [
+        {
+          "amount": 30000,
+          "unit": "INR",
+          "covers": "issue of EA grade electrical contractor licence (from 01.01.2024)",
+          "sourceUrl": "https://tnelb.gov.in/Forms/FrmEAen.pdf",
+          "quote": "Fees for the issue of 'EA' Contractor licence from 01.01.2024 onwards Rs.30,000/-"
+        },
+        {
+          "amount": 50000,
+          "unit": "INR",
+          "covers": "issue of ESA grade contractor licence",
+          "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
+          "quote": "Issue 50000 30000 10000 5000"
+        },
+        {
+          "amount": 10000,
+          "unit": "INR",
+          "covers": "issue of ESB grade contractor licence",
+          "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
+          "quote": "Issue 50000 30000 10000 5000"
+        },
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "issue of EB grade contractor licence",
+          "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
+          "quote": "Issue 50000 30000 10000 5000"
+        },
+        {
+          "amount": 20000,
+          "unit": "INR",
+          "covers": "renewal of EA grade licence, every three years",
+          "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
+          "quote": "Renewal 30000(***) 20000(***) 6000(***) 3000(***)"
+        }
+      ]
+    },
     "EMPLOYMENT_EXCHANGE": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Employment Exchange portal (Department of Employment and Training)",
+          "url": "https://www.tnvelaivaaippu.gov.in",
+          "sourceUrl": "https://www.tnvelaivaaippu.gov.in/pdf/citizen_charter_english.pdf",
+          "quote": "Can also register through Online."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Employment Office where the applicant resides",
+          "sourceUrl": "https://www.tnvelaivaaippu.gov.in/pdf/citizen_charter_english.pdf",
+          "quote": "can register his/her name directly in the Employment Office wherein he/she resides."
+        }
+      ],
+      "office": {
+        "text": "District Employment Office; head office Commissionerate of Employment and Training, Guindy, Chennai",
+        "sourceUrl": "https://www.tnvelaivaaippu.gov.in/pdf/citizen_charter_english.pdf",
+        "quote": "Employment Office functions in each District."
+      },
       "fees": [
         {
           "amount": 60,
@@ -202,6 +306,51 @@
           "quote": "EMP-504 | Application for Renewal | 0 | 15"
         }
       ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TNREGINET: apply for EC online for any Sub-Registrar office; free view/download of EC details also offered",
+          "url": "https://tnreginet.gov.in",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "You can also apply online for EC in respect of any property in any Sub Registrar office in Tamil Nadu."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Any Sub-Registrar office (application form free)",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Applications are available free of cost in all SROs and are also available on the website as downloads."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office, Registration Department",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+        "quote": "Issuing of encumbrance certificate."
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Form 2 to the concerned Joint Director, DISH (citizen charter)",
+          "sourceUrl": "https://dish.tn.gov.in/assets/pdf/Citizen%20Charter%20DISH.pdf",
+          "quote": "Application for registration, grant or renewal of licence for the year and notice of occupation(to be submitted in triplicate)."
+        }
+      ],
+      "office": {
+        "text": "Directorate of Industrial Safety and Health (Joint Director concerned), Labour Dept",
+        "sourceUrl": "https://dish.tn.gov.in/assets/pdf/Citizen%20Charter%20DISH.pdf",
+        "quote": "Persons who propose to start the factory should submit the Form No.2 duly filled in triplicate"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "DISH citizen charter (registration number allotment and licence issue)",
+        "sourceUrl": "https://dish.tn.gov.in/assets/pdf/Citizen%20Charter%20DISH.pdf",
+        "quote": "for allotment of Registration number to the New Factory."
+      }
     },
     "FIRE_SAFETY_NOC": {
       "scope": "STATE",
@@ -269,6 +418,26 @@
     },
     "LAND_REGISTRATION_PROPERTY_SALE": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office with jurisdiction over the property (appointment bookable online on TNREGINET / e-Sevai IGR-301)",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Documents relating to properties situated in Tamil Nadu shall be registered only in Tamil Nadu in the Sub-Registrar's office"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "TNREGINET (Registration Department portal): fees, guideline value, e-payment",
+          "url": "https://tnreginet.gov.in",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "e-Payment facility with 11 banks is available in the department website for payment of Stamp Duty and fees."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office / District Registrar, Registration Department",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+        "quote": "in the concerned District Registrar's office."
+      },
       "fees": [
         {
           "amount": 7,
@@ -283,6 +452,13 @@
           "covers": "registration fee on sale, on market value",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Registration fee: 2% of market value"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "computerization fee along with registration fee (2018 charter)",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Registration fee along with Computerization fee of Rs 100/-."
         }
       ]
     },
@@ -309,6 +485,26 @@
     },
     "MARRIAGE_CERTIFICATE_REGISTRATION": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registration Department portal (TNREGINET), marriage registration",
+          "url": "https://tnreginet.gov.in",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Online submission of EC application, Certified Copy Application, Marriage certificate application."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office with jurisdiction over place of marriage",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Memorandum should be filed with Sub Registrar within 90 days of Marriage."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Registration Department)",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+        "quote": "Registration of Hindu marriage, which has already been solemnized."
+      },
       "fees": [
         {
           "amount": 100,
@@ -361,6 +557,23 @@
         "quote": "FOR NAME CHANGE ENQUIRY PLEASE CONTACT: 044-28544414, 28520038, 28520039, 28520040"
       }
     },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TNPCB Online Consent Management and Monitoring System (OCMMS)",
+          "url": "https://ocmms.tn.gov.in/",
+          "sourceUrl": "https://ocmms.tn.gov.in/OCMMS/SPCB_DOCUMENTS/Stage%20wise%20Timeline%20for%20processing%20of%20Applications%20(4).pdf",
+          "quote": "Receipt of application by DEE, Scrutiny at JCEE (M) office"
+        }
+      ],
+      "office": {
+        "text": "Tamil Nadu Pollution Control Board (District Environmental Engineer / JCEE offices, Head Office committee)",
+        "sourceUrl": "https://ocmms.tn.gov.in/OCMMS/SPCB_DOCUMENTS/Stage%20wise%20Timeline%20for%20processing%20of%20Applications%20(4).pdf",
+        "quote": "Timeline for processing of various types of applications by TNPCB."
+      }
+    },
     "OBC_CERTIFICATE": {
       "localName": "Other Backward Classes (OBC) Certificate",
       "scope": "STATE",
@@ -385,6 +598,19 @@
     },
     "POWER_OF_ATTORNEY": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office; principal and agent both appear with two witnesses",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "both principal and power agent should sign the document and appear before the registering officer with two witnesses"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office, Registration Department",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+        "quote": "Registration of documents."
+      },
       "fees": [
         {
           "amount": 1,
@@ -406,6 +632,32 @@
           "covers": "stamp duty, general POA for movable property and other purposes (registration Rs 500)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "movable property and other purposes: stamp duty Rs 1,000 and registration Rs 500"
+        }
+      ]
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "CITY:Chennai",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Greater Chennai Corporation citizen portal (Profession Tax)",
+          "url": "https://chennaicorporation.gov.in/",
+          "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/ProfessionTaxprocedureEsevai.pdf",
+          "quote": "The citizen may apply for registration of profession tax by visiting the online portal"
+        }
+      ],
+      "office": {
+        "text": "ARO of the Zone, Greater Chennai Corporation (verifies assessment)",
+        "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/ProfessionTaxprocedureEsevai.pdf",
+        "quote": "the details of the assessment shall be moved to the inbox of respective ARO of the Zone"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration application (no fee at submission; tax itself is paid afterwards)",
+          "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/ProfessionTaxprocedureEsevai.pdf",
+          "quote": "There is no fee to be paid at the time of submission of application."
         }
       ]
     },
@@ -552,6 +804,44 @@
         }
       ]
     },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Form A to Deputy Director of Seed Inspection (Seed Selling Licence)",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
+          "quote": "may obtain a Seed Selling Licence from the concerned Deputy Director of Seed Inspection"
+        }
+      ],
+      "office": {
+        "text": "Deputy Director of Seed Inspection (Dept of Seed Certification and Organic Certification)",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
+        "quote": "Concerned Deputy Director of Seed Inspection."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "seed selling licence per selling point, valid 5 years",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
+          "quote": "License fee - Rs.1000/- per selling point. (Valid for 5 years)."
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "renewal per selling point, valid 5 years",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
+          "quote": "Renewal fee Rs.500/ per selling point. (Valid for 5 years)."
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Agriculture citizen charter 2026-27",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
+        "quote": "application for license will be communicated within 30 days."
+      }
+    },
     "SHOP_ESTABLISHMENT_REGISTRATION": {
       "scope": "STATE",
       "apply": [
@@ -599,6 +889,26 @@
     },
     "STAMP_DUTY_PAYMENT": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TNREGINET e-payment of stamp duty and fees (11 banks); e-stamping at bank branches in Chennai Corporation areas",
+          "url": "https://tnreginet.gov.in",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "e-Payment facility with 11 banks is available in the department website for payment of Stamp Duty and fees."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Licensed stamp vendors at Sub-Registrar offices, or Sub-Registrar/Treasury",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "They are licensed to sell stamps at the face value."
+        }
+      ],
+      "office": {
+        "text": "Registration Department (Sub-Registrar offices; Inspector General of Registration)",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+        "quote": "Stamp duty may also be paid in cash upto Rs.1000/-"
+      },
       "fees": [
         {
           "amount": 7,
@@ -608,6 +918,23 @@
           "quote": "Conveyance (Sale): stamp duty 7% of market value"
         }
       ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Chennai",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Greater Chennai Corporation citizen portal",
+          "url": "https://chennaicorporation.gov.in/",
+          "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/TradeLicenseprocedureOnline.pdf",
+          "quote": "The citizen may apply for registration of trade license by visiting the online portal"
+        }
+      ],
+      "office": {
+        "text": "Trade licence committee headed by the Zonal officer, Greater Chennai Corporation (ARO of the zone does field verification)",
+        "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/TradeLicenseprocedureOnline.pdf",
+        "quote": "the A.R.O., will submit the application before the trade licence committee headed by the Zonal officer."
+      }
     },
     "TRUST_REGISTRATION": {
       "scope": "STATE",
@@ -715,6 +1042,22 @@
         "basis": "CMWSSB citizen's charter (work order within 5 days of registration)",
         "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
         "quote": "Connections are effected within 15 days from the date of registration of application on its merit"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Any registration office (no jurisdiction limit for Wills); sealed-cover deposit with District Registrar also possible",
+          "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+          "quote": "Wills can be registered in any registration office without jurisdiction."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar / District Registrar, Registration Department",
+        "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
+        "quote": "Wills can also be kept in a sealed cover and deposited with the District Registrar for safe custody."
       }
     }
   }

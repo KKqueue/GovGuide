@@ -85,6 +85,29 @@
         }
       ]
     },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Surakshate - Karnataka Factories & Boilers online services",
+          "url": "https://surakshate.karnataka.gov.in/FBIS/app/login",
+          "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/BoilerRegistration.pdf",
+          "quote": "Owner to submit the application for final inspection / hydraulic test to the jurisdictional officer Online"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Officer (Asst./Sr. Asst./Deputy/Joint Director of Boilers); Director of Boilers registers",
+        "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/BoilerRegistration.pdf",
+        "quote": "Jurisdictional Officer- Asst. / Sr. Asst / Deputy /Joint Director of Boilers"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "department service procedure (working days)",
+        "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/BoilerRegistration.pdf",
+        "quote": "Maximum number of days to wait to get this service delivered 60 Working Days"
+      }
+    },
     "CASTE_CERTIFICATE": {
       "localName": "Caste and Income Certificate / Caste Certificate (Cat-A) - Nadakacheri (Atalji Janasnehi Kendra)",
       "scope": "STATE",
@@ -350,6 +373,38 @@
         "basis": "Sakala stipulated timeline, working days",
         "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
         "quote": "Income and Asset Certificate(EWS) 40 21"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Surakshate - Karnataka Factories & Boilers online services",
+          "url": "https://surakshate.karnataka.gov.in/FBIS/app/login",
+          "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/ServiceProcedure-Registrationofafactory.pdf",
+          "quote": "Application Form No.2 to be filled online"
+        }
+      ],
+      "office": {
+        "text": "Asst. Director / Sr. Asst. Director / Dy. Director of Factories (jurisdictional), Dept of Factories, Boilers, Industrial Safety and Health",
+        "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/ServiceProcedure-Registrationofafactory.pdf",
+        "quote": "Asst. Director/Sr. Asst. Director/Dy. Director of Factories"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "factory plan approval fee, under 500 workers (a step before the licence)",
+          "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/ServiceProcedure-PlanApproval.pdf",
+          "quote": "Factories employing less than 500 workers Rs.500/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 60,
+        "basis": "department service procedure (working days)",
+        "sourceUrl": "https://esuraksha.karnataka.gov.in/storage/pdf-files/ServiceProcedure-Registrationofafactory.pdf",
+        "quote": "Maximum number of days to wait to get this service delivered 60 Working Days"
       }
     },
     "FIRE_SAFETY_NOC": {

@@ -11,11 +11,59 @@
       "scope": "CITY:Mumbai",
       "apply": [
         {
+          "mode": "OFFLINE",
+          "label": "Ward office Civic Facility Center, MCGM (Mumbai)",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "Citizens can obtain birth and death certificate from Civic Facility Center of Ward office after applying in prescribed format"
+        },
+        {
           "mode": "ONLINE",
           "label": "Aaple Sarkar - Birth Certificate (Rural Development & Panchayat Raj; villages)",
           "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2476",
           "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en",
           "quote": "Birth Certificate (2476)"
+        }
+      ],
+      "office": {
+        "text": "Registrar of births and deaths at the ward office, Municipal Corporation of Greater Mumbai",
+        "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+        "quote": "birth and death event should be registered in the concerned ward office of Municipal Corporation of Greater Mumbai"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration within 21 days of the birth",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "1day to 21 days Free"
+        },
+        {
+          "amount": 11,
+          "unit": "INR",
+          "covers": "late registration, 22 to 30 days",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "22days to 30 days- Rs.11/-"
+        },
+        {
+          "amount": 23,
+          "unit": "INR",
+          "covers": "late registration, 31 days to 1 year (with affidavit)",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "31 days to 1 year Rs.23/- (with affidavit)"
+        },
+        {
+          "amount": 55,
+          "unit": "INR",
+          "covers": "late registration after 1 year (with court order)",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "After 1 year Rs.55/-(with court order)"
+        },
+        {
+          "amount": 6,
+          "unit": "INR",
+          "covers": "certificate copy for events after 1.1.2016 (generated from central CRS software)",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "Rs.6/- is charged as the certificates are generated from the Civil Registration System software of Central Government"
         }
       ],
       "timeLimit": {
@@ -35,6 +83,27 @@
           "url": "https://mahaboiler.in/boiler/online_services.html",
           "sourceUrl": "https://labour.maharashtra.gov.in/en/rts/rts-services",
           "quote": "Directorate of Steam Boilers provides online services through Labour Management System (LMS)"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Steam Boilers, Maharashtra (Inspecting Officer of the regional office)",
+        "sourceUrl": "https://mahakamgar.maharashtra.gov.in/Site/Upload/PDF/Registration_of_Boilers_Economisers_Guidelines_27102017.pdf",
+        "quote": "Name of Department Delivering the Service:-Directorate of Steam Boilers"
+      },
+      "fees": [
+        {
+          "amount": 1200,
+          "unit": "INR",
+          "covers": "registration fee, small industrial boiler (Chapter XIV)",
+          "sourceUrl": "https://mahakamgar.maharashtra.gov.in/Site/Upload/PDF/Registration_of_Boilers_Economisers_Guidelines_27102017.pdf",
+          "quote": "For Small Industrial Boiler as per Chapter XIV 1200"
+        },
+        {
+          "amount": 1800,
+          "unit": "INR",
+          "covers": "registration fee, boiler rating not exceeding 10 sq. metres (larger boilers pay more, by size)",
+          "sourceUrl": "https://mahakamgar.maharashtra.gov.in/Site/Upload/PDF/Registration_of_Boilers_Economisers_Guidelines_27102017.pdf",
+          "quote": "For Boiler Rating not exceeding 10 sq. meters 1800"
         }
       ],
       "timeLimit": {
@@ -139,6 +208,35 @@
     "DEATH_CERTIFICATE_REGISTRATION": {
       "localName": "Death registration / death certificate",
       "scope": "CITY:Mumbai",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Ward office Civic Facility Center, MCGM (Mumbai)",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "it is necessary to register the event of Birth and Death within 21 days of occurrence of the event"
+        }
+      ],
+      "office": {
+        "text": "Registrar of births and deaths at the ward office, Municipal Corporation of Greater Mumbai",
+        "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+        "quote": "birth and death event should be registered in the concerned ward office of Municipal Corporation of Greater Mumbai"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration within 21 days",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "1day to 21 days Free"
+        },
+        {
+          "amount": 6,
+          "unit": "INR",
+          "covers": "certificate copy for events after 1.1.2016",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Health%20Department/Docs/FAQ%20Birth%20and%20Death%20Registration%20-%20English,%20Marathi,%20Hindi.pdf",
+          "quote": "Rs.6/- is charged as the certificates are generated from the Civil Registration System software of Central Government"
+        }
+      ],
       "timeLimit": {
         "days": 3,
         "basis": "Right to Public Services notification, Urban Development 'Issue of death certificate' = 3 days; Rural 5 days",
@@ -195,6 +293,13 @@
           "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
           "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
           "quote": "Please select the State from where the service is to be taken"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Transport Dept: Sarathi driving licence new",
+          "url": "https://transport.maharashtra.gov.in/1136/Permanent-License",
+          "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+          "quote": "Sarathi Driving License New"
         }
       ],
       "office": {
@@ -621,6 +726,34 @@
         "quote": "Police clearance certificate for Indian nationals to travel abroad. Admission letter (Visa) for education / employment 21"
       }
     },
+    "PROFESSIONAL_TAX": {
+      "localName": "Profession Tax Enrolment (PTEC) / Registration (PTRC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MahaGST portal (also on MAITRI)",
+          "url": "https://www.mahagst.gov.in/en/log-e-services",
+          "sourceUrl": "https://www.mahagst.gov.in/public/uploads/mvatservices/1760511840Procedure%20for_Enrolment%20Certificate%20PTEC%20under%20the%20Maharashtra%20State%20Tax%20on%20Professions%20Trades%20Callings%20and%20Employments%20Act%201975%20(2)%20(1).pdf",
+          "quote": "a) https://www.mahagst.gov.in/en/log-e-services"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration fee for PTEC",
+          "sourceUrl": "https://www.mahagst.gov.in/public/uploads/mvatservices/1760511840Procedure%20for_Enrolment%20Certificate%20PTEC%20under%20the%20Maharashtra%20State%20Tax%20on%20Professions%20Trades%20Callings%20and%20Employments%20Act%201975%20(2)%20(1).pdf",
+          "quote": "x. Fee (in INR): Not applicable"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "Procedure document: auto-approval, certificate generated within a day",
+        "sourceUrl": "https://www.mahagst.gov.in/public/uploads/mvatservices/1760511840Procedure%20for_Enrolment%20Certificate%20PTEC%20under%20the%20Maharashtra%20State%20Tax%20on%20Professions%20Trades%20Callings%20and%20Employments%20Act%201975%20(2)%20(1).pdf",
+        "quote": "Auto Approval and Registration post application"
+      }
+    },
     "PROPERTY_MUTATION": {
       "localName": "Mutation (Ferfar) of 7/12 / property card",
       "scope": "STATE",
@@ -643,6 +776,23 @@
         "basis": "Right to Public Services notification (Land Records): change of records if not disputed; disputed cases are listed in years",
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
         "quote": "Change records If not disputed (Land Records) 30"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan (listed among Maharashtra Transport Dept online services)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+          "quote": "Online PUC Certificate Issuance"
+        }
+      ],
+      "office": {
+        "text": "Authorised PUC centres; RTO authorises centres",
+        "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+        "quote": "Application for opening PUC Centre"
       }
     },
     "RATION_CARD_NEW_APPLICATION": {
@@ -693,6 +843,15 @@
     },
     "RC_TRANSFER": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan (listed among Maharashtra Transport Dept online services)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+          "quote": "Transfer of ownership"
+        }
+      ],
       "office": {
         "text": "Regional Transport Office (RTO) of the applicant's area, Motor Vehicles Department, Maharashtra",
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
@@ -730,7 +889,23 @@
         "text": "Maharashtra Real Estate Regulatory Authority (MahaRERA)",
         "sourceUrl": "https://maharera.maharashtra.gov.in",
         "quote": "MAHARASHTRA REAL ESTATE REGULATORY AUTHORITY"
-      }
+      },
+      "fees": [
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "project registration, per sq metre of land to be developed, minimum Rs 10,000 and maximum Rs 10 lakh (without GST)",
+          "sourceUrl": "https://maharera.maharashtra.gov.in/sites/default/files/inline-files/FAQ_1.pdf",
+          "quote": "Currently the project registration fee is Rs. 10/- per sq. meter of the land proposed to be developed"
+        },
+        {
+          "amount": 750,
+          "unit": "INR",
+          "covers": "project registration service charge plus GST (Order 15/2017)",
+          "sourceUrl": "https://maharera.maharashtra.gov.in/sites/default/files/inline-files/FAQ_1.pdf",
+          "quote": "Current service charges are Rs. 750/- + GST."
+        }
+      ]
     },
     "SC_ST_CERTIFICATE": {
       "localName": "Caste Certificate (SC/ST)",
@@ -818,6 +993,46 @@
         "quote": "Registration under Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017 | 1 Days | Facilitator"
       }
     },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Registration of Societies (Societies Registration Act 1860)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Charity Commissioner Maharashtra online portal",
+          "url": "https://charity.maharashtra.gov.in",
+          "sourceUrl": "https://charity.maharashtra.gov.in/LinkClick.aspx?fileticket=PnChnYfxcUQ%3D&tabid=449&portalid=0&language=mr-IN",
+          "quote": "Registration of Charitable Societies: charity.maharashtra.gov.in"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Societies, Charity Commissioner, Law & Judiciary Department",
+        "sourceUrl": "https://charity.maharashtra.gov.in/LinkClick.aspx?fileticket=PnChnYfxcUQ%3D&tabid=449&portalid=0&language=mr-IN",
+        "quote": "Competent Authority: Registrar of Societies, Charity Commissioner, Law & Judiciary Department"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "registration fee for a society",
+          "sourceUrl": "https://charity.maharashtra.gov.in/LinkClick.aspx?fileticket=PnChnYfxcUQ%3D&tabid=449&portalid=0&language=mr-IN",
+          "quote": "Registration of Society under Societies Registration fee: Rs. 50/-"
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "portal fee",
+          "sourceUrl": "https://charity.maharashtra.gov.in/LinkClick.aspx?fileticket=PnChnYfxcUQ%3D&tabid=449&portalid=0&language=mr-IN",
+          "quote": "Portal fee: Rs. 5/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Charity Commissioner service note (30 working days)",
+        "sourceUrl": "https://charity.maharashtra.gov.in/LinkClick.aspx?fileticket=PnChnYfxcUQ%3D&tabid=449&portalid=0&language=mr-IN",
+        "quote": "Notified Timeline: 30 working days (from receipt of application)"
+      }
+    },
     "STAMP_DUTY_PAYMENT": {
       "localName": "Stamp duty and registration fee payment through GRAS",
       "scope": "STATE",
@@ -854,6 +1069,15 @@
     "TRUST_REGISTRATION": {
       "localName": "Registration of Public Trust (Maharashtra Public Trusts Act 1950)",
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Charity Commissioner Maharashtra online portal, trust registration",
+          "url": "https://charity.maharashtra.gov.in",
+          "sourceUrl": "https://charity.maharashtra.gov.in/Portals/0/Files/Trust%20Registration%20-%20English.pdf?ver=2017-10-06-085117-223",
+          "quote": "After online submission of application, Applicant or his Representative or his Advocate should remain present within 30 days"
+        }
+      ],
       "office": {
         "text": "Assistant Endowment (Charity) Commissioner; appeals Deputy Endowment Commissioner, then Charity Commissioner",
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
@@ -869,6 +1093,15 @@
     "VEHICLE_FITNESS": {
       "localName": "Yogyata Pramanpatra",
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan (listed among Maharashtra Transport Dept online services)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+          "quote": "Fitness Issue / renewal of certificate of"
+        }
+      ],
       "fees": [
         {
           "amount": 400,
@@ -895,6 +1128,15 @@
     },
     "VEHICLE_HP_REMOVAL": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan (listed among Maharashtra Transport Dept online services)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+          "quote": "Application for Hypothecation Termination"
+        }
+      ],
       "office": {
         "text": "Regional Transport Office (RTO) of the applicant's area, Motor Vehicles Department, Maharashtra",
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
@@ -918,6 +1160,15 @@
     },
     "VEHICLE_REGISTRATION_NEW": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan (listed among Maharashtra Transport Dept online services)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/pdf/OnlineParivahanServices.pdf",
+          "quote": "Application for New registration"
+        }
+      ],
       "office": {
         "text": "Regional Transport Office (RTO) of the applicant's area, Motor Vehicles Department, Maharashtra",
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
@@ -945,6 +1196,39 @@
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
         "quote": "Registering a new vehicle and issuing a registration certificate | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
       }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "localName": "New water connection (MCGM Hydraulic Engineer's Department)",
+      "scope": "CITY:Mumbai",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Ward office (Assistant Engineer, Water Works) through a licensed plumber",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Model%20RTI%20Manual/Model%20RTI%2017%20Manual%20AEWW%20for%20ward.pdf",
+          "quote": "submit the papers in the respective Wards through Licensed Plumber"
+        }
+      ],
+      "office": {
+        "text": "Assistant Engineer, Executive Engineer, Dy. Hydraulic Engineer or Hydraulic Engineer, MCGM, depending on powers",
+        "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Model%20RTI%20Manual/Model%20RTI%2017%20Manual%20AEWW%20for%20ward.pdf",
+        "quote": "the approval to the request of new / additional connections are given"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "scrutiny fee paid at a Civic Facility Center",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Model%20RTI%20Manual/Model%20RTI%2017%20Manual%20AEWW%20for%20ward.pdf",
+          "quote": "Plumber/Applicant pays INR 200/- as scrutiny fee at CFC."
+        },
+        {
+          "amount": 12,
+          "unit": "INR",
+          "covers": "standard application form at the ward office, in cash",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Model%20RTI%20Manual/Model%20RTI%2017%20Manual%20AEWW%20for%20ward.pdf",
+          "quote": "nominal fee of INR 12 in cash"
+        }
+      ]
     }
   }
 }
