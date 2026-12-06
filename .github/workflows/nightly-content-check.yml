@@ -1,0 +1,36 @@
+name: Nightly content check
+
+# Dead links and records not verified in the last 90 days. The report is on the run's summary page
+# and in the content-report download. GitHub runs scheduled workflows from the default branch only.
+on:
+  schedule:
+    - cron: "30 21 * * *" # 03:00 India time
+  workflow_dispatch:
+
+jobs:
+  links-and-freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Records verified in the last 90 days
+        # Only stale records fail this step; the audit's other findings are reported.
+        env:
+          QA_BLOCKING: CNT-34A
+        run: node qa/tests/06-content-audit.mjs
+      - name: Published links still open
+        # Only "page not found" fails this step. Many government sites refuse or drop requests from
+        # outside India; those are reported for a manual look, not counted as dead.
+        if: always()
+        env:
+          QA_BLOCKING: LNK-02
+        run: node qa/tests/07-link-check.mjs 8
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-report
+          path: qa/results/

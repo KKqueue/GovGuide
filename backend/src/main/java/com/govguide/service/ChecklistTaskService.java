@@ -10,6 +10,7 @@ import com.govguide.persistence.TaskRecord;
 import com.govguide.validation.DependencyEvaluator;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.ConcurrentModificationException;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -29,6 +30,8 @@ public class ChecklistTaskService {
     private static final int MAX_TASK_DEPTH = 16;
     private static final int MAX_CONTEXT_ENTRIES = 20;
     private static final int MAX_CONTEXT_TEXT = 200;
+    private static final int SAVE_ATTEMPTS = 5;
+    private final Object[] childCreationLocks = java.util.stream.IntStream.range(0, 64).mapToObj(i -> new Object()).toArray();
     private final ServiceCatalogueService catalogueService;
     private final TaskPersistence persistence;
 
@@ -44,9 +47,20 @@ public class ChecklistTaskService {
         return createTask(request.serviceCode(), request.context(), null, null, 0, ownerId, service);
     }
 
+    /**
+     * Several clicks on "open subtask" can arrive together. They go one at a time per parent (a lock here, and
+     * the parent's row lock in the database), so later clicks find and return the subtask the first one made.
+     */
     @Transactional
     public TaskResponse createChildTask(String parentTaskId, CreateChildTaskRequest request, String ownerId) {
-        TaskState parent = requireTask(parentTaskId, ownerId);
+        synchronized (childCreationLocks[Math.floorMod(parentTaskId.hashCode(), childCreationLocks.length)]) {
+            return createChildTaskOnce(parentTaskId, request, ownerId);
+        }
+    }
+
+    private TaskResponse createChildTaskOnce(String parentTaskId, CreateChildTaskRequest request, String ownerId) {
+        TaskState parent = persistence.findForUpdate(parentTaskId, ownerId).map(this::fromRecord)
+                .orElseThrow(() -> new NoSuchElementException("Task not found: " + parentTaskId));
         JsonNode parentService = catalogueService.getService(parent.serviceCode);
         JsonNode requirement = findRequirement(parentService, request.checklistItemId());
         List<DependencyRef> candidates = applicableDependencies(parentService, requirement, parent.context);
@@ -106,8 +120,22 @@ public class ChecklistTaskService {
         return getTask(child.parentTaskId, ownerId);
     }
 
+    /**
+     * Ticks on one checklist can arrive together (fast taps, two tabs). The store refuses a save made from an
+     * out-of-date copy, so read the checklist again and re-apply the tick instead of failing the person's click.
+     */
     @Transactional
     public TaskResponse updateChecklist(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
+        for (int attempt = 1; ; attempt++) {
+            try {
+                return applyChecklistUpdate(taskId, itemId, request, ownerId);
+            } catch (ConcurrentModificationException conflict) {
+                if (attempt == SAVE_ATTEMPTS) throw conflict;
+            }
+        }
+    }
+
+    private TaskResponse applyChecklistUpdate(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
         TaskState task = requireTask(taskId, ownerId);
         JsonNode service = catalogueService.getService(task.serviceCode);
         JsonNode requirement = findRequirement(service, itemId);

@@ -1,5 +1,5 @@
-import { createContext, useContext, useState, useCallback } from "react";
-import { verifyCredentials, registerUser } from "../api/services";
+import { createContext, useContext, useState, useCallback, useEffect } from "react";
+import { createSession, endSession, passwordHeader, registerUser } from "../api/services";
 
 function obfuscate(str) {
   return btoa(str.split("").reverse().join(""));
@@ -42,19 +42,19 @@ export function AuthProvider({ children }) {
   }, []);
 
   const signIn = useCallback(async (username, password) => {
-    const verified = await verifyCredentials(username, password);
-    if (!verified) throw new Error("Invalid username or password.");
-    return startSession(username, verified);
+    const session = await createSession(passwordHeader(username, password));
+    if (!session) throw new Error("Invalid username or password.");
+    return startSession(username, session);
   }, [startSession]);
 
   const signUp = useCallback(async (username, password) => {
     await registerUser(username, password);
-    const verified = await verifyCredentials(username, password);
-    if (!verified) throw new Error("Registration succeeded but sign-in failed. Please try signing in.");
-    return startSession(username, verified);
+    const session = await createSession(passwordHeader(username, password));
+    if (!session) throw new Error("Registration succeeded but sign-in failed. Please try signing in.");
+    return startSession(username, session);
   }, [startSession]);
 
-  const signOut = useCallback(() => {
+  const clearSession = useCallback(() => {
     setUser(null);
     setAuthHeader(null);
     setIsAdmin(false);
@@ -66,6 +66,25 @@ export function AuthProvider({ children }) {
       localStorage.removeItem("govguide-tasks");
     } catch {}
   }, []);
+
+  const signOut = useCallback(() => {
+    if (authHeader?.startsWith("Bearer ")) endSession(authHeader);
+    clearSession();
+  }, [authHeader, clearSession]);
+
+  // Older versions kept the password itself (as a Basic header). Trade it for a session token once.
+  useEffect(() => {
+    if (!user || !authHeader?.startsWith("Basic ")) return;
+    let cancelled = false;
+    createSession(authHeader)
+      .then((session) => {
+        if (cancelled) return;
+        if (session) startSession(user, session);
+        else clearSession(); // The password was changed or the account is gone.
+      })
+      .catch(() => {}); // Offline or busy: the old header still works, so try again on the next visit.
+    return () => { cancelled = true; };
+  }, [user, authHeader, startSession, clearSession]);
 
   return (
     <AuthContext.Provider value={{ user, authHeader, isAdmin, signIn, signUp, signOut }}>

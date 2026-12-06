@@ -26,8 +26,15 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import com.govguide.persistence.FileBackedUserDetailsManager;
+import com.govguide.persistence.FileSessionStore;
 import com.govguide.persistence.GovGuideUserManager;
+import com.govguide.persistence.JdbcSessionStore;
+import com.govguide.persistence.SessionStore;
+import com.govguide.service.SessionService;
+import java.time.Clock;
+import java.time.Duration;
 import org.springframework.context.annotation.Profile;
+import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.AuthenticationEntryPoint;
@@ -80,7 +87,24 @@ public class SecurityConfig {
     }
 
     @Bean
-    SecurityFilterChain securityFilterChain(HttpSecurity http, ObjectMapper objectMapper, RateLimitingFilter rateLimitingFilter, GovGuideUserManager userManager, AdminUsers adminUsers) throws Exception {
+    @Profile("!db")
+    SessionStore fileSessionStore(@Value("${app.data.dir:data}") String dataDir) {
+        return new FileSessionStore(Paths.get(dataDir, "sessions.json"));
+    }
+
+    @Bean
+    @Profile("db")
+    SessionStore jdbcSessionStore(JdbcTemplate jdbc) {
+        return new JdbcSessionStore(jdbc);
+    }
+
+    @Bean
+    SessionService sessionService(SessionStore store, @Value("${app.auth.session-days:30}") long sessionDays) {
+        return new SessionService(store, Duration.ofDays(sessionDays), Clock.systemUTC());
+    }
+
+    @Bean
+    SecurityFilterChain securityFilterChain(HttpSecurity http, ObjectMapper objectMapper, RateLimitingFilter rateLimitingFilter, GovGuideUserManager userManager, AdminUsers adminUsers, SessionService sessionService) throws Exception {
         http
                 .csrf(csrf -> csrf.disable())
                 .cors(cors -> cors.configurationSource(corsConfigurationSource()))
@@ -118,7 +142,10 @@ public class SecurityConfig {
                 .exceptionHandling(errors -> errors
                         .authenticationEntryPoint(apiErrorEntryPoint(objectMapper))
                         .accessDeniedHandler(apiErrorAccessDeniedHandler(objectMapper)))
-                .addFilterBefore(rateLimitingFilter, org.springframework.security.web.authentication.www.BasicAuthenticationFilter.class);
+                .addFilterBefore(rateLimitingFilter, org.springframework.security.web.authentication.www.BasicAuthenticationFilter.class)
+                // Password (Basic) is still accepted everywhere, for older cached copies of the site and for scripts.
+                .addFilterAfter(new BearerTokenFilter(sessionService, userManager),
+                        org.springframework.security.web.authentication.www.BasicAuthenticationFilter.class);
         return http.build();
     }
 

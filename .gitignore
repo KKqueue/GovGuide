@@ -8,6 +8,9 @@ backend/target/
 
 # Runtime data
 backend/data/
+# QA suite output and throwaway test accounts
+qa/results/
+qa/run/
 frontend-react/dist/
 frontend/dist/
 

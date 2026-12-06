@@ -33,15 +33,31 @@ export async function registerUser(username, password) {
   return res.json();
 }
 
-export async function verifyCredentials(username, password) {
-  const header = "Basic " + btoa(username.toLowerCase() + ":" + password);
-  const res = await fetch(`${API_BASE}/auth/verify`, {
-    headers: { Authorization: header },
+// UTF-8 first: btoa alone throws on Hindi and other non-English letters in a password.
+export function passwordHeader(username, password) {
+  const bytes = new TextEncoder().encode(username.toLowerCase() + ":" + password);
+  return "Basic " + btoa(String.fromCharCode(...bytes));
+}
+
+// Trades a password header for a session token, so the browser keeps the token, never the password.
+// Returns null when the password is wrong.
+export async function createSession(authorization) {
+  const res = await fetch(`${API_BASE}/auth/session`, {
+    method: "POST",
+    headers: { Authorization: authorization },
   });
   if (res.status === 429) throw new Error("Too many attempts. Please wait a few minutes and try again.");
-  if (!res.ok) return null;
-  const body = await res.json().catch(() => ({}));
-  return { header, admin: body.admin === true };
+  if (res.status === 401) return null;
+  if (!res.ok) throw new Error(`Sign-in failed (${res.status}). Please try again.`);
+  const body = await res.json();
+  return { header: `Bearer ${body.token}`, admin: body.admin === true };
+}
+
+// Ends this browser's session on the server. Best effort: signing out never waits for it.
+export async function endSession(authHeader) {
+  try {
+    await fetch(`${API_BASE}/auth/session`, { method: "DELETE", headers: { Authorization: authHeader } });
+  } catch {}
 }
 
 export async function fetchTask(taskId, authHeader) {

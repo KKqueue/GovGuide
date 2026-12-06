@@ -54,6 +54,7 @@ export const translations = {
     your_checklist: "Your document checklist",
     checklist_subtitle: "Track which documents you have and which you still need.",
     start_checklist: "Start checklist",
+    continue_checklist: "Continue checklist",
     starting: "Starting...",
     status_guide: "Status guide",
     status_not_reviewed: "Not reviewed",
@@ -289,6 +290,21 @@ export const translations = {
     status_needs_review: "Needs Review",
     status_in_review: "In Review",
     service_guidance_available: "Service guidance available.",
+
+    // Review dialog
+    review_dialog_label: "Rate this service",
+    review_title: "Rate your experience",
+    review_subtitle: "You completed all checklist items. Please rate this service to help others.",
+    review_rating_label: "Rating",
+    review_star: "star",
+    review_stars: "stars",
+    review_select_rating: "Please select a rating",
+    review_feedback_label: "Your feedback",
+    review_placeholder: "How was your experience? Any suggestions to improve?",
+    review_submitting: "Submitting...",
+    review_submit: "Submit review",
+    review_sent_toast: "Review submitted. Thank you!",
+    review_error_toast: "Could not submit review. Please try again.",
   },
 
   hi: {
@@ -346,6 +362,7 @@ export const translations = {
     your_checklist: "आपकी दस्तावेज़ चेकलिस्ट",
     checklist_subtitle: "ट्रैक करें कि आपके पास कौन से दस्तावेज़ हैं और कौन से अभी चाहिए।",
     start_checklist: "चेकलिस्ट शुरू करें",
+    continue_checklist: "चेकलिस्ट जारी रखें",
     starting: "शुरू हो रहा है...",
     status_guide: "स्थिति मार्गदर्शिका",
     status_not_reviewed: "जांचा नहीं गया",
@@ -581,6 +598,21 @@ export const translations = {
     status_needs_review: "समीक्षा आवश्यक",
     status_in_review: "समीक्षाधीन",
     service_guidance_available: "सेवा मार्गदर्शन उपलब्ध है।",
+
+    // Review dialog
+    review_dialog_label: "इस सेवा को रेटिंग दें",
+    review_title: "अपने अनुभव को रेटिंग दें",
+    review_subtitle: "आपने चेकलिस्ट के सभी आइटम पूरे कर लिए हैं। दूसरों की मदद के लिए कृपया इस सेवा को रेटिंग दें।",
+    review_rating_label: "रेटिंग",
+    review_star: "स्टार",
+    review_stars: "स्टार",
+    review_select_rating: "कृपया रेटिंग चुनें",
+    review_feedback_label: "आपकी प्रतिक्रिया",
+    review_placeholder: "आपका अनुभव कैसा रहा? सुधार के लिए कोई सुझाव?",
+    review_submitting: "भेजा जा रहा है...",
+    review_submit: "समीक्षा भेजें",
+    review_sent_toast: "समीक्षा भेज दी गई। धन्यवाद!",
+    review_error_toast: "समीक्षा नहीं भेजी जा सकी। कृपया पुनः प्रयास करें।",
   },
 };
 

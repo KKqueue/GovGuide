@@ -11,9 +11,11 @@ import com.govguide.dto.CreateChildTaskRequest;
 import com.govguide.dto.CreateTaskRequest;
 import com.govguide.dto.TaskResponse;
 import com.govguide.persistence.InMemoryTaskPersistence;
+import com.govguide.persistence.TaskRecord;
 import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.atomic.AtomicBoolean;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.mockito.Mockito;
@@ -287,6 +289,64 @@ class ChecklistTaskServiceTest {
         TaskResponse accepted = tasks.createTask(new CreateTaskRequest("TRACKED",
                 Map.of("workflow.selectedServiceRoute", "TRACKED", "applicant.age", 21, "applicant.resident", true)), "test-user");
         assertEquals(2, accepted.totalItems());
+    }
+
+    @Test
+    void simultaneousOpenSubtaskClicksMakeOneSubtask() throws Exception {
+        ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
+        Mockito.when(catalogue.getService("PARENT")).thenReturn(mapper.readTree(parentJson("REQUIRED", "VERIFIED", false)));
+        Mockito.when(catalogue.getService("CHILD")).thenReturn(mapper.readTree(childJson(false)));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        java.util.concurrent.ExecutorService pool = java.util.concurrent.Executors.newFixedThreadPool(8);
+        try {
+            for (int round = 0; round < 20; round++) {
+                String parentId = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "test-user").taskId();
+                java.util.concurrent.CountDownLatch start = new java.util.concurrent.CountDownLatch(1);
+                List<java.util.concurrent.Future<String>> clicks = new java.util.ArrayList<>();
+                for (int i = 0; i < 8; i++) {
+                    clicks.add(pool.submit(() -> {
+                        start.await();
+                        return tasks.createChildTask(parentId, new CreateChildTaskRequest("REQ", null), "test-user").taskId();
+                    }));
+                }
+                start.countDown();
+                java.util.Set<String> childIds = new java.util.HashSet<>();
+                for (java.util.concurrent.Future<String> click : clicks) childIds.add(click.get());
+                assertEquals(1, childIds.size(), "round " + round + ": every click gets the same subtask");
+            }
+        } finally {
+            pool.shutdownNow();
+        }
+    }
+
+    @Test
+    void aTickThatCollidesWithAnotherSaveIsRetriedNotRefused() throws Exception {
+        ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
+        Mockito.when(catalogue.getService("TRACKED")).thenReturn(mapper.readTree(twoRequirementJson("VERIFIED")));
+        AtomicBoolean collide = new AtomicBoolean();
+        InMemoryTaskPersistence persistence = new InMemoryTaskPersistence(tempDir.toString()) {
+            @Override
+            public TaskRecord save(TaskRecord task) {
+                if (collide.getAndSet(false)) {
+                    // Another tab ticks REQ_2 between this request reading the checklist and saving it.
+                    TaskRecord current = find(task.taskId(), task.ownerId()).orElseThrow();
+                    Map<String, String> states = new java.util.HashMap<>(current.checklistStates());
+                    states.put("REQ_2", "COMPLETED");
+                    super.save(new TaskRecord(current.taskId(), current.ownerId(), current.serviceCode(), current.serviceVersion(),
+                            current.parentTaskId(), current.parentChecklistItemId(), current.rootTaskId(), current.dependencyCode(),
+                            current.depth(), current.status(), current.context(), states, current.childTaskIds(), current.revision()));
+                }
+                return super.save(task);
+            }
+        };
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence);
+        TaskResponse task = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
+
+        collide.set(true);
+        TaskResponse updated = tasks.updateChecklist(task.taskId(), "REQ_1", new ChecklistUpdateRequest("COMPLETED"), "test-user");
+
+        assertEquals("COMPLETED", updated.checklistStates().get("REQ_1"));
+        assertEquals("COMPLETED", updated.checklistStates().get("REQ_2"), "the other tab's tick is kept, not overwritten");
     }
 
     @Test

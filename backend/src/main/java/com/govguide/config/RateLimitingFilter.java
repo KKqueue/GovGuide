@@ -2,6 +2,7 @@ package com.govguide.config;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.govguide.exception.ApiError;
+import com.govguide.service.SessionService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -93,7 +94,10 @@ public class RateLimitingFilter extends OncePerRequestFilter {
                         "Too many wrong passwords. This account is locked for a few minutes.");
                 return;
             }
-            int current = increment(accountRequests, account);
+        }
+        String requester = account != null ? account : sessionKey(authorization);
+        if (requester != null) {
+            int current = increment(accountRequests, requester);
             response.setHeader("X-RateLimit-Limit", String.valueOf(accountPerMinute));
             response.setHeader("X-RateLimit-Remaining", String.valueOf(Math.max(0, accountPerMinute - current)));
             if (current > accountPerMinute) {
@@ -140,6 +144,13 @@ public class RateLimitingFilter extends OncePerRequestFilter {
         } catch (IllegalArgumentException malformed) {
             return null;
         }
+    }
+
+    /** Counting key for a session token (stored hashed, like the session itself), or null when the header has none. */
+    private static String sessionKey(String authorization) {
+        if (!authorization.regionMatches(true, 0, "Bearer ", 0, 7)) return null;
+        String token = authorization.substring(7).trim();
+        return token.isEmpty() || token.length() > 128 ? null : "session:" + SessionService.hash(token);
     }
 
     private void reject(HttpServletRequest request, HttpServletResponse response, long retryAfterSeconds, String message)

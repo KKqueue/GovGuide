@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useCallback, useMemo } from "react";
+import { createContext, useContext, useState, useCallback, useMemo, useEffect } from "react";
 import { translate } from "../i18n/translations";
 
 const LanguageContext = createContext(null);
@@ -19,8 +19,12 @@ export function LanguageProvider({ children }) {
     try {
       localStorage.setItem("govguide-lang", newLang);
     } catch {}
-    document.documentElement.lang = newLang === "hi" ? "hi" : "en";
   }, []);
+
+  // Also on first load, so a saved Hindi choice is announced to screen readers and search engines.
+  useEffect(() => {
+    document.documentElement.lang = lang === "hi" ? "hi" : "en";
+  }, [lang]);
 
   const t = useCallback((key) => translate(lang, key), [lang]);
 
