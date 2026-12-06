@@ -13,12 +13,15 @@ import com.govguide.dto.TaskResponse;
 import com.govguide.persistence.InMemoryTaskPersistence;
 import com.govguide.persistence.TaskRecord;
 import java.nio.file.Path;
+import java.util.ConcurrentModificationException;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.mockito.Mockito;
+import org.springframework.transaction.support.TransactionSynchronizationManager;
 
 class ChecklistTaskServiceTest {
 
@@ -347,6 +350,45 @@ class ChecklistTaskServiceTest {
 
         assertEquals("COMPLETED", updated.checklistStates().get("REQ_1"));
         assertEquals("COMPLETED", updated.checklistStates().get("REQ_2"), "the other tab's tick is kept, not overwritten");
+    }
+
+    @Test
+    void inADatabaseTransactionATickLocksTheChecklistAndAClashIsNotRetried() throws Exception {
+        ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
+        Mockito.when(catalogue.getService("TRACKED")).thenReturn(mapper.readTree(twoRequirementJson("VERIFIED")));
+        AtomicInteger lockedReads = new AtomicInteger();
+        AtomicInteger saves = new AtomicInteger();
+        AtomicBoolean collide = new AtomicBoolean();
+        InMemoryTaskPersistence persistence = new InMemoryTaskPersistence(tempDir.toString()) {
+            @Override
+            public java.util.Optional<TaskRecord> findForUpdate(String taskId, String ownerId) {
+                lockedReads.incrementAndGet();
+                return super.findForUpdate(taskId, ownerId);
+            }
+
+            @Override
+            public TaskRecord save(TaskRecord task) {
+                saves.incrementAndGet();
+                if (collide.get()) throw new ConcurrentModificationException("Task revision is stale");
+                return super.save(task);
+            }
+        };
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence);
+        TaskResponse task = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
+        saves.set(0);
+        collide.set(true);
+
+        // A failed save marks a database transaction rollback-only, so retrying inside it would end in a 500.
+        TransactionSynchronizationManager.setActualTransactionActive(true);
+        try {
+            assertThrows(ConcurrentModificationException.class,
+                    () -> tasks.updateChecklist(task.taskId(), "REQ_1", new ChecklistUpdateRequest("COMPLETED"), "test-user"));
+        } finally {
+            TransactionSynchronizationManager.setActualTransactionActive(false);
+        }
+
+        assertEquals(1, saves.get(), "the clash is passed on (409), not retried");
+        assertEquals(1, lockedReads.get(), "the checklist is read with a row lock");
     }
 
     @Test

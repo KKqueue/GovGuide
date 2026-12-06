@@ -17,6 +17,7 @@ import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.UUID;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.support.TransactionSynchronizationManager;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -121,8 +122,11 @@ public class ChecklistTaskService {
     }
 
     /**
-     * Ticks on one checklist can arrive together (fast taps, two tabs). The store refuses a save made from an
-     * out-of-date copy, so read the checklist again and re-apply the tick instead of failing the person's click.
+     * Ticks on one checklist can arrive together (fast taps, two tabs). In the database the checklist row is
+     * locked while a tick is applied, so they take turns. The file store has no locks and refuses a save made
+     * from an out-of-date copy, so there the checklist is read again and the tick re-applied instead of failing
+     * the person's click. Inside a database transaction a refused save has already doomed the transaction, so
+     * it is not retried there (the person gets a 409 and the page can try again).
      */
     @Transactional
     public TaskResponse updateChecklist(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
@@ -130,13 +134,13 @@ public class ChecklistTaskService {
             try {
                 return applyChecklistUpdate(taskId, itemId, request, ownerId);
             } catch (ConcurrentModificationException conflict) {
-                if (attempt == SAVE_ATTEMPTS) throw conflict;
+                if (attempt == SAVE_ATTEMPTS || TransactionSynchronizationManager.isActualTransactionActive()) throw conflict;
             }
         }
     }
 
     private TaskResponse applyChecklistUpdate(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
-        TaskState task = requireTask(taskId, ownerId);
+        TaskState task = lockTask(taskId, ownerId);
         JsonNode service = catalogueService.getService(task.serviceCode);
         JsonNode requirement = findRequirement(service, itemId);
         if (isDone(request.state()) && !dependenciesSatisfied(task, requirement)) {
@@ -177,7 +181,7 @@ public class ChecklistTaskService {
 
     private void completeParentRequirement(TaskState child) {
         if (child.parentTaskId == null || !isReady(child, catalogueService.getService(child.serviceCode))) return;
-        TaskState parent = requireTask(child.parentTaskId, child.ownerId);
+        TaskState parent = lockTask(child.parentTaskId, child.ownerId);
         JsonNode parentService = catalogueService.getService(parent.serviceCode);
         JsonNode requirement = findRequirement(parentService, child.parentChecklistItemId);
         if (dependenciesSatisfied(parent, requirement)) {
@@ -330,6 +334,12 @@ public class ChecklistTaskService {
 
     private TaskState requireTask(String taskId, String ownerId) {
         return persistence.find(taskId, ownerId).map(this::fromRecord)
+                .orElseThrow(() -> new NoSuchElementException("Task not found: " + taskId));
+    }
+
+    /** Like requireTask, but other changes to this task wait until this transaction ends (database only). */
+    private TaskState lockTask(String taskId, String ownerId) {
+        return persistence.findForUpdate(taskId, ownerId).map(this::fromRecord)
                 .orElseThrow(() -> new NoSuchElementException("Task not found: " + taskId));
     }
 

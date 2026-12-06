@@ -54,6 +54,8 @@ export function client(base) {
     service: (code) => call("GET", `/services/${code}`),
     register: (username, password = TEST_PASSWORD, opts) => call("POST", "/auth/register", { body: { username, password }, ...opts }),
     verify: (auth, opts) => call("GET", "/auth/verify", { auth, ...opts }),
+    // Sign in with the password once; the answer's token is what the site then sends on every request.
+    startSession: (auth, opts) => call("POST", "/auth/session", { auth, ...opts }),
     createTask: (auth, serviceCode, context, opts) =>
       call("POST", "/tasks", { auth, body: { serviceCode, context: context ?? { "workflow.selectedServiceRoute": serviceCode } }, ...opts }),
     getTask: (auth, taskId, opts) => call("GET", `/tasks/${taskId}`, { auth, ...opts }),

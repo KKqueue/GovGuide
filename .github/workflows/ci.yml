@@ -44,8 +44,24 @@ jobs:
     # content findings (sweep, audit) are listed on the run's summary page without failing it.
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    services:
+      # Throwaway database for the server that runs like production (db profile); deleted after the run.
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: govguide
+          POSTGRES_DB: govguide
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U govguide"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
     env:
       OPEN_LIMITS: --app.rate-limit.max-per-minute=1000000000 --app.rate-limit.signup-per-minute=1000000000
+      POSTGRES_ARGS: --spring.profiles.active=db --spring.datasource.url=jdbc:postgresql://localhost:5432/govguide --spring.datasource.username=govguide --spring.datasource.password=
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -60,12 +76,16 @@ jobs:
         working-directory: backend
         run: ./mvnw -B -q package -DskipTests
       - name: Start servers
-        # 8080 keeps the production request limits; 8090 lifts them for the other suites.
+        # 8080 keeps the production request limits; 8090 lifts them for the other suites;
+        # 8095 stores everything in PostgreSQL, as production does.
         run: |
           bash qa/ci-start-server.sh 8080 "$RUNNER_TEMP/data-limits"
           bash qa/ci-start-server.sh 8090 "$RUNNER_TEMP/data-open" $OPEN_LIMITS
+          bash qa/ci-start-server.sh 8095 "$RUNNER_TEMP/data-db" $OPEN_LIMITS $POSTGRES_ARGS
       - name: Functional suite
         run: node qa/tests/01-functional.mjs http://localhost:8090
+      - name: Functional suite on PostgreSQL
+        run: node qa/tests/01-functional.mjs http://localhost:8095
       - name: Request-limit suite
         run: node qa/tests/03-ratelimit.mjs http://localhost:8080
       - name: Data survives a restart
