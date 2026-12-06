@@ -24,7 +24,8 @@ public class JdbcTrackingPersistence implements TrackingPersistence {
     public Optional<TrackingRecord> find(String applicationId, String ownerId) {
         return query("""
                 SELECT r.application_id, r.task_id, t.service_code, r.username, r.status,
-                       r.submission_date, r.appointment_date, r.completion_date, r.notes, r.tracking_link, r.revision
+                       r.submission_date, r.appointment_date, r.completion_date, r.notes, r.tracking_link,
+                       r.reference_number, r.revision
                   FROM tracking_record r JOIN user_task t ON t.task_id = r.task_id
                  WHERE r.application_id = ? AND r.username = ?""", applicationId, ownerId).stream().findFirst();
     }
@@ -33,7 +34,8 @@ public class JdbcTrackingPersistence implements TrackingPersistence {
     public Optional<TrackingRecord> findByTask(String taskId, String ownerId) {
         return query("""
                 SELECT r.application_id, r.task_id, t.service_code, r.username, r.status,
-                       r.submission_date, r.appointment_date, r.completion_date, r.notes, r.tracking_link, r.revision
+                       r.submission_date, r.appointment_date, r.completion_date, r.notes, r.tracking_link,
+                       r.reference_number, r.revision
                   FROM tracking_record r JOIN user_task t ON t.task_id = r.task_id
                  WHERE r.task_id = ? AND r.username = ?""", taskId, ownerId).stream().findFirst();
     }
@@ -44,24 +46,25 @@ public class JdbcTrackingPersistence implements TrackingPersistence {
                 && jdbc.queryForObject("SELECT COUNT(*) FROM tracking_record WHERE application_id = ?", Integer.class, record.applicationId()) == 0) {
             jdbc.update("""
                     INSERT INTO tracking_record (application_id, task_id, username, status,
-                        submission_date, appointment_date, completion_date, notes, tracking_link)
-                    VALUES (?,?,?,?,?,?,?,?,?)""",
+                        submission_date, appointment_date, completion_date, notes, tracking_link, reference_number)
+                    VALUES (?,?,?,?,?,?,?,?,?,?)""",
                     record.applicationId(), record.taskId(), record.ownerId(), record.status(),
                     record.submissionDate(), record.appointmentDate(), record.completionDate(),
-                    record.notes(), record.trackingLink());
+                    record.notes(), record.trackingLink(), record.referenceNumber());
             return record;
         }
         int updated = jdbc.update("""
                 UPDATE tracking_record SET status=?, submission_date=?, appointment_date=?,
-                    completion_date=?, notes=?, tracking_link=?, revision=revision+1
+                    completion_date=?, notes=?, tracking_link=?, reference_number=?, revision=revision+1
                 WHERE application_id=? AND username=? AND revision=?""",
                 record.status(), record.submissionDate(), record.appointmentDate(),
-                record.completionDate(), record.notes(), record.trackingLink(),
+                record.completionDate(), record.notes(), record.trackingLink(), record.referenceNumber(),
                 record.applicationId(), record.ownerId(), record.revision());
         if (updated != 1) throw new ConcurrentModificationException("Tracking revision is stale");
         return new TrackingRecord(record.applicationId(), record.taskId(), record.serviceCode(),
                 record.ownerId(), record.status(), record.submissionDate(), record.appointmentDate(),
-                record.completionDate(), record.notes(), record.trackingLink(), record.revision() + 1);
+                record.completionDate(), record.notes(), record.trackingLink(), record.referenceNumber(),
+                record.revision() + 1);
     }
 
     private List<TrackingRecord> query(String sql, Object... args) {
@@ -77,6 +80,7 @@ public class JdbcTrackingPersistence implements TrackingPersistence {
                 rs.getObject("appointment_date", LocalDate.class),
                 rs.getObject("completion_date", LocalDate.class),
                 rs.getString("notes"), rs.getString("tracking_link"),
+                rs.getString("reference_number"),
                 rs.getLong("revision"));
     }
 }

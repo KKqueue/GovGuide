@@ -20,7 +20,9 @@ public record TaskResponse(
         int totalItems,
         int remainingItems,
         int progressPercentage,
-        EstimateResponse estimate) {
+        EstimateResponse estimate,
+        /** The person's answers to this service's questions (the site's own route choice left out). */
+        Map<String, Object> answers) {
 
     public record EstimateResponse(
             String userEffortStatus,
@@ -44,6 +46,7 @@ public record TaskResponse(
                 null, null, taskId, Map.of(), 0, 0, 0, 0,
                 new EstimateResponse("UNAVAILABLE", "Estimate unavailable",
                         "No verified numeric user-effort rule is defined.",
-                        "UNKNOWN", "Government processing information is unavailable."));
+                        "UNKNOWN", "Government processing information is unavailable."),
+                Map.of());
     }
 }

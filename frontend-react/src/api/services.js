@@ -15,6 +15,16 @@ export async function fetchService(serviceCode) {
   return json.data || json;
 }
 
+// One state's own place to apply, fees, office and time limit for a service. Null when that
+// state has not been researched yet; throws when the server cannot be reached.
+export async function fetchStateVersion(serviceCode, stateCode) {
+  const res = await fetch(`${API_BASE}/services/${serviceCode}/states/${stateCode}`);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Failed to load state details: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
 export async function registerUser(username, password) {
   const res = await fetch(`${API_BASE}/auth/register`, {
     method: "POST",
@@ -98,6 +108,64 @@ export async function createTask(serviceCode, authHeader) {
   return json.data || json;
 }
 
+// What the person told us about their case. A null answer means "not sure": items it would
+// rule out stay on the checklist.
+export async function updateTaskAnswers(taskId, answers, authHeader) {
+  const res = await fetch(`${API_BASE}/tasks/${taskId}/answers`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json", Authorization: authHeader },
+    body: JSON.stringify({ answers }),
+  });
+  if (!res.ok) throw new Error(`Failed to save answers: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
+// The common documents the person has said they have (Aadhaar, PAN, photos, address proof).
+export async function fetchWallet(authHeader) {
+  const res = await fetch(`${API_BASE}/wallet`, { headers: { Authorization: authHeader } });
+  if (!res.ok) throw new Error(`Failed to load wallet: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
+// Replaces the list. The answer says how many checklist items this ticked.
+export async function saveWallet(documents, authHeader) {
+  const res = await fetch(`${API_BASE}/wallet`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json", Authorization: authHeader },
+    body: JSON.stringify({ documents }),
+  });
+  if (!res.ok) throw new Error(`Failed to save wallet: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
+// "About you": individual or agency, name, state, email. answered is false until first saved.
+export async function fetchProfile(authHeader) {
+  const res = await fetch(`${API_BASE}/profile`, { headers: { Authorization: authHeader } });
+  if (!res.ok) throw new Error(`Failed to load profile: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
+export async function saveProfile(profile, authHeader) {
+  const res = await fetch(`${API_BASE}/profile`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json", Authorization: authHeader },
+    body: JSON.stringify(profile),
+  });
+  if (!res.ok) throw new Error(`Failed to save profile: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
+// Forgets the "About you" details; the account, checklists and wallet stay.
+export async function deleteProfile(authHeader) {
+  const res = await fetch(`${API_BASE}/profile`, { method: "DELETE", headers: { Authorization: authHeader } });
+  if (!res.ok) throw new Error(`Failed to remove profile: ${res.status}`);
+}
+
 export async function fetchTaskApplication(taskId, authHeader) {
   const res = await fetch(`${API_BASE}/tasks/${taskId}/application`, {
     headers: { Authorization: authHeader },
@@ -105,6 +173,26 @@ export async function fetchTaskApplication(taskId, authHeader) {
   if (!res.ok) throw new Error(`Failed to load application: ${res.status}`);
   const json = await res.json();
   return json.data || json;
+}
+
+// The application details a person noted down after applying on the official site.
+async function sendApplication(method, path, body, authHeader) {
+  const res = await fetch(`${API_BASE}${path}`, {
+    method,
+    headers: { "Content-Type": "application/json", Authorization: authHeader },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) throw new Error(`Failed to save application: ${res.status}`);
+  const json = await res.json();
+  return json.data || json;
+}
+
+export function createApplication(taskId, fields, authHeader) {
+  return sendApplication("POST", "/applications", { taskId, ...fields }, authHeader);
+}
+
+export function updateApplication(applicationId, fields, authHeader) {
+  return sendApplication("PATCH", `/applications/${applicationId}`, fields, authHeader);
 }
 
 export async function updateChecklistItem(taskId, requirementCode, state, authHeader) {

@@ -1,6 +1,7 @@
 package com.govguide.dto;
 
 import java.time.LocalDate;
+import java.util.List;
 
 public record ApplicationTrackingResponse(
         String applicationId,
@@ -13,5 +14,8 @@ public record ApplicationTrackingResponse(
         String notes,
         String trackingLink,
         String trackingLinkProvenance,
-        String persistence) {
+        String persistence,
+        String referenceNumber,
+        /** The statuses this record may move to next, in journey order; includes the current one. */
+        List<String> allowedStatuses) {
 }

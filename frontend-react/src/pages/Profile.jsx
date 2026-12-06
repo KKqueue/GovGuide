@@ -5,6 +5,8 @@ import { useLanguage } from "../hooks/useLanguage";
 import { fetchMyTasks } from "../api/services";
 import { codeToName } from "../utils/serviceNames";
 import { getServiceNameHi } from "../i18n/serviceNames";
+import DocumentWallet from "../components/DocumentWallet";
+import AboutYouForm from "../components/AboutYouForm";
 
 export default function Profile() {
   const { user, authHeader, isAdmin, signOut } = useAuth();
@@ -39,6 +41,14 @@ export default function Profile() {
       .catch(() => setTasksError(true))
       .finally(() => setLoadingTasks(false));
   }, [authHeader, reload]);
+
+  // Arrived from a checklist's "open your document wallet" link: go there once the list above it is drawn.
+  useEffect(() => {
+    if (!loadingTasks && window.location.hash === "#wallet") {
+      // Instant: the site's smooth scrolling would race the scroll to the top that every new page does.
+      document.getElementById("wallet")?.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+  }, [loadingTasks]);
 
   const { lang, t } = useLanguage();
 
@@ -153,6 +163,20 @@ export default function Profile() {
               <p className="profile-empty">{t("loading")}</p>
             </div>
           )}
+
+          <DocumentWallet
+            onSaved={() => setReload(n => n + 1)}
+            onSessionExpired={() => { signOut(); navigate("/auth", { state: { returnTo: "/profile", sessionExpired: true } }); }}
+          />
+
+          <section className="profile-section about-you" id="about-you" aria-labelledby="about-you-title">
+            <h3 id="about-you-title">{t("about_title")}</h3>
+            <p className="wallet-intro">{t("about_intro")}</p>
+            <AboutYouForm
+              allowRemove
+              onSessionExpired={() => { signOut(); navigate("/auth", { state: { returnTo: "/profile", sessionExpired: true } }); }}
+            />
+          </section>
 
           <div className="profile-section">
             <h3>{t("account")}</h3>

@@ -32,6 +32,15 @@ class DependencyEvaluatorTest {
     }
 
     @Test
+    void evaluatesConditionsAboutWhatTheApplicationIsFor() {
+        // Published content asks about the company, business, property and so on, not only the applicant.
+        assertTrue(DependencyEvaluator.evaluateCondition(
+                new DependencyEvaluator.Condition("company.memberCount", "GREATER_THAN", 7), Map.of("company.memberCount", 9)));
+        assertFalse(DependencyEvaluator.evaluateCondition(
+                new DependencyEvaluator.Condition("property.requiresFireNoc", "EQUALS", true), Map.of("property.requiresFireNoc", false)));
+    }
+
+    @Test
     void rejectsMalformedExpressionsAndOperators() {
         assertThrows(IllegalArgumentException.class,
                 () -> DependencyEvaluator.evaluate(new DependencyEvaluator.Expression("ALL", null, List.of()), Map.of()));

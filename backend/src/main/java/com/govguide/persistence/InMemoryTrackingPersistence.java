@@ -58,7 +58,7 @@ public class InMemoryTrackingPersistence implements TrackingPersistence {
             }
             return new TrackingRecord(record.applicationId(), record.taskId(), record.serviceCode(), record.ownerId(), record.status(),
                     record.submissionDate(), record.appointmentDate(), record.completionDate(), record.notes(), record.trackingLink(),
-                    record.revision() + (current == null ? 0 : 1));
+                    record.referenceNumber(), record.revision() + (current == null ? 0 : 1));
         });
         persistToFile();
         return saved;

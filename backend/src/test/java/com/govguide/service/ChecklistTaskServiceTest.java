@@ -10,10 +10,13 @@ import com.govguide.dto.ChecklistUpdateRequest;
 import com.govguide.dto.CreateChildTaskRequest;
 import com.govguide.dto.CreateTaskRequest;
 import com.govguide.dto.TaskResponse;
+import com.govguide.dto.UpdateAnswersRequest;
 import com.govguide.persistence.InMemoryTaskPersistence;
+import com.govguide.persistence.InMemoryWalletPersistence;
 import com.govguide.persistence.TaskRecord;
 import java.nio.file.Path;
 import java.util.ConcurrentModificationException;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -37,7 +40,7 @@ class ChecklistTaskServiceTest {
         JsonNode child = mapper.readTree(childJson(false));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(parent);
         Mockito.when(catalogue.getService("CHILD")).thenReturn(child);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse root = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "test-user");
         TaskResponse nested = tasks.createChildTask(root.taskId(), new CreateChildTaskRequest("REQ", null), "test-user");
@@ -63,7 +66,7 @@ class ChecklistTaskServiceTest {
         JsonNode child = mapper.readTree(childJson(true));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(parent);
         Mockito.when(catalogue.getService("CHILD")).thenReturn(child);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse root = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "test-user");
         TaskResponse first = tasks.createChildTask(root.taskId(), new CreateChildTaskRequest("REQ", null), "test-user");
@@ -80,7 +83,7 @@ class ChecklistTaskServiceTest {
         JsonNode child = mapper.readTree(childJson(false));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(parent);
         Mockito.when(catalogue.getService("CHILD")).thenReturn(child);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse root = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "test-user");
         TaskResponse nested = tasks.createChildTask(root.taskId(), new CreateChildTaskRequest("REQ", null), "test-user");
@@ -119,7 +122,7 @@ class ChecklistTaskServiceTest {
         }
         Mockito.when(catalogue.getService(Mockito.anyString())).thenAnswer(invocation ->
                 services.get(invocation.getArgument(0)));
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse current = tasks.createTask(new CreateTaskRequest("CHAIN_0", Map.of()), "test-user");
         for (int index = 0; index < 16; index++) {
@@ -144,7 +147,7 @@ class ChecklistTaskServiceTest {
         JsonNode child = mapper.readTree(childJson(false));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(conditional);
         Mockito.when(catalogue.getService("CHILD")).thenReturn(child);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse noContext = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "test-user");
         assertThrows(java.util.NoSuchElementException.class,
@@ -161,7 +164,7 @@ class ChecklistTaskServiceTest {
         JsonNode child = mapper.readTree(childJson(false));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(parent);
         Mockito.when(catalogue.getService("CHILD")).thenReturn(child);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
         TaskResponse root = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "test-user");
         assertThrows(IllegalArgumentException.class,
                 () -> tasks.createChildTask(root.taskId(), new CreateChildTaskRequest("REQ", null), "test-user"));
@@ -172,7 +175,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         JsonNode parent = mapper.readTree(parentJson("REQUIRED", "VERIFIED", false));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(parent);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse aliceTask = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "alice");
         assertThrows(java.util.NoSuchElementException.class, () -> tasks.getTask(aliceTask.taskId(), "bob"));
@@ -185,7 +188,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         JsonNode parent = mapper.readTree(parentJson("REQUIRED", "VERIFIED", false));
         Mockito.when(catalogue.getService("PARENT")).thenReturn(parent);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse first = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "alice");
         TaskResponse second = tasks.createTask(new CreateTaskRequest("PARENT", Map.of("case", "second")), "alice");
@@ -201,7 +204,7 @@ class ChecklistTaskServiceTest {
         Mockito.when(catalogue.getService("PARENT")).thenReturn(mapper.readTree(parentJson("REQUIRED", "VERIFIED", false)));
         Mockito.when(catalogue.getService("CHILD")).thenReturn(mapper.readTree(childJson(false)));
         Mockito.when(catalogue.getService("TRACKED")).thenReturn(mapper.readTree(twoRequirementJson("VERIFIED")));
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse parent = tasks.createTask(new CreateTaskRequest("PARENT", Map.of()), "alice");
         tasks.createChildTask(parent.taskId(), new CreateChildTaskRequest("REQ", null), "alice");
@@ -226,7 +229,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         JsonNode service = mapper.readTree(twoRequirementJson("VERIFIED"));
         Mockito.when(catalogue.getService("TRACKED")).thenReturn(service);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse initial = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
         assertEquals(0, initial.completedItems());
@@ -254,7 +257,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         JsonNode service = mapper.readTree(twoRequirementJson("NEEDS_REVIEW"));
         Mockito.when(catalogue.getService("TRACKED")).thenReturn(service);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse task = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
         TaskResponse updated = tasks.updateChecklist(task.taskId(), "REQ_1",
@@ -272,7 +275,7 @@ class ChecklistTaskServiceTest {
     void refusesAContextThatIsNotAFewShortAnswers() throws Exception {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         Mockito.when(catalogue.getService("TRACKED")).thenReturn(mapper.readTree(twoRequirementJson("VERIFIED")));
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         Map<String, Object> emptyAnswer = new java.util.HashMap<>();
         emptyAnswer.put("applicant.age", null);
@@ -299,7 +302,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         Mockito.when(catalogue.getService("PARENT")).thenReturn(mapper.readTree(parentJson("REQUIRED", "VERIFIED", false)));
         Mockito.when(catalogue.getService("CHILD")).thenReturn(mapper.readTree(childJson(false)));
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
         java.util.concurrent.ExecutorService pool = java.util.concurrent.Executors.newFixedThreadPool(8);
         try {
             for (int round = 0; round < 20; round++) {
@@ -342,7 +345,7 @@ class ChecklistTaskServiceTest {
                 return super.save(task);
             }
         };
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence);
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence, new InMemoryWalletPersistence(tempDir.toString()));
         TaskResponse task = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
 
         collide.set(true);
@@ -373,7 +376,7 @@ class ChecklistTaskServiceTest {
                 return super.save(task);
             }
         };
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence);
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence, new InMemoryWalletPersistence(tempDir.toString()));
         TaskResponse task = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
         saves.set(0);
         collide.set(true);
@@ -396,7 +399,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         Mockito.when(catalogue.getService("TRACKED")).thenReturn(mapper.readTree(twoRequirementJson("VERIFIED")));
         InMemoryTaskPersistence persistence = new InMemoryTaskPersistence(tempDir.toString());
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence);
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence, new InMemoryWalletPersistence(tempDir.toString()));
         TaskResponse task = tasks.createTask(new CreateTaskRequest("TRACKED", Map.of()), "test-user");
 
         TaskResponse available = tasks.updateChecklist(task.taskId(), "REQ_1", new ChecklistUpdateRequest("AVAILABLE"), "test-user");
@@ -432,7 +435,7 @@ class ChecklistTaskServiceTest {
                 + "{\"requirementCode\":\"R_OTHER\",\"blocking\":true,\"appliesWhen\":{\"all\":[\"OTHER_ROUTE\"]}},"
                 + "{\"requirementCode\":\"R_COMPANY\",\"blocking\":true,\"appliesWhen\":{\"all\":[\"ROUTE\",\"COMPANY\"]}},"
                 + "{\"requirementCode\":\"R_ADULT\",\"blocking\":false,\"appliesWhen\":{\"any\":[\"ADULT\",\"OTHER_ROUTE\"]}}]}"));
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse task = tasks.createTask(
                 new CreateTaskRequest("ROUTED", Map.of("workflow.selectedServiceRoute", "ROUTED")), "test-user");
@@ -447,12 +450,59 @@ class ChecklistTaskServiceTest {
     }
 
     @Test
+    void answersHideTheItemsTheyRuleOutAndOnlyTheServicesOwnQuestionsAreAccepted() throws Exception {
+        ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
+        Mockito.when(catalogue.getService("ASKED")).thenReturn(mapper.readTree(
+                "{\"serviceCode\":\"ASKED\",\"status\":\"REVIEW\",\"publicationReadiness\":\"LIMITED_ROUTE_CANDIDATE\",\"conditions\":["
+                + "{\"conditionCode\":\"ROUTE\",\"field\":\"workflow.selectedServiceRoute\",\"operator\":\"EQUALS\",\"value\":\"ASKED\"},"
+                + "{\"conditionCode\":\"RENEWAL\",\"field\":\"workflow.applicationType\",\"operator\":\"EQUALS\",\"value\":\"RENEWAL\"},"
+                + "{\"conditionCode\":\"BPL\",\"field\":\"applicant.isBelowPovertyLine\",\"operator\":\"EQUALS\",\"value\":true},"
+                + "{\"conditionCode\":\"BIG\",\"field\":\"company.memberCount\",\"operator\":\"GREATER_THAN\",\"value\":7}],"
+                + "\"requirements\":["
+                + "{\"requirementCode\":\"R_ALWAYS\",\"blocking\":true,\"appliesWhen\":{\"all\":[\"ROUTE\"]}},"
+                + "{\"requirementCode\":\"R_OLD_LICENCE\",\"blocking\":true,\"appliesWhen\":{\"all\":[\"ROUTE\",\"RENEWAL\"]}},"
+                + "{\"requirementCode\":\"R_BPL_CARD\",\"blocking\":false,\"appliesWhen\":{\"all\":[\"BPL\"]}},"
+                + "{\"requirementCode\":\"R_MEMBER_LIST\",\"blocking\":false,\"appliesWhen\":{\"all\":[\"BIG\"]}}]}"));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
+        TaskResponse task = tasks.createTask(new CreateTaskRequest("ASKED", Map.of("workflow.selectedServiceRoute", "ASKED")), "test-user");
+        assertEquals(List.of("R_ALWAYS", "R_OLD_LICENCE", "R_BPL_CARD", "R_MEMBER_LIST"), List.copyOf(task.checklistStates().keySet()));
+        assertEquals(Map.of(), task.answers());
+
+        tasks.updateChecklist(task.taskId(), "R_OLD_LICENCE", new ChecklistUpdateRequest("AVAILABLE"), "test-user");
+        Map<String, Object> answers = new HashMap<>();
+        answers.put("workflow.applicationType", "OTHER");
+        answers.put("applicant.isBelowPovertyLine", false);
+        answers.put("company.memberCount", 3);
+        TaskResponse answered = tasks.updateAnswers(task.taskId(), new UpdateAnswersRequest(answers), "test-user");
+        assertEquals(List.of("R_ALWAYS"), List.copyOf(answered.checklistStates().keySet()));
+        assertEquals(Map.of("workflow.applicationType", "OTHER", "applicant.isBelowPovertyLine", false, "company.memberCount", 3),
+                answered.answers());
+
+        // "Not sure" brings the item back, with the tick it had.
+        Map<String, Object> notSure = new HashMap<>();
+        notSure.put("workflow.applicationType", null);
+        TaskResponse back = tasks.updateAnswers(task.taskId(), new UpdateAnswersRequest(notSure), "test-user");
+        assertEquals("AVAILABLE", back.checklistStates().get("R_OLD_LICENCE"));
+        assertEquals(1, back.completedItems());
+        assertEquals(Map.of("applicant.isBelowPovertyLine", false, "company.memberCount", 3), back.answers());
+
+        for (Map<String, Object> refused : List.<Map<String, Object>>of(
+                Map.of("applicant.age", 30),                             // not a question this service asks
+                Map.of("workflow.selectedServiceRoute", "SOMETHING"),    // chosen by the site, not answered
+                Map.of("workflow.applicationType", "TATKAL"),            // not a value its rules use
+                Map.of("applicant.isBelowPovertyLine", "yes"))) {        // a yes/no question needs true or false
+            assertThrows(IllegalArgumentException.class,
+                    () -> tasks.updateAnswers(task.taskId(), new UpdateAnswersRequest(refused), "test-user"));
+        }
+    }
+
+    @Test
     void opensAListedPrerequisiteAsAChecklistOfItsOwnServiceAndRollsItUp() throws Exception {
         // GST_REGISTRATION / GST_REQ_AADHAAR -> AADHAAR_NEW_ENROLLMENT is an entry of requirement-prerequisites.json.
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         Mockito.when(catalogue.getService("GST_REGISTRATION")).thenReturn(mapper.readTree(routedJson("GST_REGISTRATION", "GST_REQ_AADHAAR", "GST_REQ_OTHER")));
         Mockito.when(catalogue.getService("AADHAAR_NEW_ENROLLMENT")).thenReturn(mapper.readTree(routedJson("AADHAAR_NEW_ENROLLMENT", "AADHAAR_REQ_FORM")));
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
         Map<String, Object> route = Map.of("workflow.selectedServiceRoute", "GST_REGISTRATION");
 
         TaskResponse root = tasks.createTask(new CreateTaskRequest("GST_REGISTRATION", route), "test-user");
@@ -483,7 +533,7 @@ class ChecklistTaskServiceTest {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         JsonNode service = mapper.readTree("{\"serviceCode\":\"EMPTY\",\"status\":\"REVIEW\",\"publicationReadiness\":\"LIMITED_ROUTE_CANDIDATE\",\"requirements\":[],\"processingTime\":{\"status\":\"UNAVAILABLE\"}}");
         Mockito.when(catalogue.getService("EMPTY")).thenReturn(service);
-        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()));
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, new InMemoryTaskPersistence(tempDir.toString()), new InMemoryWalletPersistence(tempDir.toString()));
 
         TaskResponse task = tasks.createTask(new CreateTaskRequest("EMPTY", Map.of()), "test-user");
         assertEquals(0, task.totalItems());

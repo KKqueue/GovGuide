@@ -8,6 +8,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import com.govguide.config.SecurityConfig;
 import com.govguide.persistence.FeedbackPersistence;
 import com.govguide.persistence.GovGuideUserManager;
+import com.govguide.persistence.ProfilePersistence;
+import com.govguide.persistence.ProfileRecord;
 import com.govguide.persistence.ReviewPersistence;
 import com.govguide.persistence.TaskPersistence;
 import java.util.List;
@@ -39,6 +41,31 @@ class AdminAccessTest {
 
     @MockitoBean
     private ReviewPersistence reviewPersistence;
+
+    @MockitoBean
+    private ProfilePersistence profilePersistence;
+
+    @Test
+    @WithMockUser(username = "alice")
+    void statsCountIndividualsAgenciesAndTheirStatesButNameNobody() throws Exception {
+        org.mockito.Mockito.when(userManager.getUserCount()).thenReturn(5L);
+        org.mockito.Mockito.when(profilePersistence.findAll()).thenReturn(List.of(
+                new ProfileRecord("INDIVIDUAL", "Priya", "TN", null, null, null, false),
+                new ProfileRecord("INDIVIDUAL", null, "KA", null, null, null, false),
+                new ProfileRecord("AGENCY", null, "TN", "desk@example.in", "Ravi Cyber Point", "CYBER_CAFE", true)));
+
+        mockMvc.perform(get("/api/v1/admin/stats"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.accounts.individuals").value(2))
+                .andExpect(jsonPath("$.data.accounts.agencies").value(1))
+                .andExpect(jsonPath("$.data.accounts.notAnswered").value(2))
+                .andExpect(jsonPath("$.data.accounts.agenciesWantingNews").value(1))
+                .andExpect(jsonPath("$.data.accounts.byState[0].state").value("TN"))
+                .andExpect(jsonPath("$.data.accounts.byState[0].count").value(2))
+                .andExpect(jsonPath("$.data.accounts.byState[1].state").value("KA"))
+                .andExpect(jsonPath("$..email").doesNotExist())
+                .andExpect(jsonPath("$..name").doesNotExist());
+    }
 
     @Test
     void anonymousCallerGets401() throws Exception {

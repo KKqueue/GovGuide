@@ -34,12 +34,12 @@ class InMemoryPersistenceTest {
     void trackingWritesRejectStaleRevisions(@TempDir Path tempDir) {
         InMemoryTrackingPersistence persistence = new InMemoryTrackingPersistence(tempDir.toString());
         TrackingRecord original = new TrackingRecord("application-1", "task-1", "PAN_INSTANT_EPAN", "alice",
-                "PLANNING", null, null, null, null, null, 0);
+                "PLANNING", null, null, null, null, null, null, 0);
         TrackingRecord saved = persistence.save(original);
         assertEquals(0, saved.revision());
         assertEquals(false, persistence.find("application-1", "bob").isPresent());
         TrackingRecord changed = new TrackingRecord(original.applicationId(), original.taskId(), original.serviceCode(), original.ownerId(),
-                "PREPARING_DOCUMENTS", null, null, null, null, null, saved.revision());
+                "PREPARING_DOCUMENTS", null, null, null, null, null, null, saved.revision());
         assertEquals(1, persistence.save(changed).revision());
         assertThrows(ConcurrentModificationException.class, () -> persistence.save(original));
     }

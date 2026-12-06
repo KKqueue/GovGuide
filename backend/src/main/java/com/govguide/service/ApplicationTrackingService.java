@@ -8,6 +8,7 @@ import com.govguide.persistence.TrackingPersistence;
 import com.govguide.persistence.TrackingRecord;
 import java.net.URI;
 import java.time.LocalDate;
+import java.util.List;
 import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.Set;
@@ -17,7 +18,8 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class ApplicationTrackingService {
-    private static final Set<String> STATUSES = Set.of(
+    /** Every status, in the order an application goes through them. */
+    private static final List<String> STATUSES = List.of(
             "PLANNING", "PREPARING_DOCUMENTS", "READY_TO_APPLY", "SUBMITTED",
             "APPOINTMENT_SCHEDULED", "ADDITIONAL_INFORMATION_REQUIRED", "UNDER_REVIEW",
             "APPROVED", "REJECTED", "DOCUMENT_ISSUED", "COMPLETED");
@@ -51,7 +53,8 @@ public class ApplicationTrackingService {
         String status = validateStatus(request.status());
         validateFields(request.submissionDate(), request.appointmentDate(), request.completionDate(), request.trackingLink());
         TrackingRecord state = new TrackingRecord(UUID.randomUUID().toString(), request.taskId(), task.serviceCode(), ownerId,
-                status, request.submissionDate(), request.appointmentDate(), request.completionDate(), request.notes(), request.trackingLink(), 0);
+                status, request.submissionDate(), request.appointmentDate(), request.completionDate(), request.notes(), request.trackingLink(),
+                strip(request.referenceNumber()), 0);
         return response(persistence.save(state));
     }
 
@@ -77,9 +80,10 @@ public class ApplicationTrackingService {
         LocalDate finalCompletionDate = request.completionDate() != null ? request.completionDate() : state.completionDate();
         String finalNotes = request.notes() != null ? request.notes() : state.notes();
         String finalTrackingLink = request.trackingLink() != null ? request.trackingLink() : state.trackingLink();
+        String finalReference = request.referenceNumber() != null ? strip(request.referenceNumber()) : state.referenceNumber();
         validateFields(finalSubmissionDate, finalAppointmentDate, finalCompletionDate, finalTrackingLink);
         TrackingRecord updated = new TrackingRecord(state.applicationId(), state.taskId(), state.serviceCode(), state.ownerId(), nextStatus,
-                finalSubmissionDate, finalAppointmentDate, finalCompletionDate, finalNotes, finalTrackingLink, state.revision());
+                finalSubmissionDate, finalAppointmentDate, finalCompletionDate, finalNotes, finalTrackingLink, finalReference, state.revision());
         return response(persistence.save(updated));
     }
 
@@ -115,10 +119,16 @@ public class ApplicationTrackingService {
         }
     }
 
+    private static String strip(String value) {
+        return value == null ? null : value.strip();
+    }
+
     private ApplicationTrackingResponse response(TrackingRecord state) {
+        Set<String> next = TRANSITIONS.get(state.status());
         return new ApplicationTrackingResponse(state.applicationId(), state.taskId(), state.serviceCode(), state.status(),
                 state.submissionDate(), state.appointmentDate(), state.completionDate(), state.notes(), state.trackingLink(),
                 state.trackingLink() == null || state.trackingLink().isBlank() ? "UNAVAILABLE" : "USER_PROVIDED_UNVERIFIED",
-                persistence.persistenceLabel());
+                persistence.persistenceLabel(), state.referenceNumber(),
+                STATUSES.stream().filter(next::contains).toList());
     }
 }

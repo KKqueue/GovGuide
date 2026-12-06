@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
+import { useLanguage } from "../hooks/useLanguage";
 
 export default function OfflineIndicator() {
+  const { t } = useLanguage();
   const [offline, setOffline] = useState(!navigator.onLine);
 
   useEffect(() => {
@@ -18,7 +20,7 @@ export default function OfflineIndicator() {
 
   return (
     <div className="offline-banner" role="alert">
-      You are offline. Some features may be unavailable.
+      {t("offline_banner")}
     </div>
   );
 }

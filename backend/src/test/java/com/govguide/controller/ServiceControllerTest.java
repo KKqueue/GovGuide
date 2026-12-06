@@ -36,4 +36,19 @@ class ServiceControllerTest {
                 .andExpect(jsonPath("$.status").value("ok"))
                 .andExpect(jsonPath("$.data").isArray());
     }
+
+    @Test
+    void aStateVersionIsPublicAndAStateNotYetResearchedIsNotFound() throws Exception {
+        com.fasterxml.jackson.databind.node.ObjectNode version = new com.fasterxml.jackson.databind.ObjectMapper()
+                .createObjectNode().put("stateCode", "TN");
+        org.mockito.Mockito.when(catalogueService.getStateVersion("CASTE_CERTIFICATE", "TN")).thenReturn(version);
+        org.mockito.Mockito.when(catalogueService.getStateVersion("CASTE_CERTIFICATE", "KA"))
+                .thenThrow(new java.util.NoSuchElementException("No KA version of CASTE_CERTIFICATE"));
+
+        mockMvc.perform(get("/api/v1/services/CASTE_CERTIFICATE/states/TN"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.stateCode").value("TN"));
+        mockMvc.perform(get("/api/v1/services/CASTE_CERTIFICATE/states/KA"))
+                .andExpect(status().isNotFound());
+    }
 }

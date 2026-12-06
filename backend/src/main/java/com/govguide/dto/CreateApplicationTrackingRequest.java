@@ -11,5 +11,6 @@ public record CreateApplicationTrackingRequest(
         LocalDate appointmentDate,
         LocalDate completionDate,
         @Size(max = 2000) String notes,
-        @Size(max = 2048) String trackingLink) {
+        @Size(max = 2048) String trackingLink,
+        @Size(max = 100) String referenceNumber) {
 }

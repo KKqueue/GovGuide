@@ -1,0 +1,950 @@
+{
+  "stateCode": "MH",
+  "name": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+  },
+  "checkedOn": "2026-12-06",
+  "services": {
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth registration / birth certificate",
+      "scope": "CITY:Mumbai",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Birth Certificate (Rural Development & Panchayat Raj; villages)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2476",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en",
+          "quote": "Birth Certificate (2476)"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Right to Public Services notification, Urban Development 'Issue of birth certificate' = 3 days; Rural Development 'Birth registration certificate' = 5 days",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issue of birth certificate (Urban Development) 3; Birth registration certificate (Rural Development) 5"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "localName": "Registration of Boilers / Economisers",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Directorate of Steam Boilers online services (MahaBoiler / Labour Management System)",
+          "url": "https://mahaboiler.in/boiler/online_services.html",
+          "sourceUrl": "https://labour.maharashtra.gov.in/en/rts/rts-services",
+          "quote": "Directorate of Steam Boilers provides online services through Labour Management System (LMS)"
+        }
+      ],
+      "timeLimit": {
+        "days": 50,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://labour.maharashtra.gov.in/en/rts/rts-services",
+        "quote": "Registration of Vapors and Mitopayojakas 1. Manufactured in the state of Maharashtra | 2. Manufactured outside the State of Maharashtra | 50"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Building permit / building proposal approval",
+      "scope": "CITY:Mumbai",
+      "office": {
+        "text": "Concerned Executive Engineer (Building Proposal), Brihanmumbai Municipal Corporation",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of building permit | 60 days | Concerned Executive Engineer (Building Proposal)"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of building permit | 60 days | Concerned Executive Engineer (Building Proposal)"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Caste Certificate (Revenue Dept)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+          "quote": "Sub-Divisional Officer/ Dy. Collector"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Aaple Sarkar Kendra / CSC / Maha Online centre",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "Aaple Sarkar Kendra, CSC Center, Maha Online Center"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer / Deputy Collector (designated officer); appeals to Additional Collector, then Collector",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+        "quote": "Sub-Divisional Officer/ Dy. Collector"
+      },
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60; ₹57.20 (Including Affidavit)"
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "Right to Public Services notification (Revenue)",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Caste Certificate 45 Sub-Divisional Officer / Deputy Collector Additional Collector Collector Yes"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Conduct and character verification certificate (Police)",
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 30,
+        "basis": "Right to Public Services notification (Home): conduct and character verification certificate for employment",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Semi-Government, Private Institutions etc. Conduct and character verification certificate for employment 30"
+      }
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Resident Deputy Collector (first level), Collector (appeal) under the Maharashtra Cinemas (Regulation) Rules, 1966",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Rule-101 ( Cinemas Licensing ) | 120 | Resident Deputy Collector | Collector | Divisional Commissioner"
+      },
+      "timeLimit": {
+        "days": 120,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Rule-101 ( Cinemas Licensing ) | 120 | Resident Deputy Collector | Collector | Divisional Commissioner"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy/Assistant Registrar of Co-operative Societies (district/ward); Co-operative Commissioner and Registrar, Pune is the head",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Cooperative Sub-Department | Registration of cooperative societies | 60"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Cooperative Sub-Department | Registration of cooperative societies | 60"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death registration / death certificate",
+      "scope": "CITY:Mumbai",
+      "timeLimit": {
+        "days": 3,
+        "basis": "Right to Public Services notification, Urban Development 'Issue of death certificate' = 3 days; Rural 5 days",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issue of death certificate (Urban Development) 3; Death registration certificate (Rural Development) 5"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Age, Nationality and Domicile Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Age, Nationality and Domicile Certificate (Revenue)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1253",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en",
+          "quote": "Age/Nationality/Domicile (1253)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Aaple Sarkar Kendra / CSC / Maha Online centre",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "Aaple Sarkar Kendra, CSC Center, Maha Online Center"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (designated officer); appeals to Sub-Divisional Officer, then Additional Collector",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Age, Nationality, and Domicile Certificate 15 Tehsildar Sub-Divisional Officer Additional Collector Yes"
+      },
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre, age, nationality and domicile (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Right to Public Services notification (Revenue)",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Age, Nationality, and Domicile Certificate 15 Tehsildar Sub-Divisional Officer Additional Collector Yes"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "localName": "Shikau Anugnapti (learner) / Pakki Anugnapti (permanent licence)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (select Maharashtra)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "quote": "Please select the State from where the service is to be taken"
+        }
+      ],
+      "office": {
+        "text": "Assistant Motor Vehicle Inspector / Motor Vehicle Inspector, License Department of the RTO",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of Learner's Permit | 3 | Assistant Motor Vehicle Inspector / Motor Vehicle Inspector License Department"
+      },
+      "fees": [
+        {
+          "amount": 151,
+          "unit": "INR",
+          "covers": "learner licence, per vehicle class (Rule 32 CMVR fee shown by Maharashtra Transport Dept)",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1176/License-Fees",
+          "quote": "प्रत्येक प्रवर्गासाठी - १५१"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner licence test fee",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1176/License-Fees",
+          "quote": "चाचणी शुल्क - ५०"
+        },
+        {
+          "amount": 716,
+          "unit": "INR",
+          "covers": "permanent driving licence, all vehicles",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1176/License-Fees",
+          "quote": "पक्की अनुज्ञप्ती. नमूना 4 शिकाऊ अनुज्ञप्ती. सर्व वाहने. ७१ ६"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of Learner's Permit | 3 | Assistant Motor Vehicle Inspector / Motor Vehicle Inspector License Department"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "localName": "Anugnapti Nutanikaran",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (select Maharashtra)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "quote": "Please select the State from where the service is to be taken"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Transport Dept renewal page (online application via Sarathi)",
+          "url": "https://transport.maharashtra.gov.in/1137/Renewal-of-Driving-License",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1137/Renewal-of-Driving-License",
+          "quote": "नूतनीकरणासाठी ऑनलाईन अर्ज करा"
+        }
+      ],
+      "office": {
+        "text": "Senior Clerk, License Department of the RTO (Assistant RTO is first appellate officer)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Renewal of licence | 15 | Senior Clerk, License Department | Assistant Regional Transport Officer"
+      },
+      "fees": [
+        {
+          "amount": 416,
+          "unit": "INR",
+          "covers": "licence renewal, all vehicles",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1176/License-Fees",
+          "quote": "अनुज्ञप्तीचे नूतनीकरण नमूना 1 नमूना 9 सर्व वाहने. ४१ ६"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "extra fee per year if applied after the grace period",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1176/License-Fees",
+          "quote": "वाढिवकालावधी नंतर अर्ज केल्यास रु. १०००/- प्रति वर्ष"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Renewal of licence | 15 | Senior Clerk, License Department | Assistant Regional Transport Officer"
+      }
+    },
+    "DRUG_LICENSE": {
+      "localName": "Retail / wholesale drug sale licence (FDA Maharashtra)",
+      "scope": "STATE",
+      "office": {
+        "text": "Assistant Commissioner (Drugs), Food and Drug Administration; appeal to Joint Commissioner (Drugs), then Commissioner",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Licensing of retail drug stores in accordance with the Drugs and Cosmetics Act, 1940 and the rules thereunder. | 30 | Assistant Commissioner (Drugs)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Licensing of retail drug stores in accordance with the Drugs and Cosmetics Act, 1940 and the rules thereunder. | 30 | Assistant Commissioner (Drugs)"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Mahaswayam job seeker registration (Employment Exchange)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Mahaswayam Rojgar portal, job seeker registration",
+          "url": "https://rojgar.mahaswayam.in/#/register",
+          "sourceUrl": "https://chanda.nic.in/en/service/employment-exchange-registration/",
+          "quote": "Visit: https://rojgar.mahaswayam.in/#/register"
+        }
+      ]
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "EWS Certificate (state purpose / central purpose)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Aaple Sarkar Kendra / CSC / Maha Online centre",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "Aaple Sarkar Kendra, CSC Center, Maha Online Center"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre, EWS for central government purposes (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "localName": "Factory registration and licence (Factories Act 1948)",
+      "scope": "STATE",
+      "office": {
+        "text": "Additional / Co-Director of the concerned Directorate of Industrial Safety and Health office",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Other Factories excluding Extra Hazardous/Hazardous Factories.) | 60 | Additional / Co-Director of the concerned department"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Other Factories excluding Extra Hazardous/Hazardous Factories.) | 60 | Additional / Co-Director of the concerned department"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Provisional / Final Fire NOC",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Fire & Emergency Services: e-fire approval",
+          "url": "https://mahafireservice.gov.in/e-fire.php",
+          "sourceUrl": "https://mahafireservice.gov.in/e-fire.php",
+          "quote": "Click here for Online Application of e-fire approval"
+        }
+      ],
+      "office": {
+        "text": "The Director, Maharashtra Fire & Emergency Services, Mumbai (for areas where state directorate approves)",
+        "sourceUrl": "https://mahafireservice.gov.in/e-fire.php",
+        "quote": "Application shall be addressed to “ The Director Maharashtra Fire & Emergency Services-Mumbai ”"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "State fire directorate: 7 working days after online payment",
+        "sourceUrl": "https://mahafireservice.gov.in/e-fire.php",
+        "quote": "Provisional NOC issued within 7 working days after receipt of online payment UTR Number."
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Income Certificate (Revenue)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1251",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1251",
+          "quote": "No Documents Required."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Aaple Sarkar Kendra / CSC / Maha Online centre",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "Aaple Sarkar Kendra, CSC Center, Maha Online Center"
+        }
+      ],
+      "office": {
+        "text": "Nayab Tahsildar (designated officer); appeals to Tahsildar, then Sub Divisional Officer",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Income Certificate 15 Naib Tehsildar Tehsildar Sub-Divisional Officer Yes"
+      },
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Right to Public Services notification (Revenue)",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Income Certificate 15 Naib Tehsildar Tehsildar Sub-Divisional Officer Yes"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "localName": "Antarrashtriya Anugnapti (IDP)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (select Maharashtra)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "quote": "Please select the State from where the service is to be taken"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Transport Dept IDP page (online application)",
+          "url": "https://transport.maharashtra.gov.in/1139/International-Driving-Permit",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1139/International-Driving-Permit",
+          "quote": "ऑनलाईन अर्ज करा"
+        }
+      ],
+      "office": {
+        "text": "Licensing authority (RTO) of the applicant's residential jurisdiction; applicant must appear in person",
+        "sourceUrl": "https://transport.maharashtra.gov.in/1139/International-Driving-Permit",
+        "quote": "अर्जदाराने आपल्या निवासी कार्यक्षेत्रात अर्ज सादर करावा."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Document registration at Sub-Registrar office (iSARITA / PDE)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PDE (iSARITA) online data entry for documents to be registered",
+          "url": "https://pdeigr.maharashtra.gov.in/",
+          "sourceUrl": "https://pdeigr.maharashtra.gov.in/",
+          "quote": "This data entry does not mean that the document is accepted for registration."
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage registration certificate",
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 3,
+        "basis": "Right to Public Services notification, Urban Development = 3 days; Rural Development (Gram Panchayat) = 5 days",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of marriage registration certificate (Urban Development) 3; Marriage registration certificate (Rural Development) 5"
+      }
+    },
+    "MINING_LICENSE": {
+      "localName": "Minor mineral quarry permission / mining lease",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MahaKhanij portal, Revenue Department",
+          "url": "https://mahakhanij.maharashtra.gov.in/",
+          "sourceUrl": "https://mahakhanij.maharashtra.gov.in/",
+          "quote": "New applicants must sign up into mahakhanij and submit application."
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (permission to excavate land for industrial purposes, minor mining), appeal Sub Divisional Officer",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Permission to Excavate Land for Industrial Purposes (Minor Mining) | 15 | Tehsildar | Sub Divisional Officer"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Permission to Excavate Land for Industrial Purposes (Minor Mining) | 15 | Tehsildar | Sub Divisional Officer"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Consent to Operate (MPCB)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Pollution Control Board: Ec-MPCB online consent portal",
+          "url": "https://www.mpcb.gov.in",
+          "sourceUrl": "https://www.mpcb.gov.in/en/consent-fee-structure",
+          "quote": "Apply for Online Consent/ Authorization/ Other Services (Ec-MPCB Web Portal)"
+        }
+      ],
+      "office": {
+        "text": "Maharashtra Pollution Control Board; Territorial Officer (Regional Officer) decides, Sub-Territorial Officer for investment up to Rs 10 crore",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Consent letter to start business | 120 | Territorial Officer | HOD | Assistant Secretary"
+      },
+      "fees": [
+        {
+          "amount": 0.02,
+          "unit": "percent",
+          "covers": "capital investment above Rs 100 crore (percent of capital investment)",
+          "sourceUrl": "https://www.mpcb.gov.in/en/consent-fee-structure",
+          "quote": "More than Rs. 100 Crores | 0.02% of Capital Investment | 0.02% of Capital Investment"
+        }
+      ],
+      "timeLimit": {
+        "days": 120,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Consent letter to start business | 120 | Territorial Officer | HOD | Assistant Secretary"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "Non Creamy Layer Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Non Creamy Layer Certificate (Revenue)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en",
+          "quote": "Non Creamy Layer (1286)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Aaple Sarkar Kendra / CSC / Maha Online centre",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "Aaple Sarkar Kendra, CSC Center, Maha Online Center"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer (designated officer); appeals to Additional Collector, then Collector",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Non-Creamy Layer Certificate 21 Sub-Divisional Officer Additional Collector Collector Yes"
+      },
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60; ₹57.20 (Including Affidavit)"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Right to Public Services notification (Revenue)",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Non-Creamy Layer Certificate 21 Sub-Divisional Officer Additional Collector Collector Yes"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Caste Certificate (OBC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Caste Certificate (Revenue Dept)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+          "quote": "Sub-Divisional Officer/ Dy. Collector"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer / Deputy Collector",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Caste Certificate 45 Sub-Divisional Officer / Deputy Collector Additional Collector Collector Yes"
+      },
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60; ₹57.20 (Including Affidavit)"
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "Right to Public Services notification (Revenue), caste certificate",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Caste Certificate 45 Sub-Divisional Officer / Deputy Collector Additional Collector Collector Yes"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "CITY:Mumbai",
+      "office": {
+        "text": "Concerned Executive Engineer (Building Proposal), Brihanmumbai Municipal Corporation",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of occupancy certificate | 30 days | Concerned Executive Engineer (Building Proposal)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Issuance of occupancy certificate | 30 days | Concerned Executive Engineer (Building Proposal)"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Police Clearance Certificate (PCC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Police Clearance Services, Maharashtra Police (PCS MahaOnline)",
+          "url": "https://pcs.mahaonline.gov.in/forms/home.aspx",
+          "sourceUrl": "https://pcs.mahaonline.gov.in/forms/home.aspx",
+          "quote": "To Register New Candidate, Apply Six easy steps"
+        }
+      ],
+      "office": {
+        "text": "Local police station verification, then CFC verification (Maharashtra Police, Home Department)",
+        "sourceUrl": "https://pcs.mahaonline.gov.in/forms/home.aspx",
+        "quote": "Verification by local Police station"
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "Right to Public Services notification (Home): PCC for Indian nationals to travel abroad / visa admission letter",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Police clearance certificate for Indian nationals to travel abroad. Admission letter (Visa) for education / employment 21"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Mutation (Ferfar) of 7/12 / property card",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PDE portal, 7/12 Mutations (citizens for heir-related mutations)",
+          "url": "https://pdeigr.maharashtra.gov.in/",
+          "sourceUrl": "https://pdeigr.maharashtra.gov.in/",
+          "quote": "Land record mutation (7/12)"
+        }
+      ],
+      "office": {
+        "text": "Talathi / Tehsildar (Land Records)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Change records If not disputed (Land Records)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Right to Public Services notification (Land Records): change of records if not disputed; disputed cases are listed in years",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Change records If not disputed (Land Records) 30"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "Shidhapatrika (new ration card)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Maharashtra Ration Card Management System (Food, Civil Supplies and Consumer Protection)",
+          "url": "https://rcms.mahafood.gov.in/PublicLogin/frmPublicLogin.aspx",
+          "sourceUrl": "https://mahafood.gov.in/en/services/",
+          "quote": "Apply for New Ration Card"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Tehsildar Office (Supply Department)",
+          "sourceUrl": "https://chanda.nic.in/en/supply-department/",
+          "quote": "Tehsildar Office (Supply Department)"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar Office (Supply Department), Food, Civil Supplies and Consumer Protection Department",
+        "sourceUrl": "https://chanda.nic.in/en/supply-department/",
+        "quote": "Tehsildar Office (Supply Department)"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "non-priority (NPH) e-ration card (from a district page)",
+          "sourceUrl": "https://chanda.nic.in/en/supply-department/",
+          "quote": "NPH E Card Fee: ₹50/-"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "white e-ration card (from a district page)",
+          "sourceUrl": "https://chanda.nic.in/en/supply-department/",
+          "quote": "White E Card Fee: ₹100/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Right to Public Services notification (Food, Civil Supplies): demand for new ration card",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Demand for new ration card (Food, Civil Supplies) 30"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "office": {
+        "text": "Regional Transport Office (RTO) of the applicant's area, Motor Vehicles Department, Maharashtra",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Registration of transfer of vehicles | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "percent",
+          "covers": "transfer fee is 50% of the new-registration fee for the vehicle class (e.g. Rs 150 motorcycle, Rs 300 light motor vehicle)",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "अणुक्रमांक 1 मध्ये नमुद केल्याच्या 50%"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Registration of transfer of vehicles | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "localName": "MahaRERA project registration",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MahaRERA portal (project registration)",
+          "url": "https://maharera.maharashtra.gov.in",
+          "sourceUrl": "https://maharera.maharashtra.gov.in",
+          "quote": "Project Registration"
+        }
+      ],
+      "office": {
+        "text": "Maharashtra Real Estate Regulatory Authority (MahaRERA)",
+        "sourceUrl": "https://maharera.maharashtra.gov.in",
+        "quote": "MAHARASHTRA REAL ESTATE REGULATORY AUTHORITY"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Caste Certificate (SC/ST)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Caste Certificate (Revenue Dept; same service as other castes)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1284",
+          "quote": "Sub-Divisional Officer/ Dy. Collector"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer / Deputy Collector",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Caste Certificate 45 Sub-Divisional Officer / Deputy Collector Additional Collector Collector Yes"
+      },
+      "fees": [
+        {
+          "amount": 33.6,
+          "unit": "INR",
+          "covers": "service charge at an Aaple Sarkar centre (from a district rate list)",
+          "sourceUrl": "https://chanda.nic.in/en/setu-branch/",
+          "quote": "₹33.60; ₹57.20 (Including Affidavit)"
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "Right to Public Services notification (Revenue), caste certificate",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Caste Certificate 45 Sub-Divisional Officer / Deputy Collector Additional Collector Collector Yes"
+      }
+    },
+    "SEED_LICENSE": {
+      "localName": "Seed dealer licence (State level)",
+      "scope": "STATE",
+      "office": {
+        "text": "Agriculture Director (Input & Quality Control), Agriculture Commissionerate, Maharashtra State, Pune",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Licensing to carry on seed trade (State Level) | 30 | Agriculture Director (Input & Quality Control), Agriculture Commissionerate"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Licensing to carry on seed trade (State Level) | 30 | Agriculture Director (Input & Quality Control), Agriculture Commissionerate"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate / identity card",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aaple Sarkar - Senior Citizen Certificate (Social Justice & Special Assistance)",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255",
+          "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en",
+          "quote": "Senior Citizen Certificate (1255)"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (designated officer); appeals to Sub-Divisional Officer, then Additional Collector",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Senior Citizen Certificate 7 Tehsildar Sub-Divisional Officer Additional Collector Yes"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Right to Public Services notification (Revenue)",
+        "sourceUrl": "https://chanda.nic.in/?p=30380",
+        "quote": "Senior Citizen Certificate 7 Tehsildar Sub-Divisional Officer Additional Collector Yes"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Facilitator (Shop Inspector), under the District Government Labour Officer",
+        "sourceUrl": "https://labour.maharashtra.gov.in/en/services",
+        "quote": "Registration under Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017 | 1 Days | Facilitator"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://labour.maharashtra.gov.in/en/services",
+        "quote": "Registration under Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017 | 1 Days | Facilitator"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "localName": "Stamp duty and registration fee payment through GRAS",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "GRAS (Government Receipt Accounting System), Maharashtra",
+          "url": "https://gras.mahakosh.gov.in",
+          "sourceUrl": "https://efilingigr.maharashtra.gov.in/ereg/",
+          "quote": "Stamp Duty and Registration Fee should be paid online through GRAS"
+        }
+      ],
+      "office": {
+        "text": "Department of Registration and Stamps, Maharashtra",
+        "sourceUrl": "https://efilingigr.maharashtra.gov.in/ereg/",
+        "quote": "online registration of Leave and License Agreement"
+      }
+    },
+    "TRADE_LICENSE": {
+      "localName": "Trade licence (Licence Department, BMC)",
+      "scope": "CITY:Mumbai",
+      "office": {
+        "text": "Divisional Assistant Commissioner of the BMC ward; Zonal Deputy Commissioner on appeal",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Getting a new license | 15 days | Divisional Assistant Commissioner | Zonal Deputy Commissioner"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Getting a new license | 15 days | Divisional Assistant Commissioner | Zonal Deputy Commissioner"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "localName": "Registration of Public Trust (Maharashtra Public Trusts Act 1950)",
+      "scope": "STATE",
+      "office": {
+        "text": "Assistant Endowment (Charity) Commissioner; appeals Deputy Endowment Commissioner, then Charity Commissioner",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Maharashtra Public Trust Schemes Act (one) in Mumbai (two) in other districts | 28 | Assistant Endowment Commissioner"
+      },
+      "timeLimit": {
+        "days": 28,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Maharashtra Public Trust Schemes Act (one) in Mumbai (two) in other districts | 28 | Assistant Endowment Commissioner"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "localName": "Yogyata Pramanpatra",
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 400,
+          "unit": "INR",
+          "covers": "fitness certificate renewal, three-wheeler/light motor vehicle (transport)",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "अवजड माल आणि प्रवासी. | दु चाकी व तीन चाकी वाहने | 400 | 600 | 600 | 200"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "fitness certificate renewal, medium and heavy goods/passenger vehicles",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "| 400 | 600 | 600 | 200 |"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "duplicate fitness certificate",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "योग्यतेचे दुय्यम प्रमाणपत्र | C.R.L.D. | वाहनाचे सर्व वैध दस्तऐवज. | सर्व | 100"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Regional Transport Office (RTO) of the applicant's area, Motor Vehicles Department, Maharashtra",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Cancellation of hire purchase/mortgage agreement entry | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "termination of hire-purchase agreement (Form 35), shown as zero ('शून्य')",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "भाडे खरेदी करार समाप्त. | नमूना 35 (2). | भांडवलदाराकडून विनंतीपत्र. | विमा प्रमाणपत्र. | आर. सी. | टी. सी. | सर्व | शून्य"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Cancellation of hire purchase/mortgage agreement entry | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "office": {
+        "text": "Regional Transport Office (RTO) of the applicant's area, Motor Vehicles Department, Maharashtra",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Registering a new vehicle and issuing a registration certificate | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "new registration fee, motorcycle (Form 20); other classes in notes",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "50 | 300 | 5000 | 600 | 1000 | 1500 | 5000 | 3000 | 1000 | 1000"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "new registration fee, light motor vehicle (Form 20)",
+          "sourceUrl": "https://transport.maharashtra.gov.in/1177/Registration-Fees",
+          "quote": "50 | 300 | 5000 | 600 | 1000 | 1500 | 5000 | 3000 | 1000 | 1000"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Maharashtra Right to Public Services Act 2015 notified services (Aaple Sarkar list)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Registering a new vehicle and issuing a registration certificate | 15 | Assistant Regional Transport Officer Private Vehicle Department / Transport Department"
+      }
+    }
+  }
+}

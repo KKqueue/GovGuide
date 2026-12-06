@@ -5,8 +5,10 @@ import com.govguide.dto.ChecklistUpdateRequest;
 import com.govguide.dto.CreateChildTaskRequest;
 import com.govguide.dto.CreateTaskRequest;
 import com.govguide.dto.TaskResponse;
+import com.govguide.dto.UpdateAnswersRequest;
 import com.govguide.persistence.TaskPersistence;
 import com.govguide.persistence.TaskRecord;
+import com.govguide.persistence.WalletPersistence;
 import com.govguide.validation.DependencyEvaluator;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -15,7 +17,9 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.NoSuchElementException;
+import java.util.Set;
 import java.util.UUID;
+import java.util.function.Supplier;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.transaction.support.TransactionSynchronizationManager;
 import org.springframework.stereotype.Service;
@@ -28,6 +32,8 @@ public class ChecklistTaskService {
     private static final String AVAILABLE = "AVAILABLE";
     private static final String NOT_APPLICABLE = "NOT_APPLICABLE";
     private static final String SERVICE_ROUTE = "workflow.selectedServiceRoute";
+    /** The answer "something else" to a question whose listed choices do not cover every case. */
+    private static final String OTHER = "OTHER";
     private static final int MAX_TASK_DEPTH = 16;
     private static final int MAX_CONTEXT_ENTRIES = 20;
     private static final int MAX_CONTEXT_TEXT = 200;
@@ -35,10 +41,12 @@ public class ChecklistTaskService {
     private final Object[] childCreationLocks = java.util.stream.IntStream.range(0, 64).mapToObj(i -> new Object()).toArray();
     private final ServiceCatalogueService catalogueService;
     private final TaskPersistence persistence;
+    private final WalletPersistence wallet;
 
-    public ChecklistTaskService(ServiceCatalogueService catalogueService, TaskPersistence persistence) {
+    public ChecklistTaskService(ServiceCatalogueService catalogueService, TaskPersistence persistence, WalletPersistence wallet) {
         this.catalogueService = catalogueService;
         this.persistence = persistence;
+        this.wallet = wallet;
     }
 
     @Transactional
@@ -89,6 +97,8 @@ public class ChecklistTaskService {
         parent.childTaskIds.put(dependency.dependencyCode(), response.taskId());
         if (NOT_REVIEWED.equals(parent.checklistStates.get(request.checklistItemId()))) parent.checklistStates.put(request.checklistItemId(), NEEDS_VERIFICATION);
         save(parent);
+        // The document wallet can tick every item of a new subtask; then the item it belongs to is done too.
+        if (isReady(child, childService)) completeParentRequirement(child);
         return response;
     }
 
@@ -130,13 +140,115 @@ public class ChecklistTaskService {
      */
     @Transactional
     public TaskResponse updateChecklist(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
+        return retryingStaleSaves(() -> applyChecklistUpdate(taskId, itemId, request, ownerId));
+    }
+
+    /**
+     * The person's answers to the service's questions. Items the answers rule out leave the checklist and come
+     * back if an answer changes; ticks are kept either way. Only questions this service's rules ask are accepted,
+     * with values those rules use ("OTHER" for "something else"); a null answer means "not sure".
+     */
+    @Transactional
+    public TaskResponse updateAnswers(String taskId, UpdateAnswersRequest request, String ownerId) {
+        return retryingStaleSaves(() -> applyAnswers(taskId, request.answers(), ownerId));
+    }
+
+    /**
+     * After the person updates their document wallet: in each of their checklists and subtasks, items the wallet
+     * now covers and that they have not reviewed yet are ticked. Items they already chose are left as they are,
+     * and removing a document unticks nothing. Returns how many items were ticked.
+     */
+    @Transactional
+    public int applyWallet(String ownerId, Set<String> documents) {
+        int ticked = 0;
+        for (TaskRecord record : persistence.findByOwner(ownerId)) {
+            ticked += retryingStaleSaves(() -> applyWalletTo(record.taskId(), ownerId, documents));
+        }
+        return ticked;
+    }
+
+    private int applyWalletTo(String taskId, String ownerId, Set<String> documents) {
+        TaskState task = lockTask(taskId, ownerId);
+        JsonNode service;
+        try {
+            service = catalogueService.getService(task.serviceCode);
+        } catch (NoSuchElementException removedService) {
+            return 0;
+        }
+        int ticked = tickFromWallet(task, service, documents);
+        if (ticked == 0) return 0;
+        save(task);
+        if (isReady(task, service)) completeParentRequirement(task);
+        return ticked;
+    }
+
+    /** Marks "available" the shown, not-yet-reviewed items the wallet covers, unless they wait on a prerequisite. */
+    private int tickFromWallet(TaskState task, JsonNode service, Set<String> documents) {
+        if (documents.isEmpty()) return 0;
+        int ticked = 0;
+        for (JsonNode requirement : service.path("requirements")) {
+            String code = requirement.path("requirementCode").asText();
+            String document = WalletDocuments.documentFor(task.serviceCode, code);
+            if (document == null || !documents.contains(document) || !NOT_REVIEWED.equals(task.checklistStates.get(code))) continue;
+            if (!isRequirementApplicable(service, requirement, task.context) || !dependenciesSatisfied(task, requirement)) continue;
+            task.checklistStates.put(code, AVAILABLE);
+            ticked++;
+        }
+        return ticked;
+    }
+
+    private <T> T retryingStaleSaves(Supplier<T> change) {
         for (int attempt = 1; ; attempt++) {
             try {
-                return applyChecklistUpdate(taskId, itemId, request, ownerId);
+                return change.get();
             } catch (ConcurrentModificationException conflict) {
                 if (attempt == SAVE_ATTEMPTS || TransactionSynchronizationManager.isActualTransactionActive()) throw conflict;
             }
         }
+    }
+
+    private TaskResponse applyAnswers(String taskId, Map<String, Object> answers, String ownerId) {
+        TaskState task = lockTask(taskId, ownerId);
+        JsonNode service = catalogueService.getService(task.serviceCode);
+        Map<String, List<JsonNode>> questions = questionsOf(service);
+        Map<String, Object> context = new LinkedHashMap<>(task.context);
+        answers.forEach((field, answer) -> {
+            List<JsonNode> conditions = questions.get(field);
+            if (conditions == null) throw new IllegalArgumentException("This checklist does not ask that question");
+            if (answer == null) context.remove(field);
+            else if (accepts(conditions, answer)) context.put(field, answer);
+            else throw new IllegalArgumentException("That answer is not one this checklist uses");
+        });
+        requireShortAnswers(context);
+        task.context = Map.copyOf(context);
+        save(task);
+        if (isReady(task, service)) completeParentRequirement(task);
+        return toResponse(taskId, task, service);
+    }
+
+    /** The conditions of a service, by the field they ask about; the route is chosen by the site, not asked. */
+    private static Map<String, List<JsonNode>> questionsOf(JsonNode service) {
+        Map<String, List<JsonNode>> byField = new LinkedHashMap<>();
+        for (JsonNode condition : service.path("conditions")) {
+            String field = condition.path("field").asText("");
+            if (!field.isBlank() && !SERVICE_ROUTE.equals(field)) byField.computeIfAbsent(field, f -> new ArrayList<>()).add(condition);
+        }
+        return byField;
+    }
+
+    private static boolean accepts(List<JsonNode> conditions, Object answer) {
+        for (JsonNode condition : conditions) {
+            JsonNode value = condition.path("value");
+            if (answer instanceof Boolean) {
+                if (value.isBoolean()) return true;
+            } else if (answer instanceof Number) {
+                if (Set.of("GREATER_THAN", "LESS_THAN").contains(condition.path("operator").asText())) return true;
+            } else if (answer instanceof String text) {
+                if (value.isTextual() && (value.asText().equals(text) || OTHER.equals(text))) return true;
+                if (value.isArray()) for (JsonNode item : value) if (item.asText().equals(text) || OTHER.equals(text)) return true;
+            }
+        }
+        return false;
     }
 
     private TaskResponse applyChecklistUpdate(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
@@ -160,6 +272,7 @@ public class ChecklistTaskService {
         TaskState task = new TaskState(ownerId, serviceCode, parentTaskId, parentChecklistItemId, rootTaskId, context, depth, states);
         task.taskId = taskId;
         task.serviceVersion = service.path("version").asInt();
+        tickFromWallet(task, service, wallet.find(ownerId));
         TaskRecord saved = persistence.save(toRecord(task));
         task.revision = saved.revision();
         return toResponse(taskId, task, service);
@@ -371,7 +484,9 @@ public class ChecklistTaskService {
         int progressPercentage = progress.total() == 0 ? 0 : (int) Math.round((progress.done() * 100.0) / progress.total());
         String state = progress.ready() ? "READY_TO_APPLY" : "PREPARING_DOCUMENTS";
         // checklistStates lists the items that apply, in the service's order, so what is shown is what is counted.
-        return new TaskResponse(taskId, task.serviceCode, service.path("status").asText(), service.path("publicationReadiness").asText(), state, progress.blockingDone(), progress.blocking(), progress.shown(), persistence.persistenceLabel(), task.parentTaskId, task.parentChecklistItemId, task.rootTaskId, Map.copyOf(task.childTaskIds), progress.done(), progress.total(), progress.total() - progress.done(), progressPercentage, estimate(service));
+        Map<String, Object> answers = new LinkedHashMap<>(task.context);
+        answers.remove(SERVICE_ROUTE);
+        return new TaskResponse(taskId, task.serviceCode, service.path("status").asText(), service.path("publicationReadiness").asText(), state, progress.blockingDone(), progress.blocking(), progress.shown(), persistence.persistenceLabel(), task.parentTaskId, task.parentChecklistItemId, task.rootTaskId, Map.copyOf(task.childTaskIds), progress.done(), progress.total(), progress.total() - progress.done(), progressPercentage, estimate(service), answers);
     }
 
     private TaskResponse.EstimateResponse estimate(JsonNode service) {
@@ -424,7 +539,7 @@ public class ChecklistTaskService {
         private final String parentTaskId;
         private final String parentChecklistItemId;
         private final String rootTaskId;
-        private final Map<String, Object> context;
+        private Map<String, Object> context;
         private final int depth;
         private int serviceVersion;
         private String dependencyCode;
