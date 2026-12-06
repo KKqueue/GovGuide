@@ -11,6 +11,7 @@ import com.govguide.config.SecurityConfig;
 import com.govguide.dto.ApplicationTrackingResponse;
 import com.govguide.service.ApplicationTrackingService;
 import java.time.LocalDate;
+import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
@@ -42,7 +43,7 @@ class ApplicationTrackingControllerTest {
     void trackingCreationUsesAuthenticatedOwnerAndEnvelope() throws Exception {
         org.mockito.Mockito.when(trackingService.create(any(), eq("alice")))
                 .thenReturn(new ApplicationTrackingResponse("application-1", "task-1", "PAN_INSTANT_EPAN",
-                        "PLANNING", null, null, null, null, null, "UNAVAILABLE", "IN_MEMORY_PROTOTYPE"));
+                        "PLANNING", null, null, null, null, null, "UNAVAILABLE", "IN_MEMORY_PROTOTYPE", null, List.of("PLANNING")));
 
         mockMvc.perform(post("/api/v1/applications")
                         .contentType(MediaType.APPLICATION_JSON)
@@ -69,7 +70,7 @@ class ApplicationTrackingControllerTest {
         org.mockito.Mockito.when(trackingService.update(eq("application-1"), any(), eq("alice")))
                 .thenReturn(new ApplicationTrackingResponse("application-1", "task-1", "PAN_INSTANT_EPAN",
                         "SUBMITTED", LocalDate.of(2026, 1, 10), null, null, "Submitted", null,
-                        "UNAVAILABLE", "IN_MEMORY_PROTOTYPE"));
+                        "UNAVAILABLE", "IN_MEMORY_PROTOTYPE", null, List.of("SUBMITTED")));
 
         mockMvc.perform(patch("/api/v1/applications/application-1")
                         .contentType(MediaType.APPLICATION_JSON)

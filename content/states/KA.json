@@ -1,0 +1,923 @@
+{
+  "stateCode": "KA",
+  "name": {
+    "en": "Karnataka",
+    "hi": "कर्नाटक"
+  },
+  "checkedOn": "2026-12-06",
+  "services": {
+    "ARMS_LICENSE": {
+      "localName": "Arms Licence issue and renewal (Karnataka State Police)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application with reasons to the police (SHO / commissioner offices)",
+          "sourceUrl": "https://ksp.karnataka.gov.in/new-page/Arms%20License%20Issue%20and%20Renewal%20Verification/kn",
+          "quote": "Sumbitting the application with reasons"
+        }
+      ],
+      "office": {
+        "text": "SHO in Districts / AO/AAO in Commissionerates (designated officer); first appeal SDPO/DCP",
+        "sourceUrl": "https://ksp.karnataka.gov.in/new-page/Arms%20License%20Issue%20and%20Renewal%20Verification/kn",
+        "quote": "SHO in Districts/AO/AAO in COPs"
+      },
+      "fees": [
+        {
+          "amount": 110,
+          "unit": "INR",
+          "covers": "fresh licence SBBL/DBBL (also Rifle Rs 140, Revolver/Pistol Rs 210, SBML Rs 60)",
+          "sourceUrl": "https://ksp.karnataka.gov.in/new-page/Arms%20License%20Issue%20and%20Renewal%20Verification/kn",
+          "quote": "Fresh Licence SBBL DBBL Rs 110 Rifle Rs 140 Revolver Pistol Rs 210 SBML Rs 60"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "renewal SBBL/DBBL (Rifle Rs 90, Revolver/Pistol Rs 150)",
+          "sourceUrl": "https://ksp.karnataka.gov.in/new-page/Arms%20License%20Issue%20and%20Renewal%20Verification/kn",
+          "quote": "Renewal SBBL DBBL Rs 60 Rifle Rs 90 Revolver Pistol Rs 150"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sakala citizen charter, working days",
+        "sourceUrl": "https://ksp.karnataka.gov.in/new-page/Arms%20License%20Issue%20and%20Renewal%20Verification/kn",
+        "quote": "30 Working Days"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth Certificate (e-Janma)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Birth Certificate (download for events registered in e-Janma)",
+          "url": "https://sevasindhuservices.karnataka.gov.in/directApply.do?serviceId=1456",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/birth_certificate.html",
+          "quote": "Citizens of India."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar at hospital / Nadakacheri (rural) / health officer (urban); corrections and extra copies via Nadakacheri data entry operator",
+          "sourceUrl": "https://ejanma.karnataka.gov.in/",
+          "quote": "contact Data entry Operators of the concerned Nadakacheri and respective birth and death registration centres"
+        }
+      ],
+      "office": {
+        "text": "Rural: Village Accountants through Nada Kacheri at Hobli level; urban and BBMP: Health Officers and Health Inspectors; government hospitals: Medical Officers",
+        "sourceUrl": "https://ejanma.karnataka.gov.in/",
+        "quote": "Urban and BBMP events are registered by Health Officers and Health Inspectors."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "application fee for birth certificate on Seva Sindhu",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/birth_certificate.html",
+          "quote": "Application Fee : Rs 5."
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge at Grama One / B1 / K1 centre",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/birth_certificate.html",
+          "quote": "Service Charge (Grama one| B1| K1) :Rs 20"
+        }
+      ]
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste and Income Certificate / Caste Certificate (Cat-A) - Nadakacheri (Atalji Janasnehi Kendra)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Atalji Janasnehi Kendra (Nadakacheri) at Hobli/taluk level",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+          "quote": "the application is received, processed & signed by the Deputy Tahsildar at the Atalji Janasnehi Kendras"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar (delegated from Tahsildar), Revenue Department",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Caste and Income Certificate (services list)",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Caste and Income Certficate 40 21"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Caste Certificate (Cat-A) 40 21"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death Certificate (e-Janma)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Death Certificate",
+          "url": "https://sevasindhuservices.karnataka.gov.in/directApply.do?serviceId=1461",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/death_certificate.html",
+          "quote": "Application Fee : Rs 5"
+        }
+      ],
+      "office": {
+        "text": "Rural: Village Accountant via Nada Kacheri; urban: health officer / health inspector; Chief Registrar of Births and Deaths and Director of Economics and Statistics",
+        "sourceUrl": "https://tumkur.nic.in/en/service/apply-for-death-certificate/",
+        "quote": "In rural areas, the registrar is the Village Accountant."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "application fee on Seva Sindhu",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/death_certificate.html",
+          "quote": "Application Fee : Rs 5"
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge at Grama One / B1 / K1 centre",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/death_certificate.html",
+          "quote": "Service Charge (Grama one| B1| K1) :Rs 20"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile Certificate (also Residence Certificate)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Domicile Certificate",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Domicile Certificate 40 14"
+        }
+      ],
+      "timeLimit": {
+        "days": 14,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Domicile Certificate 40 14"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Karnataka Sarathi (Parivahan) - Transport Department",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KA",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KA",
+          "quote": "Apply for Driving Licence"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Driving License (Transport Department)",
+          "url": "https://sevasindhu.karnataka.gov.in/category/Driving%20License%20-%20Transport%20Department.html",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Driving%20License%20-%20Transport%20Department.html",
+          "quote": "To apply online click here"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Karnataka",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Driving%20License%20-%20Transport%20Department.html",
+        "quote": "Driving License - Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 250,
+          "unit": "INR",
+          "covers": "application fee on Seva Sindhu (no service charge)",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Driving%20License%20-%20Transport%20Department.html",
+          "quote": "Application Fee : Rs.250"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Karnataka Sarathi (Parivahan) - Apply for DL Renewal",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KA",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KA",
+          "quote": "Apply for DL Renewal"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Renewal of Driving License",
+          "url": "https://sevasindhu.karnataka.gov.in/category/Renewal%20of%20Driving%20License%20-%20Transport%20Department.html",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Renewal%20of%20Driving%20License%20-%20Transport%20Department.html",
+          "quote": "Renewal of Driving License"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Karnataka",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Renewal%20of%20Driving%20License%20-%20Transport%20Department.html",
+        "quote": "Renewal of Driving License - Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "application fee (service charge nil)",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Renewal%20of%20Driving%20License%20-%20Transport%20Department.html",
+          "quote": "Application Fee : Rs.200."
+        }
+      ],
+      "timeLimit": {
+        "days": 5,
+        "basis": "Sakala list, Transport Department; Seva Sindhu also says 5",
+        "sourceUrl": "https://transport.karnataka.gov.in/38/sakala-services/en",
+        "quote": "Renewal of Driving Licence 5"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Drugs Control Department, Palace Road, Bengaluru (paper application)",
+          "sourceUrl": "https://drugs.karnataka.gov.in/26/general-public/en",
+          "quote": "The applications are available in Drugs Control Department, palace Road Bangalore"
+        }
+      ],
+      "office": {
+        "text": "Drugs Control Department, Government of Karnataka",
+        "sourceUrl": "https://drugs.karnataka.gov.in/26/general-public/en",
+        "quote": "Drugs Control Department"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "localName": "New LT connection (BESCOM, Bengaluru region)",
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "BESCOM - apply online for LT new connection",
+          "url": "https://bescom.karnataka.gov.in/english",
+          "sourceUrl": "https://bescom.karnataka.gov.in/english",
+          "quote": "ಎಲ್ ಟಿ ಹೊಸ ಸಂಪರ್ಕ ಮತ್ತು ಇತರ ಸೇವೆಗಳಿಗಾಗಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅರ್ಜಿ"
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Issue of Encumbrance Certificate (Kaveri online EC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kaveri Online (EC)",
+          "url": "https://kaverionline.karnataka.gov.in",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Issue%20of%20Encumbrance%20Certificate%20-%20Stamps%20and%20Registration.html",
+          "quote": "To apply online click here."
+        }
+      ],
+      "office": {
+        "text": "Department of Stamps and Registration",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Issue%20of%20Encumbrance%20Certificate%20-%20Stamps%20and%20Registration.html",
+        "quote": "Issue of Encumbrance Certificate - Stamps and Registration"
+      },
+      "fees": [
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "application fee on Seva Sindhu (search fees may be extra)",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Issue%20of%20Encumbrance%20Certificate%20-%20Stamps%20and%20Registration.html",
+          "quote": "Application Fee : RS 10"
+        }
+      ]
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate (EWS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Income and Asset Certificate (EWS)",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Income and Asset Certificate(EWS) 40 21"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Income and Asset Certificate(EWS) 40 21"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "office": {
+        "text": "Karnataka State Fire and Emergency Services",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/Application%20for%20No%20Objection%20Certificate%20(High%20rise%20Building)%20-%20Fire%20&%20Emergency.html",
+        "quote": "Fire & Emergency"
+      },
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge per sq.m, non-residential and other high-rise (minimum Rs 5,00,000)",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/Application%20for%20No%20Objection%20Certificate%20(High%20rise%20Building)%20-%20Fire%20&%20Emergency.html",
+          "quote": "Rs.60/- per sq.mtr or Rs.5,00,000/- which ever is high"
+        }
+      ],
+      "timeLimit": {
+        "days": 60,
+        "basis": "working days on Seva Sindhu, for high-rise buildings",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/Application%20for%20No%20Objection%20Certificate%20(High%20rise%20Building)%20-%20Fire%20&%20Emergency.html",
+        "quote": "Service Time: 60 Working Days"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Income Certificate",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Income Certificate 40 21"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Income Certificate 40 21"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Karnataka Sarathi (Parivahan)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KA",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KA",
+          "quote": "Apply for Driving Licence"
+        }
+      ],
+      "timeLimit": {
+        "days": 5,
+        "basis": "Sakala list, Transport Department",
+        "sourceUrl": "https://transport.karnataka.gov.in/38/sakala-services/en",
+        "quote": "International Driving Permit 5"
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Land conversion (agricultural to non-agricultural)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Revenue Department services - land conversion (create an account)",
+          "url": "https://rdservices.karnataka.gov.in/",
+          "sourceUrl": "https://rdservices.karnataka.gov.in/",
+          "quote": "create a account and can apply for land conversion"
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Surviving Family Members Certificate (probable equivalent)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Surviving Family Members Certificate",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Surviving Family Members Certificate 40 14"
+        }
+      ],
+      "timeLimit": {
+        "days": 14,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Surviving Family Members Certificate 40 14"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Registration of marriage under Hindu Marriage Act, 1955 (Kaveri)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kaveri Online (Stamps and Registration)",
+          "url": "https://kaverionline.karnataka.gov.in",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/Registration%20of%20marriage%20under%20Hindu%20Marriage%20Act,%201955%20-%20Stamps%20and%20Registration.html",
+          "quote": "Registration of marriage under Hindu Marriage Act, 1955 - Stamps and Registration"
+        }
+      ],
+      "office": {
+        "text": "Department of Stamps and Registration (Sub-Registrar)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/Registration%20of%20marriage%20under%20Hindu%20Marriage%20Act,%201955%20-%20Stamps%20and%20Registration.html",
+        "quote": "Registration of marriage under Hindu Marriage Act, 1955 - Stamps and Registration"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Karnataka State Pollution Control Board",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Consent%20for%20Establishment%20Consent%20for%20Expansion%20Applications-Green%20Category%20-%20Karnataka%20State%20Pollution%20Control%20Board%20(KSPCB).html",
+        "quote": "Karnataka State Pollution Control Board (KSPCB)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "service time on Seva Sindhu, green-category consent to establish or expand",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Consent%20for%20Establishment%20Consent%20for%20Expansion%20Applications-Green%20Category%20-%20Karnataka%20State%20Pollution%20Control%20Board%20(KSPCB).html",
+        "quote": "Service Time (Days):30"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "Non creamy layer Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Non creamy layer Certificate",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Non creamy layer Certificate 40 7"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Non creamy layer Certificate 40 7"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC Certificate (Central) / Caste Certificate (Cat-A)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, OBC Certificate (Central)",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "OBC Certificate (Central) 40 21"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "OBC Certificate (Central) 40 21"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "KKisan licence portal (Agriculture Department)",
+          "url": "https://kkisan.karnataka.gov.in/License/Home.aspx",
+          "sourceUrl": "https://kkisan.karnataka.gov.in/License/Home.aspx",
+          "quote": "kkisan.karnataka.gov.in/License"
+        }
+      ]
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Police Clearance Certificate for going abroad (Visa for studies) / foreign nationals",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Police Clearance Certificate",
+          "url": "https://sevasindhuservices.karnataka.gov.in/directApply.do?serviceId=288",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/visa%20for%20abroad%20police%20clearance.html",
+          "quote": "Application Fee : Rs 1000"
+        }
+      ],
+      "office": {
+        "text": "Karnataka State Police",
+        "sourceUrl": "https://ksp.karnataka.gov.in/page/FAQ/Online+Police+Services/en",
+        "quote": "Police Clearance Certificate for going abroad (Visa for studies)/ Police Clearance Certificate for Foreign Nationals"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "application fee",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/visa%20for%20abroad%20police%20clearance.html",
+          "quote": "Application Fee : Rs 1000"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge at Grama One / B1 / K1 centre",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/visa%20for%20abroad%20police%20clearance.html",
+          "quote": "Service Charge (Grama one| B1| K1) :Rs 30"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "service time on Seva Sindhu",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/visa%20for%20abroad%20police%20clearance.html",
+        "quote": "Service Time (Days) : 10"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Karnataka Professional Tax portal (Commercial Taxes Department)",
+          "url": "https://ptax.karnataka.gov.in/",
+          "sourceUrl": "https://ptax.karnataka.gov.in/FAQ",
+          "quote": "their employer is responsible for deduction and payment of professional tax"
+        }
+      ],
+      "office": {
+        "text": "Commercial Taxes Department, Government of Karnataka",
+        "sourceUrl": "https://ptax.karnataka.gov.in/FAQ",
+        "quote": "levied by the state government"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Khatha change / Bhoomi online mutation",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Revenue Department services - Bhoomi online mutation",
+          "url": "https://rdservices.karnataka.gov.in/",
+          "sourceUrl": "https://rdservices.karnataka.gov.in/",
+          "quote": "Citizen can apply for khatha change online."
+        }
+      ]
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Transfer for Ownership (Transport Department)",
+          "url": "https://sevasindhu.karnataka.gov.in/category/Transfer%20for%20Ownership%20-%20Transport%20Department.html",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Transfer%20for%20Ownership%20-%20Transport%20Department.html",
+          "quote": "To apply online click"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Karnataka",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Transfer%20for%20Ownership%20-%20Transport%20Department.html",
+        "quote": "Transfer for Ownership - Transport Department"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Karnataka RERA - Project Registration",
+          "url": "https://rera.karnataka.gov.in/home?language=en",
+          "sourceUrl": "https://rera.karnataka.gov.in/home?language=en",
+          "quote": "Project Registration"
+        }
+      ],
+      "office": {
+        "text": "Karnataka Real Estate Regulatory Authority, Mission Road, Bengaluru",
+        "sourceUrl": "https://rera.karnataka.gov.in/home?language=en",
+        "quote": "KARNATAKA REAL ESTATE REGULATORY AUTHORITY"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Caste Certificate (SC/ST)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nadakacheri portal",
+          "url": "https://nadakacheri.karnataka.gov.in/ajsk",
+          "sourceUrl": "https://koppal.nic.in/en/service/certificates-ajsk/",
+          "quote": "Visit: https://nadakacheri.karnataka.gov.in/ajsk"
+        }
+      ],
+      "office": {
+        "text": "Deputy Tahsildar, Revenue Department (Atalji Janasnehi Kendra)",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Procedure",
+        "quote": "Approval of various certificates which was the exclusive domain of the Tahsildars has been delegated to the Deputy Tahsildars."
+      },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge, Caste Certificate (SC/ST)",
+          "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+          "quote": "Caste Certificate (SC/ST) 40 21"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Sakala stipulated timeline, working days",
+        "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
+        "quote": "Caste Certificate (SC/ST) 40 21"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "KKisan licence portal (Agriculture Department)",
+          "url": "https://kkisan.karnataka.gov.in/License/Home.aspx",
+          "sourceUrl": "https://kkisan.karnataka.gov.in/License/Home.aspx",
+          "quote": "kkisan.karnataka.gov.in/License"
+        }
+      ],
+      "office": {
+        "text": "Additional Director of Agriculture (Organic Farming), Head Office, Bengaluru (seed dealer licence)",
+        "sourceUrl": "https://kkisan.karnataka.gov.in/License/Home.aspx",
+        "quote": "Additional Director of Agriculture (Organic Farming)"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Card",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Application for Senior Citizen Card",
+          "url": "https://sevasindhuservices.karnataka.gov.in/directApply.do?serviceId=3",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Application%20for%20Senior%20Citizen%20Card%20-%20Department%20for%20Empowerment%20of%20Differently%20Abled%20and%20Senior%20Citizen.html",
+          "quote": "Application for Senior Citizen Card - Department for Empowerment of Differently Abled and Senior Citizen"
+        }
+      ],
+      "office": {
+        "text": "Department for Empowerment of Differently Abled and Senior Citizen",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Application%20for%20Senior%20Citizen%20Card%20-%20Department%20for%20Empowerment%20of%20Differently%20Abled%20and%20Senior%20Citizen.html",
+        "quote": "Department for Empowerment of Differently Abled and Senior Citizen"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Application%20for%20Senior%20Citizen%20Card%20-%20Department%20for%20Empowerment%20of%20Differently%20Abled%20and%20Senior%20Citizen.html",
+          "quote": "Application Fee : Rs 0"
+        },
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "service charge at Grama One / B1 / K1 centre",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Application%20for%20Senior%20Citizen%20Card%20-%20Department%20for%20Empowerment%20of%20Differently%20Abled%20and%20Senior%20Citizen.html",
+          "quote": "Service Charge (Grama one| B1| K1) :Rs 40"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "service time on Seva Sindhu",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Application%20for%20Senior%20Citizen%20Card%20-%20Department%20for%20Empowerment%20of%20Differently%20Abled%20and%20Senior%20Citizen.html",
+        "quote": "Service Time (Days) : 21"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour Department, Government of Karnataka",
+        "sourceUrl": "https://karmikaspandana.karnataka.gov.in/info-2/Sakala+Services/en",
+        "quote": "Registration under the Karnataka Shops and Commercial Establishments Act, 1961"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Sakala list, Labour Department (renewal 10 days)",
+        "sourceUrl": "https://karmikaspandana.karnataka.gov.in/info-2/Sakala+Services/en",
+        "quote": "Registration under the Karnataka Shops and Commercial Establishments Act, 1961 | 7 Days"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Registration of Societies under Section 8, Karnataka Societies Registration Act 1960",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Co-operation - Society Registration portal",
+          "url": "https://societyreg.karnataka.gov.in/Home/PreRegister",
+          "sourceUrl": "https://societyreg.karnataka.gov.in/Home/PreRegister",
+          "quote": "Section 8 of the Karnataka Societies Registration Act 1960"
+        }
+      ],
+      "office": {
+        "text": "District Registrar of Co-operative Societies",
+        "sourceUrl": "https://sahakarasindhu.karnataka.gov.in/page/SOCIETIES+AND+ASSOCIATIONS/en",
+        "quote": "the powers of implementation of the Act has been delegated to District Registrars of Co-operative Societies"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration fee, general society within BMRDA limits",
+          "sourceUrl": "https://societyreg.karnataka.gov.in/Home/PreRegister",
+          "quote": "Rs 1000/- for general societies in BMRDA limits and Rs500 in other places"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "registration fee, general society in other places",
+          "sourceUrl": "https://societyreg.karnataka.gov.in/Home/PreRegister",
+          "quote": "Rs 1000/- for general societies in BMRDA limits and Rs500 in other places"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sakala-style delivery time shown on portal",
+        "sourceUrl": "https://societyreg.karnataka.gov.in/Home/PreRegister",
+        "quote": "Delivery Time (Days) : 30"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Labour Department, Karnataka (Registrar of Trade Unions)",
+          "sourceUrl": "https://karmikaspandana.karnataka.gov.in/info-2/Sakala+Services/en",
+          "quote": "Registration under the Trade Union Act,1926"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner Office / Labour Department, Karnataka",
+        "sourceUrl": "https://karmikaspandana.karnataka.gov.in/info-2/Sakala+Services/en",
+        "quote": "Sakala Services - Labour Commissioner Office"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sakala list, Labour Department",
+        "sourceUrl": "https://karmikaspandana.karnataka.gov.in/info-2/Sakala+Services/en",
+        "quote": "Registration under the Trade Union Act,1926 | 30 Days"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Renewal Fitness Certificate (TR)",
+          "url": "https://sevasindhu.karnataka.gov.in/category/Renewal%20Fitness%20Certificate%20(TR)%20-%20Transport%20Department.html",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Renewal%20Fitness%20Certificate%20(TR)%20-%20Transport%20Department.html",
+          "quote": "Renewal Fitness Certificate (TR) - Transport Department"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Karnataka",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Renewal%20Fitness%20Certificate%20(TR)%20-%20Transport%20Department.html",
+        "quote": "Renewal Fitness Certificate (TR) - Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "renewal fitness fee for transport vehicles; certificate fee Rs 200 is additional",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Renewal%20Fitness%20Certificate%20(TR)%20-%20Transport%20Department.html",
+          "quote": "RS 600 + CERTIFIACTE FEE 200"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Sakala list, Transport Department",
+        "sourceUrl": "https://transport.karnataka.gov.in/38/sakala-services/en",
+        "quote": "Renewal of Fitness Certificate(TR) 15"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Registration of Vehicle (Transport Department)",
+          "url": "https://sevasindhu.karnataka.gov.in/category/Registration%20of%20Vehicle%20-%20Transport%20Department.html",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Registration%20of%20Vehicle%20-%20Transport%20Department.html",
+          "quote": "To apply online click here"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Karnataka",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Registration%20of%20Vehicle%20-%20Transport%20Department.html",
+        "quote": "Registration of Vehicle - Transport Department"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "localName": "BWSSB new water connection (SAJALA portal)",
+      "scope": "CITY:Bengaluru",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "BWSSB online water connection (SAJALA)",
+          "url": "https://owcv2.bwssb.gov.in/consumer",
+          "sourceUrl": "https://owcv2.bwssb.gov.in/consumer",
+          "quote": "Make payment to buy the Application form"
+        }
+      ],
+      "office": {
+        "text": "Bangalore Water Supply and Sewerage Board (BWSSB)",
+        "sourceUrl": "https://owcv2.bwssb.gov.in/consumer",
+        "quote": "BWSSB - Bangalore Water Supply and Sewerage Board"
+      }
+    }
+  }
+}

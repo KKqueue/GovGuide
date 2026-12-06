@@ -13,5 +13,6 @@ public record TrackingRecord(
         LocalDate completionDate,
         String notes,
         String trackingLink,
+        String referenceNumber,
         long revision) {
 }

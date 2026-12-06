@@ -120,7 +120,7 @@
     },
     {
       "requirementCode": "BPA_REQ_FIRE_NOC",
-      "kind": "MANDATORY",
+      "kind": "CONDITIONAL",
       "blocking": true,
       "appliesWhen": {
         "all": ["BPA_ROUTE_SELECTED"]

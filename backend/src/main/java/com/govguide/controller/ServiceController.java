@@ -41,4 +41,10 @@ public class ServiceController {
     public ApiResponse<JsonNode> getService(@PathVariable String serviceCode) {
         return ApiResponse.ok(catalogueService.getServiceForApi(serviceCode));
     }
+
+    /** One state's place to apply, fees, office and time limit for a service it runs; 404 when not yet researched. */
+    @GetMapping("/{serviceCode}/states/{stateCode}")
+    public ApiResponse<JsonNode> getStateVersion(@PathVariable String serviceCode, @PathVariable String stateCode) {
+        return ApiResponse.ok(catalogueService.getStateVersion(serviceCode, stateCode));
+    }
 }

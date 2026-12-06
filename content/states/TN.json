@@ -1,0 +1,721 @@
+{
+  "stateCode": "TN",
+  "name": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+  },
+  "checkedOn": "2026-12-06",
+  "services": {
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Local registrar of the area where the birth occurred (Sanitary Inspector in corporation/municipality, Village Administrative Officer in village panchayat)",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "Village Panchayats | Village Administrative Officer"
+        }
+      ],
+      "office": {
+        "text": "Local registrar (Sanitary Inspector for Corporation/Municipality; Village Administrative Officer for village panchayat). Chief Registrar: Director of Public Health and Preventive Medicine",
+        "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+        "quote": "Corporation | Sanitary Inspector"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration if reported within 21 days of the birth",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "The normal period of 21 days (from the date of occurrence) has been prescribed"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "late fee, 21 to 30 days after the birth",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "21 Days to 30 Days | Rs. 100/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "late fee, after 30 days up to 1 year (needs written permission of the prescribed officer)",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "Written permission of the Officer prescribed and on payment of late fee of Rs. 200/-."
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "late fee, after 1 year (needs order of an Executive Magistrate)",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "on payment of late fee of Rs. 500/-."
+        }
+      ]
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Community Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai portal (tnesevai.tn.gov.in), service REV-101",
+          "url": "https://tnesevai.tn.gov.in/Default.aspx",
+          "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
+          "quote": "REV-101 Community certificate"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Arasu e-Sevai centre / CSC; checklist includes photo, address proof, father/mother/sibling community certificate, self-declaration",
+          "sourceUrl": "https://chennai.nic.in/?p=23134",
+          "quote": "e-District Revenue Services was rolled out in Chennai District on 24.02.2014."
+        }
+      ],
+      "office": {
+        "text": "Revenue Department (taluk office); issued through the e-District system",
+        "sourceUrl": "https://chennai.nic.in/?p=23134",
+        "quote": "e-District Revenue Services was rolled out in Chennai District on 24.02.2014."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "department charge",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-101 | Community Certificate | 0 | 60"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-101 | Community Certificate | 0 | 60"
+        }
+      ]
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Local registrar of the area where the death occurred",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "Municipality, Township | Sanitary Inspector"
+        }
+      ],
+      "office": {
+        "text": "Local registrar (Sanitary Inspector / Village Administrative Officer); Chief Registrar is Director of Public Health and Preventive Medicine",
+        "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+        "quote": "Village Panchayats | Village Administrative Officer"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration within 21 days of the death",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "The normal period of 21 days (from the date of occurrence) has been prescribed"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "late fee 21 to 30 days",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "21 Days to 30 Days | Rs. 100/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "late fee after 30 days up to 1 year",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "Written permission of the Officer prescribed and on payment of late fee of Rs. 200/-."
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "late fee after 1 year",
+          "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
+          "quote": "on payment of late fee of Rs. 500/-."
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Nativity Certificate (also Residence Certificate, REV-116)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai portal, Nativity certificate REV-102 (Residence certificate is REV-116)",
+          "url": "https://tnesevai.tn.gov.in/Default.aspx",
+          "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
+          "quote": "REV-102 Nativity certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre for Nativity Certificate (department charge 0)",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-102 | Nativity Certificate | 0 | 60"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (Tamil Nadu), as directed by TN Transport Department",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_driving",
+          "quote": "Apply application in new driving license services in Parivahan Website."
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (Tamil Nadu)",
+          "url": "https://sarathi.parivahan.gov.in/",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_renewal_drivinglicence",
+          "quote": "Applicant who wants to renewal of his / her license, has to apply in online."
+        }
+      ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "e-Sevai service charge for registration (EMP-503)",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "EMP-503 | Application for Registration | 0 | 60"
+        },
+        {
+          "amount": 15,
+          "unit": "INR",
+          "covers": "e-Sevai service charge for renewal (EMP-504)",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "EMP-504 | Application for Renewal | 0 | 15"
+        }
+      ]
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "NOC/Fire License link on the TN Fire and Rescue Services site (leads to the Tamil Nadu single window portal)",
+          "url": "https://tnswp.com/DIGIGOV/swp-tnswp.jsp",
+          "sourceUrl": "https://www.tnfrs.tn.gov.in/?p=7179",
+          "quote": "NOC/Fire License"
+        }
+      ]
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai portal, service REV-103",
+          "url": "https://tnesevai.tn.gov.in/Default.aspx",
+          "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
+          "quote": "REV-103 Income Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "department charge",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-103 | Income Certificate | 0 | 60"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-103 | Income Certificate | 0 | 60"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge for Agricultural Income Certificate (REV-106)",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-106 | Agricultural Income Certificate | 0 | 60"
+        }
+      ]
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (Tamil Nadu)",
+          "url": "https://sarathi.parivahan.gov.in/",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_idp_drivinglicence",
+          "quote": "பன்னாட்டு ஓட்டுநர் உரிமம் விண்ணப்பிக்க ஆன்லைன் விண்ணப்பப் படிவம் : https://sarathi.parivahan.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO)",
+        "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_idp_drivinglicence",
+        "quote": "is issued by the RTO"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 7,
+          "unit": "percent",
+          "covers": "stamp duty on sale (conveyance), on market value",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Conveyance (Sale): stamp duty 7% of market value"
+        },
+        {
+          "amount": 2,
+          "unit": "percent",
+          "covers": "registration fee on sale, on market value",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Registration fee: 2% of market value"
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai portal, service REV-114",
+          "url": "https://tnesevai.tn.gov.in/Default.aspx",
+          "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
+          "quote": "REV-114 Legal Heir Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre (e-District revenue services; department charge 0)",
+          "sourceUrl": "https://madurai.nic.in/e-governance/",
+          "quote": "Revenue certificates (e-District, 20 services, charge 60 each)"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "Hindu marriage registration (excluding temple fees)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Hindu: registration Rs 100"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "Tamil Nadu Registration of Marriages Act, if presented within 90 days (Rs 150 within a further 60 days; Rs 1,150 after 150 days)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Tamil Nadu: Rs 100 if presented within 90 days of marriage"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "Special Marriage Act, for solemnizing or registering (Rs 3 per notice)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Special Marriage: Rs 3 for each notice, Rs 10 for solemnizing or registering"
+        }
+      ]
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Department of Geology and Mining application forms (quarry lease, Appendix III-A and others)",
+          "url": "https://tnmines.tn.gov.in/application-form.php",
+          "sourceUrl": "https://tnmines.tn.gov.in/application-form.php",
+          "quote": "APPENDIX-III-A - APPLICATION FOR GRANT OF QUARRY LEASE"
+        }
+      ]
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Assistant Director (Publication), Commissionerate of Stationery and Printing, 110 Anna Salai, Chennai-600 002 (form free from the office)",
+          "sourceUrl": "https://www.stationeryprinting.tn.gov.in/servicetopublic.html",
+          "quote": "The Assistant Director (Publication), Commissionerate of Stationery and Printing, 110, Anna Salai, Chennai-600 002"
+        }
+      ],
+      "office": {
+        "text": "Commissionerate of Stationery and Printing (Publication wing), Chennai",
+        "sourceUrl": "https://www.stationeryprinting.tn.gov.in",
+        "quote": "FOR NAME CHANGE ENQUIRY PLEASE CONTACT: 044-28544414, 28520038, 28520039, 28520040"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Other Backward Classes (OBC) Certificate",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai portal, service REV-115",
+          "url": "https://tnesevai.tn.gov.in/Default.aspx",
+          "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
+          "quote": "REV-115 Other Backward Classes (OBC) Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre (e-District revenue services; department charge 0)",
+          "sourceUrl": "https://madurai.nic.in/e-governance/",
+          "quote": "Revenue certificates (e-District, 20 services, charge 60 each)"
+        }
+      ]
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "stamp duty, general POA to sell immovable property to a non-family agent (registration also 1%)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "non-family member: stamp duty 1% and registration 1% of market value"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "stamp duty, general POA to sell immovable property to a family member (registration Rs 2,000)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "family member: stamp duty Rs 1,000 and registration Rs 2,000"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "stamp duty, general POA for movable property and other purposes (registration Rs 500)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "movable property and other purposes: stamp duty Rs 1,000 and registration Rs 500"
+        }
+      ]
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Patta Transfer (Tamil Nilam)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nilam citizen portal (patta transfer, with or without subdivision)",
+          "url": "https://tamilnilam.tn.gov.in/citizen/",
+          "sourceUrl": "https://ranipet.nic.in/e-governance/",
+          "quote": "Citizen Portal Tamilnilam"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "e-Sevai / CSC centres",
+          "sourceUrl": "https://ranipet.nic.in/e-governance/",
+          "quote": "CSC -Tamilnilam login"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "department charge",
+          "sourceUrl": "https://ranipet.nic.in/e-governance/",
+          "quote": "Department charge: Rs 0 for each service listed."
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge for full field, joint or subdivision patta transfer",
+          "sourceUrl": "https://ranipet.nic.in/e-governance/",
+          "quote": "Rs 60 for Full Field Patta Transfer, Joint Patta Transfer, and Subdivision"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "extract of A-register (Areg) or Chitta",
+          "sourceUrl": "https://madurai.nic.in/e-governance/",
+          "quote": "Extract of Areg: 25"
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "New Smart Family Card",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TNPDS public portal tnpds.gov.in or Arasu e-Sevai centres",
+          "url": "https://www.tnpds.gov.in",
+          "sourceUrl": "https://ariyalur.nic.in/civil-supplies-and-consumer-protection/",
+          "quote": "Issue of new cards 15 Days E-sevai centers and Public Portal www.tnpds.gov.in"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "department charge for Apply for New Card (PDS-501)",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "PDS-501 | Apply for New Card | 0 | 60"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre for new card",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "PDS-501 | Apply for New Card | 0 | 60"
+        }
+      ]
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "office": {
+        "text": "RTO (RTA) concerned, or STA for some classes",
+        "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
+        "quote": "Owner of the vehicle submitted all documents with fees paid in the concerned Regional transport office/unit office."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "transfer of ownership, motor cycle (plus Rs 25 service charge)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
+          "quote": "Motor Cycle | 150 | 25"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "transfer, three wheeler/quadricycle/LMV (plus Rs 25 service charge)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
+          "quote": "Three Wheeler/Quadric cycle/LMV | 300 | 25"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "transfer, transport / MGV / MPV (plus Rs 25 service charge)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
+          "quote": "Transport | 500 | 25"
+        },
+        {
+          "amount": 750,
+          "unit": "INR",
+          "covers": "transfer, HGV/HPV (plus Rs 25 service charge)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
+          "quote": "HGV / HPV | 750 | 25"
+        }
+      ]
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Real Estate Regulatory Authority (TNRERA)",
+          "url": "https://rera.tn.gov.in/",
+          "sourceUrl": "https://rera.tn.gov.in/cms/sitemap.php",
+          "quote": "Applications for Registration of Buildings and Normal Layouts will be received only through online from 01.03.2024."
+        }
+      ]
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Community Certificate (no separate SC/ST service in the e-Sevai list)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai portal, Community certificate (REV-101); the portal's service list shows no separate SC/ST certificate",
+          "url": "https://tnesevai.tn.gov.in/Default.aspx",
+          "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
+          "quote": "REV-101 Community certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at an e-Sevai centre for Community Certificate (department charge 0)",
+          "sourceUrl": "https://it.tn.gov.in/en/node/162",
+          "quote": "REV-101 | Community Certificate | 0 | 60"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department portal, Tamil Nadu Shops and Establishments Act registration",
+          "url": "https://labour.tn.gov.in/services/shop-establishments/registration",
+          "sourceUrl": "https://labour.tn.gov.in/services/shop-establishments/registration",
+          "quote": "THE TAMIL NADU SHOPS AND ESTABLISHMENTS ACT, 1947 - REGISTRATION"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Government of Tamil Nadu",
+        "sourceUrl": "https://labour.tn.gov.in/services/shop-establishments/registration",
+        "quote": "This portal belongs to Labour Department, Government of Tamil Nadu, India."
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TNREGINET portal, Registration of Society (menu)",
+          "url": "https://tnreginet.gov.in/portal/?UserLocaleID=en",
+          "sourceUrl": "https://tnreginet.gov.in/portal/?UserLocaleID=en",
+          "quote": "Registration of Society"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 4000,
+          "unit": "INR",
+          "covers": "registration of a society",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "For Registration of a society"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "filing any document in the society's first financial year",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "For filing of any document during the first financial year of the society."
+        }
+      ]
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 7,
+          "unit": "percent",
+          "covers": "stamp duty on sale deed, on market value",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Conveyance (Sale): stamp duty 7% of market value"
+        }
+      ]
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "registration fee on corpus fund for a Declaration of Trust",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "1% on the corpus fund."
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "stamp duty on Declaration of Trust (if property involved it is treated as sale)",
+          "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
+          "quote": "Declaration of Trust (if property is there, it would be considered as sale)"
+        }
+      ]
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Tamil Nadu); then vehicle inspection",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_fitness",
+          "quote": "the owner can produce the vehicle for inspection by competent authority"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Tamil Nadu) termination of hypothecation",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
+          "quote": "Apply with Form 35, NOC from Financier with Original RC, IC, PUC and tax submitted in relevant registered office."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "termination of hypothecation, two-wheelers (plus Rs 25 service charge)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_termination",
+          "quote": "Fee is Rs. 500 and Service Charge is Rs.25/-."
+        }
+      ]
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (dealer login) for Tamil Nadu",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
+          "quote": "Dealer may apply on behalf of the owner of the vehicle."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Inspection at registering authority (RTO/MVI)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
+          "quote": "Vehicle should be produced for inspection at registering authority."
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Chennai",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "CMWSSB website: applicant login, select connection type, upload documents (up to G+2/S+2 can register and pay online)",
+          "url": "https://cmwssb.tn.gov.in",
+          "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
+          "quote": "create an applicant login, select the connection type and building category, upload documents, and submit"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "CMWSSB Head Office, Area Office or Depot Office (forms free)",
+          "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
+          "quote": "Application forms at free of cost"
+        }
+      ],
+      "office": {
+        "text": "Chennai Metropolitan Water Supply and Sewerage Board (CMWSSB); Depot Engineer inspects, Area Engineer approves",
+        "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
+        "quote": "A Depot Engineer handles inspection and processing, and an Area Engineer approves."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application form (free); connection charges are self-assessed by built-up area and building category",
+          "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
+          "quote": "Application forms at free of cost"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "CMWSSB citizen's charter (work order within 5 days of registration)",
+        "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
+        "quote": "Connections are effected within 15 days from the date of registration of application on its merit"
+      }
+    }
+  }
+}

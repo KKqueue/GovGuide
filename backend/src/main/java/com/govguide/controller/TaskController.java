@@ -5,6 +5,7 @@ import com.govguide.dto.ChecklistUpdateRequest;
 import com.govguide.dto.CreateChildTaskRequest;
 import com.govguide.dto.CreateTaskRequest;
 import com.govguide.dto.TaskResponse;
+import com.govguide.dto.UpdateAnswersRequest;
 import com.govguide.service.ChecklistTaskService;
 import jakarta.validation.Valid;
 import java.util.List;
@@ -65,5 +66,13 @@ public class TaskController {
             Authentication authentication,
             @Valid @RequestBody ChecklistUpdateRequest request) {
         return ApiResponse.ok(taskService.updateChecklist(taskId, itemId, request, authentication.getName()));
+    }
+
+    @PatchMapping("/{taskId}/answers")
+    public ApiResponse<TaskResponse> updateAnswers(
+            @PathVariable String taskId,
+            Authentication authentication,
+            @Valid @RequestBody UpdateAnswersRequest request) {
+        return ApiResponse.ok(taskService.updateAnswers(taskId, request, authentication.getName()));
     }
 }

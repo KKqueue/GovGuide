@@ -139,7 +139,7 @@
     },
     {
       "requirementCode": "VR_REQ_PAN_CARD",
-      "kind": "MANDATORY",
+      "kind": "CONDITIONAL",
       "blocking": true,
       "appliesWhen": {
         "all": [

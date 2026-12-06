@@ -21,6 +21,7 @@ WORKDIR /app
 COPY --from=backend-build /app/backend/target/*.jar app.jar
 COPY --from=frontend-build /app/dist /app/frontend
 COPY content/services content/services
+COPY content/states content/states
 RUN mkdir -p /app/data
 ENV GOVGUIDE_CONTENT_ROOT=/app/content/services
 EXPOSE 8080

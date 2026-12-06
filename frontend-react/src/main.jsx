@@ -26,6 +26,16 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
+    const firstVisit = !navigator.serviceWorker.controller;
     navigator.serviceWorker.register("/sw.js").catch(() => {});
+    if (firstVisit) {
+      // This page started loading services before the worker ran, so they pass it by: send the address of
+      // everything it loads, what is still on its way included. The worker keeps only the public service data.
+      navigator.serviceWorker.ready.then((registration) => {
+        new PerformanceObserver((loaded) => {
+          registration.active?.postMessage({ type: "loaded", urls: loaded.getEntries().map((entry) => entry.name) });
+        }).observe({ type: "resource", buffered: true });
+      }).catch(() => {});
+    }
   });
 }

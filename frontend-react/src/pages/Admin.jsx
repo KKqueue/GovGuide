@@ -3,6 +3,7 @@ import { useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
 import { fetchAdminStats, fetchAdminUsers, fetchAdminFeedback, fetchAdminReviews } from "../api/services";
 import { codeToName } from "../utils/serviceNames";
+import { stateName } from "../i18n/states";
 
 const TABS = [
   { key: "Dashboard", icon: "M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" },
@@ -189,6 +190,40 @@ function DashboardTab({ stats }) {
                 </div>
               ))}
             </div>
+          </div>
+        )}
+
+        {stats.accounts && (
+          <div className="admin-card">
+            <div className="admin-card-header">
+              <h3>Who signs up</h3>
+            </div>
+            <div className="admin-type-grid">
+              {[
+                ["Individuals", stats.accounts.individuals],
+                ["Agencies", stats.accounts.agencies],
+                ["Not answered yet", stats.accounts.notAnswered],
+                ["Agencies wanting news", stats.accounts.agenciesWantingNews],
+              ].map(([label, count]) => (
+                <div key={label} className="admin-type-card">
+                  <span className="admin-type-count">{count.toLocaleString()}</span>
+                  <span className="admin-type-label">{label}</span>
+                </div>
+              ))}
+            </div>
+            {stats.accounts.byState?.length > 0 && (
+              <div className="admin-service-bars">
+                {stats.accounts.byState.slice(0, 10).map((s) => (
+                  <div key={s.state} className="admin-sbar">
+                    <div className="admin-sbar-head">
+                      <span className="admin-sbar-name">{stateName(s.state, "en")}</span>
+                      <span className="admin-sbar-count">{s.count.toLocaleString()}</span>
+                    </div>
+                    <div className="admin-bar"><div className="admin-bar-fill" style={{ width: `${(s.count / stats.accounts.byState[0].count) * 100}%` }} /></div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         )}
 

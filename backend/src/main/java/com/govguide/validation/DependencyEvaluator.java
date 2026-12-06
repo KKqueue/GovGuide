@@ -10,6 +10,10 @@ import java.util.Set;
 /** Evaluates the constrained requirement expressions used by service content. */
 public final class DependencyEvaluator {
 
+    /** What a condition may ask about: the person, their application, and what the application is for. */
+    private static final Set<String> SCOPES = Set.of("applicant", "workflow", "company", "business", "enterprise",
+            "establishment", "employee", "beneficiary", "property", "transaction", "vehicle", "event");
+
     private DependencyEvaluator() {
     }
 
@@ -57,8 +61,9 @@ public final class DependencyEvaluator {
         if (condition == null || condition.field() == null || condition.operator() == null) {
             throw new IllegalArgumentException("Condition field and operator are required");
         }
-        if (!(condition.field().startsWith("applicant.") || condition.field().startsWith("workflow."))) {
-            throw new IllegalArgumentException("Condition field must be applicant- or workflow-scoped");
+        int dot = condition.field().indexOf('.');
+        if (dot <= 0 || !SCOPES.contains(condition.field().substring(0, dot))) {
+            throw new IllegalArgumentException("Condition field must start with one of " + SCOPES);
         }
         if (!Set.of("EQUALS", "NOT_EQUALS", "LESS_THAN", "GREATER_THAN", "IN_SET")
                 .contains(condition.operator())) {

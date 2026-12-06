@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
 import { useLanguage } from "../hooks/useLanguage";
@@ -37,8 +37,14 @@ export default function Auth({ tab: initialTab = "signin" }) {
   // Tells the service page to open the checklist the person was trying to open.
   const returnState = location.state?.startChecklist ? { startChecklist: true } : undefined;
 
+  // Set while a sign-up finishes: the new account goes to the welcome step, not straight back.
+  const justSignedUp = useRef(false);
+
   useEffect(() => {
-    if (user) { navigate(returnTo, { replace: true, state: returnState }); return; }
+    if (user) {
+      if (!justSignedUp.current) navigate(returnTo, { replace: true, state: returnState });
+      return;
+    }
     document.title = activeTab === "signup" ? `${t("auth_sign_up")} — ${t("app_name")}` : `${t("auth_sign_in")} — ${t("app_name")}`;
     if (sessionExpired && activeTab === "signin" && !status) setStatus(t("session_expired_msg"));
     return () => { document.title = t("app_name"); };
@@ -75,11 +81,13 @@ export default function Auth({ tab: initialTab = "signin" }) {
     }
     setLoading(true);
     setStatus("");
+    justSignedUp.current = true;
     try {
       await signUp(username, password);
       showToast(t("account_created_toast"), "success");
-      navigate(returnTo, { replace: true, state: returnState });
+      navigate("/welcome", { replace: true, state: { returnTo, returnState } });
     } catch (err) {
+      justSignedUp.current = false;
       setStatus(err.message);
     } finally {
       setLoading(false);

@@ -4,6 +4,8 @@ import com.govguide.dto.ApiResponse;
 import com.govguide.persistence.FeedbackPersistence;
 import com.govguide.persistence.FeedbackRecord;
 import com.govguide.persistence.GovGuideUserManager;
+import com.govguide.persistence.ProfilePersistence;
+import com.govguide.persistence.ProfileRecord;
 import com.govguide.persistence.ReviewPersistence;
 import com.govguide.persistence.ReviewRecord;
 import com.govguide.persistence.TaskPersistence;
@@ -27,15 +29,18 @@ public class AdminController {
     private final TaskPersistence taskPersistence;
     private final FeedbackPersistence feedbackPersistence;
     private final ReviewPersistence reviewPersistence;
+    private final ProfilePersistence profilePersistence;
 
     public AdminController(GovGuideUserManager userManager,
                            TaskPersistence taskPersistence,
                            FeedbackPersistence feedbackPersistence,
-                           ReviewPersistence reviewPersistence) {
+                           ReviewPersistence reviewPersistence,
+                           ProfilePersistence profilePersistence) {
         this.userManager = userManager;
         this.taskPersistence = taskPersistence;
         this.feedbackPersistence = feedbackPersistence;
         this.reviewPersistence = reviewPersistence;
+        this.profilePersistence = profilePersistence;
     }
 
     @GetMapping("/stats")
@@ -85,8 +90,29 @@ public class AdminController {
         result.put("topServices", topServices);
         result.put("feedbackByType", feedbackByType);
         result.put("topFeedbackServices", topFeedbackServices);
+        result.put("accounts", accounts(totalUsers));
 
         return ApiResponse.ok(result);
+    }
+
+    /** Who signs up (people or agencies) and from which states: counts only, never who. */
+    private Map<String, Object> accounts(long totalUsers) {
+        var profiles = profilePersistence.findAll();
+        long agencies = profiles.stream().filter(p -> "AGENCY".equals(p.accountType())).count();
+        List<Map<String, Object>> byState = profiles.stream()
+                .filter(p -> p.state() != null)
+                .collect(Collectors.groupingBy(ProfileRecord::state, Collectors.counting()))
+                .entrySet().stream()
+                .sorted(Map.Entry.<String, Long>comparingByValue().reversed().thenComparing(Map.Entry.comparingByKey()))
+                .map(e -> Map.<String, Object>of("state", e.getKey(), "count", e.getValue()))
+                .toList();
+        Map<String, Object> accounts = new LinkedHashMap<>();
+        accounts.put("individuals", profiles.size() - agencies);
+        accounts.put("agencies", agencies);
+        accounts.put("notAnswered", Math.max(0, totalUsers - profiles.size()));
+        accounts.put("agenciesWantingNews", profiles.stream().filter(ProfileRecord::agencyUpdates).count());
+        accounts.put("byState", byState);
+        return accounts;
     }
 
     @GetMapping("/users")

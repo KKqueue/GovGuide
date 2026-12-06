@@ -1,0 +1,1051 @@
+{
+  "ABHA_HEALTH_ID": [
+    {
+      "field": "workflow.creationMode",
+      "type": "choice",
+      "question": {
+        "en": "What will you use to create your ABHA?",
+        "hi": "ABHA बनाने के लिए आप क्या इस्तेमाल करेंगे?"
+      },
+      "options": [
+        {
+          "value": "AADHAAR_OTP",
+          "label": {
+            "en": "Aadhaar with OTP",
+            "hi": "आधार और OTP"
+          }
+        },
+        {
+          "value": "DRIVING_LICENSE",
+          "label": {
+            "en": "Driving licence",
+            "hi": "ड्राइविंग लाइसेंस"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "BAR_LICENSE": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "What kind of licence application is this?",
+        "hi": "यह किस तरह का लाइसेंस आवेदन है?"
+      },
+      "options": [
+        {
+          "value": "NEW",
+          "label": {
+            "en": "New licence",
+            "hi": "नया लाइसेंस"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "COMPANY_REGISTRATION": [
+    {
+      "field": "workflow.nameApprovalStatus",
+      "type": "choice",
+      "question": {
+        "en": "Has your company name been approved?",
+        "hi": "क्या आपकी कंपनी के नाम को मंज़ूरी मिल गई है?"
+      },
+      "options": [
+        {
+          "value": "APPROVED",
+          "label": {
+            "en": "Yes, approved",
+            "hi": "हाँ, मंज़ूर हो गया"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Not yet approved",
+            "hi": "अभी नहीं मिली"
+          }
+        }
+      ]
+    }
+  ],
+  "COOPERATIVE_SOCIETY": [
+    {
+      "field": "company.memberCount",
+      "type": "number",
+      "question": {
+        "en": "How many members will the society have?",
+        "hi": "सोसाइटी में कितने सदस्य होंगे?"
+      },
+      "unit": {
+        "en": "members",
+        "hi": "सदस्य"
+      }
+    },
+    {
+      "field": "applicant.isIndianResident",
+      "type": "yesno",
+      "question": {
+        "en": "Are you a resident of India?",
+        "hi": "क्या आप भारत के निवासी हैं?"
+      }
+    }
+  ],
+  "JEEVAN_PRAMAAN": [
+    {
+      "field": "workflow.applicationMode",
+      "type": "choice",
+      "question": {
+        "en": "How will you submit your life certificate?",
+        "hi": "आप जीवन प्रमाण पत्र कैसे जमा करेंगे?"
+      },
+      "options": [
+        {
+          "value": "MOBILE_APP",
+          "label": {
+            "en": "Through the mobile app",
+            "hi": "मोबाइल ऐप से"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Another way",
+            "hi": "किसी और तरीके से"
+          }
+        }
+      ]
+    }
+  ],
+  "DIGITAL_SIGNATURE": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "Who is the Digital Signature Certificate for?",
+        "hi": "डिजिटल सिग्नेचर सर्टिफिकेट किसके लिए है?"
+      },
+      "options": [
+        {
+          "value": "ORGANIZATION",
+          "label": {
+            "en": "An organisation",
+            "hi": "किसी संस्था के लिए"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "ENCUMBRANCE_CERTIFICATE": [
+    {
+      "field": "workflow.applicationMode",
+      "type": "choice",
+      "question": {
+        "en": "How will you apply for the certificate?",
+        "hi": "आप प्रमाणपत्र के लिए कैसे आवेदन करेंगे?"
+      },
+      "options": [
+        {
+          "value": "OFFLINE",
+          "label": {
+            "en": "Offline, at the office",
+            "hi": "ऑफलाइन, कार्यालय में"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Another way",
+            "hi": "किसी और तरीके से"
+          }
+        }
+      ]
+    }
+  ],
+  "ENVIRONMENT_CLEARANCE": [
+    {
+      "field": "business.projectCategory",
+      "type": "choice",
+      "question": {
+        "en": "Which category is your project in?",
+        "hi": "आपकी परियोजना किस श्रेणी में आती है?"
+      },
+      "options": [
+        {
+          "value": "CATEGORY_A",
+          "label": {
+            "en": "Category A",
+            "hi": "श्रेणी A"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Another category",
+            "hi": "कोई और श्रेणी"
+          }
+        }
+      ]
+    }
+  ],
+  "EPF_WITHDRAWAL": [
+    {
+      "field": "employee.isEPFMember",
+      "type": "yesno",
+      "question": {
+        "en": "Are you an EPF member?",
+        "hi": "क्या आप EPF के सदस्य हैं?"
+      }
+    },
+    {
+      "field": "employee.isAadhaarLinkedToUAN",
+      "type": "yesno",
+      "question": {
+        "en": "Is your Aadhaar linked to your UAN?",
+        "hi": "क्या आपका आधार आपके UAN से जुड़ा है?"
+      }
+    },
+    {
+      "field": "workflow.selectedWithdrawalType",
+      "type": "choice",
+      "question": {
+        "en": "What do you want to withdraw for?",
+        "hi": "आप किस लिए पैसे निकालना चाहते हैं?"
+      },
+      "options": [
+        {
+          "value": "FULL_SETTLEMENT",
+          "label": {
+            "en": "Full settlement",
+            "hi": "पूरा निपटान"
+          }
+        },
+        {
+          "value": "PARTIAL_HOUSING",
+          "label": {
+            "en": "House purchase or building",
+            "hi": "घर खरीदना या बनाना"
+          }
+        },
+        {
+          "value": "PARTIAL_MARRIAGE_EDUCATION",
+          "label": {
+            "en": "Marriage or education",
+            "hi": "शादी या पढ़ाई"
+          }
+        },
+        {
+          "value": "PARTIAL_MEDICAL",
+          "label": {
+            "en": "Medical treatment",
+            "hi": "इलाज"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    },
+    {
+      "field": "employee.isCurrentlyUnemployed",
+      "type": "yesno",
+      "question": {
+        "en": "Are you currently without a job?",
+        "hi": "क्या आप अभी बेरोज़गार हैं?"
+      }
+    }
+  ],
+  "FACTORY_LICENSE": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "What kind of application is this?",
+        "hi": "यह किस तरह का आवेदन है?"
+      },
+      "options": [
+        {
+          "value": "NEW",
+          "label": {
+            "en": "New licence",
+            "hi": "नया लाइसेंस"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "FIRE_SAFETY_NOC": [
+    {
+      "field": "workflow.nocType",
+      "type": "choice",
+      "question": {
+        "en": "What kind of Fire NOC do you need?",
+        "hi": "आपको किस तरह का फायर NOC चाहिए?"
+      },
+      "options": [
+        {
+          "value": "RENEWAL",
+          "label": {
+            "en": "Renewal of an existing NOC",
+            "hi": "मौजूदा NOC का नवीनीकरण"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "A new or other NOC",
+            "hi": "नया या कोई और NOC"
+          }
+        }
+      ]
+    }
+  ],
+  "FSSAI_ANNUAL_RETURN": [
+    {
+      "field": "business.fboCategory",
+      "type": "choice",
+      "question": {
+        "en": "What kind of food business do you run?",
+        "hi": "आप किस तरह का खाद्य व्यवसाय चलाते हैं?"
+      },
+      "options": [
+        {
+          "value": "MANUFACTURER",
+          "label": {
+            "en": "Manufacturer",
+            "hi": "निर्माता"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Another kind of food business",
+            "hi": "कोई और खाद्य व्यवसाय"
+          }
+        }
+      ]
+    }
+  ],
+  "PNG_CONNECTION": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "What kind of application is this?",
+        "hi": "यह किस तरह का आवेदन है?"
+      },
+      "options": [
+        {
+          "value": "NEW",
+          "label": {
+            "en": "New connection",
+            "hi": "नया कनेक्शन"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "KISAN_VIKAS_PATRA": [
+    {
+      "field": "transaction.investmentAmount",
+      "type": "number",
+      "question": {
+        "en": "How much money will you invest in total?",
+        "hi": "आप कुल कितने रुपये निवेश करेंगे?"
+      },
+      "unit": {
+        "en": "rupees",
+        "hi": "रुपये"
+      }
+    }
+  ],
+  "LABOUR_LICENSE": [
+    {
+      "field": "workflow.labourLicenceRoute",
+      "type": "choice",
+      "question": {
+        "en": "Which applies to you?",
+        "hi": "इनमें से आप पर क्या लागू होता है?"
+      },
+      "options": [
+        {
+          "value": "PRINCIPAL_EMPLOYER_REGISTRATION",
+          "label": {
+            "en": "I am the principal employer",
+            "hi": "मैं मुख्य नियोक्ता हूँ"
+          }
+        },
+        {
+          "value": "CONTRACTOR_LICENCE",
+          "label": {
+            "en": "I am a contractor",
+            "hi": "मैं ठेकेदार हूँ"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    },
+    {
+      "field": "establishment.contractWorkerCount",
+      "type": "number",
+      "question": {
+        "en": "How many contract workers will be employed?",
+        "hi": "कितने ठेका मज़दूर काम करेंगे?"
+      },
+      "unit": {
+        "en": "workers",
+        "hi": "मज़दूर"
+      }
+    },
+    {
+      "field": "establishment.isCentralSphere",
+      "type": "yesno",
+      "question": {
+        "en": "Does your establishment come under the Central Government sphere?",
+        "hi": "क्या आपका प्रतिष्ठान केंद्र सरकार के दायरे में आता है?"
+      },
+      "help": {
+        "en": "For example, central government offices, railways or banks.",
+        "hi": "जैसे केंद्र सरकार के कार्यालय, रेलवे या बैंक।"
+      }
+    }
+  ],
+  "MOTOR_INSURANCE": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "What do you want to do?",
+        "hi": "आप क्या करना चाहते हैं?"
+      },
+      "options": [
+        {
+          "value": "RENEWAL",
+          "label": {
+            "en": "Renew my policy",
+            "hi": "पॉलिसी का नवीनीकरण"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Buy a new policy or other",
+            "hi": "नई पॉलिसी या कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "NATIONAL_FOOD_SECURITY": [
+    {
+      "field": "applicant.isAadhaarLinkedToRationCard",
+      "type": "yesno",
+      "question": {
+        "en": "Is your Aadhaar linked to your ration card?",
+        "hi": "क्या आपका आधार आपके राशन कार्ड से जुड़ा है?"
+      }
+    }
+  ],
+  "NATIONAL_SCHOLARSHIP_PORTAL": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "Is this a fresh or a renewal application?",
+        "hi": "यह नया आवेदन है या नवीनीकरण?"
+      },
+      "options": [
+        {
+          "value": "FRESH",
+          "label": {
+            "en": "Fresh application",
+            "hi": "नया आवेदन"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Renewal or other",
+            "hi": "नवीनीकरण या कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "NGO_SECTION8": [
+    {
+      "field": "company.hasNonProfitObjective",
+      "type": "yesno",
+      "question": {
+        "en": "Will the organisation work only for a non-profit purpose?",
+        "hi": "क्या संस्था केवल गैर-लाभकारी उद्देश्य से काम करेगी?"
+      }
+    },
+    {
+      "field": "company.prohibitsDividendToMembers",
+      "type": "yesno",
+      "question": {
+        "en": "Will the organisation pay no dividend to its members?",
+        "hi": "क्या संस्था अपने सदस्यों को कोई लाभांश नहीं देगी?"
+      },
+      "help": {
+        "en": "Dividend means a share of profit paid to members.",
+        "hi": "लाभांश यानी सदस्यों को बाँटा जाने वाला मुनाफ़े का हिस्सा।"
+      }
+    },
+    {
+      "field": "company.hasRegisteredOfficeAddress",
+      "type": "yesno",
+      "question": {
+        "en": "Do you have an address for the registered office?",
+        "hi": "क्या आपके पास पंजीकृत कार्यालय का पता है?"
+      }
+    }
+  ],
+  "NOC_POLLUTION_CONTROL": [
+    {
+      "field": "workflow.consentType",
+      "type": "choice",
+      "question": {
+        "en": "Which consent do you need?",
+        "hi": "आपको कौन सी सहमति चाहिए?"
+      },
+      "options": [
+        {
+          "value": "CONSENT_TO_ESTABLISH",
+          "label": {
+            "en": "Consent to Establish (new unit)",
+            "hi": "स्थापना की सहमति (नई यूनिट)"
+          }
+        },
+        {
+          "value": "CONSENT_TO_OPERATE",
+          "label": {
+            "en": "Consent to Operate",
+            "hi": "संचालन की सहमति"
+          }
+        }
+      ]
+    }
+  ],
+  "NON_CREAMY_LAYER": [
+    {
+      "field": "applicant.belongsToOBCCentralList",
+      "type": "yesno",
+      "question": {
+        "en": "Is your community in the Central OBC list?",
+        "hi": "क्या आपका समुदाय केंद्रीय OBC सूची में है?"
+      }
+    },
+    {
+      "field": "applicant.isIndianCitizen",
+      "type": "yesno",
+      "question": {
+        "en": "Are you an Indian citizen?",
+        "hi": "क्या आप भारत के नागरिक हैं?"
+      }
+    },
+    {
+      "field": "applicant.familyAnnualIncomeInLakhs",
+      "type": "number",
+      "question": {
+        "en": "What is your family's yearly income?",
+        "hi": "आपके परिवार की सालाना आय कितनी है?"
+      },
+      "unit": {
+        "en": "lakh rupees per year",
+        "hi": "लाख रुपये प्रति वर्ष"
+      },
+      "help": {
+        "en": "Do not count farming income. Type 5 for 5 lakh.",
+        "hi": "खेती की आय न जोड़ें। 5 लाख के लिए 5 लिखें।"
+      }
+    },
+    {
+      "field": "applicant.parentsAreGroupAOfficer",
+      "type": "yesno",
+      "question": {
+        "en": "Is either parent a Group A or B government officer?",
+        "hi": "क्या माता या पिता सरकारी ग्रुप A या B अधिकारी हैं?"
+      }
+    },
+    {
+      "field": "applicant.parentsHoldConstitutionalPost",
+      "type": "yesno",
+      "question": {
+        "en": "Does either parent hold a constitutional post?",
+        "hi": "क्या माता या पिता कोई संवैधानिक पद पर हैं?"
+      }
+    }
+  ],
+  "NPS_REGISTRATION": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "Which NPS account do you want to open?",
+        "hi": "आप कौन सा NPS खाता खोलना चाहते हैं?"
+      },
+      "options": [
+        {
+          "value": "TIER_I",
+          "label": {
+            "en": "Tier I account",
+            "hi": "टियर I खाता"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Another account type",
+            "hi": "कोई और खाता"
+          }
+        }
+      ]
+    }
+  ],
+  "OCCUPANCY_CERTIFICATE": [
+    {
+      "field": "property.requiresFireNoc",
+      "type": "yesno",
+      "question": {
+        "en": "Does your building need a Fire NOC?",
+        "hi": "क्या आपकी इमारत को फायर NOC चाहिए?"
+      },
+      "help": {
+        "en": "Usually tall, commercial, industrial or public-assembly buildings.",
+        "hi": "आमतौर पर ऊँची, व्यावसायिक, औद्योगिक या सार्वजनिक सभा वाली इमारतें।"
+      }
+    }
+  ],
+  "PASSPORT_TATKAL": [
+    {
+      "field": "applicant.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "Is this a first passport or a re-issue?",
+        "hi": "यह पहला पासपोर्ट है या दोबारा जारी कराना है?"
+      },
+      "options": [
+        {
+          "value": "FRESH",
+          "label": {
+            "en": "First passport",
+            "hi": "पहला पासपोर्ट"
+          }
+        },
+        {
+          "value": "REISSUE",
+          "label": {
+            "en": "Re-issue of old passport",
+            "hi": "पुराने पासपोर्ट का पुनः जारी"
+          }
+        }
+      ]
+    }
+  ],
+  "PATENT_FILING": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "Which patent application will you file?",
+        "hi": "आप कौन सा पेटेंट आवेदन दाखिल करेंगे?"
+      },
+      "options": [
+        {
+          "value": "PROVISIONAL",
+          "label": {
+            "en": "Provisional",
+            "hi": "अस्थायी (प्रोविज़नल)"
+          }
+        },
+        {
+          "value": "COMPLETE",
+          "label": {
+            "en": "Complete",
+            "hi": "पूर्ण (कंप्लीट)"
+          }
+        }
+      ]
+    }
+  ],
+  "PM_AWAS_YOJANA": [
+    {
+      "field": "workflow.pmayComponent",
+      "type": "choice",
+      "question": {
+        "en": "Is your home in a city or a village?",
+        "hi": "आपका घर शहर में है या गाँव में?"
+      },
+      "options": [
+        {
+          "value": "URBAN",
+          "label": {
+            "en": "City (PMAY-Urban)",
+            "hi": "शहर (PMAY-शहरी)"
+          }
+        },
+        {
+          "value": "GRAMIN",
+          "label": {
+            "en": "Village (PMAY-Gramin)",
+            "hi": "गाँव (PMAY-ग्रामीण)"
+          }
+        }
+      ]
+    }
+  ],
+  "PM_MATRU_VANDANA": [
+    {
+      "field": "applicant.pregnancyRegistered",
+      "type": "yesno",
+      "question": {
+        "en": "Is your pregnancy registered at an Anganwadi or health centre?",
+        "hi": "क्या आपकी गर्भावस्था आँगनवाड़ी या स्वास्थ्य केंद्र में दर्ज है?"
+      }
+    },
+    {
+      "field": "applicant.hasAntenatalCheckup",
+      "type": "yesno",
+      "question": {
+        "en": "Have you had a check-up after six months of pregnancy?",
+        "hi": "क्या छह महीने की गर्भावस्था के बाद आपकी जाँच हुई है?"
+      }
+    },
+    {
+      "field": "applicant.childBirthRegistered",
+      "type": "yesno",
+      "question": {
+        "en": "Has your child's birth been registered?",
+        "hi": "क्या आपके बच्चे का जन्म पंजीकृत हो चुका है?"
+      }
+    }
+  ],
+  "PMEGP_LOAN": [
+    {
+      "field": "applicant.hasPassedClass8",
+      "type": "yesno",
+      "question": {
+        "en": "Have you passed Class 8 or higher?",
+        "hi": "क्या आपने कक्षा 8 या उससे ऊपर पास की है?"
+      }
+    }
+  ],
+  "POWER_OF_ATTORNEY": [
+    {
+      "field": "applicant.isCompetentToContract",
+      "type": "yesno",
+      "question": {
+        "en": "Are you an adult of sound mind who can sign legal contracts?",
+        "hi": "क्या आप बालिग हैं और कानूनी अनुबंध करने में सक्षम हैं?"
+      }
+    },
+    {
+      "field": "workflow.powerOfAttorneyType",
+      "type": "choice",
+      "question": {
+        "en": "Which type of power of attorney do you need?",
+        "hi": "आपको किस तरह की पावर ऑफ अटॉर्नी चाहिए?"
+      },
+      "options": [
+        {
+          "value": "GENERAL_POWER_OF_ATTORNEY",
+          "label": {
+            "en": "General power of attorney",
+            "hi": "सामान्य पावर ऑफ अटॉर्नी"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Special or other",
+            "hi": "विशेष या कोई और"
+          }
+        }
+      ]
+    },
+    {
+      "field": "transaction.involvesImmovableProperty",
+      "type": "yesno",
+      "question": {
+        "en": "Does it involve land or a building?",
+        "hi": "क्या इसमें ज़मीन या मकान शामिल है?"
+      }
+    },
+    {
+      "field": "applicant.isResidentInIndia",
+      "type": "yesno",
+      "question": {
+        "en": "Do you live in India?",
+        "hi": "क्या आप भारत में रहते हैं?"
+      }
+    }
+  ],
+  "PPF_ACCOUNT": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "What do you want to do?",
+        "hi": "आप क्या करना चाहते हैं?"
+      },
+      "options": [
+        {
+          "value": "NEW",
+          "label": {
+            "en": "Open a new PPF account",
+            "hi": "नया PPF खाता खोलना"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "PROFESSIONAL_TAX": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "Are you registering as an employer?",
+        "hi": "क्या आप नियोक्ता के रूप में पंजीकरण कर रहे हैं?"
+      },
+      "options": [
+        {
+          "value": "EMPLOYER",
+          "label": {
+            "en": "Yes, as an employer",
+            "hi": "हाँ, नियोक्ता के रूप में"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "No, something else",
+            "hi": "नहीं, कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "RERA_REGISTRATION": [
+    {
+      "field": "workflow.applicationType",
+      "type": "choice",
+      "question": {
+        "en": "What kind of registration is this?",
+        "hi": "यह किस तरह का पंजीकरण है?"
+      },
+      "options": [
+        {
+          "value": "NEW",
+          "label": {
+            "en": "New project",
+            "hi": "नई परियोजना"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और"
+          }
+        }
+      ]
+    }
+  ],
+  "RTI_APPLICATION": [
+    {
+      "field": "applicant.isIndianCitizen",
+      "type": "yesno",
+      "question": {
+        "en": "Are you an Indian citizen?",
+        "hi": "क्या आप भारत के नागरिक हैं?"
+      }
+    },
+    {
+      "field": "workflow.authorityLevel",
+      "type": "choice",
+      "question": {
+        "en": "Which government will you send your RTI to?",
+        "hi": "आप RTI किस सरकार को भेजेंगे?"
+      },
+      "options": [
+        {
+          "value": "CENTRAL",
+          "label": {
+            "en": "Central Government",
+            "hi": "केंद्र सरकार"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "State or other",
+            "hi": "राज्य सरकार या कोई और"
+          }
+        }
+      ]
+    },
+    {
+      "field": "applicant.isBelowPovertyLine",
+      "type": "yesno",
+      "question": {
+        "en": "Do you belong to the Below Poverty Line (BPL) category?",
+        "hi": "क्या आप गरीबी रेखा से नीचे (BPL) श्रेणी में आते हैं?"
+      }
+    }
+  ],
+  "SOCIETY_REGISTRATION": [
+    {
+      "field": "applicant.memberCount",
+      "type": "number",
+      "question": {
+        "en": "How many founding members will the society have?",
+        "hi": "सोसाइटी के कितने संस्थापक सदस्य होंगे?"
+      },
+      "unit": {
+        "en": "members",
+        "hi": "सदस्य"
+      }
+    }
+  ],
+  "STAND_UP_INDIA_LOAN": [
+    {
+      "field": "applicant.belongsToSCSTOrWoman",
+      "type": "yesno",
+      "question": {
+        "en": "Are you a woman, or from an SC or ST community?",
+        "hi": "क्या आप महिला हैं, या SC या ST समुदाय से हैं?"
+      }
+    }
+  ],
+  "TRUST_REGISTRATION": [
+    {
+      "field": "applicant.trusteeCount",
+      "type": "number",
+      "question": {
+        "en": "How many trustees will the trust have?",
+        "hi": "ट्रस्ट में कितने ट्रस्टी होंगे?"
+      },
+      "unit": {
+        "en": "trustees",
+        "hi": "ट्रस्टी"
+      }
+    },
+    {
+      "field": "applicant.involvesImmovableProperty",
+      "type": "yesno",
+      "question": {
+        "en": "Will the trust hold land or a building?",
+        "hi": "क्या ट्रस्ट के पास ज़मीन या मकान होगा?"
+      }
+    },
+    {
+      "field": "applicant.hasTrustProperty",
+      "type": "yesno",
+      "question": {
+        "en": "Will the trust have any property at the start?",
+        "hi": "क्या शुरुआत में ट्रस्ट के पास कोई संपत्ति होगी?"
+      }
+    },
+    {
+      "field": "workflow.trustType",
+      "type": "choice",
+      "question": {
+        "en": "Is it a public or a private trust?",
+        "hi": "यह सार्वजनिक ट्रस्ट है या निजी?"
+      },
+      "options": [
+        {
+          "value": "PUBLIC",
+          "label": {
+            "en": "Public trust",
+            "hi": "सार्वजनिक ट्रस्ट"
+          }
+        },
+        {
+          "value": "OTHER",
+          "label": {
+            "en": "Private or other",
+            "hi": "निजी या कोई और"
+          }
+        }
+      ]
+    },
+    {
+      "field": "workflow.stateHasCharityCommissioner",
+      "type": "yesno",
+      "question": {
+        "en": "Does your state have a Charity Commissioner?",
+        "hi": "क्या आपके राज्य में चैरिटी कमिश्नर का कार्यालय है?"
+      },
+      "help": {
+        "en": "For example, Maharashtra and Gujarat.",
+        "hi": "जैसे महाराष्ट्र और गुजरात।"
+      }
+    }
+  ],
+  "WILL_REGISTRATION": [
+    {
+      "field": "applicant.willCoversImmovableProperty",
+      "type": "yesno",
+      "question": {
+        "en": "Does your Will include land or a building?",
+        "hi": "क्या आपकी वसीयत में ज़मीन या मकान शामिल है?"
+      }
+    }
+  ]
+}

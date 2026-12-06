@@ -10,6 +10,11 @@ import { getServiceNameHi, getCategoryNameHi, getServiceDescHi, getEligibilityVe
 import { getRequirementNameHi } from "../i18n/requirementNames";
 import FeedbackButton from "../components/FeedbackButton";
 import ReviewModal from "../components/ReviewModal";
+import ServiceActions from "../components/ServiceActions";
+import ApplicationTracker from "../components/ApplicationTracker";
+import ChecklistQuestions from "../components/ChecklistQuestions";
+import PrerequisitePath from "../components/PrerequisitePath";
+import StateVersion from "../components/StateVersion";
 
 function extractEn(val) {
   if (val == null) return "";
@@ -191,6 +196,8 @@ export default function ServiceDetail() {
   const [subtaskServices, setSubtaskServices] = useState({});
   const [itemSaves, setItemSaves] = useState({});
   const [savedTask, setSavedTask] = useState(null);
+  // True when the checklist on screen was created on this visit: its questions open straight away.
+  const [askAnswers, setAskAnswers] = useState(false);
   const saveQueue = useRef(Promise.resolve());
   const autoOpened = useRef(false);
 
@@ -257,8 +264,13 @@ export default function ServiceDetail() {
       const mine = await fetchMyTasks(authHeader, record.serviceCode);
       const existing = mine[0];
       const taskData = existing || await createTask(record.serviceCode, authHeader);
+      setAskAnswers(!existing);
       setTask(taskData);
-      if (!existing) showToast(tl("checklist_started_toast"), "success");
+      if (!existing) {
+        // Items the person's document wallet covers arrive already ticked.
+        const fromWallet = Object.values(taskData.checklistStates || {}).filter(s => s === "AVAILABLE").length;
+        showToast(fromWallet > 0 ? tl("wallet_ticked_new").replace("{n}", fromWallet) : tl("checklist_started_toast"), "success");
+      }
       try {
         const app = await fetchTaskApplication(taskData.taskId, authHeader);
         setApplication(app);
@@ -439,6 +451,7 @@ export default function ServiceDetail() {
                   <span className="badge badge--status">{tl("publication_ready")}</span>
                 )}
               </div>
+              <ServiceActions title={serviceName(record, lang)} url={window.location.origin + window.location.pathname} />
             </div>
 
             <p className="service-description">{lang === "hi" ? (getServiceDescHi(record.serviceCode) || extractEn(record.description) || DESC_FALLBACKS[record.serviceCode] || "") : (extractEn(record.description) || DESC_FALLBACKS[record.serviceCode] || "")}</p>
@@ -480,6 +493,12 @@ export default function ServiceDetail() {
               </div>
             </div>
 
+            {extractEn(record.jurisdiction) === "STATE" && (
+              <StateVersion serviceCode={record.serviceCode} statesAvailable={record.statesAvailable || []} />
+            )}
+
+            <PrerequisitePath steps={record.prerequisitePath} current={serviceName(record, lang)} />
+
             {sources.length > 0 && (
               <div className="service-sources">
                 <h3>{tl("sources_references")}</h3>
@@ -519,6 +538,13 @@ export default function ServiceDetail() {
                 </button>
               ) : task ? (
                 <div className="checklist">
+                  <ChecklistQuestions
+                    task={task}
+                    askFirst={askAnswers}
+                    onSaved={applyMainTask}
+                    onSessionExpired={() => { signOut(); navigate("/auth", { state: { returnTo: location.pathname, sessionExpired: true, startChecklist: true } }); }}
+                  />
+                  <p className="checklist-wallet-hint">{tl("checklist_wallet_hint")} <Link to="/profile#wallet">{tl("wallet_open")}</Link></p>
                   <div className="checklist-legend">
                     <h4>{tl("status_guide")}</h4>
                     <div className="checklist-legend-grid">
@@ -814,6 +840,19 @@ export default function ServiceDetail() {
               ) : null}
             </div>
 
+            {task && (
+              <ApplicationTracker
+                taskId={task.taskId}
+                processingTime={record.processingTime}
+                application={application}
+                onSaved={setApplication}
+                onSessionExpired={() => {
+                  signOut();
+                  navigate("/auth", { state: { returnTo: location.pathname, sessionExpired: true } });
+                }}
+              />
+            )}
+
             {record.officialLinks?.application && task?.state !== "READY_TO_APPLY" && (
               <a className="button button-primary button--official" href={record.officialLinks.application} target="_blank" rel="noopener noreferrer">
                 {tl("open_official")}
@@ -822,6 +861,9 @@ export default function ServiceDetail() {
                 </svg>
               </a>
             )}
+            <p className="print-only print-source">
+              {tl("printed_from")} {window.location.host}{window.location.pathname}, {new Date().toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN")}
+            </p>
           </div>
 
           <aside className="service-sidebar">
