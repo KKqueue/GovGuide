@@ -7,6 +7,7 @@ import jakarta.validation.Valid;
 import java.nio.charset.StandardCharsets;
 import java.security.Principal;
 import java.util.Map;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.dao.DuplicateKeyException;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
@@ -32,13 +33,15 @@ public class AuthController {
     private final PasswordEncoder passwordEncoder;
     private final AdminUsers adminUsers;
     private final SessionService sessionService;
+    private final String ownerAdmin;
 
     public AuthController(GovGuideUserManager userDetailsManager, PasswordEncoder passwordEncoder, AdminUsers adminUsers,
-            SessionService sessionService) {
+            SessionService sessionService, @Value("${app.admin.username:}") String ownerAdmin) {
         this.userDetailsManager = userDetailsManager;
         this.passwordEncoder = passwordEncoder;
         this.adminUsers = adminUsers;
         this.sessionService = sessionService;
+        this.ownerAdmin = ownerAdmin == null ? "" : ownerAdmin.trim().toLowerCase();
     }
 
     @GetMapping("/verify")
@@ -83,8 +86,9 @@ public class AuthController {
                     "Password is too long. Use at most 72 characters (fewer if it has non-English letters)");
         }
         String username = body.username().trim().toLowerCase();
-        // An admin name is never handed out here, so no one can sign up first and become admin.
-        if (adminUsers.contains(username) || userDetailsManager.userExists(username)) {
+        // The owner's admin account is made by the server from its settings (AdminAccountSetup), never here.
+        // Names in the admin list still sign up themselves first, as before.
+        if (username.equals(ownerAdmin) || userDetailsManager.userExists(username)) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Username already taken");
         }
         UserDetails user = User.withUsername(username)

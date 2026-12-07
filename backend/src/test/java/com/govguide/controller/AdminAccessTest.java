@@ -119,12 +119,21 @@ class AdminAccessTest {
     }
 
     @Test
-    void nobodyCanSignUpUnderAnAdminName() throws Exception {
-        for (String name : List.of("dana", "DANA", "carol")) {
+    void nobodyCanSignUpUnderTheOwnersName() throws Exception {
+        for (String name : List.of("dana", "DANA", "Dana")) {
             mockMvc.perform(post("/api/v1/auth/register").contentType(org.springframework.http.MediaType.APPLICATION_JSON)
                             .content("{\"username\":\"" + name + "\",\"password\":\"test-pass-12\"}"))
                     .andExpect(status().isConflict());
         }
         org.mockito.Mockito.verify(userManager, org.mockito.Mockito.never()).createUser(org.mockito.ArgumentMatchers.any());
+    }
+
+    @Test
+    void aNameInTheAdminListStillSignsUpItself() throws Exception {
+        // The earlier way to make an admin: the person signs up, then the owner adds the name to the list.
+        mockMvc.perform(post("/api/v1/auth/register").contentType(org.springframework.http.MediaType.APPLICATION_JSON)
+                        .content("{\"username\":\"carol\",\"password\":\"test-pass-12\"}"))
+                .andExpect(status().isOk());
+        org.mockito.Mockito.verify(userManager).createUser(org.mockito.ArgumentMatchers.any());
     }
 }
