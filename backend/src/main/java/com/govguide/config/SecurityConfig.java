@@ -82,8 +82,10 @@ public class SecurityConfig {
     }
 
     @Bean
-    AdminUsers adminUsers(@Value("${app.admin.usernames:}") String configured) {
-        return AdminUsers.parse(configured);
+    AdminUsers adminUsers(@Value("${app.admin.usernames:}") String configured,
+            @Value("${app.admin.username:}") String owner) {
+        // The owner's account (AdminAccountSetup) is an admin too; nobody can sign up under that name.
+        return AdminUsers.parse(configured + "," + owner);
     }
 
     @Bean

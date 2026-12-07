@@ -3,6 +3,7 @@ import { fireEvent, screen, within } from "@testing-library/react";
 import { renderWithProviders } from "../test/utils";
 import StateVersion from "./StateVersion";
 import { fetchStateVersion } from "../api/services";
+import { LanguageProvider } from "../hooks/useLanguage";
 
 vi.mock("../api/services", async (importOriginal) => ({
   ...(await importOriginal()),
@@ -94,6 +95,36 @@ describe("StateVersion", () => {
 
     expect(picker()).toHaveValue("MH");
     expect(await screen.findByText("These details are for Mumbai. Other towns in the state may differ.")).toBeInTheDocument();
+  });
+
+  it("shows the Hindi of each fact when Hindi is chosen, and the English where no Hindi is written yet", async () => {
+    localStorage.setItem("govguide-lang", "hi");
+    localStorage.setItem("govguide-state", "MH");
+    fetchStateVersion.mockResolvedValue({
+      ...TAMIL_NADU,
+      stateCode: "MH",
+      scope: "CITY:Mumbai",
+      localName: "Community Certificate",
+      localNameHi: "समुदाय प्रमाणपत्र",
+      apply: [{ ...TAMIL_NADU.apply[0], labelHi: "TNeGA e-Sevai पोर्टल" }, TAMIL_NADU.apply[1]],
+      office: { ...TAMIL_NADU.office, textHi: "तहसीलदार" },
+      fees: [{ ...TAMIL_NADU.fees[0], coversHi: "e-Sevai पर सेवा शुल्क" }],
+      timeLimit: { ...TAMIL_NADU.timeLimit, basisHi: "कार्य दिवस" },
+    });
+    renderWithProviders(
+      <LanguageProvider>
+        <StateVersion serviceCode="CASTE_CERTIFICATE" statesAvailable={CHECKED} />
+      </LanguageProvider>,
+    );
+
+    expect(await screen.findByText("समुदाय प्रमाणपत्र")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "TNeGA e-Sevai पोर्टल" })).toHaveAttribute("href", "https://www.tnesevai.tn.gov.in/");
+    expect(screen.getByText("Taluk office")).toBeInTheDocument();
+    expect(screen.getByText("तहसीलदार")).toBeInTheDocument();
+    expect(screen.getByText(/e-Sevai पर सेवा शुल्क/)).toBeInTheDocument();
+    expect(screen.getByText("कार्य दिवस")).toBeInTheDocument();
+    expect(screen.getByText(/ये जानकारी मुंबई की है/)).toBeInTheDocument();
+    expect(screen.queryByText("Tahsildar")).toBeNull();
   });
 
   it("tells the person when the state's details could not be loaded", async () => {

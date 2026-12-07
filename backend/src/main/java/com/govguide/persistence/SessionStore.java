@@ -13,4 +13,7 @@ public interface SessionStore {
     void delete(String tokenHash);
 
     void deleteExpired(long nowMillis);
+
+    /** Ends every session of one account, for example after its password was replaced. */
+    void deleteForUser(String username);
 }

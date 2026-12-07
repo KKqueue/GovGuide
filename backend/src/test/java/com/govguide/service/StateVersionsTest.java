@@ -32,7 +32,7 @@ class StateVersionsTest {
                   "scope": "STATE",
                   "apply": [{ "mode": "ONLINE", "label": "Test portal", "url": "https://example.gov.in/apply",
                               "sourceUrl": "https://example.gov.in/apply", "quote": "Apply online here" }],
-                  "fees": [{ "amount": 60, "unit": "INR", "covers": "service charge",
+                  "fees": [{ "amount": 60, "unit": "INR", "covers": "service charge", "coversHi": "सेवा शुल्क",
                              "sourceUrl": "https://example.gov.in/fees", "quote": "Service charge Rs.60" }]
                 }
               }
@@ -79,6 +79,7 @@ class StateVersionsTest {
         assertEquals("Community Certificate", version.path("localName").asText());
         assertEquals(60, version.path("fees").get(0).path("amount").asInt());
         assertEquals("https://example.gov.in/fees", version.path("fees").get(0).path("sourceUrl").asText());
+        assertEquals("सेवा शुल्क", version.path("fees").get(0).path("coversHi").asText(), "the Hindi of each text reaches the page");
         assertFalse(version.toString().contains("quote"), "quotes are evidence for reviewers, not page text");
     }
 
@@ -134,6 +135,30 @@ class StateVersionsTest {
                 }
             });
         }
+    }
+
+    /** The real state files: the Hindi page shows every state text in Hindi, never the English alone. */
+    @Test
+    void everyPublishedStateTextHasItsHindi() throws IOException {
+        ServiceContentRepository repository = new ServiceContentRepository(new ObjectMapper(), "../content/services");
+        for (JsonNode state : repository.findStates().values()) {
+            String code = state.path("stateCode").asText();
+            state.path("services").fields().forEachRemaining(entry -> {
+                JsonNode version = entry.getValue();
+                String where = code + "/" + entry.getKey();
+                assertHindi(version, "localName", where);
+                version.path("apply").forEach(place -> assertHindi(place, "label", where + " apply"));
+                version.path("fees").forEach(fee -> assertHindi(fee, "covers", where + " fee"));
+                assertHindi(version.path("office"), "text", where + " office");
+                assertHindi(version.path("timeLimit"), "basis", where + " time limit");
+            });
+        }
+    }
+
+    private static void assertHindi(JsonNode item, String field, String where) {
+        if (!item.hasNonNull(field)) return;
+        String hindi = item.path(field + "Hi").asText();
+        assertTrue(hindi.codePoints().anyMatch(c -> c >= 0x0900 && c <= 0x097F), where + " has " + field + "Hi in Hindi");
     }
 
     private static List<String> names(JsonNode array) {

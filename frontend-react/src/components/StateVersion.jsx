@@ -4,6 +4,7 @@ import { useLanguage } from "../hooks/useLanguage";
 import { INDIAN_STATES, saveState, savedState, stateName } from "../i18n/states";
 
 const isWebLink = (url) => /^https?:\/\//i.test(url || "");
+const CITY_HI = { Mumbai: "मुंबई", Chennai: "चेन्नई", Bengaluru: "बेंगलुरु" };
 
 function SourceLink({ url, about }) {
   const { t } = useLanguage();
@@ -50,7 +51,10 @@ export default function StateVersion({ serviceCode, statesAvailable = [] }) {
 
   const name = (code) => stateName(code, lang);
   const here = state ? name(state) : "";
-  const city = version?.scope?.startsWith("CITY:") ? version.scope.slice(5) : null;
+  // Each text may carry a Hindi twin (labelHi, textHi, coversHi, basisHi, localNameHi); without one it stays English.
+  const say = (item, field) => (lang === "hi" && item?.[`${field}Hi`]) || item?.[field];
+  const cityEn = version?.scope?.startsWith("CITY:") ? version.scope.slice(5) : null;
+  const city = cityEn && lang === "hi" ? CITY_HI[cityEn] || cityEn : cityEn;
 
   return (
     <section className="state-version" aria-labelledby="state-version-title">
@@ -83,7 +87,7 @@ export default function StateVersion({ serviceCode, statesAvailable = [] }) {
         <div className="state-version-body">
           <h4>{t("state_in").replace("{state}", here)}</h4>
           {version.localName && (
-            <p className="state-local-name">{t("state_local_name")} <strong>{version.localName}</strong></p>
+            <p className="state-local-name">{t("state_local_name")} <strong>{say(version, "localName")}</strong></p>
           )}
           {city && <p className="state-scope-note">{t("state_city_scope").replace("{city}", city)}</p>}
 
@@ -96,10 +100,10 @@ export default function StateVersion({ serviceCode, statesAvailable = [] }) {
                     {version.apply.map((place, i) => (
                       <li key={i}>
                         {isWebLink(place.url)
-                          ? <a href={place.url} target="_blank" rel="noopener noreferrer">{place.label}</a>
-                          : <span>{place.label}</span>}
+                          ? <a href={place.url} target="_blank" rel="noopener noreferrer">{say(place, "label")}</a>
+                          : <span>{say(place, "label")}</span>}
                         <small>{place.mode === "OFFLINE" ? t("state_in_person") : t("state_online")}</small>
-                        <SourceLink url={place.sourceUrl} about={place.label} />
+                        <SourceLink url={place.sourceUrl} about={say(place, "label")} />
                       </li>
                     ))}
                   </ul>
@@ -109,7 +113,7 @@ export default function StateVersion({ serviceCode, statesAvailable = [] }) {
             {version.office && (
               <div>
                 <dt>{t("state_office")}</dt>
-                <dd>{version.office.text} <SourceLink url={version.office.sourceUrl} about={t("state_office")} /></dd>
+                <dd>{say(version.office, "text")} <SourceLink url={version.office.sourceUrl} about={t("state_office")} /></dd>
               </div>
             )}
             {version.fees?.length > 0 && (
@@ -119,8 +123,8 @@ export default function StateVersion({ serviceCode, statesAvailable = [] }) {
                   <ul>
                     {version.fees.map((fee, i) => (
                       <li key={i}>
-                        <strong>{amount(fee, t)}</strong> {fee.covers}
-                        <SourceLink url={fee.sourceUrl} about={`${amount(fee, t)} ${fee.covers || ""}`.trim()} />
+                        <strong>{amount(fee, t)}</strong> {say(fee, "covers")}
+                        <SourceLink url={fee.sourceUrl} about={`${amount(fee, t)} ${say(fee, "covers") || ""}`.trim()} />
                       </li>
                     ))}
                   </ul>
@@ -132,7 +136,7 @@ export default function StateVersion({ serviceCode, statesAvailable = [] }) {
                 <dt>{t("state_time_limit")}</dt>
                 <dd>
                   <strong>{t("state_days").replace("{n}", version.timeLimit.days)}</strong>
-                  {version.timeLimit.basis && <small> {version.timeLimit.basis}</small>}
+                  {version.timeLimit.basis && <small> {say(version.timeLimit, "basis")}</small>}
                   <SourceLink url={version.timeLimit.sourceUrl} about={t("state_time_limit")} />
                 </dd>
               </div>

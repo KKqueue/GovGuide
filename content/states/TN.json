@@ -10,6 +10,7 @@
       "scope": "STATE",
       "office": {
         "text": "Commissioner of Prohibition and Excise (CPE) is the licensing authority for FL licences; Collector for some other licences",
+        "textHi": "आबकारी और निषेध आयुक्त (CPE) FL लाइसेंस के लिए लाइसेंस जारी करने वाला प्राधिकरण है; कुछ अन्य लाइसेंस के लिए कलेक्टर",
         "sourceUrl": "https://cpe.tn.gov.in/pdf/P_and_E_Fees_structure%20.pdf",
         "quote": "Licence for the grant of privilege of retail sale of bottled Indian-Made Foreign Spirits CPE"
       },
@@ -18,6 +19,7 @@
           "amount": 25000,
           "unit": "INR",
           "covers": "FL3 bar licence for star hotels, licence fee (privilege fee is separate and rises with star category)",
+          "coversHi": "स्टार होटलों के लिए FL3 बार लाइसेंस, लाइसेंस शुल्क (विशेषाधिकार शुल्क अलग है और स्टार श्रेणी के साथ बढ़ता है)",
           "sourceUrl": "https://cpe.tn.gov.in/pdf/P_and_E_Fees_structure%20.pdf",
           "quote": "Bar Licence for Star Hotels 25,000/-"
         }
@@ -29,18 +31,21 @@
         {
           "mode": "OFFLINE",
           "label": "Local registrar of the area where the birth occurred (Sanitary Inspector in corporation/municipality, Village Administrative Officer in village panchayat)",
+          "labelHi": "जन्म वाले क्षेत्र का स्थानीय रजिस्ट्रार (निगम/नगरपालिका में सैनिटरी इंस्पेक्टर, ग्राम पंचायत में ग्राम प्रशासनिक अधिकारी)",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "Village Panchayats | Village Administrative Officer"
         },
         {
           "mode": "OFFLINE",
           "label": "Village birth/death registers are also kept at Sub-Registrar offices, which issue extracts",
+          "labelHi": "गाँव के जन्म/मृत्यु रजिस्टर उप-रजिस्ट्रार कार्यालयों में भी रखे जाते हैं, जो उनके उद्धरण जारी करते हैं",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Births and Deaths registers in respect of Villages are preserved in the Sub-Registrar Offices concerned"
         }
       ],
       "office": {
         "text": "Local registrar (Sanitary Inspector for Corporation/Municipality; Village Administrative Officer for village panchayat). Chief Registrar: Director of Public Health and Preventive Medicine",
+        "textHi": "स्थानीय रजिस्ट्रार (निगम/नगरपालिका में सैनिटरी इंस्पेक्टर; ग्राम पंचायत में ग्राम प्रशासनिक अधिकारी)। मुख्य रजिस्ट्रार: जन स्वास्थ्य एवं निवारक चिकित्सा निदेशक",
         "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
         "quote": "Corporation | Sanitary Inspector"
       },
@@ -49,6 +54,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "registration if reported within 21 days of the birth",
+          "coversHi": "जन्म के 21 दिन के भीतर सूचना देने पर पंजीकरण",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "The normal period of 21 days (from the date of occurrence) has been prescribed"
         },
@@ -56,6 +62,7 @@
           "amount": 100,
           "unit": "INR",
           "covers": "late fee, 21 to 30 days after the birth",
+          "coversHi": "जन्म के 21 से 30 दिन बाद विलंब शुल्क",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "21 Days to 30 Days | Rs. 100/-"
         },
@@ -63,6 +70,7 @@
           "amount": 200,
           "unit": "INR",
           "covers": "late fee, after 30 days up to 1 year (needs written permission of the prescribed officer)",
+          "coversHi": "जन्म के 30 दिन बाद से 1 वर्ष तक विलंब शुल्क (निर्धारित अधिकारी की लिखित अनुमति आवश्यक)",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "Written permission of the Officer prescribed and on payment of late fee of Rs. 200/-."
         },
@@ -70,6 +78,7 @@
           "amount": 500,
           "unit": "INR",
           "covers": "late fee, after 1 year (needs order of an Executive Magistrate)",
+          "coversHi": "1 वर्ष के बाद विलंब शुल्क (कार्यकारी मजिस्ट्रेट का आदेश आवश्यक)",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "on payment of late fee of Rs. 500/-."
         },
@@ -77,18 +86,59 @@
           "amount": 200,
           "unit": "INR",
           "covers": "extract (certified copy) of village birth records at a Sub-Registrar office; search fee Rs 100 extra",
+          "coversHi": "उप-रजिस्ट्रार कार्यालय में गाँव के जन्म रिकॉर्ड का उद्धरण (प्रमाणित प्रति); खोज शुल्क ₹100 अतिरिक्त",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "3. Extract fees Rs.200"
         }
       ]
     },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Single Window Portal for Planning Permission",
+          "labelHi": "योजना अनुमति के लिए तमिलनाडु सिंगल विंडो पोर्टल",
+          "url": "https://onlineppa.tn.gov.in/",
+          "sourceUrl": "https://onlineppa.tn.gov.in/faq",
+          "quote": "You have to apply to the concerned Local Planning Authority or Municipal Corporation or Town Panchayat or Village Panchayat."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "scrutiny charge per application (as listed on the portal FAQ)",
+          "coversHi": "प्रति आवेदन जाँच शुल्क (पोर्टल के FAQ में दिए अनुसार)",
+          "sourceUrl": "https://onlineppa.tn.gov.in/faq",
+          "quote": "Scrutiny charges – Rs.100/- per application"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "maximum development charge for building, per sq.m",
+          "coversHi": "भवन के लिए अधिकतम विकास शुल्क, प्रति वर्ग मीटर",
+          "sourceUrl": "https://onlineppa.tn.gov.in/faq",
+          "quote": "Development Charges for Building - Maximum Rs50/ sq.m"
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "Single window portal FAQ (maximum, if documents and plans comply)",
+        "basisHi": "सिंगल विंडो पोर्टल FAQ (अधिकतम, यदि दस्तावेज़ और नक्शे नियमों के अनुरूप हों)",
+        "sourceUrl": "https://onlineppa.tn.gov.in/faq",
+        "quote": "Planning permission may be issued within a maximum of 45 days."
+      }
+    },
     "CASTE_CERTIFICATE": {
       "localName": "Community Certificate",
+      "localNameHi": "समुदाय प्रमाणपत्र",
       "scope": "STATE",
       "apply": [
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu e-Sevai portal (tnesevai.tn.gov.in), service REV-101",
+          "labelHi": "तमिलनाडु e-Sevai पोर्टल (tnesevai.tn.gov.in), सेवा REV-101",
           "url": "https://tnesevai.tn.gov.in/Default.aspx",
           "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
           "quote": "REV-101 Community certificate"
@@ -96,12 +146,14 @@
         {
           "mode": "OFFLINE",
           "label": "Arasu e-Sevai centre / CSC; checklist includes photo, address proof, father/mother/sibling community certificate, self-declaration",
+          "labelHi": "अरसु e-Sevai केंद्र / CSC; चेकलिस्ट में फोटो, पते का प्रमाण, पिता/माता/भाई-बहन का समुदाय प्रमाणपत्र, स्व-घोषणा शामिल हैं",
           "sourceUrl": "https://chennai.nic.in/?p=23134",
           "quote": "e-District Revenue Services was rolled out in Chennai District on 24.02.2014."
         }
       ],
       "office": {
         "text": "Revenue Department (taluk office); issued through the e-District system",
+        "textHi": "राजस्व विभाग (तालुक कार्यालय); e-District प्रणाली के माध्यम से जारी",
         "sourceUrl": "https://chennai.nic.in/?p=23134",
         "quote": "e-District Revenue Services was rolled out in Chennai District on 24.02.2014."
       },
@@ -110,6 +162,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "department charge",
+          "coversHi": "विभागीय शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-101 | Community Certificate | 0 | 60"
         },
@@ -117,10 +170,36 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre",
+          "coversHi": "e-Sevai केंद्र पर सेवा शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-101 | Community Certificate | 0 | 60"
         }
       ]
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application in Form No.1 to the Registrar of Cooperative Societies, by registered post or in person",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार को Form No.1 में आवेदन, रजिस्टर्ड डाक से या स्वयं जाकर",
+          "sourceUrl": "https://kooturavu.tn.gov.in/uploads/files-1779511975508-154186.pdf",
+          "quote": "every application for the registration of a society shall be in Form No.1"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Cooperative Societies, Tamil Nadu",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, तमिलनाडु",
+        "sourceUrl": "https://kooturavu.tn.gov.in/uploads/files-1779511975508-154186.pdf",
+        "quote": "the Registrar is satisfied that all the requirements of sub-section (1) of section 9"
+      },
+      "timeLimit": {
+        "days": 120,
+        "basis": "Tamil Nadu Cooperative Societies Rules, 1988, rule 7(5)",
+        "basisHi": "तमिलनाडु सहकारी समिति नियम, 1988, नियम 7(5)",
+        "sourceUrl": "https://kooturavu.tn.gov.in/uploads/files-1779511975508-154186.pdf",
+        "quote": "he shall register the proposed society and its by-laws within one hundred and twenty days from the date of receipt by him of the application for registration."
+      }
     },
     "DEATH_CERTIFICATE_REGISTRATION": {
       "scope": "STATE",
@@ -128,12 +207,14 @@
         {
           "mode": "OFFLINE",
           "label": "Local registrar of the area where the death occurred",
+          "labelHi": "मृत्यु वाले क्षेत्र का स्थानीय रजिस्ट्रार",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "Municipality, Township | Sanitary Inspector"
         }
       ],
       "office": {
         "text": "Local registrar (Sanitary Inspector / Village Administrative Officer); Chief Registrar is Director of Public Health and Preventive Medicine",
+        "textHi": "स्थानीय रजिस्ट्रार (सैनिटरी इंस्पेक्टर / ग्राम प्रशासनिक अधिकारी); मुख्य रजिस्ट्रार जन स्वास्थ्य एवं निवारक चिकित्सा निदेशक हैं",
         "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
         "quote": "Village Panchayats | Village Administrative Officer"
       },
@@ -142,6 +223,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "registration within 21 days of the death",
+          "coversHi": "मृत्यु के 21 दिन के भीतर पंजीकरण",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "The normal period of 21 days (from the date of occurrence) has been prescribed"
         },
@@ -149,6 +231,7 @@
           "amount": 100,
           "unit": "INR",
           "covers": "late fee 21 to 30 days",
+          "coversHi": "21 से 30 दिन पर विलंब शुल्क",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "21 Days to 30 Days | Rs. 100/-"
         },
@@ -156,6 +239,7 @@
           "amount": 200,
           "unit": "INR",
           "covers": "late fee after 30 days up to 1 year",
+          "coversHi": "30 दिन बाद से 1 वर्ष तक विलंब शुल्क",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "Written permission of the Officer prescribed and on payment of late fee of Rs. 200/-."
         },
@@ -163,6 +247,7 @@
           "amount": 500,
           "unit": "INR",
           "covers": "late fee after 1 year",
+          "coversHi": "1 वर्ष के बाद विलंब शुल्क",
           "sourceUrl": "https://tnhealth.tn.gov.in/dph/dphbd.php",
           "quote": "on payment of late fee of Rs. 500/-."
         }
@@ -170,11 +255,13 @@
     },
     "DOMICILE_CERTIFICATE": {
       "localName": "Nativity Certificate (also Residence Certificate, REV-116)",
+      "localNameHi": "मूल निवास प्रमाणपत्र (निवास प्रमाणपत्र भी, REV-116)",
       "scope": "STATE",
       "apply": [
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu e-Sevai portal, Nativity certificate REV-102 (Residence certificate is REV-116)",
+          "labelHi": "तमिलनाडु e-Sevai पोर्टल, मूल निवास प्रमाणपत्र REV-102 (निवास प्रमाणपत्र REV-116 है)",
           "url": "https://tnesevai.tn.gov.in/Default.aspx",
           "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
           "quote": "REV-102 Nativity certificate"
@@ -185,6 +272,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre for Nativity Certificate (department charge 0)",
+          "coversHi": "मूल निवास प्रमाणपत्र के लिए e-Sevai केंद्र पर सेवा शुल्क (विभागीय शुल्क 0)",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-102 | Nativity Certificate | 0 | 60"
         }
@@ -196,6 +284,7 @@
         {
           "mode": "ONLINE",
           "label": "Parivahan Sarathi (Tamil Nadu), as directed by TN Transport Department",
+          "labelHi": "Parivahan Sarathi (तमिलनाडु), जैसा तमिलनाडु परिवहन विभाग निर्देश दे",
           "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_driving",
           "quote": "Apply application in new driving license services in Parivahan Website."
@@ -208,6 +297,7 @@
         {
           "mode": "ONLINE",
           "label": "Parivahan Sarathi (Tamil Nadu)",
+          "labelHi": "Parivahan Sarathi (तमिलनाडु)",
           "url": "https://sarathi.parivahan.gov.in/",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_renewal_drivinglicence",
           "quote": "Applicant who wants to renewal of his / her license, has to apply in online."
@@ -220,6 +310,7 @@
         {
           "mode": "OFFLINE",
           "label": "Application to the Electrical Licensing Board, Guindy, Chennai (fees by demand draft)",
+          "labelHi": "विद्युत लाइसेंस बोर्ड, गिंडी, चेन्नई को आवेदन (शुल्क डिमांड ड्राफ्ट से)",
           "url": "https://tnelb.gov.in/Forms/FrmEAen.pdf",
           "sourceUrl": "https://tnelb.gov.in/Forms/FrmEAen.pdf",
           "quote": "Fees for the issue of 'EA' Contractor licence from 01.01.2024 onwards Rs.30,000/-"
@@ -227,6 +318,7 @@
       ],
       "office": {
         "text": "Tamil Nadu Electrical Licencing Board, Guindy, Chennai",
+        "textHi": "तमिलनाडु विद्युत लाइसेंस बोर्ड, गिंडी, चेन्नई",
         "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
         "quote": "Tamilnadu Electrical Licencing Board, Guindy, Chennai - 600 032"
       },
@@ -235,6 +327,7 @@
           "amount": 30000,
           "unit": "INR",
           "covers": "issue of EA grade electrical contractor licence (from 01.01.2024)",
+          "coversHi": "EA श्रेणी विद्युत ठेकेदार लाइसेंस जारी करना (01.01.2024 से)",
           "sourceUrl": "https://tnelb.gov.in/Forms/FrmEAen.pdf",
           "quote": "Fees for the issue of 'EA' Contractor licence from 01.01.2024 onwards Rs.30,000/-"
         },
@@ -242,6 +335,7 @@
           "amount": 50000,
           "unit": "INR",
           "covers": "issue of ESA grade contractor licence",
+          "coversHi": "ESA श्रेणी ठेकेदार लाइसेंस जारी करना",
           "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
           "quote": "Issue 50000 30000 10000 5000"
         },
@@ -249,6 +343,7 @@
           "amount": 10000,
           "unit": "INR",
           "covers": "issue of ESB grade contractor licence",
+          "coversHi": "ESB श्रेणी ठेकेदार लाइसेंस जारी करना",
           "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
           "quote": "Issue 50000 30000 10000 5000"
         },
@@ -256,6 +351,7 @@
           "amount": 5000,
           "unit": "INR",
           "covers": "issue of EB grade contractor licence",
+          "coversHi": "EB श्रेणी ठेकेदार लाइसेंस जारी करना",
           "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
           "quote": "Issue 50000 30000 10000 5000"
         },
@@ -263,6 +359,7 @@
           "amount": 20000,
           "unit": "INR",
           "covers": "renewal of EA grade licence, every three years",
+          "coversHi": "EA श्रेणी लाइसेंस का नवीनीकरण, हर तीन वर्ष में",
           "sourceUrl": "https://tnelb.gov.in/Forms/FeeSch.pdf",
           "quote": "Renewal 30000(***) 20000(***) 6000(***) 3000(***)"
         }
@@ -274,6 +371,7 @@
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu Employment Exchange portal (Department of Employment and Training)",
+          "labelHi": "तमिलनाडु रोज़गार कार्यालय पोर्टल (रोज़गार और प्रशिक्षण विभाग)",
           "url": "https://www.tnvelaivaaippu.gov.in",
           "sourceUrl": "https://www.tnvelaivaaippu.gov.in/pdf/citizen_charter_english.pdf",
           "quote": "Can also register through Online."
@@ -281,12 +379,14 @@
         {
           "mode": "OFFLINE",
           "label": "District Employment Office where the applicant resides",
+          "labelHi": "आवेदक के निवास वाला ज़िला रोज़गार कार्यालय",
           "sourceUrl": "https://www.tnvelaivaaippu.gov.in/pdf/citizen_charter_english.pdf",
           "quote": "can register his/her name directly in the Employment Office wherein he/she resides."
         }
       ],
       "office": {
         "text": "District Employment Office; head office Commissionerate of Employment and Training, Guindy, Chennai",
+        "textHi": "ज़िला रोज़गार कार्यालय; मुख्य कार्यालय रोज़गार और प्रशिक्षण आयुक्तालय, गिंडी, चेन्नई",
         "sourceUrl": "https://www.tnvelaivaaippu.gov.in/pdf/citizen_charter_english.pdf",
         "quote": "Employment Office functions in each District."
       },
@@ -295,6 +395,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "e-Sevai service charge for registration (EMP-503)",
+          "coversHi": "पंजीकरण के लिए e-Sevai सेवा शुल्क (EMP-503)",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "EMP-503 | Application for Registration | 0 | 60"
         },
@@ -302,6 +403,7 @@
           "amount": 15,
           "unit": "INR",
           "covers": "e-Sevai service charge for renewal (EMP-504)",
+          "coversHi": "नवीनीकरण के लिए e-Sevai सेवा शुल्क (EMP-504)",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "EMP-504 | Application for Renewal | 0 | 15"
         }
@@ -313,6 +415,7 @@
         {
           "mode": "ONLINE",
           "label": "TNREGINET: apply for EC online for any Sub-Registrar office; free view/download of EC details also offered",
+          "labelHi": "TNREGINET: किसी भी उप-रजिस्ट्रार कार्यालय के लिए EC ऑनलाइन आवेदन करें; EC विवरण मुफ़्त देखने/डाउनलोड करने की सुविधा भी है",
           "url": "https://tnreginet.gov.in",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "You can also apply online for EC in respect of any property in any Sub Registrar office in Tamil Nadu."
@@ -320,12 +423,14 @@
         {
           "mode": "OFFLINE",
           "label": "Any Sub-Registrar office (application form free)",
+          "labelHi": "कोई भी उप-रजिस्ट्रार कार्यालय (आवेदन पत्र निःशुल्क)",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Applications are available free of cost in all SROs and are also available on the website as downloads."
         }
       ],
       "office": {
         "text": "Sub-Registrar office, Registration Department",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
         "quote": "Issuing of encumbrance certificate."
       }
@@ -336,18 +441,21 @@
         {
           "mode": "OFFLINE",
           "label": "Form 2 to the concerned Joint Director, DISH (citizen charter)",
+          "labelHi": "संबंधित संयुक्त निदेशक, DISH को Form 2 (नागरिक चार्टर)",
           "sourceUrl": "https://dish.tn.gov.in/assets/pdf/Citizen%20Charter%20DISH.pdf",
           "quote": "Application for registration, grant or renewal of licence for the year and notice of occupation(to be submitted in triplicate)."
         }
       ],
       "office": {
         "text": "Directorate of Industrial Safety and Health (Joint Director concerned), Labour Dept",
+        "textHi": "औद्योगिक सुरक्षा और स्वास्थ्य निदेशालय (संबंधित संयुक्त निदेशक), श्रम विभाग",
         "sourceUrl": "https://dish.tn.gov.in/assets/pdf/Citizen%20Charter%20DISH.pdf",
         "quote": "Persons who propose to start the factory should submit the Form No.2 duly filled in triplicate"
       },
       "timeLimit": {
         "days": 30,
         "basis": "DISH citizen charter (registration number allotment and licence issue)",
+        "basisHi": "DISH नागरिक चार्टर (पंजीकरण संख्या आवंटन और लाइसेंस जारी करना)",
         "sourceUrl": "https://dish.tn.gov.in/assets/pdf/Citizen%20Charter%20DISH.pdf",
         "quote": "for allotment of Registration number to the New Factory."
       }
@@ -358,6 +466,7 @@
         {
           "mode": "ONLINE",
           "label": "NOC/Fire License link on the TN Fire and Rescue Services site (leads to the Tamil Nadu single window portal)",
+          "labelHi": "TN अग्निशमन और बचाव सेवा साइट पर NOC/अग्नि लाइसेंस लिंक (तमिलनाडु सिंगल विंडो पोर्टल पर ले जाता है)",
           "url": "https://tnswp.com/DIGIGOV/swp-tnswp.jsp",
           "sourceUrl": "https://www.tnfrs.tn.gov.in/?p=7179",
           "quote": "NOC/Fire License"
@@ -370,6 +479,7 @@
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu e-Sevai portal, service REV-103",
+          "labelHi": "तमिलनाडु e-Sevai पोर्टल, सेवा REV-103",
           "url": "https://tnesevai.tn.gov.in/Default.aspx",
           "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
           "quote": "REV-103 Income Certificate"
@@ -380,6 +490,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "department charge",
+          "coversHi": "विभागीय शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-103 | Income Certificate | 0 | 60"
         },
@@ -387,6 +498,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre",
+          "coversHi": "e-Sevai केंद्र पर सेवा शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-103 | Income Certificate | 0 | 60"
         },
@@ -394,6 +506,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge for Agricultural Income Certificate (REV-106)",
+          "coversHi": "कृषि आय प्रमाणपत्र (REV-106) के लिए सेवा शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-106 | Agricultural Income Certificate | 0 | 60"
         }
@@ -405,6 +518,7 @@
         {
           "mode": "ONLINE",
           "label": "Parivahan Sarathi (Tamil Nadu)",
+          "labelHi": "Parivahan Sarathi (तमिलनाडु)",
           "url": "https://sarathi.parivahan.gov.in/",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_idp_drivinglicence",
           "quote": "பன்னாட்டு ஓட்டுநர் உரிமம் விண்ணப்பிக்க ஆன்லைன் விண்ணப்பப் படிவம் : https://sarathi.parivahan.gov.in/"
@@ -412,6 +526,7 @@
       ],
       "office": {
         "text": "Regional Transport Office (RTO)",
+        "textHi": "क्षेत्रीय परिवहन कार्यालय (RTO)",
         "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_idp_drivinglicence",
         "quote": "is issued by the RTO"
       }
@@ -422,12 +537,14 @@
         {
           "mode": "OFFLINE",
           "label": "Sub-Registrar office with jurisdiction over the property (appointment bookable online on TNREGINET / e-Sevai IGR-301)",
+          "labelHi": "संपत्ति पर अधिकार क्षेत्र वाला उप-रजिस्ट्रार कार्यालय (TNREGINET / e-Sevai IGR-301 पर अपॉइंटमेंट ऑनलाइन बुक किया जा सकता है)",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Documents relating to properties situated in Tamil Nadu shall be registered only in Tamil Nadu in the Sub-Registrar's office"
         },
         {
           "mode": "ONLINE",
           "label": "TNREGINET (Registration Department portal): fees, guideline value, e-payment",
+          "labelHi": "TNREGINET (पंजीकरण विभाग पोर्टल): शुल्क, गाइडलाइन मूल्य, ई-भुगतान",
           "url": "https://tnreginet.gov.in",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "e-Payment facility with 11 banks is available in the department website for payment of Stamp Duty and fees."
@@ -435,6 +552,7 @@
       ],
       "office": {
         "text": "Sub-Registrar office / District Registrar, Registration Department",
+        "textHi": "उप-रजिस्ट्रार कार्यालय / ज़िला रजिस्ट्रार, पंजीकरण विभाग",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
         "quote": "in the concerned District Registrar's office."
       },
@@ -443,6 +561,7 @@
           "amount": 7,
           "unit": "percent",
           "covers": "stamp duty on sale (conveyance), on market value",
+          "coversHi": "बिक्री (हस्तांतरण) पर स्टाम्प शुल्क, बाज़ार मूल्य पर",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Conveyance (Sale): stamp duty 7% of market value"
         },
@@ -450,6 +569,7 @@
           "amount": 2,
           "unit": "percent",
           "covers": "registration fee on sale, on market value",
+          "coversHi": "बिक्री पर पंजीकरण शुल्क, बाज़ार मूल्य पर",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Registration fee: 2% of market value"
         },
@@ -457,6 +577,7 @@
           "amount": 100,
           "unit": "INR",
           "covers": "computerization fee along with registration fee (2018 charter)",
+          "coversHi": "पंजीकरण शुल्क के साथ कंप्यूटरीकरण शुल्क (2018 चार्टर)",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Registration fee along with Computerization fee of Rs 100/-."
         }
@@ -468,6 +589,7 @@
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu e-Sevai portal, service REV-114",
+          "labelHi": "तमिलनाडु e-Sevai पोर्टल, सेवा REV-114",
           "url": "https://tnesevai.tn.gov.in/Default.aspx",
           "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
           "quote": "REV-114 Legal Heir Certificate"
@@ -478,6 +600,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre (e-District revenue services; department charge 0)",
+          "coversHi": "e-Sevai केंद्र पर सेवा शुल्क (e-District राजस्व सेवाएँ; विभागीय शुल्क 0)",
           "sourceUrl": "https://madurai.nic.in/e-governance/",
           "quote": "Revenue certificates (e-District, 20 services, charge 60 each)"
         }
@@ -489,6 +612,7 @@
         {
           "mode": "ONLINE",
           "label": "Registration Department portal (TNREGINET), marriage registration",
+          "labelHi": "पंजीकरण विभाग पोर्टल (TNREGINET), विवाह पंजीकरण",
           "url": "https://tnreginet.gov.in",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Online submission of EC application, Certified Copy Application, Marriage certificate application."
@@ -496,12 +620,14 @@
         {
           "mode": "OFFLINE",
           "label": "Sub-Registrar office with jurisdiction over place of marriage",
+          "labelHi": "विवाह स्थल पर अधिकार क्षेत्र वाला उप-रजिस्ट्रार कार्यालय",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Memorandum should be filed with Sub Registrar within 90 days of Marriage."
         }
       ],
       "office": {
         "text": "Sub-Registrar (Registration Department)",
+        "textHi": "उप-रजिस्ट्रार (पंजीकरण विभाग)",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
         "quote": "Registration of Hindu marriage, which has already been solemnized."
       },
@@ -510,6 +636,7 @@
           "amount": 100,
           "unit": "INR",
           "covers": "Hindu marriage registration (excluding temple fees)",
+          "coversHi": "हिंदू विवाह पंजीकरण (मंदिर शुल्क को छोड़कर)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Hindu: registration Rs 100"
         },
@@ -517,6 +644,7 @@
           "amount": 100,
           "unit": "INR",
           "covers": "Tamil Nadu Registration of Marriages Act, if presented within 90 days (Rs 150 within a further 60 days; Rs 1,150 after 150 days)",
+          "coversHi": "तमिलनाडु विवाह पंजीकरण अधिनियम, यदि 90 दिन के भीतर प्रस्तुत किया जाए (अगले 60 दिन के भीतर ₹150; 150 दिन के बाद ₹1,150)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Tamil Nadu: Rs 100 if presented within 90 days of marriage"
         },
@@ -524,6 +652,7 @@
           "amount": 10,
           "unit": "INR",
           "covers": "Special Marriage Act, for solemnizing or registering (Rs 3 per notice)",
+          "coversHi": "विशेष विवाह अधिनियम, संपन्न कराने या पंजीकृत करने के लिए (प्रति नोटिस ₹3)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Special Marriage: Rs 3 for each notice, Rs 10 for solemnizing or registering"
         }
@@ -535,6 +664,7 @@
         {
           "mode": "OFFLINE",
           "label": "Department of Geology and Mining application forms (quarry lease, Appendix III-A and others)",
+          "labelHi": "भूविज्ञान और खनन विभाग के आवेदन पत्र (खदान पट्टा, परिशिष्ट III-A और अन्य)",
           "url": "https://tnmines.tn.gov.in/application-form.php",
           "sourceUrl": "https://tnmines.tn.gov.in/application-form.php",
           "quote": "APPENDIX-III-A - APPLICATION FOR GRANT OF QUARRY LEASE"
@@ -547,12 +677,14 @@
         {
           "mode": "OFFLINE",
           "label": "Assistant Director (Publication), Commissionerate of Stationery and Printing, 110 Anna Salai, Chennai-600 002 (form free from the office)",
+          "labelHi": "सहायक निदेशक (प्रकाशन), लेखन सामग्री और मुद्रण आयुक्तालय, 110 अन्ना सलाई, चेन्नई-600 002 (फॉर्म कार्यालय से निःशुल्क)",
           "sourceUrl": "https://www.stationeryprinting.tn.gov.in/servicetopublic.html",
           "quote": "The Assistant Director (Publication), Commissionerate of Stationery and Printing, 110, Anna Salai, Chennai-600 002"
         }
       ],
       "office": {
         "text": "Commissionerate of Stationery and Printing (Publication wing), Chennai",
+        "textHi": "लेखन सामग्री और मुद्रण आयुक्तालय (प्रकाशन शाखा), चेन्नई",
         "sourceUrl": "https://www.stationeryprinting.tn.gov.in",
         "quote": "FOR NAME CHANGE ENQUIRY PLEASE CONTACT: 044-28544414, 28520038, 28520039, 28520040"
       }
@@ -563,6 +695,7 @@
         {
           "mode": "ONLINE",
           "label": "TNPCB Online Consent Management and Monitoring System (OCMMS)",
+          "labelHi": "TNPCB ऑनलाइन सहमति प्रबंधन और निगरानी प्रणाली (OCMMS)",
           "url": "https://ocmms.tn.gov.in/",
           "sourceUrl": "https://ocmms.tn.gov.in/OCMMS/SPCB_DOCUMENTS/Stage%20wise%20Timeline%20for%20processing%20of%20Applications%20(4).pdf",
           "quote": "Receipt of application by DEE, Scrutiny at JCEE (M) office"
@@ -570,17 +703,20 @@
       ],
       "office": {
         "text": "Tamil Nadu Pollution Control Board (District Environmental Engineer / JCEE offices, Head Office committee)",
+        "textHi": "तमिलनाडु प्रदूषण नियंत्रण बोर्ड (ज़िला पर्यावरण अभियंता / JCEE कार्यालय, मुख्यालय समिति)",
         "sourceUrl": "https://ocmms.tn.gov.in/OCMMS/SPCB_DOCUMENTS/Stage%20wise%20Timeline%20for%20processing%20of%20Applications%20(4).pdf",
         "quote": "Timeline for processing of various types of applications by TNPCB."
       }
     },
     "OBC_CERTIFICATE": {
       "localName": "Other Backward Classes (OBC) Certificate",
+      "localNameHi": "अन्य पिछड़ा वर्ग (OBC) प्रमाणपत्र",
       "scope": "STATE",
       "apply": [
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu e-Sevai portal, service REV-115",
+          "labelHi": "तमिलनाडु e-Sevai पोर्टल, सेवा REV-115",
           "url": "https://tnesevai.tn.gov.in/Default.aspx",
           "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
           "quote": "REV-115 Other Backward Classes (OBC) Certificate"
@@ -591,6 +727,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre (e-District revenue services; department charge 0)",
+          "coversHi": "e-Sevai केंद्र पर सेवा शुल्क (e-District राजस्व सेवाएँ; विभागीय शुल्क 0)",
           "sourceUrl": "https://madurai.nic.in/e-governance/",
           "quote": "Revenue certificates (e-District, 20 services, charge 60 each)"
         }
@@ -602,12 +739,14 @@
         {
           "mode": "OFFLINE",
           "label": "Sub-Registrar office; principal and agent both appear with two witnesses",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय; मूलधन देने वाला और एजेंट दोनों दो गवाहों के साथ उपस्थित हों",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "both principal and power agent should sign the document and appear before the registering officer with two witnesses"
         }
       ],
       "office": {
         "text": "Sub-Registrar office, Registration Department",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
         "quote": "Registration of documents."
       },
@@ -616,6 +755,7 @@
           "amount": 1,
           "unit": "percent",
           "covers": "stamp duty, general POA to sell immovable property to a non-family agent (registration also 1%)",
+          "coversHi": "स्टाम्प शुल्क, परिवार से बाहर के एजेंट को अचल संपत्ति बेचने का सामान्य POA (पंजीकरण भी 1%)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "non-family member: stamp duty 1% and registration 1% of market value"
         },
@@ -623,6 +763,7 @@
           "amount": 1000,
           "unit": "INR",
           "covers": "stamp duty, general POA to sell immovable property to a family member (registration Rs 2,000)",
+          "coversHi": "स्टाम्प शुल्क, परिवार के सदस्य को अचल संपत्ति बेचने का सामान्य POA (पंजीकरण ₹2,000)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "family member: stamp duty Rs 1,000 and registration Rs 2,000"
         },
@@ -630,6 +771,7 @@
           "amount": 1000,
           "unit": "INR",
           "covers": "stamp duty, general POA for movable property and other purposes (registration Rs 500)",
+          "coversHi": "स्टाम्प शुल्क, चल संपत्ति और अन्य उद्देश्यों के लिए सामान्य POA (पंजीकरण ₹500)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "movable property and other purposes: stamp duty Rs 1,000 and registration Rs 500"
         }
@@ -641,6 +783,7 @@
         {
           "mode": "ONLINE",
           "label": "Greater Chennai Corporation citizen portal (Profession Tax)",
+          "labelHi": "बृहन्चेन्नई नगर निगम नागरिक पोर्टल (व्यवसाय कर)",
           "url": "https://chennaicorporation.gov.in/",
           "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/ProfessionTaxprocedureEsevai.pdf",
           "quote": "The citizen may apply for registration of profession tax by visiting the online portal"
@@ -648,6 +791,7 @@
       ],
       "office": {
         "text": "ARO of the Zone, Greater Chennai Corporation (verifies assessment)",
+        "textHi": "बृहन्चेन्नई नगर निगम के ज़ोन के ARO (निर्धारण का सत्यापन करते हैं)",
         "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/ProfessionTaxprocedureEsevai.pdf",
         "quote": "the details of the assessment shall be moved to the inbox of respective ARO of the Zone"
       },
@@ -656,6 +800,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "registration application (no fee at submission; tax itself is paid afterwards)",
+          "coversHi": "पंजीकरण आवेदन (जमा करते समय कोई शुल्क नहीं; कर का भुगतान बाद में किया जाता है)",
           "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/ProfessionTaxprocedureEsevai.pdf",
           "quote": "There is no fee to be paid at the time of submission of application."
         }
@@ -663,11 +808,13 @@
     },
     "PROPERTY_MUTATION": {
       "localName": "Patta Transfer (Tamil Nilam)",
+      "localNameHi": "पट्टा हस्तांतरण (Tamil Nilam)",
       "scope": "STATE",
       "apply": [
         {
           "mode": "ONLINE",
           "label": "Tamil Nilam citizen portal (patta transfer, with or without subdivision)",
+          "labelHi": "Tamil Nilam नागरिक पोर्टल (पट्टा हस्तांतरण, उप-विभाजन सहित या रहित)",
           "url": "https://tamilnilam.tn.gov.in/citizen/",
           "sourceUrl": "https://ranipet.nic.in/e-governance/",
           "quote": "Citizen Portal Tamilnilam"
@@ -675,6 +822,7 @@
         {
           "mode": "OFFLINE",
           "label": "e-Sevai / CSC centres",
+          "labelHi": "e-Sevai / CSC केंद्र",
           "sourceUrl": "https://ranipet.nic.in/e-governance/",
           "quote": "CSC -Tamilnilam login"
         }
@@ -684,6 +832,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "department charge",
+          "coversHi": "विभागीय शुल्क",
           "sourceUrl": "https://ranipet.nic.in/e-governance/",
           "quote": "Department charge: Rs 0 for each service listed."
         },
@@ -691,6 +840,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge for full field, joint or subdivision patta transfer",
+          "coversHi": "पूरे खेत, संयुक्त या उप-विभाजन पट्टा हस्तांतरण के लिए सेवा शुल्क",
           "sourceUrl": "https://ranipet.nic.in/e-governance/",
           "quote": "Rs 60 for Full Field Patta Transfer, Joint Patta Transfer, and Subdivision"
         },
@@ -698,6 +848,7 @@
           "amount": 25,
           "unit": "INR",
           "covers": "extract of A-register (Areg) or Chitta",
+          "coversHi": "A-रजिस्टर (Areg) या चिट्टा का उद्धरण",
           "sourceUrl": "https://madurai.nic.in/e-governance/",
           "quote": "Extract of Areg: 25"
         }
@@ -705,11 +856,13 @@
     },
     "RATION_CARD_NEW_APPLICATION": {
       "localName": "New Smart Family Card",
+      "localNameHi": "नया स्मार्ट पारिवारिक कार्ड",
       "scope": "STATE",
       "apply": [
         {
           "mode": "ONLINE",
           "label": "TNPDS public portal tnpds.gov.in or Arasu e-Sevai centres",
+          "labelHi": "TNPDS सार्वजनिक पोर्टल tnpds.gov.in या अरसु e-Sevai केंद्र",
           "url": "https://www.tnpds.gov.in",
           "sourceUrl": "https://ariyalur.nic.in/civil-supplies-and-consumer-protection/",
           "quote": "Issue of new cards 15 Days E-sevai centers and Public Portal www.tnpds.gov.in"
@@ -720,6 +873,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "department charge for Apply for New Card (PDS-501)",
+          "coversHi": "नया कार्ड आवेदन (PDS-501) के लिए विभागीय शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "PDS-501 | Apply for New Card | 0 | 60"
         },
@@ -727,6 +881,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre for new card",
+          "coversHi": "नए कार्ड के लिए e-Sevai केंद्र पर सेवा शुल्क",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "PDS-501 | Apply for New Card | 0 | 60"
         }
@@ -736,6 +891,7 @@
       "scope": "STATE",
       "office": {
         "text": "RTO (RTA) concerned, or STA for some classes",
+        "textHi": "संबंधित RTO (RTA), या कुछ श्रेणियों के लिए STA",
         "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
         "quote": "Owner of the vehicle submitted all documents with fees paid in the concerned Regional transport office/unit office."
       },
@@ -744,6 +900,7 @@
           "amount": 150,
           "unit": "INR",
           "covers": "transfer of ownership, motor cycle (plus Rs 25 service charge)",
+          "coversHi": "स्वामित्व हस्तांतरण, मोटर साइकिल (साथ में ₹25 सेवा शुल्क)",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
           "quote": "Motor Cycle | 150 | 25"
         },
@@ -751,6 +908,7 @@
           "amount": 300,
           "unit": "INR",
           "covers": "transfer, three wheeler/quadricycle/LMV (plus Rs 25 service charge)",
+          "coversHi": "हस्तांतरण, तिपहिया/चतुष्पहिया/LMV (साथ में ₹25 सेवा शुल्क)",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
           "quote": "Three Wheeler/Quadric cycle/LMV | 300 | 25"
         },
@@ -758,6 +916,7 @@
           "amount": 500,
           "unit": "INR",
           "covers": "transfer, transport / MGV / MPV (plus Rs 25 service charge)",
+          "coversHi": "हस्तांतरण, परिवहन / MGV / MPV (साथ में ₹25 सेवा शुल्क)",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
           "quote": "Transport | 500 | 25"
         },
@@ -765,6 +924,7 @@
           "amount": 750,
           "unit": "INR",
           "covers": "transfer, HGV/HPV (plus Rs 25 service charge)",
+          "coversHi": "हस्तांतरण, HGV/HPV (साथ में ₹25 सेवा शुल्क)",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
           "quote": "HGV / HPV | 750 | 25"
         }
@@ -776,6 +936,7 @@
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu Real Estate Regulatory Authority (TNRERA)",
+          "labelHi": "तमिलनाडु रियल एस्टेट नियामक प्राधिकरण (TNRERA)",
           "url": "https://rera.tn.gov.in/",
           "sourceUrl": "https://rera.tn.gov.in/cms/sitemap.php",
           "quote": "Applications for Registration of Buildings and Normal Layouts will be received only through online from 01.03.2024."
@@ -784,11 +945,13 @@
     },
     "SC_ST_CERTIFICATE": {
       "localName": "Community Certificate (no separate SC/ST service in the e-Sevai list)",
+      "localNameHi": "समुदाय प्रमाणपत्र (e-Sevai सूची में अलग SC/ST सेवा नहीं है)",
       "scope": "STATE",
       "apply": [
         {
           "mode": "ONLINE",
           "label": "Tamil Nadu e-Sevai portal, Community certificate (REV-101); the portal's service list shows no separate SC/ST certificate",
+          "labelHi": "तमिलनाडु e-Sevai पोर्टल, समुदाय प्रमाणपत्र (REV-101); पोर्टल की सेवा सूची में अलग SC/ST प्रमाणपत्र नहीं दिखता",
           "url": "https://tnesevai.tn.gov.in/Default.aspx",
           "sourceUrl": "https://tnesevai.tn.gov.in/Default.aspx",
           "quote": "REV-101 Community certificate"
@@ -799,6 +962,7 @@
           "amount": 60,
           "unit": "INR",
           "covers": "service charge at an e-Sevai centre for Community Certificate (department charge 0)",
+          "coversHi": "समुदाय प्रमाणपत्र के लिए e-Sevai केंद्र पर सेवा शुल्क (विभागीय शुल्क 0)",
           "sourceUrl": "https://it.tn.gov.in/en/node/162",
           "quote": "REV-101 | Community Certificate | 0 | 60"
         }
@@ -810,12 +974,14 @@
         {
           "mode": "OFFLINE",
           "label": "Form A to Deputy Director of Seed Inspection (Seed Selling Licence)",
+          "labelHi": "बीज निरीक्षण उप निदेशक को Form A (बीज बिक्री लाइसेंस)",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
           "quote": "may obtain a Seed Selling Licence from the concerned Deputy Director of Seed Inspection"
         }
       ],
       "office": {
         "text": "Deputy Director of Seed Inspection (Dept of Seed Certification and Organic Certification)",
+        "textHi": "बीज निरीक्षण उप निदेशक (बीज प्रमाणन और जैविक प्रमाणन विभाग)",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
         "quote": "Concerned Deputy Director of Seed Inspection."
       },
@@ -824,6 +990,7 @@
           "amount": 1000,
           "unit": "INR",
           "covers": "seed selling licence per selling point, valid 5 years",
+          "coversHi": "प्रति बिक्री स्थल बीज बिक्री लाइसेंस, 5 वर्ष के लिए वैध",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
           "quote": "License fee - Rs.1000/- per selling point. (Valid for 5 years)."
         },
@@ -831,6 +998,7 @@
           "amount": 500,
           "unit": "INR",
           "covers": "renewal per selling point, valid 5 years",
+          "coversHi": "प्रति बिक्री स्थल नवीनीकरण, 5 वर्ष के लिए वैध",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
           "quote": "Renewal fee Rs.500/ per selling point. (Valid for 5 years)."
         }
@@ -838,6 +1006,7 @@
       "timeLimit": {
         "days": 30,
         "basis": "Agriculture citizen charter 2026-27",
+        "basisHi": "कृषि नागरिक चार्टर 2026-27",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/agri_e_cc_2026_27.pdf",
         "quote": "application for license will be communicated within 30 days."
       }
@@ -848,6 +1017,7 @@
         {
           "mode": "ONLINE",
           "label": "Labour Department portal, Tamil Nadu Shops and Establishments Act registration",
+          "labelHi": "श्रम विभाग पोर्टल, तमिलनाडु दुकान और प्रतिष्ठान अधिनियम पंजीकरण",
           "url": "https://labour.tn.gov.in/services/shop-establishments/registration",
           "sourceUrl": "https://labour.tn.gov.in/services/shop-establishments/registration",
           "quote": "THE TAMIL NADU SHOPS AND ESTABLISHMENTS ACT, 1947 - REGISTRATION"
@@ -855,6 +1025,7 @@
       ],
       "office": {
         "text": "Labour Department, Government of Tamil Nadu",
+        "textHi": "श्रम विभाग, तमिलनाडु सरकार",
         "sourceUrl": "https://labour.tn.gov.in/services/shop-establishments/registration",
         "quote": "This portal belongs to Labour Department, Government of Tamil Nadu, India."
       }
@@ -865,6 +1036,7 @@
         {
           "mode": "ONLINE",
           "label": "TNREGINET portal, Registration of Society (menu)",
+          "labelHi": "TNREGINET पोर्टल, समिति पंजीकरण (मेनू)",
           "url": "https://tnreginet.gov.in/portal/?UserLocaleID=en",
           "sourceUrl": "https://tnreginet.gov.in/portal/?UserLocaleID=en",
           "quote": "Registration of Society"
@@ -875,6 +1047,7 @@
           "amount": 4000,
           "unit": "INR",
           "covers": "registration of a society",
+          "coversHi": "समिति का पंजीकरण",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "For Registration of a society"
         },
@@ -882,6 +1055,7 @@
           "amount": 200,
           "unit": "INR",
           "covers": "filing any document in the society's first financial year",
+          "coversHi": "समिति के पहले वित्तीय वर्ष में कोई भी दस्तावेज़ दाखिल करना",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "For filing of any document during the first financial year of the society."
         }
@@ -893,6 +1067,7 @@
         {
           "mode": "ONLINE",
           "label": "TNREGINET e-payment of stamp duty and fees (11 banks); e-stamping at bank branches in Chennai Corporation areas",
+          "labelHi": "TNREGINET पर स्टाम्प शुल्क और शुल्कों का ई-भुगतान (11 बैंक); चेन्नई निगम क्षेत्रों में बैंक शाखाओं में ई-स्टाम्पिंग",
           "url": "https://tnreginet.gov.in",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "e-Payment facility with 11 banks is available in the department website for payment of Stamp Duty and fees."
@@ -900,12 +1075,14 @@
         {
           "mode": "OFFLINE",
           "label": "Licensed stamp vendors at Sub-Registrar offices, or Sub-Registrar/Treasury",
+          "labelHi": "उप-रजिस्ट्रार कार्यालयों में लाइसेंसधारी स्टाम्प विक्रेता, या उप-रजिस्ट्रार/कोषागार",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "They are licensed to sell stamps at the face value."
         }
       ],
       "office": {
         "text": "Registration Department (Sub-Registrar offices; Inspector General of Registration)",
+        "textHi": "पंजीकरण विभाग (उप-रजिस्ट्रार कार्यालय; पंजीकरण महानिरीक्षक)",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
         "quote": "Stamp duty may also be paid in cash upto Rs.1000/-"
       },
@@ -914,6 +1091,7 @@
           "amount": 7,
           "unit": "percent",
           "covers": "stamp duty on sale deed, on market value",
+          "coversHi": "बिक्री विलेख पर स्टाम्प शुल्क, बाज़ार मूल्य पर",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Conveyance (Sale): stamp duty 7% of market value"
         }
@@ -925,6 +1103,7 @@
         {
           "mode": "ONLINE",
           "label": "Greater Chennai Corporation citizen portal",
+          "labelHi": "बृहन्चेन्नई नगर निगम नागरिक पोर्टल",
           "url": "https://chennaicorporation.gov.in/",
           "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/TradeLicenseprocedureOnline.pdf",
           "quote": "The citizen may apply for registration of trade license by visiting the online portal"
@@ -932,6 +1111,7 @@
       ],
       "office": {
         "text": "Trade licence committee headed by the Zonal officer, Greater Chennai Corporation (ARO of the zone does field verification)",
+        "textHi": "बृहन्चेन्नई नगर निगम के ज़ोनल अधिकारी की अध्यक्षता वाली व्यापार लाइसेंस समिति (ज़ोन के ARO मौके पर सत्यापन करते हैं)",
         "sourceUrl": "https://chennaicorporation.gov.in/rules-procedures/TradeLicenseprocedureOnline.pdf",
         "quote": "the A.R.O., will submit the application before the trade licence committee headed by the Zonal officer."
       }
@@ -943,6 +1123,7 @@
           "amount": 1,
           "unit": "percent",
           "covers": "registration fee on corpus fund for a Declaration of Trust",
+          "coversHi": "ट्रस्ट घोषणा-पत्र के लिए कॉर्पस फंड पर पंजीकरण शुल्क",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "1% on the corpus fund."
         },
@@ -950,6 +1131,7 @@
           "amount": 1000,
           "unit": "INR",
           "covers": "stamp duty on Declaration of Trust (if property involved it is treated as sale)",
+          "coversHi": "ट्रस्ट घोषणा-पत्र पर स्टाम्प शुल्क (यदि संपत्ति शामिल हो तो इसे बिक्री माना जाता है)",
           "sourceUrl": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&menuCode=1195008&auditUSFlag=true&UserLocaleID=en",
           "quote": "Declaration of Trust (if property is there, it would be considered as sale)"
         }
@@ -961,6 +1143,7 @@
         {
           "mode": "ONLINE",
           "label": "Vahan (Tamil Nadu); then vehicle inspection",
+          "labelHi": "Vahan (तमिलनाडु); फिर वाहन निरीक्षण",
           "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_fitness",
           "quote": "the owner can produce the vehicle for inspection by competent authority"
@@ -973,6 +1156,7 @@
         {
           "mode": "ONLINE",
           "label": "Vahan (Tamil Nadu) termination of hypothecation",
+          "labelHi": "Vahan (तमिलनाडु) हाइपोथेकेशन की समाप्ति",
           "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
           "quote": "Apply with Form 35, NOC from Financier with Original RC, IC, PUC and tax submitted in relevant registered office."
@@ -983,6 +1167,7 @@
           "amount": 500,
           "unit": "INR",
           "covers": "termination of hypothecation, two-wheelers (plus Rs 25 service charge)",
+          "coversHi": "हाइपोथेकेशन की समाप्ति, दोपहिया वाहन (साथ में ₹25 सेवा शुल्क)",
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_termination",
           "quote": "Fee is Rs. 500 and Service Charge is Rs.25/-."
         }
@@ -994,6 +1179,7 @@
         {
           "mode": "ONLINE",
           "label": "Vahan (dealer login) for Tamil Nadu",
+          "labelHi": "तमिलनाडु के लिए Vahan (डीलर लॉगिन)",
           "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
           "quote": "Dealer may apply on behalf of the owner of the vehicle."
@@ -1001,6 +1187,7 @@
         {
           "mode": "OFFLINE",
           "label": "Inspection at registering authority (RTO/MVI)",
+          "labelHi": "पंजीकरण प्राधिकारी (RTO/MVI) पर निरीक्षण",
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_registration",
           "quote": "Vehicle should be produced for inspection at registering authority."
         }
@@ -1012,6 +1199,7 @@
         {
           "mode": "ONLINE",
           "label": "CMWSSB website: applicant login, select connection type, upload documents (up to G+2/S+2 can register and pay online)",
+          "labelHi": "CMWSSB वेबसाइट: आवेदक लॉगिन, कनेक्शन का प्रकार चुनें, दस्तावेज़ अपलोड करें (G+2/S+2 तक ऑनलाइन पंजीकरण और भुगतान कर सकते हैं)",
           "url": "https://cmwssb.tn.gov.in",
           "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
           "quote": "create an applicant login, select the connection type and building category, upload documents, and submit"
@@ -1019,12 +1207,14 @@
         {
           "mode": "OFFLINE",
           "label": "CMWSSB Head Office, Area Office or Depot Office (forms free)",
+          "labelHi": "CMWSSB मुख्यालय, क्षेत्र कार्यालय या डिपो कार्यालय (फॉर्म निःशुल्क)",
           "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
           "quote": "Application forms at free of cost"
         }
       ],
       "office": {
         "text": "Chennai Metropolitan Water Supply and Sewerage Board (CMWSSB); Depot Engineer inspects, Area Engineer approves",
+        "textHi": "चेन्नई महानगर जल आपूर्ति और सीवरेज बोर्ड (CMWSSB); डिपो अभियंता निरीक्षण करते हैं, क्षेत्र अभियंता अनुमोदन करते हैं",
         "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
         "quote": "A Depot Engineer handles inspection and processing, and an Area Engineer approves."
       },
@@ -1033,6 +1223,7 @@
           "amount": 0,
           "unit": "INR",
           "covers": "application form (free); connection charges are self-assessed by built-up area and building category",
+          "coversHi": "आवेदन पत्र (निःशुल्क); कनेक्शन शुल्क निर्मित क्षेत्र और भवन श्रेणी के अनुसार स्वयं निर्धारित होते हैं",
           "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
           "quote": "Application forms at free of cost"
         }
@@ -1040,6 +1231,7 @@
       "timeLimit": {
         "days": 15,
         "basis": "CMWSSB citizen's charter (work order within 5 days of registration)",
+        "basisHi": "CMWSSB नागरिक चार्टर (पंजीकरण के 5 दिन के भीतर कार्य आदेश)",
         "sourceUrl": "https://cmwssb.tn.gov.in/citizencharter",
         "quote": "Connections are effected within 15 days from the date of registration of application on its merit"
       }
@@ -1050,12 +1242,14 @@
         {
           "mode": "OFFLINE",
           "label": "Any registration office (no jurisdiction limit for Wills); sealed-cover deposit with District Registrar also possible",
+          "labelHi": "कोई भी पंजीकरण कार्यालय (वसीयत के लिए अधिकार क्षेत्र की कोई सीमा नहीं); ज़िला रजिस्ट्रार के पास सीलबंद लिफ़ाफ़े में जमा भी संभव",
           "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
           "quote": "Wills can be registered in any registration office without jurisdiction."
         }
       ],
       "office": {
         "text": "Sub-Registrar / District Registrar, Registration Department",
+        "textHi": "उप-रजिस्ट्रार / ज़िला रजिस्ट्रार, पंजीकरण विभाग",
         "sourceUrl": "https://cms.tn.gov.in/cms_migrated/document/docfiles/registration_e_cc_2018_19.pdf",
         "quote": "Wills can also be kept in a sealed cover and deposited with the District Registrar for safe custody."
       }

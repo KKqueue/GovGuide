@@ -52,6 +52,11 @@ public class SessionService {
         if (usable(token)) store.delete(hash(token));
     }
 
+    /** Signs one account out everywhere: every token it holds stops working. */
+    public void revokeAll(String username) {
+        store.deleteForUser(username);
+    }
+
     private static boolean usable(String token) {
         return token != null && !token.isBlank() && token.length() <= MAX_TOKEN_LENGTH;
     }
