@@ -31,4 +31,9 @@ public class JdbcSessionStore implements SessionStore {
     public void deleteExpired(long nowMillis) {
         jdbc.update("DELETE FROM auth_session WHERE expires_at <= ?", nowMillis);
     }
+
+    @Override
+    public void deleteForUser(String username) {
+        jdbc.update("DELETE FROM auth_session WHERE username = ?", username);
+    }
 }

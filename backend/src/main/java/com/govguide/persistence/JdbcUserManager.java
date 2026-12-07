@@ -39,6 +39,11 @@ public class JdbcUserManager implements GovGuideUserManager {
     }
 
     @Override
+    public void setPassword(String username, String encodedPassword) {
+        jdbc.update("UPDATE app_user SET encoded_password = ? WHERE username = ?", encodedPassword, username.toLowerCase());
+    }
+
+    @Override
     public boolean userExists(String username) {
         Integer count = jdbc.queryForObject("SELECT COUNT(*) FROM app_user WHERE username = ?", Integer.class, username.toLowerCase());
         return count != null && count > 0;

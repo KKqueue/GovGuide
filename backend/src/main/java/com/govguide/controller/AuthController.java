@@ -83,7 +83,8 @@ public class AuthController {
                     "Password is too long. Use at most 72 characters (fewer if it has non-English letters)");
         }
         String username = body.username().trim().toLowerCase();
-        if (userDetailsManager.userExists(username)) {
+        // An admin name is never handed out here, so no one can sign up first and become admin.
+        if (adminUsers.contains(username) || userDetailsManager.userExists(username)) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Username already taken");
         }
         UserDetails user = User.withUsername(username)

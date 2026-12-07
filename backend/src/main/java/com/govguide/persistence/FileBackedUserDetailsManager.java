@@ -48,6 +48,11 @@ public class FileBackedUserDetailsManager extends InMemoryUserDetailsManager imp
     }
 
     @Override
+    public synchronized void setPassword(String username, String encodedPassword) {
+        updateUser(User.withUserDetails(loadUserByUsername(username)).password(encodedPassword).build());
+    }
+
+    @Override
     public void deleteUser(String username) {
         super.deleteUser(username);
         if (initialized) {

@@ -24,7 +24,7 @@ import org.springframework.test.web.servlet.MockMvc;
 
 @WebMvcTest({AdminController.class, AuthController.class})
 @Import(SecurityConfig.class)
-@TestPropertySource(properties = "app.admin.usernames= Alice ,carol")
+@TestPropertySource(properties = {"app.admin.usernames= Alice ,carol", "app.admin.username= Dana "})
 class AdminAccessTest {
 
     @Autowired
@@ -108,5 +108,23 @@ class AdminAccessTest {
         mockMvc.perform(get("/api/v1/auth/verify"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.admin").value(true));
+    }
+
+    @Test
+    @WithMockUser(username = "dana")
+    void theOwnerAccountFromTheServerSettingsIsAnAdmin() throws Exception {
+        mockMvc.perform(get("/api/v1/auth/verify"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.admin").value(true));
+    }
+
+    @Test
+    void nobodyCanSignUpUnderAnAdminName() throws Exception {
+        for (String name : List.of("dana", "DANA", "carol")) {
+            mockMvc.perform(post("/api/v1/auth/register").contentType(org.springframework.http.MediaType.APPLICATION_JSON)
+                            .content("{\"username\":\"" + name + "\",\"password\":\"test-pass-12\"}"))
+                    .andExpect(status().isConflict());
+        }
+        org.mockito.Mockito.verify(userManager, org.mockito.Mockito.never()).createUser(org.mockito.ArgumentMatchers.any());
     }
 }

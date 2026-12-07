@@ -54,6 +54,11 @@ public class FileSessionStore implements SessionStore {
         if (sessions.values().removeIf(session -> session.expiresAt() <= nowMillis)) persist();
     }
 
+    @Override
+    public void deleteForUser(String username) {
+        if (sessions.values().removeIf(session -> session.username().equals(username))) persist();
+    }
+
     private synchronized void persist() {
         try {
             Files.createDirectories(file.toAbsolutePath().getParent());
