@@ -6,6 +6,37 @@
   },
   "checkedOn": "2026-12-06",
   "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arms Licence Online, the Ministry of Home Affairs portal (Tamil Nadu is listed on it)",
+          "labelHi": "Arms Licence Online, गृह मंत्रालय का पोर्टल (तमिलनाडु इस पर सूचीबद्ध है)",
+          "url": "https://ndal-alis.gov.in/armslicence/",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/contactUs",
+          "quote": "Commissionerate of Revenue Administration, Ezhilagam, Chepauk, Chennai-600005, TamilNadu."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "licence in Form II, fee at grant (Arms Rules 2016, the same in every state)",
+          "coversHi": "Form II में लाइसेंस, जारी करते समय शुल्क (शस्त्र नियम 2016, हर राज्य में समान)",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/feeStructure",
+          "quote": "2. II 1000 1000 3000"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "handgun licence (Forms III, IV and V), fee at grant (Arms Rules 2016)",
+          "coversHi": "हैंडगन लाइसेंस (Forms III, IV और V), जारी करते समय शुल्क (शस्त्र नियम 2016)",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/feeStructure",
+          "quote": "(a) Handguns - Revolvers/Pistols (both restricted or permissible) 1000 500 1500"
+        }
+      ]
+    },
     "BAR_LICENSE": {
       "scope": "STATE",
       "office": {
@@ -92,6 +123,68 @@
         }
       ]
     },
+    "BOILER_REGISTRATION": {
+      "localName": "Registration of Boiler (provisional registration)",
+      "localNameHi": "बॉयलर का पंजीकरण (अनंतिम पंजीकरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Single Window Portal: Directorate of Boilers, provisional registration of boilers",
+          "labelHi": "तमिलनाडु सिंगल विंडो पोर्टल: बॉयलर निदेशालय, बॉयलरों का अनंतिम पंजीकरण",
+          "url": "https://tnswp.com/",
+          "sourceUrl": "https://www.boilers.tn.gov.in/departments_cms/uploads/dire_666/content_pdf/Procedure_New_Boiler_Registration.pdf",
+          "quote": "shall apply for Registration of Boiler under Boilers Act, in Single Window Portal"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "e-Sevai: registration of a boiler under the Boilers Act",
+          "labelHi": "e-Sevai: बॉयलर अधिनियम के तहत बॉयलर का पंजीकरण",
+          "url": "https://www.tnesevai.tn.gov.in/",
+          "sourceUrl": "https://www.tnesevai.tn.gov.in/citizen/Pages/ServiceList.aspx",
+          "quote": "Directorate of Boilers Registration of Boiler under boilers act Operator - 0 200"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Boilers, Tamil Nadu; the area's Deputy or Senior Assistant Director of Boilers inspects",
+        "textHi": "बॉयलर निदेशालय, तमिलनाडु; क्षेत्र के उप या वरिष्ठ सहायक बॉयलर निदेशक निरीक्षण करते हैं",
+        "sourceUrl": "https://www.boilers.tn.gov.in/departments_cms/uploads/dire_666/content_pdf/Procedure_New_Boiler_Registration.pdf",
+        "quote": "Scrutiny of Application and Issue of Erection Approval Letter by Director of Boilers, Tamil Nadu."
+      },
+      "fees": [
+        {
+          "amount": 1200,
+          "unit": "INR",
+          "covers": "registration fee, small industrial boiler (any rating)",
+          "coversHi": "पंजीकरण शुल्क, छोटा औद्योगिक बॉयलर (कोई भी रेटिंग)",
+          "sourceUrl": "https://www.boilers.tn.gov.in/departments_cms/uploads/dire_666/content_pdf/Procedure_New_Boiler_Registration.pdf",
+          "quote": "For Small Industrial Boiler as per Chapter XIV (irrespective of rating) 1200"
+        },
+        {
+          "amount": 1800,
+          "unit": "INR",
+          "covers": "registration fee, boiler rating up to 10 sq. m (larger boilers pay more)",
+          "coversHi": "पंजीकरण शुल्क, बॉयलर रेटिंग 10 वर्ग मीटर तक (बड़े बॉयलरों को अधिक देना होता है)",
+          "sourceUrl": "https://www.boilers.tn.gov.in/departments_cms/uploads/dire_666/content_pdf/Procedure_New_Boiler_Registration.pdf",
+          "quote": "For Boiler Rating not exceeding 10 sq.m. 1800"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "e-Sevai service charge",
+          "coversHi": "e-Sevai सेवा शुल्क",
+          "sourceUrl": "https://www.tnesevai.tn.gov.in/citizen/Pages/ServiceList.aspx",
+          "quote": "Directorate of Boilers Registration of Boiler under boilers act Operator - 0 200"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "working days for scrutiny and erection approval; inspection and the provisional order take a further 8 working days after the owner says the boiler is ready",
+        "basisHi": "जाँच और निर्माण अनुमोदन के लिए कार्य दिवस; मालिक के बॉयलर तैयार बताने के बाद निरीक्षण और अनंतिम आदेश में 8 कार्य दिवस और लगते हैं",
+        "sourceUrl": "https://www.boilers.tn.gov.in/departments_cms/uploads/dire_666/content_pdf/Procedure_New_Boiler_Registration.pdf",
+        "quote": "Scrutiny of Application and Issue of Erection Approval Letter by Director of Boilers, Tamil Nadu. 7"
+      }
+    },
     "BUILDING_PLAN_APPROVAL": {
       "scope": "STATE",
       "apply": [
@@ -175,6 +268,38 @@
           "quote": "REV-101 | Community Certificate | 0 | 60"
         }
       ]
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Police citizen portal, reached by choosing the state on the Digital Police portal",
+          "labelHi": "तमिलनाडु पुलिस नागरिक पोर्टल, डिजिटल पुलिस पोर्टल पर राज्य चुनकर पहुँचा जाता है",
+          "url": "https://digitalpolice.gov.in/",
+          "sourceUrl": "https://digitalpolice.gov.in/writereaddata/PoliceClearanceCertificate.pdf",
+          "quote": "The individual can apply online at their respective States/UTs Police Citizen Service Portal."
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ServicePlus: Cinema Theatres C Form Licence (Revenue Department); can also be handed in on paper",
+          "labelHi": "ServicePlus: सिनेमा थिएटर C Form लाइसेंस (राजस्व विभाग); कागज़ पर भी जमा किया जा सकता है",
+          "url": "https://serviceonline.gov.in/tamilnadu/getServiceDesc.html?serviceId=7300001",
+          "sourceUrl": "https://serviceonline.gov.in/tamilnadu/getServiceDesc.html?serviceId=7300001",
+          "quote": "The Application can be submitted by the following: By Hand Online"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department; the application needs a copy of the District Collector's NOC",
+        "textHi": "राजस्व विभाग; आवेदन के साथ ज़िला कलेक्टर के NOC की प्रति चाहिए",
+        "sourceUrl": "https://serviceonline.gov.in/tamilnadu/getServiceDesc.html?serviceId=7300001",
+        "quote": "LINE DEPARTMENT - Revenue Department (STATE)"
+      }
     },
     "COOPERATIVE_SOCIETY": {
       "scope": "STATE",
@@ -289,6 +414,32 @@
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_driving",
           "quote": "Apply application in new driving license services in Parivahan Website."
         }
+      ],
+      "fees": [
+        {
+          "amount": 800,
+          "unit": "INR",
+          "covers": "driving licence, single class",
+          "coversHi": "ड्राइविंग लाइसेंस, एक श्रेणी",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_driving",
+          "quote": "Single Class Rs.800/-."
+        },
+        {
+          "amount": 1100,
+          "unit": "INR",
+          "covers": "driving licence, double class",
+          "coversHi": "ड्राइविंग लाइसेंस, दो श्रेणी",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_driving",
+          "quote": "Double Class Rs.1100/-."
+        },
+        {
+          "amount": 1100,
+          "unit": "INR",
+          "covers": "additional class",
+          "coversHi": "अतिरिक्त श्रेणी",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_driving",
+          "quote": "Additional Class Rs.1100/-."
+        }
       ]
     },
     "DRIVING_LICENSE_RENEWAL": {
@@ -302,7 +453,63 @@
           "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_renewal_drivinglicence",
           "quote": "Applicant who wants to renewal of his / her license, has to apply in online."
         }
+      ],
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "renewal of non-transport vehicle driving licence",
+          "coversHi": "गैर-परिवहन वाहन ड्राइविंग लाइसेंस का नवीनीकरण",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_renewal_drivinglicence",
+          "quote": "Fee for Renewal of Non-Transport vehicle DL is Rs.500/-."
+        },
+        {
+          "amount": 450,
+          "unit": "INR",
+          "covers": "renewal of transport vehicle driving licence",
+          "coversHi": "परिवहन वाहन ड्राइविंग लाइसेंस का नवीनीकरण",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_renewal_drivinglicence",
+          "quote": "Fee for Renewal of Transport vehicle DL is Rs.450/-."
+        }
       ]
+    },
+    "DRUG_LICENSE": {
+      "localName": "Retail or wholesale drug sale licence",
+      "localNameHi": "खुदरा या थोक दवा बिक्री लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Single Window Portal (DIGIGOV)",
+          "labelHi": "तमिलनाडु सिंगल विंडो पोर्टल (DIGIGOV)",
+          "url": "https://tnswp.com/DIGIGOV/",
+          "sourceUrl": "https://drugscontrol.tn.gov.in/",
+          "quote": "Applications for grant of sales and manufacturing services throughout the state should be made online through https://tnswp.com/DIGIGOV/ portal"
+        }
+      ],
+      "office": {
+        "text": "Assistant Director of Drugs Control for the area",
+        "textHi": "क्षेत्र के सहायक औषधि नियंत्रण निदेशक",
+        "sourceUrl": "https://drugscontrol.tn.gov.in/guidelines_procedures_grant_renewal_retail_wholesale_licences_allopathic_drugs.pdf",
+        "quote": "Approving Authority - The Assistant Director of Drugs Control of Concerned zone"
+      },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "retail or wholesale licence for allopathic drugs, for each form",
+          "coversHi": "एलोपैथिक दवाओं के लिए खुदरा या थोक लाइसेंस, प्रत्येक फॉर्म के लिए",
+          "sourceUrl": "https://drugscontrol.tn.gov.in/guidelines_procedures_grant_renewal_retail_wholesale_licences_allopathic_drugs.pdf",
+          "quote": "Fees- Fees of Rs. 1500/- for each form."
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "time to grant a retail or wholesale licence (department guidelines)",
+        "basisHi": "खुदरा या थोक लाइसेंस जारी करने में लगने वाला समय (विभागीय दिशानिर्देश)",
+        "sourceUrl": "https://drugscontrol.tn.gov.in/guidelines_procedures_grant_renewal_retail_wholesale_licences_allopathic_drugs.pdf",
+        "quote": "Overall Processing Time: 30 days"
+      }
     },
     "ELECTRICAL_CONTRACTOR": {
       "scope": "STATE",
@@ -435,6 +642,39 @@
         "quote": "Issuing of encumbrance certificate."
       }
     },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate for EWS",
+      "localNameHi": "EWS के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu e-Sevai, online or at an e-Sevai centre",
+          "labelHi": "तमिलनाडु e-Sevai, ऑनलाइन या e-Sevai केंद्र पर",
+          "url": "https://www.tnesevai.tn.gov.in/citizen/",
+          "sourceUrl": "https://www.tnesevai.tn.gov.in/citizen/Pages/ServiceList.aspx",
+          "quote": "Economically Weaker Sections(Income & Assets) Operator - 0 60"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://www.tnesevai.tn.gov.in/citizen/Pages/ServiceList.aspx",
+          "quote": "Economically Weaker Sections(Income & Assets) Operator - 0 60"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "service charge at e-Sevai",
+          "coversHi": "e-Sevai पर सेवा शुल्क",
+          "sourceUrl": "https://www.tnesevai.tn.gov.in/citizen/Pages/ServiceList.aspx",
+          "quote": "Economically Weaker Sections(Income & Assets) Operator - 0 60"
+        }
+      ]
+    },
     "FACTORY_LICENSE": {
       "scope": "STATE",
       "apply": [
@@ -529,6 +769,34 @@
         "textHi": "क्षेत्रीय परिवहन कार्यालय (RTO)",
         "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_idp_drivinglicence",
         "quote": "is issued by the RTO"
+      },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "International Driving Permit",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_idp_drivinglicence",
+          "quote": "IDP Class of Vehicle Fees Rs.1500/-."
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Local body (Corporation / Municipality / Town Panchayat / Panchayat Union) or directly the DTCP office",
+          "labelHi": "स्थानीय निकाय (निगम / नगरपालिका / नगर पंचायत / पंचायत संघ) या सीधे DTCP कार्यालय",
+          "sourceUrl": "https://tcp.tn.gov.in/faqs",
+          "quote": "With the Corporation / Municipality / Town Panchayat / Panchayat Union, or directly, DTCP office as the case may be."
+        }
+      ],
+      "office": {
+        "text": "Local body, with the agreement of the Directorate of Town and Country Planning (G.O.(Ms) No.79 of 2017, non-planned areas)",
+        "textHi": "स्थानीय निकाय, नगर एवं ग्राम नियोजन निदेशालय की सहमति से (G.O.(Ms) No.79 of 2017, अनियोजित क्षेत्र)",
+        "sourceUrl": "https://tcp.tn.gov.in/governmentorders",
+        "quote": "Rules for change of land use from Agriculture to non-agriculture in non-planned areas"
       }
     },
     "LAND_REGISTRATION_PROPERTY_SALE": {
@@ -733,6 +1001,32 @@
         }
       ]
     },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agri Online e-Sevai: registration for a pesticide selling licence",
+          "labelHi": "Agri Online e-Sevai: कीटनाशक बिक्री लाइसेंस के लिए पंजीकरण",
+          "url": "http://tnagriculture.in/pesticides/",
+          "sourceUrl": "https://www.tnagrisnet.tn.gov.in/esevai/",
+          "quote": "Pesticide Selling License Registration"
+        }
+      ]
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tamil Nadu Police citizen portal, reached by choosing the state on the Digital Police portal",
+          "labelHi": "तमिलनाडु पुलिस नागरिक पोर्टल, डिजिटल पुलिस पोर्टल पर राज्य चुनकर पहुँचा जाता है",
+          "url": "https://digitalpolice.gov.in/",
+          "sourceUrl": "https://digitalpolice.gov.in/writereaddata/PoliceClearanceCertificate.pdf",
+          "quote": "The individual can apply online at their respective States/UTs Police Citizen Service Portal."
+        }
+      ]
+    },
     "POWER_OF_ATTORNEY": {
       "scope": "STATE",
       "apply": [
@@ -854,6 +1148,19 @@
         }
       ]
     },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan PUC portal (linked from TN Transport Dept)",
+          "labelHi": "Vahan PUC पोर्टल (तमिलनाडु परिवहन विभाग से जुड़ा)",
+          "url": "https://vahan.parivahan.gov.in/puc/",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/service_pollution",
+          "quote": "மாசுக் கட்டுப்பாட்டு சான்றிதழ்"
+        }
+      ]
+    },
     "RATION_CARD_NEW_APPLICATION": {
       "localName": "New Smart Family Card",
       "localNameHi": "नया स्मार्ट पारिवारिक कार्ड",
@@ -889,6 +1196,16 @@
     },
     "RC_TRANSFER": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Tamil Nadu) ownership transfer",
+          "labelHi": "Vahan (तमिलनाडु) स्वामित्व हस्तांतरण",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/vehicle_reg_transfer",
+          "quote": "உரிமையாளரின் உரிமம் மாற்ற ஆன்லைன் விண்ணப்பத்தை இங்கே தேர்வு செய்யவும்"
+        }
+      ],
       "office": {
         "text": "RTO (RTA) concerned, or STA for some classes",
         "textHi": "संबंधित RTO (RTA), या कुछ श्रेणियों के लिए STA",
@@ -1147,6 +1464,24 @@
           "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
           "sourceUrl": "https://tnsta.gov.in/Indexes/faq_fitness",
           "quote": "the owner can produce the vehicle for inspection by competent authority"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "fitness certificate, 2/3-wheelers and LMV",
+          "coversHi": "फिटनेस प्रमाणपत्र, 2/3 पहिया वाहन और LMV",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_fitness",
+          "quote": "2/3 Wheeler Vehicle Rs.600/-."
+        },
+        {
+          "amount": 800,
+          "unit": "INR",
+          "covers": "fitness certificate, medium/heavy vehicles (MMV, HMV)",
+          "coversHi": "फिटनेस प्रमाणपत्र, मध्यम/भारी वाहन (MMV, HMV)",
+          "sourceUrl": "https://tnsta.gov.in/Indexes/faq_fitness",
+          "quote": "HMV Rs.800/-."
         }
       ]
     },

@@ -511,6 +511,15 @@
         "quote": "Licensing of retail drug stores in accordance with the Drugs and Cosmetics Act, 1940 and the rules thereunder. | 30 | Assistant Commissioner (Drugs)"
       }
     },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "office": {
+        "text": "Electrical Licensing Board; apply through the district Electrical Inspector",
+        "textHi": "विद्युत लाइसेंस बोर्ड; ज़िले के विद्युत निरीक्षक के माध्यम से आवेदन करें",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/20250211337091299.pdf",
+        "quote": "electrical contractor licence issued by the Licencing Board constituted under the provisions of the Central Electricity Authority"
+      }
+    },
     "EMPLOYMENT_EXCHANGE": {
       "localName": "Mahaswayam job seeker registration (Employment Exchange)",
       "localNameHi": "Mahaswayam नौकरी चाहने वालों का पंजीकरण (रोज़गार कार्यालय)",
@@ -524,7 +533,58 @@
           "sourceUrl": "https://chanda.nic.in/en/service/employment-exchange-registration/",
           "quote": "Visit: https://rojgar.mahaswayam.in/#/register"
         }
-      ]
+      ],
+      "office": {
+        "text": "Maharashtra State Skill Development Society (MSSDS)",
+        "textHi": "महाराष्ट्र राज्य कौशल विकास सोसायटी (MSSDS)",
+        "sourceUrl": "https://chanda.nic.in/en/service/employment-exchange-registration/",
+        "quote": "MAHARASHTRA STATE SKILL DEVELOPMENT SOCIETY (MSSDS)"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Search of registered documents (Index II)",
+      "localNameHi": "पंजीकृत दस्तावेज़ों की खोज (Index II)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Maharashtra free e-Search (Index II)",
+          "labelHi": "IGR महाराष्ट्र निःशुल्क e-Search (Index II)",
+          "url": "https://freesearchigrservice.maharashtra.gov.in/",
+          "sourceUrl": "https://freesearchigrservice.maharashtra.gov.in/",
+          "quote": "no physical visit is required to obtain this information"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office: search",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय: खोज",
+          "sourceUrl": "https://igrmaharashtra.gov.in/Home/checklist",
+          "quote": "Search"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar, Department of Registration and Stamps",
+        "textHi": "उप-रजिस्ट्रार, पंजीकरण और स्टाम्प विभाग",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Search"
+      },
+      "fees": [
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "search for one document number at the Sub-Registrar office; searches by property or name cost Rs 25 a year, at least Rs 300 for the first 12 years (Citizen's Charter of 2014)",
+          "coversHi": "उप-रजिस्ट्रार कार्यालय में एक दस्तावेज़ संख्या की खोज; संपत्ति या नाम से खोज पर प्रति वर्ष ₹25 लगता है, पहले 12 वर्षों के लिए कम से कम ₹300 (2014 का नागरिक चार्टर)",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "Rs.25 for search of specific document number"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "time limit under the Right to Public Services Act (search)",
+        "basisHi": "लोक सेवा अधिकार अधिनियम के तहत समय-सीमा (खोज)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Search"
+      }
     },
     "EWS_CERTIFICATE": {
       "localName": "EWS Certificate (state purpose / central purpose)",
@@ -670,6 +730,24 @@
         "quote": "अर्जदाराने आपल्या निवासी कार्यक्षेत्रात अर्ज सादर करावा."
       }
     },
+    "LAND_CONVERSION_NA": {
+      "localName": "Non-agricultural (NA) use of land",
+      "localNameHi": "भूमि का गैर-कृषि (NA) उपयोग",
+      "scope": "STATE",
+      "office": {
+        "text": "Tahsildar (section 42-A certificate, NOC and conversion-tax certificate)",
+        "textHi": "तहसीलदार (धारा 42-A प्रमाणपत्र, NOC और रूपांतरण-कर प्रमाणपत्र)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Pursuant to the development permission obtained by the concerned person under section 42-A"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the Right to Public Services Act, for each Tahsildar certificate or NOC under section 42-A",
+        "basisHi": "लोक सेवा अधिकार अधिनियम के तहत समय-सीमा, धारा 42-A के तहत प्रत्येक तहसीलदार प्रमाणपत्र या NOC के लिए",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Pursuant to the development permission obtained by the concerned person under section 42-A"
+      }
+    },
     "LAND_REGISTRATION_PROPERTY_SALE": {
       "localName": "Document registration at Sub-Registrar office (iSARITA / PDE)",
       "localNameHi": "उप-रजिस्ट्रार कार्यालय में दस्तावेज़ पंजीकरण (iSARITA / PDE)",
@@ -786,6 +864,38 @@
       },
       "fees": [
         {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "consent to establish or operate, capital investment below Rs 10 lakh",
+          "coversHi": "स्थापना या संचालन की सहमति, पूंजी निवेश ₹10 लाख से कम",
+          "sourceUrl": "https://www.mpcb.gov.in/en/consent-fee-structure",
+          "quote": "Below Rs.10Lakhs Rs.500/- Rs.500/-"
+        },
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "capital investment Rs 10 lakh to 60 lakh",
+          "coversHi": "पूंजी निवेश ₹10 लाख से 60 लाख",
+          "sourceUrl": "https://www.mpcb.gov.in/en/consent-fee-structure",
+          "quote": "More than 10 Lakhs to 60 Lakhs Rs.1,500/- Rs.1,500/-"
+        },
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "capital investment Rs 60 lakh to 1 crore",
+          "coversHi": "पूंजी निवेश ₹60 लाख से 1 करोड़",
+          "sourceUrl": "https://www.mpcb.gov.in/en/consent-fee-structure",
+          "quote": "More than 60 Lakhs to 1Cr Rs.5,000/- Rs.5,000/-"
+        },
+        {
+          "amount": 15000,
+          "unit": "INR",
+          "covers": "capital investment Rs 1 crore to 5 crore",
+          "coversHi": "पूंजी निवेश ₹1 करोड़ से 5 करोड़",
+          "sourceUrl": "https://www.mpcb.gov.in/en/consent-fee-structure",
+          "quote": "More than 1 Crs to 5 Crs Rs.15,000/- Rs.15,000/-"
+        },
+        {
           "amount": 0.02,
           "unit": "percent",
           "covers": "capital investment above Rs 100 crore (percent of capital investment)",
@@ -901,6 +1011,42 @@
         "quote": "Issuance of occupancy certificate | 30 days | Concerned Executive Engineer (Building Proposal)"
       }
     },
+    "PESTICIDE_LICENSE": {
+      "localName": "Insecticide (pesticide) dealer licence",
+      "localNameHi": "कीटनाशक (पेस्टिसाइड) विक्रेता लाइसेंस",
+      "scope": "STATE",
+      "office": {
+        "text": "Director of Agriculture (Input Quality Control), Pune",
+        "textHi": "कृषि निदेशक (निविष्टि गुणवत्ता नियंत्रण), पुणे",
+        "sourceUrl": "https://krishi.maharashtra.gov.in/Site/Upload/Pdf/%E0%A4%86%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%95_%E0%A4%95%E0%A4%BE%E0%A4%97%E0%A4%A6%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87__merged.pdf",
+        "quote": "Licensing Authority Director Of Agriculture (Input & Quality Control) Maharashtra State, Pune"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "challan for each product in a city corporation area, up to Rs 7,500 (department's document checklist)",
+          "coversHi": "नगर निगम क्षेत्र में प्रत्येक उत्पाद के लिए चालान, ₹7,500 तक (विभाग की दस्तावेज़ चेकलिस्ट)",
+          "sourceUrl": "https://krishi.maharashtra.gov.in/Site/Upload/Pdf/%E0%A4%86%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%95_%E0%A4%95%E0%A4%BE%E0%A4%97%E0%A4%A6%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87__merged.pdf",
+          "quote": "Rs.500/- per molecule in Corporation area and max Rs.7500/-"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "challan for each product in a rural area, up to Rs 1,500 (department's document checklist)",
+          "coversHi": "ग्रामीण क्षेत्र में प्रत्येक उत्पाद के लिए चालान, ₹1,500 तक (विभाग की दस्तावेज़ चेकलिस्ट)",
+          "sourceUrl": "https://krishi.maharashtra.gov.in/Site/Upload/Pdf/%E0%A4%86%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%95_%E0%A4%95%E0%A4%BE%E0%A4%97%E0%A4%A6%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87__merged.pdf",
+          "quote": "Rs.100/- per molecule for Rural area and maximum Rs.1500/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the Right to Public Services Act (dealer starting to trade)",
+        "basisHi": "लोक सेवा अधिकार अधिनियम के तहत समय-सीमा (विक्रेता का व्यापार शुरू करना)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Pesticides manufacturer/dealer start trading"
+      }
+    },
     "POLICE_CLEARANCE_CERTIFICATE": {
       "localName": "Police Clearance Certificate (PCC)",
       "localNameHi": "पुलिस क्लीयरेंस प्रमाणपत्र (PCC)",
@@ -927,6 +1073,41 @@
         "basisHi": "लोक सेवा अधिकार अधिसूचना (गृह): भारतीय नागरिकों के विदेश यात्रा / वीज़ा प्रवेश पत्र के लिए PCC",
         "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
         "quote": "Police clearance certificate for Indian nationals to travel abroad. Admission letter (Visa) for education / employment 21"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office: authentication of a special power of attorney",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय: विशेष पावर ऑफ अटॉर्नी का प्रमाणीकरण",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "Authentication of a Special Power of Attorney under section 33"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar",
+        "textHi": "उप-रजिस्ट्रार",
+        "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+        "quote": "Concerned Sub-Registrar"
+      },
+      "fees": [
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "authentication of a special power of attorney (Citizen's Charter of 2014)",
+          "coversHi": "विशेष पावर ऑफ अटॉर्नी का प्रमाणीकरण (2014 का नागरिक चार्टर)",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "Rs.25 as per Article 25 of the Registration Fees Table"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "time limit under the Right to Public Services Act (authentication)",
+        "basisHi": "लोक सेवा अधिकार अधिनियम के तहत समय-सीमा (प्रमाणीकरण)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Authentication of Special Power of Attorney"
       }
     },
     "PROFESSIONAL_TAX": {
@@ -1321,6 +1502,25 @@
         "quote": "Getting a new license | 15 days | Divisional Assistant Commissioner | Zonal Deputy Commissioner"
       }
     },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Form A (Trade Unions Act, 1926), Labour Department",
+          "labelHi": "Form A (ट्रेड यूनियन अधिनियम, 1926), श्रम विभाग",
+          "url": "http://mahakamgar.maharashtra.gov.in/Site/Upload/Pdf/trade-union-application-for-registration.pdf",
+          "sourceUrl": "http://mahakamgar.maharashtra.gov.in/Site/Upload/Pdf/trade-union-application-for-registration.pdf",
+          "quote": "Application for Registration of Trade Unions"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Trade Unions, Maharashtra",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार, महाराष्ट्र",
+        "sourceUrl": "http://mahakamgar.maharashtra.gov.in/Site/Upload/Pdf/trade-union-application-for-registration.pdf",
+        "quote": "The Registrar of Trade Unions, Maharashtra State,"
+      }
+    },
     "TRUST_REGISTRATION": {
       "localName": "Registration of Public Trust (Maharashtra Public Trusts Act 1950)",
       "localNameHi": "सार्वजनिक न्यास का पंजीकरण (महाराष्ट्र सार्वजनिक न्यास अधिनियम 1950)",
@@ -1363,6 +1563,12 @@
           "quote": "Fitness Issue / renewal of certificate of"
         }
       ],
+      "office": {
+        "text": "Officer of the Motor Vehicles Department, not below the rank of Inspector",
+        "textHi": "मोटर वाहन विभाग का अधिकारी, इंस्पेक्टर से नीचे के पद का नहीं",
+        "sourceUrl": "https://transport.maharashtra.gov.in/Site/Upload/GR/The%20Maharashtra%20Motor%20Vehicles%20Rules,%201989.pdf",
+        "quote": "Certificate of fitness shall be issued or renewed by the officer of the Motor Vehicles Department not below the rank of an Inspector"
+      },
       "fees": [
         {
           "amount": 400,
@@ -1507,6 +1713,64 @@
           "quote": "nominal fee of INR 12 in cash"
         }
       ]
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office: register a will after the testator's death",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय: वसीयतकर्ता की मृत्यु के बाद वसीयत का पंजीकरण",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "Registration of a will by a beneficiary, on fulfillment of"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Joint District Registrar office: deposit, take back or open a sealed will",
+          "labelHi": "संयुक्त ज़िला रजिस्ट्रार कार्यालय: सीलबंद वसीयत जमा करना, वापस लेना या खोलना",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "A Testator can deposit his Will in a sealed envelope in"
+        }
+      ],
+      "office": {
+        "text": "Joint District Registrar (sealed wills); Sub-Registrar (registration after death)",
+        "textHi": "संयुक्त ज़िला रजिस्ट्रार (सीलबंद वसीयतें); उप-रजिस्ट्रार (मृत्यु के बाद पंजीकरण)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Deposit, Withdrawal and Opening of Sealed cover of Will"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "deposit of a will in a sealed cover (Citizen's Charter of 2014)",
+          "coversHi": "वसीयत को सीलबंद लिफ़ाफ़े में जमा करना (2014 का नागरिक चार्टर)",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "To deposit sealed envelope-Rs.100/"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "taking back the sealed cover (Citizen's Charter of 2014)",
+          "coversHi": "सीलबंद लिफ़ाफ़ा वापस लेना (2014 का नागरिक चार्टर)",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "To withdraw sealed envelope-Rs.100/"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "registration of a will after the testator's death (Citizen's Charter of 2014)",
+          "coversHi": "वसीयतकर्ता की मृत्यु के बाद वसीयत का पंजीकरण (2014 का नागरिक चार्टर)",
+          "sourceUrl": "https://igrmaharashtra.gov.in/pdf/documents/Citizen's%20Charter%20English%20-%2016th%20Aug14.pdf",
+          "quote": "Rs.100 as per Article 5 of the Registration Fees Table"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "time limit under the Right to Public Services Act (deposit, withdrawal or opening of a sealed will)",
+        "basisHi": "लोक सेवा अधिकार अधिनियम के तहत समय-सीमा (सीलबंद वसीयत जमा करना, वापस लेना या खोलना)",
+        "sourceUrl": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "quote": "Deposit, Withdrawal and Opening of Sealed cover of Will"
+      }
     }
   }
 }

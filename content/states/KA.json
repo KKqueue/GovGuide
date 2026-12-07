@@ -51,6 +51,53 @@
         "quote": "30 Working Days"
       }
     },
+    "BAR_LICENSE": {
+      "localName": "CL-9 bar and restaurant licence",
+      "localNameHi": "CL-9 बार और रेस्टोरेंट लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Excise Online Services, Karnataka State Excise",
+          "labelHi": "Excise Online Services, कर्नाटक राज्य उत्पाद शुल्क",
+          "url": "https://karexciseservices.in/",
+          "sourceUrl": "https://stateexcise.karnataka.gov.in/en",
+          "quote": "Excise Online Services"
+        }
+      ],
+      "office": {
+        "text": "State Excise Department",
+        "textHi": "राज्य उत्पाद शुल्क विभाग",
+        "sourceUrl": "https://stateexcise.karnataka.gov.in/en",
+        "quote": "Licence New Grant flow chart"
+      },
+      "fees": [
+        {
+          "amount": 1125000,
+          "unit": "INR",
+          "covers": "yearly licence fee, CL-9 in a city corporation of over 20 lakh people such as Bengaluru (2025-26 onwards; smaller places pay less)",
+          "coversHi": "20 लाख से अधिक आबादी वाले नगर निगम (जैसे बेंगलुरु) में CL-9 का वार्षिक लाइसेंस शुल्क (2025-26 से; छोटे स्थानों में कम)",
+          "sourceUrl": "https://stateexcise.karnataka.gov.in/uploads/Yearwise%20Licence%20Fee%20Structure%20_1784023003.pdf",
+          "quote": "a) Popln. >20 lakhs 90,000 1,35,000 1,70,000 2,72,000 3,00,000 3,00,000 3,00,000 6,00,000 6,00,000 6,00,000 7,50,000 11,25,000"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee for liquor licences",
+          "coversHi": "शराब लाइसेंस के लिए आवेदन शुल्क",
+          "sourceUrl": "https://stateexcise.karnataka.gov.in/uploads/Yearwise%20Licence%20Fee%20Structure%20_1784023003.pdf",
+          "quote": "Application Fee: Nil"
+        },
+        {
+          "amount": 15,
+          "unit": "percent",
+          "covers": "additional licence fee, on top of the licence fee",
+          "coversHi": "लाइसेंस शुल्क के ऊपर अतिरिक्त लाइसेंस शुल्क",
+          "sourceUrl": "https://stateexcise.karnataka.gov.in/uploads/Yearwise%20Licence%20Fee%20Structure%20_1784023003.pdf",
+          "quote": "Additional Licence Fee is @ 15% on Licence fee for every licence"
+        }
+      ]
+    },
     "BIRTH_CERTIFICATE_REGISTRATION": {
       "localName": "Birth Certificate (e-Janma)",
       "localNameHi": "जन्म प्रमाणपत्र (e-Janma)",
@@ -123,6 +170,34 @@
         "quote": "Maximum number of days to wait to get this service delivered 60 Working Days"
       }
     },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Sanction of Building Plan (Bengaluru, BBMP)",
+      "localNameHi": "भवन नक्शे की स्वीकृति (बेंगलुरु, BBMP)",
+      "scope": "CITY:Bengaluru",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu: sanction of building plan (BBMP)",
+          "labelHi": "Seva Sindhu: भवन नक्शे की स्वीकृति (BBMP)",
+          "url": "https://sevasindhu.karnataka.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Sanction of Building Plan in sites up to 2400 sq. Ft. Dimension for residential single dwelling unit."
+        }
+      ],
+      "office": {
+        "text": "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+        "textHi": "बृहत बेंगलुरु महानगर पालिका (BBMP)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Bruhat Bengaluru Mahanagara Palike (BBMP)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "service time on Seva Sindhu, a home on a site up to 2,400 sq ft",
+        "basisHi": "Seva Sindhu पर सेवा समय, 2,400 वर्ग फुट तक की साइट पर घर",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"30 days\""
+      }
+    },
     "CASTE_CERTIFICATE": {
       "localName": "Caste and Income Certificate / Caste Certificate (Cat-A) - Nadakacheri (Atalji Janasnehi Kendra)",
       "localNameHi": "जाति और आय प्रमाणपत्र / जाति प्रमाणपत्र (Cat-A) - Nadakacheri (Atalji Janasnehi Kendra)",
@@ -166,6 +241,114 @@
         "basisHi": "Sakala निर्धारित समय-सीमा, कार्य दिवस",
         "sourceUrl": "https://nadakacheri.karnataka.gov.in/AJSK/Home/Services",
         "quote": "Caste Certificate (Cat-A) 40 21"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Police Verification Certificate (PVC)",
+      "localNameHi": "पुलिस सत्यापन प्रमाणपत्र (PVC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu: Police Verification Certificate (Karnataka State Police)",
+          "labelHi": "Seva Sindhu: पुलिस सत्यापन प्रमाणपत्र (कर्नाटक राज्य पुलिस)",
+          "url": "https://sevasindhu.karnataka.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Police Verification Certificate (PVC) for Domestic servants/House Keeping"
+        }
+      ],
+      "office": {
+        "text": "Karnataka State Police",
+        "textHi": "कर्नाटक राज्य पुलिस",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Karnataka State Police"
+      },
+      "fees": [
+        {
+          "amount": 450,
+          "unit": "INR",
+          "covers": "police verification for a marriage alliance, plus Rs 20 Seva Sindhu service charge",
+          "coversHi": "विवाह संबंध के लिए पुलिस सत्यापन, साथ में ₹20 Seva Sindhu सेवा शुल्क",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Marriage Allaiance-Antecedent Verification - Rs. 450"
+        },
+        {
+          "amount": 375,
+          "unit": "INR",
+          "covers": "police verification of domestic workers, plus Rs 20 service charge",
+          "coversHi": "घरेलू कामगारों का पुलिस सत्यापन, साथ में ₹20 सेवा शुल्क",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Domestic Servants/ House Keeping Antecedant Verifications Only - 375"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "service time on Seva Sindhu",
+        "basisHi": "Seva Sindhu पर सेवा समय",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"21\""
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "localName": "Registration of a co-operative society (Section 7, Karnataka Co-operative Societies Act, 1959)",
+      "localNameHi": "सहकारी समिति का पंजीकरण (कर्नाटक सहकारी समिति अधिनियम, 1959 की धारा 7)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu: registration of co-operative societies",
+          "labelHi": "Seva Sindhu: सहकारी समितियों का पंजीकरण",
+          "url": "https://sevasindhu.karnataka.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Application submission in on Seva Sindhu Portal along with submission of requisite documents"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Co-operative Societies (Assistant, Deputy, Joint or Additional Registrar, by the society's area)",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार (समिति के क्षेत्र के अनुसार सहायक, उप, संयुक्त या अपर रजिस्ट्रार)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "respective Assistant Registrar, Deputy Registrar, Joint Registrar of Additional Registrars Office"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "registration fee, society working within a taluk",
+          "coversHi": "पंजीकरण शुल्क, एक तालुक के भीतर काम करने वाली समिति",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Registration within Taluk Level Rs. 500"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration fee, society working beyond a taluk, within a district",
+          "coversHi": "पंजीकरण शुल्क, तालुक से बाहर पर ज़िले के भीतर काम करने वाली समिति",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Above Taluk but within District Level Rs.1000"
+        },
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "registration fee, society working beyond a district, within the state",
+          "coversHi": "पंजीकरण शुल्क, ज़िले से बाहर पर राज्य के भीतर काम करने वाली समिति",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Above District but within State Level Rs. 2000"
+        },
+        {
+          "amount": 35,
+          "unit": "INR",
+          "covers": "Seva Sindhu service charge",
+          "coversHi": "Seva Sindhu सेवा शुल्क",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "\"chargers\": \"Rs. 35\""
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "service time on Seva Sindhu",
+        "basisHi": "Seva Sindhu पर सेवा समय",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"45\""
       }
     },
     "DEATH_CERTIFICATE_REGISTRATION": {
@@ -342,6 +525,86 @@
         "textHi": "औषधि नियंत्रण विभाग, कर्नाटक सरकार",
         "sourceUrl": "https://drugs.karnataka.gov.in/26/general-public/en",
         "quote": "Drugs Control Department"
+      },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "grant/renewal fee, retail licence (Form 20) and wholesale (Form 20-B), non-Schedule C/C(1)/X drugs",
+          "coversHi": "जारी करने/नवीनीकरण शुल्क, खुदरा लाइसेंस (Form 20) और थोक (Form 20-B), अनुसूची C/C(1)/X से बाहर की दवाएँ",
+          "sourceUrl": "https://drugs.karnataka.gov.in/21/fees-&-forms/en",
+          "quote": "Rs.1500"
+        }
+      ]
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "localName": "Electrical Contractor Licence",
+      "localNameHi": "विद्युत ठेकेदार लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Karnataka Electrical Inspectorate website",
+          "labelHi": "कर्नाटक विद्युत निरीक्षणालय वेबसाइट",
+          "url": "https://ksei.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Citizen will log in to service of official website www.ksei.gov.in website."
+        }
+      ],
+      "office": {
+        "text": "Department of Electrical Inspectorate",
+        "textHi": "विद्युत निरीक्षणालय विभाग",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Department of Electrical Inspectorate"
+      },
+      "fees": [
+        {
+          "amount": 3025,
+          "unit": "INR",
+          "covers": "new licence, Class I",
+          "coversHi": "नया लाइसेंस, श्रेणी I",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Issuance: Rs.3025/- Class I & Rs.2025/- Class II & Rs.1025/- Class III"
+        },
+        {
+          "amount": 2025,
+          "unit": "INR",
+          "covers": "new licence, Class II",
+          "coversHi": "नया लाइसेंस, श्रेणी II",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Issuance: Rs.3025/- Class I & Rs.2025/- Class II & Rs.1025/- Class III"
+        },
+        {
+          "amount": 1025,
+          "unit": "INR",
+          "covers": "new licence, Class III",
+          "coversHi": "नया लाइसेंस, श्रेणी III",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Issuance: Rs.3025/- Class I & Rs.2025/- Class II & Rs.1025/- Class III"
+        },
+        {
+          "amount": 10025,
+          "unit": "INR",
+          "covers": "new licence, Super Grade",
+          "coversHi": "नया लाइसेंस, सुपर ग्रेड",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Rs.10025/- SuperGrade(Indivisual,Company,PartnerShip)"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "late fee when a renewal is filed late",
+          "coversHi": "नवीनीकरण देर से जमा करने पर विलंब शुल्क",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Rs 500 for delayed submission"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "service time on Seva Sindhu for a new licence (renewal: 90 days)",
+        "basisHi": "नए लाइसेंस के लिए Seva Sindhu पर सेवा समय (नवीनीकरण: 90 दिन)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"30 Days\""
       }
     },
     "ELECTRICITY_NEW_CONNECTION": {
@@ -358,6 +621,44 @@
           "quote": "ಎಲ್ ಟಿ ಹೊಸ ಸಂಪರ್ಕ ಮತ್ತು ಇತರ ಸೇವೆಗಳಿಗಾಗಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅರ್ಜಿ"
         }
       ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Registration of job seekers (Employment Exchange)",
+      "localNameHi": "नौकरी चाहने वालों का पंजीकरण (रोज़गार कार्यालय)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu: registration of job aspirants",
+          "labelHi": "Seva Sindhu: नौकरी के इच्छुक लोगों का पंजीकरण",
+          "url": "https://sevasindhu.karnataka.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Applicant shall fill the form & upload necessary documents to apply for this service"
+        }
+      ],
+      "office": {
+        "text": "Department of Industrial Training and Employment",
+        "textHi": "औद्योगिक प्रशिक्षण और रोज़गार विभाग",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Department of Industrial Training and Employment"
+      },
+      "fees": [
+        {
+          "amount": 35,
+          "unit": "INR",
+          "covers": "Seva Sindhu service charge (no application fee)",
+          "coversHi": "Seva Sindhu सेवा शुल्क (कोई आवेदन शुल्क नहीं)",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "\"chargers\": \" Rs. 35 \""
+        }
+      ],
+      "timeLimit": {
+        "days": 5,
+        "basis": "service time on Seva Sindhu (renewal: 1 day)",
+        "basisHi": "Seva Sindhu पर सेवा समय (नवीनीकरण: 1 दिन)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"5\""
+      }
     },
     "ENCUMBRANCE_CERTIFICATE": {
       "localName": "Issue of Encumbrance Certificate (Kaveri online EC)",
@@ -473,6 +774,14 @@
         "quote": "Fire & Emergency"
       },
       "fees": [
+        {
+          "amount": 35,
+          "unit": "INR",
+          "covers": "service charge per sq.m of built-up area, residential high-rise (minimum Rs 2,50,000)",
+          "coversHi": "निर्मित क्षेत्र के प्रति वर्ग मीटर सेवा शुल्क, आवासीय बहुमंज़िला भवन (न्यूनतम ₹2,50,000)",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/Category/Application%20for%20No%20Objection%20Certificate%20(High%20rise%20Building)%20-%20Fire%20&%20Emergency.html",
+          "quote": "Rs.35/- per sq.mtr or Rs.2,50,000/- which ever is high"
+        },
         {
           "amount": 60,
           "unit": "INR",
@@ -643,8 +952,60 @@
         "quote": "Registration of marriage under Hindu Marriage Act, 1955 - Stamps and Registration"
       }
     },
+    "MINING_LICENSE": {
+      "localName": "Quarry or mining lease (Department of Mines and Geology)",
+      "localNameHi": "खदान या खनन पट्टा (खान और भूविज्ञान विभाग)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Integrated Lease Management System (ILMS), Department of Mines and Geology",
+          "labelHi": "एकीकृत पट्टा प्रबंधन प्रणाली (ILMS), खान और भूविज्ञान विभाग",
+          "url": "https://khanijadmg.karnataka.gov.in/ILMS-V1/public/login",
+          "sourceUrl": "https://dmg.karnataka.gov.in/en",
+          "quote": "Integrated Lease Management System"
+        }
+      ],
+      "office": {
+        "text": "Department of Mines and Geology",
+        "textHi": "खान और भूविज्ञान विभाग",
+        "sourceUrl": "https://dmg.karnataka.gov.in/en",
+        "quote": "Department of Mines and Geology"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "localName": "Name change notice in the Karnataka e-Gazette (e-Rajyapatra)",
+      "localNameHi": "कर्नाटक e-Gazette (e-Rajyapatra) में नाम परिवर्तन की सूचना",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Rajyapatra, the Karnataka e-Gazette portal",
+          "labelHi": "e-Rajyapatra, कर्नाटक e-Gazette पोर्टल",
+          "url": "https://erajyapatra.karnataka.gov.in/",
+          "sourceUrl": "https://erajyapatra.karnataka.gov.in/",
+          "quote": "ಹೆಸರು ಬದಲಾವಣೆ"
+        }
+      ],
+      "office": {
+        "text": "Department of Printing, Stationery and Publications (Karnataka Gazette)",
+        "textHi": "मुद्रण, लेखन सामग्री और प्रकाशन विभाग (कर्नाटक राजपत्र)",
+        "sourceUrl": "https://gokprinting.karnataka.gov.in/english",
+        "quote": "e-Rajyyaptra"
+      }
+    },
     "NOC_POLLUTION_CONTROL": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "KSPCB XGN online consent portal",
+          "labelHi": "KSPCB XGN ऑनलाइन सहमति पोर्टल",
+          "url": "https://xgn.karnataka.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/category/Consent%20for%20Establishment%20Consent%20for%20Expansion%20Applications-Green%20Category%20-%20Karnataka%20State%20Pollution%20Control%20Board%20(KSPCB).html",
+          "quote": "To apply online click here"
+        }
+      ],
       "office": {
         "text": "Karnataka State Pollution Control Board",
         "textHi": "कर्नाटक राज्य प्रदूषण नियंत्रण बोर्ड",
@@ -735,6 +1096,34 @@
         "quote": "OBC Certificate (Central) 40 21"
       }
     },
+    "OCCUPANCY_CERTIFICATE": {
+      "localName": "Completion or Occupancy Certificate (Bengaluru, BBMP)",
+      "localNameHi": "समापन या अधिभोग प्रमाणपत्र (बेंगलुरु, BBMP)",
+      "scope": "CITY:Bengaluru",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu: completion or occupancy certificate (BBMP)",
+          "labelHi": "Seva Sindhu: समापन या अधिभोग प्रमाणपत्र (BBMP)",
+          "url": "https://sevasindhu.karnataka.gov.in/",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "Completion/Occupancy  Certificate for residential Dwelling houses / Apartments / Non-Residential Buildings"
+        }
+      ],
+      "office": {
+        "text": "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+        "textHi": "बृहत बेंगलुरु महानगर पालिका (BBMP)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Bruhat Bengaluru Mahanagara Palike (BBMP)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "service time on Seva Sindhu",
+        "basisHi": "Seva Sindhu पर सेवा समय",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"30 days\""
+      }
+    },
     "PESTICIDE_LICENSE": {
       "scope": "STATE",
       "apply": [
@@ -747,6 +1136,15 @@
           "quote": "kkisan.karnataka.gov.in/License"
         }
       ]
+    },
+    "PNG_CONNECTION": {
+      "scope": "VARIES",
+      "office": {
+        "text": "Bengaluru Urban and Rural districts: GAIL Gas Limited (the PNGRB-authorised company)",
+        "textHi": "बेंगलुरु शहरी और ग्रामीण ज़िले: GAIL Gas Limited (PNGRB द्वारा अधिकृत कंपनी)",
+        "sourceUrl": "https://pngrb.gov.in/pdf/faqs/List_entities_with_States&GA's.pdf",
+        "quote": "1 4.01 Bengaluru Rural and Urban Districts Bengaluru Rural and Urban Districts GAIL Gas Limited"
+      }
     },
     "POLICE_CLEARANCE_CERTIFICATE": {
       "localName": "Police Clearance Certificate for going abroad (Visa for studies) / foreign nationals",
@@ -794,6 +1192,37 @@
         "quote": "Service Time (Days) : 10"
       }
     },
+    "POWER_OF_ATTORNEY": {
+      "localName": "Registration of a Power of Attorney",
+      "localNameHi": "पावर ऑफ अटॉर्नी का पंजीकरण",
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty, power of attorney to sell property (of the market or sale value)",
+          "coversHi": "स्टाम्प शुल्क, संपत्ति बेचने की पावर ऑफ अटॉर्नी (बाज़ार या बिक्री मूल्य का)",
+          "sourceUrl": "https://igr.karnataka.gov.in/110/stamp-duty-and-registration-fees/kn",
+          "quote": "ಅ) ಸ್ವತ್ತು ಮಾರಾಟ ಮಾಡುವ ಬಗ್ಗೆ ಅಧಿಕಾರ ನೀಡುವುದು ... 5% ಮಾರುಕಟ್ಟೆ ಮೌಲ್ಯ/ ಮಾರಾಟ ಮೌಲ್ಯ"
+        },
+        {
+          "amount": 2,
+          "unit": "percent",
+          "covers": "registration fee, power of attorney to sell property",
+          "coversHi": "पंजीकरण शुल्क, संपत्ति बेचने की पावर ऑफ अटॉर्नी",
+          "sourceUrl": "https://igr.karnataka.gov.in/110/stamp-duty-and-registration-fees/kn",
+          "quote": "ಅಧಿಕಾರ ಪತ್ರ (ಮೊಕ್ತಾರು ನಾಮೆ) ... 2% 2% ಅಥವಾ ರೂ 1,000/- ರೂ.200/- ರೂ.200/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "stamp duty, power of attorney given to family members (registration fee also Rs 200)",
+          "coversHi": "स्टाम्प शुल्क, परिवार के सदस्यों को दी गई पावर ऑफ अटॉर्नी (पंजीकरण शुल्क भी ₹200)",
+          "sourceUrl": "https://igr.karnataka.gov.in/110/stamp-duty-and-registration-fees/kn",
+          "quote": "ಇ) ಕುಟುಂಬ ಸದಸ್ಯರಿಗೆ ... 200/- 200/-"
+        }
+      ]
+    },
     "PROFESSIONAL_TAX": {
       "scope": "STATE",
       "apply": [
@@ -825,6 +1254,37 @@
           "url": "https://rdservices.karnataka.gov.in/",
           "sourceUrl": "https://rdservices.karnataka.gov.in/",
           "quote": "Citizen can apply for khatha change online."
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "New ration card, Non-Priority Household (NPHH) / Family ID",
+      "localNameHi": "नया राशन कार्ड, गैर-प्राथमिकता परिवार (NPHH) / Family ID",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Seva Sindhu - Family ID / NPHH ration card application",
+          "labelHi": "Seva Sindhu - Family ID / NPHH राशन कार्ड आवेदन",
+          "url": "https://sevasindhuservices.karnataka.gov.in/directApply.do?serviceId=1097",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in",
+          "quote": "ಕುಟುಂಬ ಗುರುತಿನ ಸಂಖ್ಯೆ/ಹೊಸ ಆದ್ಯತೇತರ ಕುಟುಂಬ (ಎನ್.ಪಿ.ಎಚ್.ಎಚ್) ಪಡಿತರ ಚೀಟಿಗಾಗಿ ಅರ್ಜಿ"
+        }
+      ],
+      "office": {
+        "text": "Food and Civil Supplies Department",
+        "textHi": "खाद्य और नागरिक आपूर्ति विभाग",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Food And Civil Supplies Department"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "application fee, NPHH (APL) card; no service charge",
+          "coversHi": "आवेदन शुल्क, NPHH (APL) कार्ड; कोई सेवा शुल्क नहीं",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "\"Applicationfee\": \"Rs.50\""
         }
       ]
     },
@@ -921,7 +1381,17 @@
         "textHi": "कृषि अपर निदेशक (जैविक खेती), मुख्य कार्यालय, बेंगलुरु (बीज विक्रेता लाइसेंस)",
         "sourceUrl": "https://kkisan.karnataka.gov.in/License/Home.aspx",
         "quote": "Additional Director of Agriculture (Organic Farming)"
-      }
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "new seed dealer licence, paid by Khajane-2 challan",
+          "coversHi": "नया बीज विक्रेता लाइसेंस, Khajane-2 चालान से भुगतान",
+          "sourceUrl": "https://kkisan.karnataka.gov.in/License/Home.aspx",
+          "quote": "Rs.1000/- in the Khajane2 Challan"
+        }
+      ]
     },
     "SENIOR_CITIZEN_CARD": {
       "localName": "Senior Citizen Card",
@@ -1056,6 +1526,34 @@
         }
       ]
     },
+    "TRADE_LICENSE": {
+      "localName": "Trade Licence (Bengaluru, BBMP)",
+      "localNameHi": "व्यापार लाइसेंस (बेंगलुरु, BBMP)",
+      "scope": "CITY:Bengaluru",
+      "office": {
+        "text": "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+        "textHi": "बृहत बेंगलुरु महानगर पालिका (BBMP)",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "Application for the Registration of New Trade Licence"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "Seva Sindhu service charge; the licence fee itself depends on the trade",
+          "coversHi": "Seva Sindhu सेवा शुल्क; लाइसेंस शुल्क स्वयं व्यापार पर निर्भर करता है",
+          "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+          "quote": "\"chargers\": \"Rs.30\""
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "working days on Seva Sindhu",
+        "basisHi": "Seva Sindhu पर कार्य दिवस",
+        "sourceUrl": "https://sevasindhu.karnataka.gov.in/api/Service/",
+        "quote": "\"delivery\": \"30 working days\""
+      }
+    },
     "TRADE_UNION": {
       "scope": "STATE",
       "apply": [
@@ -1080,6 +1578,27 @@
         "sourceUrl": "https://karmikaspandana.karnataka.gov.in/info-2/Sakala+Services/en",
         "quote": "Registration under the Trade Union Act,1926 | 30 Days"
       }
+    },
+    "TRUST_REGISTRATION": {
+      "localName": "Registration of a trust deed",
+      "localNameHi": "ट्रस्ट विलेख का पंजीकरण",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar, Department of Stamps and Registration",
+        "textHi": "उप-रजिस्ट्रार, स्टाम्प और पंजीकरण विभाग",
+        "sourceUrl": "https://igr.karnataka.gov.in/new-page/Registration%20of%20Trust/en",
+        "quote": "A trust should have a document written and signed by trustees or a sole trustee"
+      },
+      "fees": [
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "stamp duty, trust deed for a religious or charitable purpose",
+          "coversHi": "स्टाम्प शुल्क, धार्मिक या धर्मार्थ प्रयोजन के लिए ट्रस्ट विलेख",
+          "sourceUrl": "https://igr.karnataka.gov.in/110/stamp-duty-and-registration-fees/kn",
+          "quote": "ಟ್ರಸ್ಟ್ ಅ)ರಿಲಿಜಿಯನ್ ಮತ್ತು ಚಾರಿಟಬಲ್ ಉದ್ದೇಶ ... ರೂ. 2,000/-"
+        }
+      ]
     },
     "VEHICLE_FITNESS": {
       "scope": "STATE",
