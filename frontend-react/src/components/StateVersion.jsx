@@ -4,7 +4,7 @@ import { useLanguage } from "../hooks/useLanguage";
 import { INDIAN_STATES, saveState, savedState, stateName } from "../i18n/states";
 
 const isWebLink = (url) => /^https?:\/\//i.test(url || "");
-const CITY_HI = { Mumbai: "मुंबई", Chennai: "चेन्नई", Bengaluru: "बेंगलुरु" };
+const CITY_HI = { Mumbai: "मुंबई", Chennai: "चेन्नई", Bengaluru: "बेंगलुरु", Ahmedabad: "अहमदाबाद" };
 
 function SourceLink({ url, about }) {
   const { t } = useLanguage();

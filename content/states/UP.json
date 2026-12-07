@@ -1,0 +1,1042 @@
+{
+  "stateCode": "UP",
+  "name": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+  },
+  "checkedOn": "2026-12-07",
+  "services": {
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Janm Praman Patra",
+      "localNameHi": "जन्म प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-NagarSewa (cities and towns): birth certificate",
+          "labelHi": "e-NagarSewa (शहरों और कस्बों के लिए): जन्म प्रमाणपत्र",
+          "url": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "sourceUrl": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "quote": "Birth Certificate Verify Apply Download"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh",
+          "labelHi": "e-District उत्तर प्रदेश",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "नगर निगम/नगर पालिका परिषद/नगर पंचायत क्षेत्र में जन्म/मृत्यु प्रमाण पत्र। http://edistrict.up.gov.in"
+        }
+      ],
+      "office": {
+        "text": "In cities and towns: the registrar named by the municipal body (Nagar Nigam, Nagar Palika Parishad or Nagar Panchayat)",
+        "textHi": "शहरों और कस्बों में: नगर निकाय (नगर निगम, नगर पालिका परिषद या नगर पंचायत) द्वारा नामित रजिस्ट्रार",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "नगर निगम- नगर आयुक्त द्वारा जन्म/मृत्यु रजिस्ट्रीकरण हेतु प्राधिकृत अधिकारी/नगर स्वास्थ्य अधिकारी।"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "in cities and towns, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "शहरों और कस्बों में, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "ख-नगर पालिका परिषद/नगर पंचायत-कार्य पालक अधिकारी/ स्वास्थ्य अधिकारी। 30"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://uplabour.gov.in/MediaGallery/Documents/RRPD16.pdf",
+          "quote": "(www.niveshmitra.up.nic.in)"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector / Director of Boilers, Labour Department",
+        "textHi": "मुख्य निरीक्षक / बॉयलर निदेशक, श्रम विभाग",
+        "sourceUrl": "https://uplabour.gov.in/MediaGallery/Documents/RRPD16.pdf",
+        "quote": "Chief Inspector / Director of Boilers"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Registration & Renewal of boiler"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Development Authority of your city (Housing and Urban Planning Department)",
+        "textHi": "आपके शहर का विकास प्राधिकरण (आवास एवं शहरी नियोजन विभाग)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "आवास एवं शहरी नियोजन विभाग"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "residential building map, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "आवासीय भवन का नक्शा, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Decission on approval of Map for Residential Building"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Jati Praman Patra",
+      "localNameHi": "जाति प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh: online through e-Sathi, or at an authorised centre",
+          "labelHi": "e-District उत्तर प्रदेश: e-Sathi के माध्यम से ऑनलाइन, या अधिकृत केंद्र पर",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://edistrict.up.gov.in/eDistrictup/Services/services_hi.aspx",
+          "quote": "जाति प्रमाणपत्र सेवा शुल्क (w.e.f 16/11/2020)"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar",
+        "textHi": "तहसीलदार",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जाति प्रमाण पत्र। http://edistrict.up.gov.in 15-01-2011 1 तहसीलदार 20"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जाति प्रमाण पत्र। http://edistrict.up.gov.in 15-01-2011 1 तहसीलदार 20"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Charitra Praman Patra",
+      "localNameHi": "चरित्र प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UP Police citizen portal: character certificate request",
+          "labelHi": "उत्तर प्रदेश पुलिस नागरिक पोर्टल: चरित्र प्रमाणपत्र का अनुरोध",
+          "url": "https://cctnsup.gov.in/citizenportal/login.aspx",
+          "sourceUrl": "https://cctnsup.gov.in/citizenportal/login.aspx?cd=NAA0ADEANgA%3D",
+          "quote": "चरित्र प्रमाणपत्र अनुरोध"
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal (State Tax Department)",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल (राज्य कर विभाग)",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://niveshmitra.up.gov.in/media/renm01w2/nivesh-mitra-30-url-https-niveshmitraupgovin.pdf",
+          "quote": "New Licence for Single cinema, Multiplex, Travelling cinema/Special cinematograph"
+        }
+      ],
+      "office": {
+        "text": "District Magistrate",
+        "textHi": "जिला मजिस्ट्रेट",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जिला मजिस्ट्रेट"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "http://niveshmitra.up.nic.in"
+        }
+      ],
+      "office": {
+        "text": "Divisional Deputy or Joint Registrar, Cooperative Department",
+        "textHi": "मंडलीय उप या संयुक्त रजिस्ट्रार, सहकारिता विभाग",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "मंडलीय उप / संयुक्त निबंधक"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Registration of cooperative societies"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Mrityu Praman Patra",
+      "localNameHi": "मृत्यु प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-NagarSewa (cities and towns): death certificate",
+          "labelHi": "e-NagarSewa (शहरों और कस्बों के लिए): मृत्यु प्रमाणपत्र",
+          "url": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "sourceUrl": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "quote": "Death Certificate Verify Apply Download"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh",
+          "labelHi": "e-District उत्तर प्रदेश",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "नगर निगम/नगर पालिका परिषद/नगर पंचायत क्षेत्र में जन्म/मृत्यु प्रमाण पत्र। http://edistrict.up.gov.in"
+        }
+      ],
+      "office": {
+        "text": "In cities and towns: the registrar named by the municipal body (Nagar Nigam, Nagar Palika Parishad or Nagar Panchayat)",
+        "textHi": "शहरों और कस्बों में: नगर निकाय (नगर निगम, नगर पालिका परिषद या नगर पंचायत) द्वारा नामित रजिस्ट्रार",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "नगर निगम- नगर आयुक्त द्वारा जन्म/मृत्यु रजिस्ट्रीकरण हेतु प्राधिकृत अधिकारी/नगर स्वास्थ्य अधिकारी।"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "in cities and towns, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "शहरों और कस्बों में, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "ख-नगर पालिका परिषद/नगर पंचायत-कार्य पालक अधिकारी/ स्वास्थ्य अधिकारी। 30"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Niwas / Adhivas Praman Patra",
+      "localNameHi": "निवास / अधिवास प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh: online through e-Sathi, or at an authorised centre",
+          "labelHi": "e-District उत्तर प्रदेश: e-Sathi के माध्यम से ऑनलाइन, या अधिकृत केंद्र पर",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://edistrict.up.gov.in/eDistrictup/Services/services_hi.aspx",
+          "quote": "अधिवास प्रमाणपत्र सेवा शुल्क (w.e.f 16/11/2020)"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Magistrate (Up Jila Adhikari)",
+        "textHi": "उप-विभागीय मजिस्ट्रेट (उप जिलाधिकारी)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "निवास प्रमाण पत्र। उप जिलाधिकारी 20"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "निवास प्रमाण पत्र। उप जिलाधिकारी 20"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Uttar Pradesh",
+          "labelHi": "Sarathi (Parivahan), उत्तर प्रदेश",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=UP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=UP",
+          "quote": "Apply for Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Regional / Divisional Transport Officer (RTO), Transport Department, Uttar Pradesh",
+        "textHi": "क्षेत्रीय / मंडलीय परिवहन अधिकारी (RTO), परिवहन विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सम्बंधित संभाग का संभागीय परिवहन अधिकारी"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence, each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "licence in Form 3 for each class of vehicle"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test, each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle)"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of the driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Issue of a driving licence"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Issur of Driving license"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Uttar Pradesh",
+          "labelHi": "Sarathi (Parivahan), उत्तर प्रदेश",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=UP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=UP",
+          "quote": "Apply for DL Renewal"
+        }
+      ],
+      "office": {
+        "text": "Regional / Divisional Transport Officer (RTO), Transport Department, Uttar Pradesh",
+        "textHi": "क्षेत्रीय / मंडलीय परिवहन अधिकारी (RTO), परिवहन विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सम्बंधित संभाग का संभागीय परिवहन अधिकारी"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal (same in every state)",
+          "coversHi": "नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Renewal of driving license"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal after the grace period (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Renewal of a driving license for which application is made after the grace period"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Renewal of Driving license"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "http://niveshmitra.up.nic.in"
+        }
+      ],
+      "office": {
+        "text": "Assistant Commissioner (Drugs), Food Safety and Drug Administration",
+        "textHi": "सहायक आयुक्त (औषधि), खाद्य सुरक्षा एवं औषधि प्रशासन",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "औषधि अनुज्ञापन प्राधिकारी( विक्रय) सहायक आयुक्त (औषधि)"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "sale licence, new or renewal, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "बिक्री लाइसेंस, नया या नवीनीकरण, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Acceptence and renewal of bulk/retail sale license"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Sewayojan karyalay panjikaran",
+      "localNameHi": "सेवायोजन कार्यालय पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewayojan portal: job seeker registration",
+          "labelHi": "सेवायोजन पोर्टल: नौकरी चाहने वालों का पंजीकरण",
+          "url": "https://sewayojan.up.nic.in/IEP/JobseekerRegistration.aspx",
+          "sourceUrl": "https://sewayojan.up.nic.in/",
+          "quote": "ऑनलाइन पंजीकरण कहीं भी, कभी भी।"
+        }
+      ],
+      "office": {
+        "text": "District Rojgar Sahayata Adhikari or Assistant Director, Sewayojan (employment) office",
+        "textHi": "जिला रोज़गार सहायता अधिकारी या सहायक निदेशक, सेवायोजन (रोज़गार) कार्यालय",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "25-सेवायोजन कार्यालय में पंजीकरण। जिला रोजगार सहायता अधिकारी / सहायक निदेशक तत्काल"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Bhar-mukt Praman Patra (Non-Encumbrance Certificate)",
+      "localNameHi": "भार-मुक्त प्रमाण पत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar (Up-nibandhak)",
+        "textHi": "उप-रजिस्ट्रार (उप-निबंधक)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "उपनिबंधक ऑनलाइन आवेदन के उपरांत निर्धारित शुल्क जमा करने के दिनांक से एक सप्ताह में"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "one week from paying the fee, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "शुल्क जमा करने के एक सप्ताह के भीतर, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "उपनिबंधक ऑनलाइन आवेदन के उपरांत निर्धारित शुल्क जमा करने के दिनांक से एक सप्ताह में"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Aay evam Parisampatti Praman Patra (EWS)",
+      "localNameHi": "आय एवं परिसंपत्ति प्रमाण पत्र (EWS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh (income and asset certificate)",
+          "labelHi": "e-District उत्तर प्रदेश (आय और परिसंपत्ति प्रमाणपत्र)",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://edistrict.up.gov.in/edistrictup/GO.aspx",
+          "quote": "आर्थिक रूप से कमजोर वर्गो के लिए ई-डिस्ट्रिक्ट के माध्यम से आनलाइन आय एवं परिसंपत्ति प्रमाण पत्र निर्गत किए जाने के सम्बन्ध में"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://uplabour.gov.in/MediaGallery/Documents/RRPD6.pdf",
+          "quote": "www.niveshmitra.up.nic.in"
+        }
+      ],
+      "office": {
+        "text": "Director of Factories (or the Deputy or Assistant Director), Labour Department",
+        "textHi": "कारखाना निदेशक (या उप या सहायक निदेशक), श्रम विभाग",
+        "sourceUrl": "https://uplabour.gov.in/MediaGallery/Documents/RRPD6.pdf",
+        "quote": "Assistant Director/ Deputy Director/ Director of the Factories"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UP Fire and Emergency Services: apply for an NOC online",
+          "labelHi": "उत्तर प्रदेश अग्निशमन एवं आपातकालीन सेवाएँ: NOC के लिए ऑनलाइन आवेदन",
+          "url": "https://upfireservice.gov.in/upfire/user/login",
+          "sourceUrl": "https://upfireservice.gov.in/upfire/",
+          "quote": "Fire Safety NOC For Building"
+        }
+      ],
+      "office": {
+        "text": "Uttar Pradesh Fire and Emergency Services",
+        "textHi": "उत्तर प्रदेश अग्निशमन एवं आपातकालीन सेवाएँ",
+        "sourceUrl": "https://upfireservice.gov.in/upfire/",
+        "quote": "Uttar Pradesh Fire and Emergency Services"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "fire NOC (2 days for a public function), under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "अग्निशमन NOC (सार्वजनिक आयोजन के लिए 2 दिन), उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Decision on providing no objection certificate by fire services"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Aay Praman Patra",
+      "localNameHi": "आय प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh: online through e-Sathi, or at an authorised centre",
+          "labelHi": "e-District उत्तर प्रदेश: e-Sathi के माध्यम से ऑनलाइन, या अधिकृत केंद्र पर",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://edistrict.up.gov.in/eDistrictup/Services/services_hi.aspx",
+          "quote": "आय प्रमाणपत्र सेवा शुल्क (w.e.f 16/11/2020)"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar",
+        "textHi": "तहसीलदार",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "आय प्रमाण पत्र। तहसीलदार 20"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "आय प्रमाण पत्र। तहसीलदार 20"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Uttar Pradesh",
+          "labelHi": "Sarathi (Parivahan), उत्तर प्रदेश",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=UP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=UP",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Regional / Divisional Transport Officer (RTO), Transport Department, Uttar Pradesh",
+        "textHi": "क्षेत्रीय / मंडलीय परिवहन अधिकारी (RTO), परिवहन विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सम्बंधित संभाग का संभागीय परिवहन अधिकारी"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Issue of International Driving Permit"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "International Driving permit"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Sampatti Panjikaran / Nibandhan",
+      "localNameHi": "संपत्ति पंजीकरण / निबंधन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGRSUP, Stamp and Registration Department: property registration and stamp duty calculator",
+          "labelHi": "IGRSUP, स्टाम्प एवं पंजीयन विभाग: संपत्ति पंजीकरण और स्टाम्प शुल्क कैलकुलेटर",
+          "url": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "sourceUrl": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "quote": "स्टाम्प-निबन्धन शुल्क कैलकुलेटर"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Up-nibandhak)",
+        "textHi": "उप-रजिस्ट्रार (उप-निबंधक)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सम्पत्ति पंजीकरण उपनिबंधक"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Vivah Panjikaran",
+      "localNameHi": "विवाह पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGRSUP: online marriage registration",
+          "labelHi": "IGRSUP: ऑनलाइन विवाह पंजीकरण",
+          "url": "https://igrsup.gov.in/igrsupMarriageRegistration/mr_homePage",
+          "sourceUrl": "https://igrsup.gov.in/igrsupMarriageRegistration/mr_homePage",
+          "quote": "नवीन आवेदन प्रपत्र भरने हेतु उपरोक्त विकल्प का चयन करें।"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Vivah Panjikaran Adhikari)",
+        "textHi": "उप-रजिस्ट्रार (विवाह पंजीकरण अधिकारी)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "उत्तर प्रदेश विवाह पंजीकरण नियमावली, 2017 के अधीन विवाह पंजीकरण उपनिबंधक / विवाह पंजीकरण अधिकारी"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UP Geology and Mining portal",
+          "labelHi": "उत्तर प्रदेश भूविज्ञान एवं खनन पोर्टल",
+          "url": "http://upmines.upsdc.gov.in",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "http://upmines.upsdc.gov.in"
+        }
+      ],
+      "office": {
+        "text": "District Magistrate (minor minerals)",
+        "textHi": "जिला मजिस्ट्रेट (गौण खनिज)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Issue of Letter of intent for grant of mining lease"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal (consent to establish)",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल (स्थापना की सहमति)",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "Consent to establish Industry (NOC)"
+        }
+      ],
+      "timeLimit": {
+        "days": 120,
+        "basis": "consent to establish, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "स्थापना की सहमति, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Consent to establish Industry (NOC)"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Jati Praman Patra (Anya Pichhda Varg)",
+      "localNameHi": "जाति प्रमाण पत्र (अन्य पिछड़ा वर्ग)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh (caste certificate)",
+          "labelHi": "e-District उत्तर प्रदेश (जाति प्रमाणपत्र)",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://edistrict.up.gov.in/edistrictup/GO.aspx",
+          "quote": "सेन्ट्रल लिस्ट ऑफ़ ओ.बी.सी."
+        }
+      ],
+      "office": {
+        "text": "Tehsildar",
+        "textHi": "तहसीलदार",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जाति प्रमाण पत्र। http://edistrict.up.gov.in 15-01-2011 1 तहसीलदार 20"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जाति प्रमाण पत्र। http://edistrict.up.gov.in 15-01-2011 1 तहसीलदार 20"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Agriculture Department, Uttar Pradesh",
+        "textHi": "कृषि विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Decision on issuance of Licence Letter for Agriculture protection chemicals"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Decision on issuance of Licence Letter for Agriculture protection chemicals"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Police Verification / Charitra Pramanpatra",
+      "localNameHi": "पुलिस सत्यापन / चरित्र प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UP Police citizen portal: character certificate request",
+          "labelHi": "उत्तर प्रदेश पुलिस नागरिक पोर्टल: चरित्र प्रमाणपत्र का अनुरोध",
+          "url": "https://cctnsup.gov.in/citizenportal/login.aspx",
+          "sourceUrl": "https://cctnsup.gov.in/citizenportal/login.aspx?cd=NAA0ADEANgA%3D",
+          "quote": "चरित्र प्रमाणपत्र अनुरोध"
+        }
+      ]
+    },
+    "POWER_OF_ATTORNEY": {
+      "localName": "Mukhtarnama",
+      "localNameHi": "मुख्तारनामा",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGRSUP: registration of a power of attorney (mukhtarnama)",
+          "labelHi": "IGRSUP: मुख्तारनामा (पावर ऑफ अटॉर्नी) का पंजीकरण",
+          "url": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "sourceUrl": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "quote": "मुख्तारनामा"
+        }
+      ]
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Dakhil-kharij / namantaran",
+      "localNameHi": "दाखिल-खारिज / नामांतरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Revenue court system (RCCMS): mutation (namantaran) cases",
+          "labelHi": "राजस्व न्यायालय प्रणाली (RCCMS): नामांतरण के मामले",
+          "url": "https://vaad.up.gov.in/",
+          "sourceUrl": "https://vaad.up.gov.in/",
+          "quote": "धारा \"34\" (नामांतरण)"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "e-NagarSewa: property mutation in cities and towns",
+          "labelHi": "e-NagarSewa: शहरों और कस्बों में संपत्ति का नामांतरण",
+          "url": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "sourceUrl": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "quote": "Property Mutation Mutation Service Dashboard"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (undisputed land mutation)",
+        "textHi": "तहसीलदार (बिना विवाद वाली भूमि का नामांतरण)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "भूमि का अविवादित नामांतरण। vaad.up.nic.in/ तहसीलदार 45"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "undisputed land mutation, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "बिना विवाद वाली भूमि का नामांतरण, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "भूमि का अविवादित नामांतरण। vaad.up.nic.in/ तहसीलदार 45"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PUC portal (Parivahan)",
+          "labelHi": "PUC पोर्टल (Parivahan)",
+          "url": "https://puc.parivahan.gov.in/puc/",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/",
+          "quote": "PUCC"
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Sathi (e-District): online application",
+          "labelHi": "e-Sathi (e-District): ऑनलाइन आवेदन",
+          "url": "https://esathi.up.gov.in/citizenservices/login/login.aspx",
+          "sourceUrl": "https://fcs.up.gov.in/",
+          "quote": "राशन कार्ड हेतु आवेदन करे (e-district portal के माध्यम से)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Application form from the Food and Civil Supplies Department website",
+          "labelHi": "खाद्य एवं नागरिक आपूर्ति विभाग की वेबसाइट से आवेदन पत्र",
+          "url": "https://fcs.up.gov.in/new-web/download.html",
+          "sourceUrl": "https://fcs.up.gov.in/",
+          "quote": "राशन कार्ड बनाये जाने हेतु फॉर्म डाउनलोड करे"
+        }
+      ],
+      "office": {
+        "text": "District Supply Officer (Jila Purti Adhikari)",
+        "textHi": "जिला पूर्ति अधिकारी",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "नये पात्र गृहस्थी/अंतयोदय अन्न योजना राशन कार्ड जारी करना (नगरीय/ग्रामीण क्षेत्र) https://fcs.up.gov.in 24-11-2020 77 जिला पूर्ति अधिकारी 30"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "नये पात्र गृहस्थी/अंतयोदय अन्न योजना राशन कार्ड जारी करना (नगरीय/ग्रामीण क्षेत्र) https://fcs.up.gov.in 24-11-2020 77 जिला पूर्ति अधिकारी 30"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): transfer of ownership",
+          "labelHi": "Vahan (Parivahan): स्वामित्व हस्तांतरण",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/",
+          "quote": "Transfer of Ownership"
+        }
+      ],
+      "office": {
+        "text": "Regional / Divisional Transport Officer (RTO), Transport Department, Uttar Pradesh",
+        "textHi": "क्षेत्रीय / मंडलीय परिवहन अधिकारी (RTO), परिवहन विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सम्बंधित संभाग का संभागीय परिवहन अधिकारी"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Transfer of ownership"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Jati Praman Patra (Anusuchit Jati / Janjati)",
+      "localNameHi": "जाति प्रमाण पत्र (अनुसूचित जाति / जनजाति)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Uttar Pradesh (caste certificate)",
+          "labelHi": "e-District उत्तर प्रदेश (जाति प्रमाणपत्र)",
+          "url": "https://edistrict.up.gov.in/",
+          "sourceUrl": "https://edistrict.up.gov.in/edistrictup/GO.aspx",
+          "quote": "जाति प्रमाण पत्र (अनु.जाति/अनु.जनजाति) के अंग्रेजी प्रारूप के सम्बन्ध में"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar",
+        "textHi": "तहसीलदार",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जाति प्रमाण पत्र। http://edistrict.up.gov.in 15-01-2011 1 तहसीलदार 20"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "जाति प्रमाण पत्र। http://edistrict.up.gov.in 15-01-2011 1 तहसीलदार 20"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Agriculture Department, Uttar Pradesh",
+        "textHi": "कृषि विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Decision on issuance of Authority letter for sale of seeds"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Decision on issuance of Authority letter for sale of seeds"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nivesh Mitra single-window portal",
+          "labelHi": "Nivesh Mitra सिंगल-विंडो पोर्टल",
+          "url": "https://niveshmitra.up.gov.in/",
+          "sourceUrl": "https://uplabour.gov.in/MediaGallery/Documents/RRPD1.pdf",
+          "quote": "(www.niveshmitra.up.nic.in)"
+        }
+      ],
+      "office": {
+        "text": "Labour Enforcement Officer, Labour Department",
+        "textHi": "श्रम प्रवर्तन अधिकारी, श्रम विभाग",
+        "sourceUrl": "https://uplabour.gov.in/MediaGallery/Documents/RRPD1.pdf",
+        "quote": "Labour Enforcement Officer"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registrar of Firms, Societies and Chits portal",
+          "labelHi": "फर्म, सोसायटी एवं चिट्स रजिस्ट्रार पोर्टल",
+          "url": "http://uprfsc.gov.in/",
+          "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+          "quote": "http://uprfsc.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Assistant or Deputy Registrar, Firms, Societies and Chits",
+        "textHi": "सहायक या उप रजिस्ट्रार, फर्म, सोसायटी एवं चिट्स",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सहायक निबंधक/ उपनिबंधक"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Society Registration"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGRSUP: e-stamping",
+          "labelHi": "IGRSUP: ई-स्टाम्पिंग",
+          "url": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "sourceUrl": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "quote": "ई-स्टाम्पिंग नियमावली 2013"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Municipal body (Nagar Nigam, Nagar Palika Parishad or Nagar Panchayat)",
+        "textHi": "नगर निकाय (नगर निगम, नगर पालिका परिषद या नगर पंचायत)",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Issueing of Trade Licence"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Issueing of Trade Licence"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): fitness certificate",
+          "labelHi": "Vahan (Parivahan): फिटनेस प्रमाणपत्र",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/",
+          "quote": "Online Application for Fitness"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO) or fitness testing station",
+        "textHi": "क्षेत्रीय परिवहन कार्यालय (RTO) या फिटनेस परीक्षण केंद्र",
+        "sourceUrl": "https://uptransport.upsdc.gov.in/",
+        "quote": "Fitness of Vehicle"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of a fitness certificate (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): remove the loan (hypothecation) entry",
+          "labelHi": "Vahan (Parivahan): ऋण (हाइपोथेकेशन) की प्रविष्टि हटाना",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/",
+          "quote": "Hypothecation Addition/ Deletion/ Continuation"
+        }
+      ],
+      "office": {
+        "text": "Regional / Divisional Transport Officer (RTO), Transport Department, Uttar Pradesh",
+        "textHi": "क्षेत्रीय / मंडलीय परिवहन अधिकारी (RTO), परिवहन विभाग, उत्तर प्रदेश",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "सम्बंधित संभाग का संभागीय परिवहन अधिकारी"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "time limit under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत समय-सीमा",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "Hypothecation cancellation"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan) vehicle services",
+          "labelHi": "Vahan (Parivahan) वाहन सेवाएँ",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/",
+          "quote": "Online Application for Fitness"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO), Transport Department",
+        "textHi": "क्षेत्रीय परिवहन कार्यालय (RTO), परिवहन विभाग",
+        "sourceUrl": "https://uptransport.upsdc.gov.in/",
+        "quote": "Transport Department, Government of Uttar"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate, motorcycle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, मोटरसाइकिल (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Motor cycle"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate, car or other light motor vehicle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, कार या अन्य हल्का मोटर वाहन (हर राज्य में समान)",
+          "sourceUrl": "https://uptransport.upsdc.gov.in/Pages/RevisedFeeStructure",
+          "quote": "Light Motor Vehicles"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "localName": "Nal sanyojan / jal aapurti",
+      "localNameHi": "नल संयोजन / जल आपूर्ति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-NagarSewa: water and sewer connection in cities and towns",
+          "labelHi": "e-NagarSewa: शहरों और कस्बों में जल और सीवर कनेक्शन",
+          "url": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "sourceUrl": "https://e-nagarsewaup.gov.in/ulbappsmain/",
+          "quote": "Water & Sewerage Connection Water Connection Service Dashboard"
+        }
+      ],
+      "office": {
+        "text": "Jal Kal engineer of the municipal body",
+        "textHi": "नगर निकाय के जल कल अभियंता",
+        "sourceUrl": "https://upcmo.up.nic.in/janhit.htm",
+        "quote": "क-नगर निगम क्षेत्र का जल कल अभियन्ता/कार्यपालक अभियंता(जल)। ख-नगर पालिका परिषद/नगर पंचायत-जलकल अभियंता। 30"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "in cities and towns, under the UP Janhit Guarantee Adhiniyam, 2011",
+        "basisHi": "शहरों और कस्बों में, उत्तर प्रदेश जनहित गारंटी अधिनियम, 2011 के तहत",
+        "sourceUrl": "https://e-nagarsewaup.gov.in/ulbappsmain/janhitTimeline?service=Water%20And%20Sewerage%20Connection",
+        "quote": "Nagar Nigam (Municipal Corporation) 30 days"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "localName": "Vasiyatnama",
+      "localNameHi": "वसीयतनामा",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGRSUP: registration of a will (vasiyatnama)",
+          "labelHi": "IGRSUP: वसीयत (वसीयतनामा) का पंजीकरण",
+          "url": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "sourceUrl": "https://igrsup.gov.in/igrsup/defaultAction.action",
+          "quote": "301 वसीयतनामा"
+        }
+      ]
+    }
+  }
+}

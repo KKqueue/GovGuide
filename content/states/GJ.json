@@ -1,0 +1,772 @@
+{
+  "stateCode": "GJ",
+  "name": {
+    "en": "Gujarat",
+    "hi": "गुजरात"
+  },
+  "checkedOn": "2026-12-07",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "licence for a handgun (revolver or pistol), Arms Rules 2016 (same in every state)",
+          "coversHi": "हैंडगन (रिवॉल्वर या पिस्तौल) का लाइसेंस, शस्त्र नियम 2016 (हर राज्य में समान)",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/feeStructure",
+          "quote": "(a) Handguns - Revolvers/Pistols (both restricted or permissible) 1000 500 1500"
+        }
+      ]
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Birth and Death Registration Unit of the ward office, Ahmedabad Municipal Corporation",
+          "labelHi": "वार्ड कार्यालय की जन्म एवं मृत्यु पंजीकरण इकाई, अहमदाबाद नगर निगम",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "AMC has 48 election wards and each election ward has a separate Birth and Death Registration Unit."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Ahmedabad Municipal Corporation website (sign in, then apply)",
+          "labelHi": "अहमदाबाद नगर निगम की वेबसाइट (साइन इन करें, फिर आवेदन करें)",
+          "url": "https://ahmedabadcity.gov.in/",
+          "sourceUrl": "https://www.ahmedabadcity.gov.in/Images/FrequentlyAskedQuestionsRBD.pdf",
+          "quote": "Login > Apply for Birth/Death certificate"
+        }
+      ],
+      "office": {
+        "text": "Birth and Death Registration Unit of each ward, Ahmedabad Municipal Corporation",
+        "textHi": "प्रत्येक वार्ड की जन्म एवं मृत्यु पंजीकरण इकाई, अहमदाबाद नगर निगम",
+        "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+        "quote": "AMC has 48 election wards and each election ward has a separate Birth and Death Registration Unit."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "first copy of the certificate, at the ward office",
+          "coversHi": "प्रमाणपत्र की पहली प्रति, वार्ड कार्यालय में",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "First copy is issued free of cost to applicant at concerned ward office."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "each extra copy, at a City Civic Centre",
+          "coversHi": "प्रत्येक अतिरिक्त प्रति, सिटी सिविक सेंटर पर",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "Citizen can get more certified laminated computerized copies from any City Civic Center after paying 50 Rs. per copy."
+        },
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "late fee, registered 21 to 30 days after",
+          "coversHi": "विलंब शुल्क, 21 से 30 दिन बाद पंजीकरण",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "After 21 days to 30 days, event is registered by paying 2 Rs. as late fee."
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "late fee, registered between 1 month and 1 year after (with an affidavit)",
+          "coversHi": "विलंब शुल्क, 1 महीने से 1 वर्ष के बीच पंजीकरण (शपथ पत्र के साथ)",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "From 1 month to 1 year, event is registered by paying 5 Rs. late"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late fee, registered more than 1 year after (needs a magistrate's order)",
+          "coversHi": "विलंब शुल्क, 1 वर्ष से अधिक बाद पंजीकरण (मजिस्ट्रेट का आदेश आवश्यक)",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "10 Rs.late fee is charged in"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Directorate of Boilers, Labour and Employment Department",
+        "textHi": "बॉयलर निदेशालय, श्रम एवं रोज़गार विभाग",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "9. RUB-OFF"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit on Gujarat's single-window portal (Investor Facilitation Portal)",
+        "basisHi": "गुजरात के सिंगल-विंडो पोर्टल (Investor Facilitation Portal) पर समय-सीमा",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "9. RUB-OFF"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Development permission / building permission (Rajachitthi)",
+      "localNameHi": "विकास अनुमति / भवन अनुमति (राजाचिट्ठी)",
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Building Plan Scrutiny Pool, Town Development Department, Ahmedabad Municipal Corporation",
+          "labelHi": "बिल्डिंग प्लान स्क्रूटिनी पूल, नगर विकास विभाग, अहमदाबाद नगर निगम",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Images/BuildingPlanApprovalFAQs.pdf",
+          "quote": "Application is to be submitted at B.P.S.P.,T.D.O."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "eNagar: building permission (cities and towns)",
+          "labelHi": "eNagar: भवन अनुमति (शहरों और कस्बों के लिए)",
+          "url": "https://enagar.gujarat.gov.in/",
+          "sourceUrl": "https://enagar2.gujarat.gov.in/enagarcms/faq-s",
+          "quote": "28. What services are covered under Building Permission module?"
+        }
+      ],
+      "office": {
+        "text": "Town Development Officer, Ahmedabad Municipal Corporation",
+        "textHi": "नगर विकास अधिकारी, अहमदाबाद नगर निगम",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Images/BuildingPlanApprovalFAQs.pdf",
+        "quote": "Application is to be submitted at B.P.S.P.,T.D.O."
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "maximum, once any queries are answered (Ahmedabad Municipal Corporation)",
+        "basisHi": "अधिकतम, सभी प्रश्नों के उत्तर दिए जाने के बाद (अहमदाबाद नगर निगम)",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Images/BuildingPlanApprovalFAQs.pdf",
+        "quote": "the decision regarding permission is taken within 90"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (SC/ST caste certificate)",
+          "labelHi": "Digital Gujarat (SC/ST जाति प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/sc-st-caste-certificate-panchayat/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/sc-st-caste-certificate-panchayat/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (character certificate)",
+          "labelHi": "Digital Gujarat (चरित्र प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/character-certificate/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/character-certificate/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application to the Registrar of Co-operative Societies (Gujarat Co-operative Societies Act, 1961, section 8)",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार को आवेदन (गुजरात सहकारी समिति अधिनियम, 1961, धारा 8)",
+          "sourceUrl": "https://www.cooperation.gov.in/sites/default/files/inline-files/The-Gujarat-Co-operative-Societies-Act-1961.pdf",
+          "quote": "8. (1) For the purposes of registration, an application shall be made to the"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Co-operative Societies, Gujarat",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, गुजरात",
+        "sourceUrl": "https://www.cooperation.gov.in/sites/default/files/inline-files/The-Gujarat-Co-operative-Societies-Act-1961.pdf",
+        "quote": "Registrar in the prescribed form, and shall be accompanied by four copies of the"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Birth and Death Registration Unit of the ward office, Ahmedabad Municipal Corporation",
+          "labelHi": "वार्ड कार्यालय की जन्म एवं मृत्यु पंजीकरण इकाई, अहमदाबाद नगर निगम",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "AMC has 48 election wards and each election ward has a separate Birth and Death Registration Unit."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Ahmedabad Municipal Corporation website (sign in, then apply)",
+          "labelHi": "अहमदाबाद नगर निगम की वेबसाइट (साइन इन करें, फिर आवेदन करें)",
+          "url": "https://ahmedabadcity.gov.in/",
+          "sourceUrl": "https://www.ahmedabadcity.gov.in/Images/FrequentlyAskedQuestionsRBD.pdf",
+          "quote": "Login > Apply for Birth/Death certificate"
+        }
+      ],
+      "office": {
+        "text": "Birth and Death Registration Unit of each ward, Ahmedabad Municipal Corporation",
+        "textHi": "प्रत्येक वार्ड की जन्म एवं मृत्यु पंजीकरण इकाई, अहमदाबाद नगर निगम",
+        "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+        "quote": "AMC has 48 election wards and each election ward has a separate Birth and Death Registration Unit."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "first copy of the certificate, at the ward office",
+          "coversHi": "प्रमाणपत्र की पहली प्रति, वार्ड कार्यालय में",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "First copy is issued free of cost to applicant at concerned ward office."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "each extra copy, at a City Civic Centre",
+          "coversHi": "प्रत्येक अतिरिक्त प्रति, सिटी सिविक सेंटर पर",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "Citizen can get more certified laminated computerized copies from any City Civic Center after paying 50 Rs. per copy."
+        },
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "late fee, registered 21 to 30 days after",
+          "coversHi": "विलंब शुल्क, 21 से 30 दिन बाद पंजीकरण",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "After 21 days to 30 days, event is registered by paying 2 Rs. as late fee."
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "late fee, registered between 1 month and 1 year after (with an affidavit)",
+          "coversHi": "विलंब शुल्क, 1 महीने से 1 वर्ष के बीच पंजीकरण (शपथ पत्र के साथ)",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "From 1 month to 1 year, event is registered by paying 5 Rs. late"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late fee, registered more than 1 year after (needs a magistrate's order)",
+          "coversHi": "विलंब शुल्क, 1 वर्ष से अधिक बाद पंजीकरण (मजिस्ट्रेट का आदेश आवश्यक)",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "10 Rs.late fee is charged in"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (domicile certificate)",
+          "labelHi": "Digital Gujarat (अधिवास प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/domicile-certificate/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/domicile-certificate/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Food and Drug Control Administration (FDCA), Gujarat",
+        "textHi": "खाद्य एवं औषधि नियंत्रण प्रशासन (FDCA), गुजरात",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "Food and Drug Controls Administration"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "time limit on Gujarat's single-window portal (Investor Facilitation Portal)",
+        "basisHi": "गुजरात के सिंगल-विंडो पोर्टल (Investor Facilitation Portal) पर समय-सीमा",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "12. Copy of Ration Card or PAN Card or Identity Card or Aadhar Card of all Partners or Directors & Pharmacist"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Garvi portal: online encumbrance certificate",
+          "labelHi": "Garvi पोर्टल: ऑनलाइन भार-मुक्ति प्रमाणपत्र",
+          "url": "https://garvi.gujarat.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
+          "quote": "Citizen can get online Index-2 and E.C"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office, Department of Stamps and Registration",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, स्टाम्प और पंजीकरण विभाग",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
+        "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (EWS certificate, for jobs and education)",
+          "labelHi": "Digital Gujarat (EWS प्रमाणपत्र, नौकरी और शिक्षा के लिए)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/unreserved-economically-weaker-section/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/unreserved-economically-weaker-section/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour and Employment Department (Directorate of Industrial Safety and Health)",
+        "textHi": "श्रम एवं रोज़गार विभाग (औद्योगिक सुरक्षा एवं स्वास्थ्य निदेशालय)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "Such other particulars as the DISH (CIF) may require as per the process of the factory"
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "time limit on Gujarat's single-window portal (Investor Facilitation Portal)",
+        "basisHi": "गुजरात के सिंगल-विंडो पोर्टल (Investor Facilitation Portal) पर समय-सीमा",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "Such other particulars as the DISH (CIF) may require as per the process of the factory"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Chief Fire Officer, Ahmedabad Fire and Emergency Services, Danapith",
+          "labelHi": "मुख्य अग्निशमन अधिकारी, अहमदाबाद अग्निशमन एवं आपातकालीन सेवाएँ, दाणापीठ",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Images/FIREANDEMERGENCYSERVICESFAQs.pdf",
+          "quote": "The application along with necessary documents has to sent to"
+        }
+      ],
+      "office": {
+        "text": "Chief Fire Officer, Fire and Emergency Services, Ahmedabad Municipal Corporation",
+        "textHi": "मुख्य अग्निशमन अधिकारी, अग्निशमन एवं आपातकालीन सेवाएँ, अहमदाबाद नगर निगम",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Images/FIREANDEMERGENCYSERVICESFAQs.pdf",
+        "quote": "CHIEF FIRE OFFICER,"
+      },
+      "fees": [
+        {
+          "amount": 4000,
+          "unit": "INR",
+          "covers": "inspection charge, new NOC, building up to 30 metres",
+          "coversHi": "निरीक्षण शुल्क, नया NOC, 30 मीटर तक की इमारत",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Images/FIREANDEMERGENCYSERVICESFAQs.pdf",
+          "quote": "Building heights upto 30 metres- INR- 4000."
+        },
+        {
+          "amount": 8000,
+          "unit": "INR",
+          "covers": "inspection charge, new NOC, building 31 to 40 metres",
+          "coversHi": "निरीक्षण शुल्क, नया NOC, 31 से 40 मीटर की इमारत",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Images/FIREANDEMERGENCYSERVICESFAQs.pdf",
+          "quote": "From 31 to 40 metres - INR-8000."
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "after applying with the inspection charge (Ahmedabad fire service)",
+        "basisHi": "निरीक्षण शुल्क के साथ आवेदन करने के बाद (अहमदाबाद अग्निशमन सेवा)",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Images/FIREANDEMERGENCYSERVICESFAQs.pdf",
+        "quote": "Within 15 days of submission of application along with"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (income certificate)",
+          "labelHi": "Digital Gujarat (आय प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/income-certificate/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/income-certificate/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Garvi portal, Department of Stamps and Registration",
+          "labelHi": "Garvi पोर्टल, स्टाम्प एवं पंजीयन विभाग",
+          "url": "https://garvi.gujarat.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
+          "quote": "State-wide rollout of Garvi"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
+          "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office, Department of Stamps and Registration",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, स्टाम्प और पंजीकरण विभाग",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
+        "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Ahmedabad Municipal Corporation marriage registration portal",
+          "labelHi": "अहमदाबाद नगर निगम विवाह पंजीकरण पोर्टल",
+          "url": "https://marriageregistration.ahmedabadcity.gov.in/",
+          "sourceUrl": "https://ahmedabadcity.gov.in/ImpLinksMenu/Index?tax=BOD",
+          "quote": "New Marriage Registration Portal (Effective Date 01-08-2026)"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "eNagar: marriage registration",
+          "labelHi": "eNagar: विवाह पंजीकरण",
+          "url": "https://enagar.gujarat.gov.in",
+          "sourceUrl": "https://enagar.gujarat.gov.in",
+          "quote": "Registration of Marriage Services Registration of Marriage"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Marriage Registration Unit at the ward office, Ahmedabad Municipal Corporation",
+          "labelHi": "वार्ड कार्यालय की विवाह पंजीकरण इकाई, अहमदाबाद नगर निगम",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+          "quote": "Marriage is also being registered at respective Marriage Registration Unit. There are total 48 such units"
+        }
+      ],
+      "office": {
+        "text": "Marriage Registration Unit of the ward, Ahmedabad Municipal Corporation (Gujarat Marriage Registration Act, 2006)",
+        "textHi": "वार्ड की विवाह पंजीकरण इकाई, अहमदाबाद नगर निगम (गुजरात विवाह पंजीकरण अधिनियम, 2006)",
+        "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
+        "quote": "AMC is registering marriages which take place within AMC limit under the Gujarat Marriage Registration Act, 2006."
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Geology and Mining office, at the Collector office",
+          "labelHi": "जिला भूविज्ञान एवं खनन कार्यालय, कलेक्टर कार्यालय में",
+          "sourceUrl": "https://kachchh.nic.in/geology-mining/",
+          "quote": "To grant mining lease, quarry lease, quarry permit and the area to be given by auction"
+        }
+      ],
+      "office": {
+        "text": "Geologist, Geology and Mining Department (District Collector office)",
+        "textHi": "भूवैज्ञानिक, भूविज्ञान एवं खनन विभाग (जिला कलेक्टर कार्यालय)",
+        "sourceUrl": "https://kachchh.nic.in/geology-mining/",
+        "quote": "Geology and Mining Department,"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Gujarat Pollution Control Board",
+        "textHi": "गुजरात प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "Gujarat Pollution Control Board"
+      },
+      "timeLimit": {
+        "days": 120,
+        "basis": "consent to operate, on Gujarat's single-window portal (Investor Facilitation Portal)",
+        "basisHi": "संचालन की सहमति, गुजरात के सिंगल-विंडो पोर्टल (Investor Facilitation Portal) पर",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "7. Analysis report of Treated and untreated effluent (Air, water and Hazardous solid"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (non-creamy layer certificate for central government)",
+          "labelHi": "Digital Gujarat (केंद्र सरकार के लिए गैर-क्रीमी लेयर प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/non-creamy-layer-certificate/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/non-creamy-layer-certificate/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "SEBC certificate",
+      "localNameHi": "SEBC प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (SEBC certificate)",
+          "labelHi": "Digital Gujarat (SEBC प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/sebc-certificate-panchayat/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/sebc-certificate-panchayat/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "localName": "Building Use (BU) permission",
+      "localNameHi": "भवन उपयोग (BU) अनुमति",
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Completion report to the Ahmedabad Municipal Corporation",
+          "labelHi": "अहमदाबाद नगर निगम को पूर्णता रिपोर्ट",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Uploads/FormsFonts/Town%20Development%20Department%20(B.P.S.P.)/BPSP_PROCEDURE.pdf",
+          "quote": "submit the completion report"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "eNagar: building use permission",
+          "labelHi": "eNagar: भवन उपयोग अनुमति",
+          "url": "https://enagar.gujarat.gov.in/",
+          "sourceUrl": "https://enagar2.gujarat.gov.in/enagarcms/faq-s",
+          "quote": "28. What services are covered under Building Permission module?"
+        }
+      ],
+      "office": {
+        "text": "Ahmedabad Municipal Corporation (issues the building use permission)",
+        "textHi": "अहमदाबाद नगर निगम (भवन उपयोग अनुमति जारी करता है)",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Uploads/FormsFonts/Town%20Development%20Department%20(B.P.S.P.)/BPSP_PROCEDURE.pdf",
+        "quote": "BUILDING USE PERMISSION - B.U. SMART CARD"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "localName": "Profession Tax",
+      "localNameHi": "व्यवसाय कर",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Ahmedabad: any City Civic Centre or zonal profession tax office",
+          "labelHi": "अहमदाबाद: कोई भी सिटी सिविक सेंटर या जोनल व्यवसाय कर कार्यालय",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Images/Professional_Tax_FAQ.pdf",
+          "quote": "At any City Civic Center or at the zonal"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "eNagar: professional tax registration (cities and towns)",
+          "labelHi": "eNagar: व्यवसाय कर पंजीकरण (शहरों और कस्बों के लिए)",
+          "url": "https://enagar.gujarat.gov.in/",
+          "sourceUrl": "https://enagar2.gujarat.gov.in/enagarcms/faq-s",
+          "quote": "Registration of Professional Tax"
+        }
+      ],
+      "office": {
+        "text": "State tax authority, or the municipal body in cities (in Ahmedabad, the zonal profession tax office)",
+        "textHi": "राज्य कर प्राधिकरण, या शहरों में नगर निकाय (अहमदाबाद में, जोनल व्यवसाय कर कार्यालय)",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Images/Professional_Tax_FAQ.pdf",
+        "quote": "The Asst.Manager-Profession Tax of the"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "a month, on a salary above ₹12,000 (from 1 April 2022)",
+          "coversHi": "प्रति माह, ₹12,000 से अधिक वेतन पर (1 अप्रैल 2022 से)",
+          "sourceUrl": "https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf",
+          "quote": "(ii) 200/- per"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late-enrolment penalty, per day (Ahmedabad Municipal Corporation)",
+          "coversHi": "विलंब नामांकन दंड, प्रति दिन (अहमदाबाद नगर निगम)",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Images/Professional_Tax_FAQ.pdf",
+          "quote": "Rs.10/- per day."
+        }
+      ]
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Name transfer (property tax)",
+      "localNameHi": "नाम हस्तांतरण (संपत्ति कर)",
+      "scope": "CITY:Ahmedabad",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Ahmedabad Municipal Corporation: name transfer in property tax records",
+          "labelHi": "अहमदाबाद नगर निगम: संपत्ति कर अभिलेखों में नाम हस्तांतरण",
+          "url": "https://ahmedabadcity.gov.in/PTAX/TSFChargeSearch",
+          "sourceUrl": "https://ahmedabadcity.gov.in/ImpLinksMenu/Index?tax=BOD",
+          "quote": "Pay Name Transfer Fees"
+        }
+      ],
+      "office": {
+        "text": "Assessment and Tax Collection Department, Ahmedabad Municipal Corporation",
+        "textHi": "निर्धारण एवं कर संग्रह विभाग, अहमदाबाद नगर निगम",
+        "sourceUrl": "https://ahmedabadcity.gov.in/Uploads/FileRepository/PropertyTax_Citizens%20Charter_af5ce214-98d2-44f3-b263-bfb96656ac8a.pdf",
+        "quote": "Assessment and Tax collection Department"
+      },
+      "fees": [
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "application form for a name transfer in property tax records",
+          "coversHi": "संपत्ति कर अभिलेखों में नाम हस्तांतरण के लिए आवेदन पत्र",
+          "sourceUrl": "https://ahmedabadcity.gov.in/Uploads/FileRepository/PropertyTax_Citizens%20Charter_af5ce214-98d2-44f3-b263-bfb96656ac8a.pdf",
+          "quote": "A nominal charge of Rs 2.00/- is levied for issuing the prescribed form for the same."
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (new ration card)",
+          "labelHi": "Digital Gujarat (नया राशन कार्ड)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/application-of-new-ration-card/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/application-of-new-ration-card/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (SC/ST caste certificate)",
+          "labelHi": "Digital Gujarat (SC/ST जाति प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/sc-st-caste-certificate-panchayat/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/sc-st-caste-certificate-panchayat/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate",
+      "localNameHi": "वरिष्ठ नागरिक प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Digital Gujarat (senior citizen certificate)",
+          "labelHi": "Digital Gujarat (वरिष्ठ नागरिक प्रमाणपत्र)",
+          "url": "https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx",
+          "sourceUrl": "https://ahmedabad.nic.in/service/senior-citizen-certificate/",
+          "quote": "Visit : https://www.digitalgujarat.gov.in/Citizen/CitizenService.aspx"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar office (Jan Seva Kendra)",
+        "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
+        "sourceUrl": "https://ahmedabad.nic.in/service/senior-citizen-certificate/",
+        "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "localName": "Gumasta / Shops and Establishment registration",
+      "localNameHi": "गुमास्ता / दुकान एवं प्रतिष्ठान पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "eNagar: shops and establishment registration",
+          "labelHi": "eNagar: दुकान एवं प्रतिष्ठान पंजीकरण",
+          "url": "https://enagar.gujarat.gov.in/",
+          "sourceUrl": "https://enagar2.gujarat.gov.in/enagarcms/faq-s",
+          "quote": "What services are provided under the Shops and Establishment License module?"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Shops and Establishment Department, Ahmedabad Municipal Corporation, Danapith",
+          "labelHi": "दुकान एवं प्रतिष्ठान विभाग, अहमदाबाद नगर निगम, दाणापीठ",
+          "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/shops_establishment",
+          "quote": "Office: 5th floor, Old Building, Sardar Patel Bhawan, Danapith, Ahmedabad"
+        }
+      ],
+      "office": {
+        "text": "Municipal body (Urban Development Department)",
+        "textHi": "नगर निकाय (शहरी विकास विभाग)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "Urban Development and Urban Housing Development"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "time limit on Gujarat's single-window portal (Investor Facilitation Portal)",
+        "basisHi": "गुजरात के सिंगल-विंडो पोर्टल (Investor Facilitation Portal) पर समय-सीमा",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+        "quote": "10. Trust Registration"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Stamps and Registration (Sub-Registrar offices)",
+        "textHi": "स्टाम्प एवं पंजीयन विभाग (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
+        "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "eNagar: new water connection (cities and towns)",
+          "labelHi": "eNagar: नया जल कनेक्शन (शहरों और कस्बों के लिए)",
+          "url": "https://enagar.gujarat.gov.in",
+          "sourceUrl": "https://enagar.gujarat.gov.in",
+          "quote": "Water Connection Services New Water Connection"
+        }
+      ]
+    }
+  }
+}
