@@ -22,6 +22,12 @@ public class PersistenceConfig {
     @Profile("!db")
     PlatformTransactionManager noOpTransactionManager() {
         return new AbstractPlatformTransactionManager() {
+            {
+                // There is no database transaction here, so code must not act as if one were open (see
+                // ChecklistTaskService: a refused save is retried in the file store, not inside a database).
+                setTransactionSynchronization(SYNCHRONIZATION_NEVER);
+            }
+
             @Override
             protected Object doGetTransaction() { return new Object(); }
 

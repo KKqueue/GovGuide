@@ -38,7 +38,8 @@ public class ChecklistTaskService {
     private static final int MAX_CONTEXT_ENTRIES = 20;
     private static final int MAX_CONTEXT_TEXT = 200;
     private static final int SAVE_ATTEMPTS = 5;
-    private final Object[] childCreationLocks = java.util.stream.IntStream.range(0, 64).mapToObj(i -> new Object()).toArray();
+    /** Changes to one checklist take turns in this server; the file store has no row locks of its own. */
+    private final Object[] taskLocks = java.util.stream.IntStream.range(0, 64).mapToObj(i -> new Object()).toArray();
     private final ServiceCatalogueService catalogueService;
     private final TaskPersistence persistence;
     private final WalletPersistence wallet;
@@ -62,9 +63,13 @@ public class ChecklistTaskService {
      */
     @Transactional
     public TaskResponse createChildTask(String parentTaskId, CreateChildTaskRequest request, String ownerId) {
-        synchronized (childCreationLocks[Math.floorMod(parentTaskId.hashCode(), childCreationLocks.length)]) {
+        synchronized (lockFor(parentTaskId)) {
             return createChildTaskOnce(parentTaskId, request, ownerId);
         }
+    }
+
+    private Object lockFor(String taskId) {
+        return taskLocks[Math.floorMod(taskId.hashCode(), taskLocks.length)];
     }
 
     private TaskResponse createChildTaskOnce(String parentTaskId, CreateChildTaskRequest request, String ownerId) {
@@ -132,15 +137,17 @@ public class ChecklistTaskService {
     }
 
     /**
-     * Ticks on one checklist can arrive together (fast taps, two tabs). In the database the checklist row is
-     * locked while a tick is applied, so they take turns. The file store has no locks and refuses a save made
-     * from an out-of-date copy, so there the checklist is read again and the tick re-applied instead of failing
-     * the person's click. Inside a database transaction a refused save has already doomed the transaction, so
-     * it is not retried there (the person gets a 409 and the page can try again).
+     * Ticks on one checklist can arrive together (fast taps, two tabs). They take turns: a lock here, and in the
+     * database the checklist row is locked too. The file store refuses a save made from an out-of-date copy (a
+     * subtask finishing can change its parent at the same moment), so there the checklist is read again and the
+     * tick re-applied instead of failing the person's click. Inside a database transaction a refused save has
+     * already doomed the transaction, so it is not retried there (the person gets a 409 and the page can try again).
      */
     @Transactional
     public TaskResponse updateChecklist(String taskId, String itemId, ChecklistUpdateRequest request, String ownerId) {
-        return retryingStaleSaves(() -> applyChecklistUpdate(taskId, itemId, request, ownerId));
+        synchronized (lockFor(taskId)) {
+            return retryingStaleSaves(() -> applyChecklistUpdate(taskId, itemId, request, ownerId));
+        }
     }
 
     /**
@@ -150,7 +157,9 @@ public class ChecklistTaskService {
      */
     @Transactional
     public TaskResponse updateAnswers(String taskId, UpdateAnswersRequest request, String ownerId) {
-        return retryingStaleSaves(() -> applyAnswers(taskId, request.answers(), ownerId));
+        synchronized (lockFor(taskId)) {
+            return retryingStaleSaves(() -> applyAnswers(taskId, request.answers(), ownerId));
+        }
     }
 
     /**
@@ -162,7 +171,9 @@ public class ChecklistTaskService {
     public int applyWallet(String ownerId, Set<String> documents) {
         int ticked = 0;
         for (TaskRecord record : persistence.findByOwner(ownerId)) {
-            ticked += retryingStaleSaves(() -> applyWalletTo(record.taskId(), ownerId, documents));
+            synchronized (lockFor(record.taskId())) {
+                ticked += retryingStaleSaves(() -> applyWalletTo(record.taskId(), ownerId, documents));
+            }
         }
         return ticked;
     }

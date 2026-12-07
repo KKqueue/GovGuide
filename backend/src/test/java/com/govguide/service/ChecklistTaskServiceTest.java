@@ -326,6 +326,56 @@ class ChecklistTaskServiceTest {
     }
 
     @Test
+    void ticksThatArriveTogetherOnOneChecklistAllSucceed() throws Exception {
+        // Fast taps or two tabs: eight ticks on one checklist at the same moment, each slow to save.
+        ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
+        Mockito.when(catalogue.getService("EIGHT")).thenReturn(mapper.readTree(eightRequirementJson()));
+        InMemoryTaskPersistence persistence = new InMemoryTaskPersistence(tempDir.toString()) {
+            @Override
+            public TaskRecord save(TaskRecord task) {
+                try {
+                    Thread.sleep(5);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                }
+                return super.save(task);
+            }
+        };
+        ChecklistTaskService tasks = new ChecklistTaskService(catalogue, persistence, new InMemoryWalletPersistence(tempDir.toString()));
+        String taskId = tasks.createTask(new CreateTaskRequest("EIGHT", Map.of()), "test-user").taskId();
+
+        java.util.concurrent.ExecutorService pool = java.util.concurrent.Executors.newFixedThreadPool(8);
+        java.util.concurrent.CountDownLatch start = new java.util.concurrent.CountDownLatch(1);
+        List<java.util.concurrent.Future<TaskResponse>> ticks = new java.util.ArrayList<>();
+        for (int i = 1; i <= 8; i++) {
+            String item = "REQ_" + i;
+            ticks.add(pool.submit(() -> {
+                start.await();
+                return tasks.updateChecklist(taskId, item, new ChecklistUpdateRequest("COMPLETED"), "test-user");
+            }));
+        }
+        start.countDown();
+        try {
+            for (java.util.concurrent.Future<TaskResponse> tick : ticks) tick.get(10, java.util.concurrent.TimeUnit.SECONDS);
+        } finally {
+            pool.shutdownNow();
+        }
+
+        TaskResponse after = tasks.getTask(taskId, "test-user");
+        for (int i = 1; i <= 8; i++) assertEquals("COMPLETED", after.checklistStates().get("REQ_" + i));
+    }
+
+    private String eightRequirementJson() {
+        StringBuilder requirements = new StringBuilder();
+        for (int i = 1; i <= 8; i++) {
+            if (i > 1) requirements.append(',');
+            requirements.append("{\"requirementCode\":\"REQ_").append(i).append("\",\"blocking\":true,\"evidenceStatus\":\"VERIFIED\"}");
+        }
+        return "{\"serviceCode\":\"EIGHT\",\"status\":\"REVIEW\",\"publicationReadiness\":\"LIMITED_ROUTE_CANDIDATE\","
+                + "\"requirements\":[" + requirements + "],\"dependencies\":[]}";
+    }
+
+    @Test
     void aTickThatCollidesWithAnotherSaveIsRetriedNotRefused() throws Exception {
         ServiceCatalogueService catalogue = Mockito.mock(ServiceCatalogueService.class);
         Mockito.when(catalogue.getService("TRACKED")).thenReturn(mapper.readTree(twoRequirementJson("VERIFIED")));
