@@ -8,6 +8,21 @@
   "services": {
     "ARMS_LICENSE": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "In person at the Jan Seva Kendra of the Collector's office (in Ahmedabad, at Old Wadaj)",
+          "labelHi": "कलेक्टर कार्यालय के जन सेवा केंद्र पर स्वयं जाकर (अहमदाबाद में, ओल्ड वाडज पर)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=271",
+          "quote": "Office of The Collector & District Magistrate"
+        }
+      ],
+      "office": {
+        "text": "District Magistrate (the Collector) of your district",
+        "textHi": "आपके ज़िले के ज़िला मजिस्ट्रेट (कलेक्टर)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=271",
+        "quote": "જિલ્લા મેજીસ્ટ્રેટશ્રીને, પરિશિષ્ટ–૧/પર મુજબ."
+      },
       "fees": [
         {
           "amount": 1000,
@@ -17,7 +32,14 @@
           "sourceUrl": "https://ndal-alis.gov.in/armslicence/feeStructure",
           "quote": "(a) Handguns - Revolvers/Pistols (both restricted or permissible) 1000 500 1500"
         }
-      ]
+      ],
+      "timeLimit": {
+        "days": 75,
+        "basis": "new arms licence for self-protection (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "आत्मरक्षा के लिए नया शस्त्र लाइसेंस (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=271",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૭૫ દિવસ."
+      }
     },
     "BIRTH_CERTIFICATE_REGISTRATION": {
       "scope": "CITY:Ahmedabad",
@@ -85,10 +107,27 @@
           "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
           "quote": "10 Rs.late fee is charged in"
         }
-      ]
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Gujarat Right to Public Services list, municipal services (notified 15 July 2017)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, नगरपालिका सेवाएँ (15 जुलाई 2017 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "Birth Certificate 03 Days"
+      }
     },
     "BOILER_REGISTRATION": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Investor Facilitation Portal (IFP), Registration of Boiler/Economiser",
+          "labelHi": "निवेशक सुविधा पोर्टल (IFP), बॉयलर/इकोनॉमाइज़र का पंजीकरण",
+          "url": "https://ifp.gujarat.gov.in/DIGIGOV/",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/approvals/pre_operation_approvals/Registration_of_Boilers_under_Boilers_Act_checklist.pdf",
+          "quote": "Applicant logs in to the IFP portal at https://ifp.gujarat.gov.in/DIGIGOV/"
+        }
+      ],
       "office": {
         "text": "Directorate of Boilers, Labour and Employment Department",
         "textHi": "बॉयलर निदेशालय, श्रम एवं रोज़गार विभाग",
@@ -155,6 +194,23 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/sc-st-caste-certificate-panchayat/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=247",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=247",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
       }
     },
     "CHARACTER_CERTIFICATE": {
@@ -260,7 +316,14 @@
           "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
           "quote": "10 Rs.late fee is charged in"
         }
-      ]
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Gujarat Right to Public Services list, municipal services (notified 15 July 2017)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, नगरपालिका सेवाएँ (15 जुलाई 2017 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "Death Certificate 03 Days"
+      }
     },
     "DOMICILE_CERTIFICATE": {
       "scope": "STATE",
@@ -279,22 +342,197 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/domicile-certificate/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=251",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=251",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (Gujarat)",
+          "labelHi": "Parivahan Sarathi (गुजरात)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+          "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF GUJARAT"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO) under the Transport Department, Government of Gujarat (Commissionerate of Transport)",
+        "textHi": "परिवहन विभाग, गुजरात सरकार (परिवहन आयुक्तालय) के अंतर्गत क्षेत्रीय परिवहन कार्यालय (RTO)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF GUJARAT"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "issue of learner's licence in Form 3, for each class of vehicle (same in every state)",
+          "coversHi": "Form 3 में लर्नर लाइसेंस जारी करना, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 8,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "2 For getting Pucca driving License 8 Days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (Gujarat): Services on DL (Renewal/Duplicate/AEDL/IDP/Others)",
+          "labelHi": "Parivahan Sarathi (गुजरात): DL पर सेवाएँ (नवीनीकरण/डुप्लीकेट/AEDL/IDP/अन्य)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO) under the Transport Department, Government of Gujarat",
+        "textHi": "परिवहन विभाग, गुजरात सरकार के अंतर्गत क्षेत्रीय परिवहन कार्यालय (RTO)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF GUJARAT"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal when applied for after the grace period, plus Rs 1000 for each year of delay (same in every state)",
+          "coversHi": "अनुग्रह अवधि के बाद आवेदन करने पर नवीनीकरण, देरी के प्रत्येक वर्ष के लिए ₹1000 अतिरिक्त (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 8,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "3 For Renewing driving License 8 Days"
       }
     },
     "DRUG_LICENSE": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Investor Facilitation Portal (IFP), retail/wholesale drug sale licence",
+          "labelHi": "निवेशक सुविधा पोर्टल (IFP), खुदरा/थोक दवा बिक्री लाइसेंस",
+          "url": "https://ifp.gujarat.gov.in/",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
+          "quote": "Retail / Wholesale drug sale license"
+        }
+      ],
       "office": {
         "text": "Food and Drug Control Administration (FDCA), Gujarat",
         "textHi": "खाद्य एवं औषधि नियंत्रण प्रशासन (FDCA), गुजरात",
         "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
         "quote": "Food and Drug Controls Administration"
       },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "application fee, Form 19 (retail or wholesale drug sale licence; drugs other than Schedule C, C(1) and X) (Drugs and Cosmetics Act 1940 rules, as shown on the IFP checklist)",
+          "coversHi": "आवेदन शुल्क, Form 19 (खुदरा या थोक दवा बिक्री लाइसेंस; Schedule C, C(1) और X के अलावा अन्य दवाएँ) (औषधि और प्रसाधन सामग्री अधिनियम 1940 के नियम, IFP चेकलिस्ट के अनुसार)",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/approvals/pre_operation_approvals/28_Drug_Sales_License.pdf",
+          "quote": "Form 19 1500"
+        }
+      ],
       "timeLimit": {
         "days": 30,
         "basis": "time limit on Gujarat's single-window portal (Investor Facilitation Portal)",
         "basisHi": "गुजरात के सिंगल-विंडो पोर्टल (Investor Facilitation Portal) पर समय-सीमा",
         "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
         "quote": "12. Copy of Ration Card or PAN Card or Identity Card or Aadhar Card of all Partners or Directors & Pharmacist"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "office": {
+        "text": "Energy and Petrochemicals Department, Government of Gujarat",
+        "textHi": "ऊर्जा और पेट्रोकेमिकल्स विभाग, गुजरात सरकार",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "Energy and Petrochemical Department"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Gujarat Right to Public Services list, Energy and Petrochemicals Department (notified 13 September 2017)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, ऊर्जा और पेट्रोकेमिकल्स विभाग (13 सितंबर 2017 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "8. ૧Electrical Contractor License 30 Days"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Employment Exchange / Regional Employment Office list, Directorate of Employment and Training, Gujarat",
+          "labelHi": "ज़िला रोज़गार कार्यालय / क्षेत्रीय रोज़गार कार्यालय सूची, रोज़गार और प्रशिक्षण निदेशालय, गुजरात",
+          "url": "https://det.gujarat.gov.in/Home/EmploymentOffice",
+          "sourceUrl": "https://det.gujarat.gov.in/Home/EmploymentOffice",
+          "quote": "DISTRICT EMPLOYMENT EXCHANGE"
+        }
+      ],
+      "office": {
+        "text": "District Employment Exchange, Directorate of Employment & Training, Labour, Skill Development & Employment Department, Gujarat",
+        "textHi": "ज़िला रोज़गार कार्यालय, रोज़गार और प्रशिक्षण निदेशालय, श्रम, कौशल विकास और रोज़गार विभाग, गुजरात",
+        "sourceUrl": "https://det.gujarat.gov.in/Home/EmploymentOffice",
+        "quote": "MEHSANA | DISTRICT EMPLOYMENT EXCHANGE"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Gujarat Right to Public Services list, Labour and Employment Department: registration (renewal in person: 2 days)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, श्रम और रोज़गार विभाग: पंजीकरण (नवीनीकरण स्वयं जाकर: 2 दिन)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "1 Registration, Updation in qualification, addition of qualification. 03 Days"
       }
     },
     "ENCUMBRANCE_CERTIFICATE": {
@@ -314,6 +552,13 @@
         "textHi": "उप-रजिस्ट्रार कार्यालय, स्टाम्प और पंजीकरण विभाग",
         "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
         "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Gujarat Right to Public Services list, Revenue Department (amended 24 April 2025)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, राजस्व विभाग (24 अप्रैल 2025 को संशोधित)",
+        "sourceUrl": "https://garvi.gujarat.gov.in/Download/HelpFile/ServiceDeliveryChartersUnder_RCPSAct.pdf",
+        "quote": "Encumbrance Certi Frcate 3 Days."
       }
     },
     "EWS_CERTIFICATE": {
@@ -333,10 +578,37 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/unreserved-economically-weaker-section/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=1556",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=1556",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
       }
     },
     "FACTORY_LICENSE": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Investor Facilitation Portal (IFP), factory licence application",
+          "labelHi": "निवेशक सुविधा पोर्टल (IFP), फैक्ट्री लाइसेंस आवेदन",
+          "url": "https://ifp.gujarat.gov.in/",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/approvals/pre_establishment_approvals/22_Reg_of_license_under_The_Factories_Act_1948.pdf",
+          "quote": "Fills Factory License Application form, Upload required documents"
+        }
+      ],
       "office": {
         "text": "Labour and Employment Department (Directorate of Industrial Safety and Health)",
         "textHi": "श्रम एवं रोज़गार विभाग (औद्योगिक सुरक्षा एवं स्वास्थ्य निदेशालय)",
@@ -411,6 +683,80 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/income-certificate/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/salary-certificate",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/salary-certificate",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (Gujarat): Services on DL (includes IDP)",
+          "labelHi": "Parivahan Sarathi (गुजरात): DL पर सेवाएँ (IDP सहित)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO) under the Transport Department, Government of Gujarat",
+        "textHi": "परिवहन विभाग, गुजरात सरकार के अंतर्गत क्षेत्रीय परिवहन कार्यालय (RTO)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=GJ",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF GUJARAT"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "5 For getting International driving Permit 1 Day"
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Bin-kheti (NA) permission",
+      "localNameHi": "बिनखेती (NA) अनुमति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Gujarat iORA (Integrated Online Revenue Applications): NA permission (બિનખેતી પરવાનગી)",
+          "labelHi": "गुजरात iORA (एकीकृत ऑनलाइन राजस्व आवेदन): NA अनुमति (બિનખેતી પરવાનગી)",
+          "url": "https://iora.gujarat.gov.in/",
+          "sourceUrl": "https://iora.gujarat.gov.in/",
+          "quote": "બિનખેતી પરવાનગી"
+        }
+      ],
+      "office": {
+        "text": "Office of the Collector of your district",
+        "textHi": "आपके ज़िले के कलेक्टर का कार्यालय",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=50",
+        "quote": "Office of the Collector & District Magistrate"
       }
     },
     "LAND_REGISTRATION_PROPERTY_SALE": {
@@ -437,7 +783,25 @@
         "textHi": "उप-रजिस्ट्रार कार्यालय, स्टाम्प और पंजीकरण विभाग",
         "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
         "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
-      }
+      },
+      "fees": [
+        {
+          "amount": 3.5,
+          "unit": "percent",
+          "covers": "basic stamp duty on a sale deed (conveyance) of immovable property, on the higher of the price and the market value (Gujarat Stamp Act 1958, Schedule I, Article 20(a))",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख (हस्तांतरण) पर मूल स्टाम्प शुल्क, कीमत और बाज़ार मूल्य में से जो अधिक हो उस पर (गुजरात स्टाम्प अधिनियम 1958, अनुसूची I, Article 20(a))",
+          "sourceUrl": "https://garvi.gujarat.gov.in/Download/HelpFile/gARVI_Gujarat_Stamp_Act_1958.pdf",
+          "quote": "4[Three rupees and fifty paise] for every"
+        },
+        {
+          "amount": 40,
+          "unit": "percent",
+          "covers": "extra duty of 40% of the stamp duty above (not of the property value), for a sale deed of immovable property (Gujarat Stamp Act 1958, section 3A)",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर ऊपर के स्टाम्प शुल्क का 40% अतिरिक्त शुल्क (संपत्ति के मूल्य का नहीं) (गुजरात स्टाम्प अधिनियम 1958, section 3A)",
+          "sourceUrl": "https://garvi.gujarat.gov.in/Download/HelpFile/gARVI_Gujarat_Stamp_Act_1958.pdf",
+          "quote": "State shall, in addition to such duty, be chargeable with a duty at the rate of forty per cent."
+        }
+      ]
     },
     "MARRIAGE_CERTIFICATE_REGISTRATION": {
       "scope": "CITY:Ahmedabad",
@@ -471,6 +835,13 @@
         "textHi": "वार्ड की विवाह पंजीकरण इकाई, अहमदाबाद नगर निगम (गुजरात विवाह पंजीकरण अधिनियम, 2006)",
         "sourceUrl": "https://ahmedabadcity.gov.in/StaticPage/birth_death_reg",
         "quote": "AMC is registering marriages which take place within AMC limit under the Gujarat Marriage Registration Act, 2006."
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Gujarat Right to Public Services list, Health and Family Welfare Department (notified 22 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, स्वास्थ्य और परिवार कल्याण विभाग (22 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "Issuance of marriage Registration certificate under The Gujarat 30 Days"
       }
     },
     "MINING_LICENSE": {
@@ -491,8 +862,65 @@
         "quote": "Geology and Mining Department,"
       }
     },
+    "NAME_CHANGE_GAZETTE": {
+      "localName": "Change of Name/Surname (Gujarat Gazette, Part II)",
+      "localNameHi": "नाम/उपनाम परिवर्तन (गुजरात राजपत्र, भाग II)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Gujarat e-Gazette: Change of Name/Surname",
+          "labelHi": "गुजरात e-Gazette: नाम/उपनाम परिवर्तन",
+          "url": "https://egazette.gujarat.gov.in/frmChangeofName.aspx",
+          "sourceUrl": "https://egazette.gujarat.gov.in/frmChangeofName.aspx",
+          "quote": "Change of Name/Surname"
+        }
+      ],
+      "office": {
+        "text": "Government Press, Rajkot (Directorate of Government Printing and Stationery, Industries and Mines Department)",
+        "textHi": "सरकारी मुद्रणालय, राजकोट (सरकारी मुद्रण और लेखन सामग्री निदेशालय, उद्योग और खान विभाग)",
+        "sourceUrl": "https://egazette.gujarat.gov.in/Introduction.aspx",
+        "quote": "The Change of name, Surname and Date of Birth work is done by Rajkot Govt. Press, on chargeable basis in Gazette Part-II."
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "notice in the weekly Ordinary Gazette (Annexure-1); pay online, by money order or in cash",
+          "coversHi": "साप्ताहिक साधारण राजपत्र में सूचना (Annexure-1); ऑनलाइन, मनी ऑर्डर से या नकद भुगतान करें",
+          "sourceUrl": "https://egazette.gujarat.gov.in/FAQ.aspx",
+          "quote": "Rs. 300/- for Annexure-1 (Ordinary Gazette)"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "notice for a single name in the Ordinary Gazette (Annexure-3)",
+          "coversHi": "साधारण राजपत्र में एक नाम के लिए सूचना (Annexure-3)",
+          "sourceUrl": "https://egazette.gujarat.gov.in/FAQ.aspx",
+          "quote": "Rs. 1000/- for Annexure-3 (Ordinary Gazette for Single Name)"
+        },
+        {
+          "amount": 2500,
+          "unit": "INR",
+          "covers": "urgent notice for a single name in the Extra Ordinary Gazette (Annexure-2)",
+          "coversHi": "असाधारण राजपत्र में एक नाम के लिए तत्काल सूचना (Annexure-2)",
+          "sourceUrl": "https://egazette.gujarat.gov.in/FAQ.aspx",
+          "quote": "Rs. 2500/- for Annexure-2 (Extra Ordinary Gazette for Single Name)"
+        }
+      ]
+    },
     "NOC_POLLUTION_CONTROL": {
       "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Investor Facilitation Portal (IFP), Consolidated Consent and Authorization (GPCB)",
+          "labelHi": "निवेशक सुविधा पोर्टल (IFP), संयुक्त सहमति और प्राधिकरण (GPCB)",
+          "url": "https://ifp.gujarat.gov.in/",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/approvals/pre_operation_approvals/27_Consolidated_Consent_and_Authourization_by_GPCB.pdf",
+          "quote": "Category as per the criteria mentioned below shall be selected at the time of online application on IFP."
+        }
+      ],
       "office": {
         "text": "Gujarat Pollution Control Board",
         "textHi": "गुजरात प्रदूषण नियंत्रण बोर्ड",
@@ -524,7 +952,17 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/non-creamy-layer-certificate/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
-      }
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=390",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ]
     },
     "OBC_CERTIFICATE": {
       "localName": "SEBC certificate",
@@ -545,6 +983,23 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/sebc-certificate-panchayat/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=245",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=245",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
       }
     },
     "OCCUPANCY_CERTIFICATE": {
@@ -573,6 +1028,41 @@
         "textHi": "अहमदाबाद नगर निगम (भवन उपयोग अनुमति जारी करता है)",
         "sourceUrl": "https://ahmedabadcity.gov.in/Uploads/FormsFonts/Town%20Development%20Department%20(B.P.S.P.)/BPSP_PROCEDURE.pdf",
         "quote": "BUILDING USE PERMISSION - B.U. SMART CARD"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Licensing officer under the Insecticides Act, 1968, Agriculture and Co-operation Department, Gujarat",
+        "textHi": "कीटनाशक अधिनियम, 1968 के अंतर्गत लाइसेंसिंग अधिकारी, कृषि और सहकारिता विभाग, गुजरात",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "3 The Insecticides Act,1968 45 Days"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Gujarat Right to Public Services list, Agriculture and Co-operation Department: decision on a licence to sell insecticides (notified 19 December 2020)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, कृषि और सहकारिता विभाग: कीटनाशक बेचने के लाइसेंस पर निर्णय (19 दिसंबर 2020 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "3 The Insecticides Act,1968 45 Days"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Garvi (IGR Gujarat): online data entry for document registration, then visit the Sub-Registrar office",
+          "labelHi": "Garvi (IGR गुजरात): दस्तावेज़ पंजीकरण के लिए ऑनलाइन डेटा प्रविष्टि, फिर उप-रजिस्ट्रार कार्यालय जाएँ",
+          "url": "https://garvi.gujarat.gov.in/",
+          "sourceUrl": "https://garvi.gujarat.gov.in/",
+          "quote": "party can submit the details (Party Names, Property Details, Stamp Duty paid etc.) regarding the document to Sub Registrar Office for registration of Document."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar Office (Inspector General of Registration and Superintendent of Stamps, Revenue Department, Gujarat)",
+        "textHi": "उप-रजिस्ट्रार कार्यालय (पंजीकरण महानिरीक्षक और स्टाम्प अधीक्षक, राजस्व विभाग, गुजरात)",
+        "sourceUrl": "https://garvi.gujarat.gov.in/",
+        "quote": "party can submit the details (Party Names, Property Details, Stamp Duty paid etc.) regarding the document to Sub Registrar Office for registration of Document."
       }
     },
     "PROFESSIONAL_TAX": {
@@ -619,7 +1109,14 @@
           "sourceUrl": "https://ahmedabadcity.gov.in/Images/Professional_Tax_FAQ.pdf",
           "quote": "Rs.10/- per day."
         }
-      ]
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Gujarat Right to Public Services list, municipal services (notified 15 July 2017)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, नगरपालिका सेवाएँ (15 जुलाई 2017 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "Professional tax registration 03 Days"
+      }
     },
     "PROPERTY_MUTATION": {
       "localName": "Name transfer (property tax)",
@@ -650,6 +1147,26 @@
           "sourceUrl": "https://ahmedabadcity.gov.in/Uploads/FileRepository/PropertyTax_Citizens%20Charter_af5ce214-98d2-44f3-b263-bfb96656ac8a.pdf",
           "quote": "A nominal charge of Rs 2.00/- is levied for issuing the prescribed form for the same."
         }
+      ],
+      "timeLimit": {
+        "days": 20,
+        "basis": "name change in municipal property records (Gujarat Right to Public Services list, municipal services)",
+        "basisHi": "नगरपालिका संपत्ति रिकॉर्ड में नाम परिवर्तन (गुजरात लोक सेवा अधिकार सूची, नगरपालिका सेवाएँ)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "To Change name in property 20 Days"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan PUC portal (PUC Centre List; Gujarati language available)",
+          "labelHi": "Parivahan PUC पोर्टल (PUC केंद्र सूची; गुजराती भाषा उपलब्ध)",
+          "url": "https://puc.parivahan.gov.in/puc/",
+          "sourceUrl": "https://puc.parivahan.gov.in/puc/",
+          "quote": "PUC Centre List"
+        }
       ]
     },
     "RATION_CARD_NEW_APPLICATION": {
@@ -669,6 +1186,73 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/application-of-new-ration-card/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "new ration card, BPL family (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "नया राशन कार्ड, BPL परिवार (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=68",
+          "quote": "ફી બી.પી.એલ. - રુ. ૫/-"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "new ration card, Antyodaya family: free (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "नया राशन कार्ड, अंत्योदय परिवार: निःशुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=68",
+          "quote": "અત્યોદય - નિ:શુલ્ક"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "new ration card, APL-1 family (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "नया राशन कार्ड, APL-1 परिवार (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=68",
+          "quote": "એ.પી.એલ ૧ - રુ. ૧૦/-"
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "new ration card, APL-2 family (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "नया राशन कार्ड, APL-2 परिवार (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=68",
+          "quote": "એ.પી.એલ. ૨ - રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "decided within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=68",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧૫ દિવસ."
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan 4.0 citizen services (select Gujarat and the RTO)",
+          "labelHi": "Parivahan Vahan 4.0 नागरिक सेवाएँ (गुजरात और RTO चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "quote": "Apply For New Registration"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (RTO), Gujarat Transport Department",
+        "textHi": "पंजीकरण प्राधिकारी (RTO), गुजरात परिवहन विभाग",
+        "sourceUrl": "https://parivahan.gov.in/en/content/ownership-transfer",
+        "quote": "application for the transfer of ownership of a motor vehicle shall be made by the transferee in Form 30 to the registering authorities"
+      },
+      "timeLimit": {
+        "days": 11,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "10 Regarding Transfer of the Vehicles. 11 Days"
       }
     },
     "SC_ST_CERTIFICATE": {
@@ -688,6 +1272,39 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/sc-st-caste-certificate-panchayat/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=247",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=247",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Licensing authority under the Seed Control Order 1983, Agriculture and Co-operation Department, Gujarat",
+        "textHi": "बीज नियंत्रण आदेश 1983 के अंतर्गत लाइसेंस प्राधिकारी, कृषि और सहकारिता विभाग, गुजरात",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "2 The Seed Control Order,1983 45 Days"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Gujarat Right to Public Services list, Agriculture and Co-operation Department: decision on a seed licence (notified 19 December 2020)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, कृषि और सहकारिता विभाग: बीज लाइसेंस पर निर्णय (19 दिसंबर 2020 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "2 The Seed Control Order,1983 45 Days"
       }
     },
     "SENIOR_CITIZEN_CARD": {
@@ -709,6 +1326,23 @@
         "textHi": "मामलतदार कार्यालय (जन सेवा केंद्र)",
         "sourceUrl": "https://ahmedabad.nic.in/service/senior-citizen-certificate/",
         "quote": "Mamlatdar Office Office of the Collector & District Magistrate, Near R.T.O, Ashram Rd, Ahmedabad, Gujarat."
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "fee at the Jan Seva Kendra (as listed by the Ahmedabad Collectorate)",
+          "coversHi": "जन सेवा केंद्र पर शुल्क (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+          "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=357",
+          "quote": "ફી રુ. ૨૦/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "decided at the Jan Seva Kendra within this time (as listed by the Ahmedabad Collectorate)",
+        "basisHi": "इस समय-सीमा के भीतर जन सेवा केंद्र पर निर्णय (अहमदाबाद कलेक्टरेट की सूची के अनुसार)",
+        "sourceUrl": "https://ahmedabad.gujarat.gov.in/showpage.aspx?contentid=357",
+        "quote": "નિકાલની સમય મર્યાદા કુલ ૧ દિવસ."
       }
     },
     "SHOP_ESTABLISHMENT_REGISTRATION": {
@@ -738,6 +1372,24 @@
         "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/IFP-pages/pre_operation_approvals.jsp?pagedisp=static",
         "quote": "Urban Development and Urban Housing Development"
       },
+      "fees": [
+        {
+          "amount": 40,
+          "unit": "INR",
+          "covers": "registration fee, commercial establishment or shop with fewer than 10 employees",
+          "coversHi": "पंजीकरण शुल्क, 10 से कम कर्मचारियों वाला वाणिज्यिक प्रतिष्ठान या दुकान",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/approvals/pre_operation_approvals/23_Registration_of_Shops_and_Establishment.pdf",
+          "quote": "Commercial establishment Less than 10 employees INR 40"
+        },
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "registration fee, shop or commercial establishment with 10 or more employees",
+          "coversHi": "पंजीकरण शुल्क, 10 या अधिक कर्मचारियों वाली दुकान या वाणिज्यिक प्रतिष्ठान",
+          "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/approvals/pre_operation_approvals/23_Registration_of_Shops_and_Establishment.pdf",
+          "quote": "More than or equal to 10 INR 60"
+        }
+      ],
       "timeLimit": {
         "days": 1,
         "basis": "time limit on Gujarat's single-window portal (Investor Facilitation Portal)",
@@ -753,6 +1405,180 @@
         "textHi": "स्टाम्प एवं पंजीयन विभाग (उप-रजिस्ट्रार कार्यालय)",
         "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/09/202409122129666335.pdf",
         "quote": "100 % SROs Covered under Online Registration (Total 294 SROs)"
+      },
+      "fees": [
+        {
+          "amount": 3.5,
+          "unit": "percent",
+          "covers": "basic stamp duty on a sale deed (conveyance) of immovable property, on the higher of the price and the market value (Gujarat Stamp Act 1958, Schedule I, Article 20(a))",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख (हस्तांतरण) पर मूल स्टाम्प शुल्क, कीमत और बाज़ार मूल्य में से जो अधिक हो उस पर (गुजरात स्टाम्प अधिनियम 1958, अनुसूची I, Article 20(a))",
+          "sourceUrl": "https://garvi.gujarat.gov.in/Download/HelpFile/gARVI_Gujarat_Stamp_Act_1958.pdf",
+          "quote": "4[Three rupees and fifty paise] for every"
+        },
+        {
+          "amount": 40,
+          "unit": "percent",
+          "covers": "extra duty of 40% of the stamp duty above (not of the property value), for a sale deed of immovable property (Gujarat Stamp Act 1958, section 3A)",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर ऊपर के स्टाम्प शुल्क का 40% अतिरिक्त शुल्क (संपत्ति के मूल्य का नहीं) (गुजरात स्टाम्प अधिनियम 1958, section 3A)",
+          "sourceUrl": "https://garvi.gujarat.gov.in/Download/HelpFile/gARVI_Gujarat_Stamp_Act_1958.pdf",
+          "quote": "State shall, in addition to such duty, be chargeable with a duty at the rate of forty per cent."
+        }
+      ]
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Commissionerate of Labour, Labour and Employment Department, Gujarat",
+        "textHi": "श्रम आयुक्तालय, श्रम और रोज़गार विभाग, गुजरात",
+        "sourceUrl": "https://col.gujarat.gov.in/Portal/Document/3_2934_1_Processes_Flow_Checklist_Timelines.pdf",
+        "quote": "The Trade Unions Act 1926 & The Gujarat Trade Unions Regulations,1963"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Gujarat Right to Public Services list, Labour and Employment Department (45 days since 21 August 2017)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, श्रम और रोज़गार विभाग (21 अगस्त 2017 से 45 दिन)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "13 Registration under the Trade Union Act (stipulated time limit was 45 days"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Charity Commissioner, Gujarat: Forms page lists the 'Registration of Trust' form (ટ્રસ્ટની નોંઘણી)",
+          "labelHi": "चैरिटी कमिश्नर, गुजरात: फ़ॉर्म पेज पर 'ट्रस्ट का पंजीकरण' फ़ॉर्म दिया है (ટ્રસ્ટની નોંઘણી)",
+          "sourceUrl": "https://charitycommissioner.gujarat.gov.in/forms?q=N1qXaWMyTYxJojrOOeoh0g==",
+          "quote": "ટ્રસ્ટની નોંઘણી"
+        }
+      ],
+      "office": {
+        "text": "Office of the Charity Commissioner, Gujarat State, Ahmedabad (registration under the Bombay Public Trusts Act, 1950)",
+        "textHi": "चैरिटी कमिश्नर का कार्यालय, गुजरात राज्य, अहमदाबाद (बॉम्बे पब्लिक ट्रस्ट अधिनियम, 1950 के तहत पंजीकरण)",
+        "sourceUrl": "https://charitycommissioner.gujarat.gov.in/faq",
+        "quote": "Under The Bombay Public Trust Act, 1950, religious & charitable trusts are registered."
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan 4.0: Vehicle Fitness Testing (apply online, then visit RTO)",
+          "labelHi": "Parivahan Vahan 4.0: वाहन फिटनेस टेस्ट (ऑनलाइन आवेदन करें, फिर RTO जाएँ)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "quote": "has to compulsorily visit the RTO along with the vehicle for verification of documents / vehicle) for ex. Fitness"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO), Gujarat Transport Department",
+        "textHi": "क्षेत्रीय परिवहन कार्यालय (RTO), गुजरात परिवहन विभाग",
+        "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+        "quote": "has to compulsorily visit the RTO along with the vehicle for verification of documents / vehicle) for ex. Fitness"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the fitness certificate expires (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन का विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Rupees Fifty Only for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "12 Regarding refreshing the fitness 1 Day"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan 4.0 citizen services (select Gujarat and the RTO)",
+          "labelHi": "Parivahan Vahan 4.0 नागरिक सेवाएँ (गुजरात और RTO चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "quote": "Apply For New Registration"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (RTO), Gujarat Transport Department",
+        "textHi": "पंजीकरण प्राधिकारी (RTO), गुजरात परिवहन विभाग",
+        "sourceUrl": "https://parivahan.gov.in/en/content/hp-termination",
+        "quote": "HP termination refers to an application for making an entry of termination of agreement of hire purchase, lease or hypothecation agreement"
+      },
+      "timeLimit": {
+        "days": 11,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "13 For omposing as well as cancelling the loan on vehicle 11 Days"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan 4.0: Apply For New Registration (choose Gujarat and the RTO)",
+          "labelHi": "Parivahan Vahan 4.0: नए पंजीकरण के लिए आवेदन (गुजरात और RTO चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecode=GJ",
+          "quote": "Apply For New Registration"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (RTO) in whose jurisdiction the vehicle is, Gujarat Transport Department",
+        "textHi": "पंजीकरण प्राधिकारी (RTO) जिसके क्षेत्राधिकार में वाहन है, गुजरात परिवहन विभाग",
+        "sourceUrl": "https://parivahan.gov.in/en/content/permanent-registration",
+        "quote": "Apply for permanent registration of a motor vehicle in Form 20 to the Registering Authority in whose jurisdiction the vehicle is"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, motor cycle (same in every state; road tax is separate and not listed)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, मोटर साइकिल (हर राज्य में समान; सड़क कर अलग है और यहाँ नहीं दिया गया)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate, light motor vehicle / three wheeler, non-transport (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, हल्का मोटर वाहन / तिपहिया, गैर-परिवहन (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee if the certificate is a smart card (same in every state)",
+          "coversHi": "प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ],
+      "timeLimit": {
+        "days": 9,
+        "basis": "Gujarat Right to Public Services list, Ports and Transport Department (notified 23 March 2016)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, बंदरगाह और परिवहन विभाग (23 मार्च 2016 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "9 Regarding registration of New Vehicles. 9 Days"
       }
     },
     "WATER_SUPPLY_NEW_CONNECTION": {
@@ -766,7 +1592,39 @@
           "sourceUrl": "https://enagar.gujarat.gov.in",
           "quote": "Water Connection Services New Water Connection"
         }
-      ]
+      ],
+      "office": {
+        "text": "Municipal Corporation or Municipality (the urban local body); in Ahmedabad, the Ahmedabad Municipal Corporation",
+        "textHi": "नगर निगम या नगरपालिका (शहरी स्थानीय निकाय); अहमदाबाद में, अहमदाबाद नगर निगम",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "Municipal Corporation and Municipality"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "Gujarat Right to Public Services list, municipal services (notified 15 July 2017)",
+        "basisHi": "गुजरात लोक सेवा अधिकार सूची, नगरपालिका सेवाएँ (15 जुलाई 2017 को अधिसूचित)",
+        "sourceUrl": "https://ifp.gujarat.gov.in/DIGIGOV/StaticAttachment?AttachmentFileName=/pdf/one_stop_info/RCPS_Services.pdf",
+        "quote": "To obtain new water connection 20 Days"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Garvi (IGR Gujarat): online data entry for document registration, then visit the Sub-Registrar office",
+          "labelHi": "Garvi (IGR गुजरात): दस्तावेज़ पंजीकरण के लिए ऑनलाइन डेटा प्रविष्टि, फिर उप-रजिस्ट्रार कार्यालय जाएँ",
+          "url": "https://garvi.gujarat.gov.in/",
+          "sourceUrl": "https://garvi.gujarat.gov.in/",
+          "quote": "party can submit the details (Party Names, Property Details, Stamp Duty paid etc.) regarding the document to Sub Registrar Office for registration of Document."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar Office (Inspector General of Registration and Superintendent of Stamps, Revenue Department, Gujarat)",
+        "textHi": "उप-रजिस्ट्रार कार्यालय (पंजीकरण महानिरीक्षक और स्टाम्प अधीक्षक, राजस्व विभाग, गुजरात)",
+        "sourceUrl": "https://garvi.gujarat.gov.in/",
+        "quote": "party can submit the details (Party Names, Property Details, Stamp Duty paid etc.) regarding the document to Sub Registrar Office for registration of Document."
+      }
     }
   }
 }
