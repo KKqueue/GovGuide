@@ -409,7 +409,7 @@ export default function ServiceDetail() {
     return (
       <div className="service-detail-page">
         <div className="shell">
-          <Link to="/" className="service-back-nav">
+          <Link to="/services" className="service-back-nav">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
             {tl("back_to_services")}
           </Link>
@@ -436,7 +436,7 @@ export default function ServiceDetail() {
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <ol>
             <li><Link to="/">{tl("home")}</Link></li>
-            <li><Link to="/#services-section">{tl("services")}</Link></li>
+            <li><Link to="/services">{tl("services")}</Link></li>
             <li aria-current="page">{serviceName(record, lang)}</li>
           </ol>
         </nav>
@@ -788,7 +788,7 @@ export default function ServiceDetail() {
                                     );
                                   })()}
                                   {(state !== "MISSING" && state !== "UPDATE_REQUIRED" && state !== "IN_PROGRESS") && (!state || state === "NOT_REVIEWED") && (
-                                    <Link to={`/?search=${encodeURIComponent(itemLabel(req, code, record?.serviceCode))}`} className="checklist-find-link">
+                                    <Link to={`/services?search=${encodeURIComponent(itemLabel(req, code, record?.serviceCode))}`} className="checklist-find-link">
                                       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                                       {tl("find_related")}
                                     </Link>
@@ -830,7 +830,7 @@ export default function ServiceDetail() {
                           </svg>
                         </a>
                       )}
-                      <Link to="/#services-section" className="checklist-complete-next">
+                      <Link to="/services" className="checklist-complete-next">
                         <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
                         {tl("explore_more")}
                       </Link>

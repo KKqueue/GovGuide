@@ -2,7 +2,8 @@
   "name": "Government Guide Companion",
   "short_name": "GovGuide",
   "description": "Free comprehensive guide to Indian government services — requirements, fees, processing times, and official sources.",
-  "start_url": "/",
+  "id": "/",
+  "start_url": "/services",
   "display": "standalone",
   "background_color": "#FAFAF8",
   "theme_color": "#1a3a6e",
@@ -21,7 +22,7 @@
   "shortcuts": [
     {
       "name": "Browse Services",
-      "url": "/#services-section",
+      "url": "/services",
       "description": "Browse all government services"
     },
     {

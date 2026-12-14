@@ -11,7 +11,7 @@ const contentDir = path.resolve(here, "../../content/services");
 const target = path.resolve(here, "../public/sitemap.xml");
 
 try {
-  const pages = [{ loc: `${SITE_URL}/` }];
+  const pages = [{ loc: `${SITE_URL}/` }, { loc: `${SITE_URL}/services` }];
   for (const file of fs.readdirSync(contentDir).filter((name) => name.endsWith(".json")).sort()) {
     const service = JSON.parse(fs.readFileSync(path.join(contentDir, file), "utf8"));
     if (!service.serviceCode) continue;

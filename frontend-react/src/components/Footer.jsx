@@ -18,8 +18,7 @@ export default function Footer() {
             <div className="footer-nav-group">
               <h4>{t("navigate")}</h4>
               <Link to="/">{t("home")}</Link>
-              <Link to="/#services-section">{t("services")}</Link>
-              <Link to="/#about">{t("about")}</Link>
+              <Link to="/services">{t("services")}</Link>
             </div>
             <div className="footer-nav-group">
               <h4>{t("account")}</h4>

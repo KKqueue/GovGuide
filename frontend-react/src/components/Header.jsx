@@ -2,6 +2,7 @@ import { useState, useEffect, lazy, Suspense } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
 import { useLanguage } from "../hooks/useLanguage";
+import LanguageMenu from "./LanguageMenu";
 
 const SearchOverlay = lazy(() => import("./SearchOverlay"));
 
@@ -12,26 +13,14 @@ export default function Header() {
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const isHome = location.pathname === "/" && location.hash !== "#about";
-  const isAbout = location.hash === "#about";
-  const [theme, setTheme] = useState(() => {
-    if (typeof window !== "undefined") {
-      return localStorage.getItem("govguide-theme") || "auto";
-    }
-    return "auto";
-  });
-  const [osDark, setOsDark] = useState(() =>
-    typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches
+  const isServices = location.pathname === "/services" || location.pathname.startsWith("/service/");
+  const isAbout = location.pathname === "/";
+  // Light is the default for every visitor, whatever their device's setting; dark only once they choose it with the
+  // toggle. An old saved "auto" was never a choice (the toggle only sets light or dark), so it reads as light.
+  const [theme, setTheme] = useState(() =>
+    typeof window !== "undefined" && localStorage.getItem("govguide-theme") === "dark" ? "dark" : "light"
   );
-
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-color-scheme: dark)");
-    const handler = (e) => setOsDark(e.matches);
-    mq.addEventListener("change", handler);
-    return () => mq.removeEventListener("change", handler);
-  }, []);
-
-  const isDark = theme === "dark" || (theme === "auto" && osDark);
+  const isDark = theme === "dark";
 
   useEffect(() => {
     function handleKey(e) {
@@ -46,14 +35,7 @@ export default function Header() {
   }, []);
 
   useEffect(() => {
-    const root = document.documentElement;
-    if (theme === "dark") {
-      root.setAttribute("data-theme", "dark");
-    } else if (theme === "light") {
-      root.setAttribute("data-theme", "light");
-    } else {
-      root.removeAttribute("data-theme");
-    }
+    document.documentElement.setAttribute("data-theme", theme);
     localStorage.setItem("govguide-theme", theme);
   }, [theme]);
 
@@ -85,8 +67,8 @@ export default function Header() {
         </button>
 
         <nav className={menuOpen ? "is-open" : ""} aria-label="Primary navigation">
-          <Link to="/#services-section" className={isHome ? "is-active" : ""} aria-current={isHome ? "page" : undefined} onClick={() => { setMenuOpen(false); if (location.pathname === "/") { document.getElementById("services-section")?.scrollIntoView({ behavior: "smooth" }); } }}>{t("services")}</Link>
-          <Link to="/#about" className={isAbout ? "is-active" : ""} aria-current={isAbout ? "page" : undefined} onClick={() => { setMenuOpen(false); if (location.pathname === "/") { document.getElementById("about")?.scrollIntoView({ behavior: "smooth" }); } }}>{t("about")}</Link>
+          <Link to="/services" className={isServices ? "is-active" : ""} aria-current={isServices ? "page" : undefined} onClick={() => setMenuOpen(false)}>{t("services")}</Link>
+          <Link to="/" className={isAbout ? "is-active" : ""} aria-current={isAbout ? "page" : undefined} onClick={() => setMenuOpen(false)}>{t("about")}</Link>
           <button
             className="nav-search-btn"
             type="button"
@@ -100,10 +82,7 @@ export default function Header() {
             <kbd className="nav-search-kbd">Ctrl K</kbd>
           </button>
           <hr className="nav-divider" aria-hidden="true" />
-          <div className="lang-toggle" role="group" aria-label="Language">
-            <button type="button" className={lang === "en" ? "is-active" : ""} onClick={() => setLang("en")}>EN</button>
-            <button type="button" className={lang === "hi" ? "is-active" : ""} onClick={() => setLang("hi")}>हि</button>
-          </div>
+          <LanguageMenu lang={lang} setLang={setLang} label={t("language")} onPick={() => setMenuOpen(false)} />
           {user ? (
             <Link
               to="/profile"

@@ -11,12 +11,20 @@ export function withBuildFiles(worker, files) {
   return worker.replace(PLACEHOLDER, () => `const BUILD_FILES = ${JSON.stringify(files)};`);
 }
 
-function run() {
-  const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../dist");
-  const files = fs.readdirSync(path.join(dist, "assets"))
-    .filter((name) => /\.(js|css)$/.test(name))
+// The product page's 3D street film is one large file that only some browsers ever load (the rest play the drawn
+// film), so it is not saved ahead of time. The service worker still keeps it the first time a browser fetches it.
+const LOADED_ON_DEMAND = /^street3d-/;
+
+export function buildFiles(names) {
+  return names
+    .filter((name) => /\.(js|css)$/.test(name) && !LOADED_ON_DEMAND.test(name))
     .sort()
     .map((name) => `/assets/${name}`);
+}
+
+function run() {
+  const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../dist");
+  const files = buildFiles(fs.readdirSync(path.join(dist, "assets")));
   const target = path.join(dist, "sw.js");
   fs.writeFileSync(target, withBuildFiles(fs.readFileSync(target, "utf8"), files));
   console.log(`sw.js: ${files.length} files saved for offline use`);
