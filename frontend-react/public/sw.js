@@ -1,8 +1,9 @@
 const CACHE_NAME = "govguide-v1";
 // Services the person has opened, kept so they can be read again without a network.
 const SERVICES_CACHE = "govguide-services-v1";
-// Every file of this build, written in after the build (scripts/precache-list.mjs) so that any page opens offline,
-// not only the ones already visited. Empty while developing.
+// The files of this build, written in after the build (scripts/precache-list.mjs) so that any page opens offline,
+// not only the ones already visited. The product page's 3D film is left out: it is large, optional, and kept the
+// first time a browser fetches it. Empty while developing.
 const BUILD_FILES = [];
 const PRECACHE_URLS = ["/", "/manifest.json", "/icon.svg", ...BUILD_FILES];
 

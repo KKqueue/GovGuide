@@ -11,7 +11,8 @@ import { ToastProvider } from "./components/Toast";
 import InstallPrompt from "./components/InstallPrompt";
 import OfflineIndicator from "./components/OfflineIndicator";
 
-const Home = lazy(() => import("./pages/Home"));
+const Product = lazy(() => import("./pages/Product"));
+const Services = lazy(() => import("./pages/Services"));
 const ServiceDetail = lazy(() => import("./pages/ServiceDetail"));
 const Auth = lazy(() => import("./pages/Auth"));
 const Profile = lazy(() => import("./pages/Profile"));
@@ -68,7 +69,8 @@ export default function App({ onReady }) {
           <Suspense fallback={<PageFallback />}>
             <ScrollToTop />
             <Routes>
-              <Route path="/" element={<Home />} />
+              <Route path="/" element={<Product />} />
+              <Route path="/services" element={<Services />} />
               <Route path="/service/:code" element={<ServiceDetail />} />
               <Route path="/auth" element={<Auth />} />
               <Route path="/signin" element={<Auth tab="signin" />} />

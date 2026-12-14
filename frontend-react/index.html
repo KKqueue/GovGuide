@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
+  <!-- Light is the default theme on every device; dark only for a visitor who chose it, set before the first paint. -->
+  <script>try { if (localStorage.getItem("govguide-theme") === "dark") document.documentElement.setAttribute("data-theme", "dark"); } catch (e) {}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Free comprehensive guide to Indian government services — Aadhaar, PAN, passport, driving license, GST, property registration, and 120+ more. Requirements, fees, processing times, and official sources." />
-  <meta name="theme-color" content="#1a3a6e" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#1A1918" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#1a3a6e" />
   <meta property="og:title" content="Government Guide Companion" />
   <meta property="og:description" content="Know exactly what you need before you apply. 137 Indian government services with requirements, fees, and links to official sources." />
   <meta property="og:type" content="website" />

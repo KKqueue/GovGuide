@@ -1,0 +1,596 @@
+/* Hallmark · shape: Street film (today's trips and the guide's one trip, filmed on one street, beside the steps; the sheet) · genre: editorial · theme: custom · job: try · idea: "Every fact keeps its address: the scattered official web folds into one checklist, and the extra trips drop out" · vibe: "the site's stone paper and institutional blue, light first, plain speech"
+ * paper: the site's --paper #FAFAF8 · accent: the site's --primary #1a3a6e · display: Anek Devanagari (wdth 75, 760) · body: Anek Devanagari (wdth 100, 400) · hero: the headline beside a real passport checklist assembling itself while 36 real official web addresses scatter and fold into it · nav: the site's own bar, in the site's colours · footer: the site's own footer, in the site's colours · imagery: the product, built from the real content files · signature: the address field folding into one checklist
+ * axes: light/display-condensed/institutional-blue · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R3 V5 · weakest: R, the user asked for motion on every section; each motion carries one step of the story and stops, nothing loops but the address drift, which pauses off screen */
+
+/* Ek Type's Anek: one family for English and Hindi, so the switch to हि keeps the page's voice. */
+/* Anek Devanagari, self-hosted. Latin uses the file with the width axis (the condensed heads); Devanagari uses the
+   weight-only file, a third of the size, and is set at its normal width. All three faces share one set of descriptors so
+   the browser treats them as one font. Devanagari is declared first: where ranges overlap (the rupee sign) the
+   later Latin faces are checked first, so English pages never download the Devanagari file for a "₹". */
+@font-face {
+  font-family: "Anek Devanagari Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url("@fontsource-variable/anek-devanagari/files/anek-devanagari-devanagari-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+@font-face {
+  font-family: "Anek Devanagari Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url("@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-ext-wdth-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Anek Devanagari Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url("@fontsource-variable/anek-devanagari/files/anek-devanagari-latin-wdth-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Colour: the site's own palette (src/styles.css: stone paper, warm ink, institutional blue), the one the catalogue at
+   /services uses, so both pages read as one site. Every role below points at a site token, and the site's tokens
+   switch with its light theme (the default) and its dark theme. The band names stay: "night" bands are the site's
+   surface grey, "day" bands its paper. */
+:root.route-product,
+.pp {
+  --font-face: "Anek Devanagari Variable", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --pp-radius-control: 6px;
+  --pp-radius-sheet: 12px;
+  --pp-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* The page lines up with the site's header, which runs edge to edge with the same side margin, up to a 1920 screen. */
+  --pp-container: 1824px;
+  --pp-gutter: clamp(20px, 4vw, 48px);
+  --pp-col-gap: clamp(32px, 5vw, 80px);
+}
+.pp {
+  --color-night: var(--surface);
+  --color-night-2: var(--surface-raised);
+  --color-night-3: var(--surface-hover);
+  --color-on-night: var(--text);
+  --color-on-night-2: var(--text-secondary);
+  --color-on-night-3: var(--text-muted);
+  --color-night-rule: var(--border);
+
+  --color-paper: var(--paper);
+  --color-paper-2: var(--surface);
+  --color-paper-3: var(--surface-hover);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-secondary);
+  --color-muted: var(--text-muted);
+  --color-rule: var(--border);
+  --color-violet: var(--link);
+  --color-violet-tint: var(--primary-subtle);
+
+  --color-accent: var(--primary);
+  --color-accent-2: var(--primary-hover);
+  --color-accent-ink: var(--hero-text);
+  --color-accent-tint: var(--primary-subtle);
+  --color-strike: var(--error-text);
+  --color-focus: var(--primary-light);
+  --color-good: var(--success-text);
+  --color-coin: var(--accent);
+  --pp-sky: color-mix(in oklab, var(--primary-subtle) 70%, var(--paper));
+  --pp-dusk: color-mix(in oklab, var(--primary) 70%, var(--text));
+  --pp-skin: color-mix(in oklab, var(--accent) 45%, var(--paper));
+  --pp-hair: var(--text);
+  --pp-trouser: color-mix(in oklab, var(--primary) 55%, var(--text));
+  /* The 3D street film (street3d.js reads these): paint for solid things under a sun, so each is a mix of the site's
+     tokens that stays the same thing in both themes: grass is green, a wall is cream, the road is grey. */
+  --pp3-white: var(--hero-text);
+  --pp3-ink: var(--text);
+  --pp3-green: var(--success-text);
+  --pp3-red: var(--error-text);
+  --pp3-sky-top: color-mix(in oklab, var(--primary-light) 80%, var(--hero-text));
+  --pp3-sky-low: color-mix(in oklab, var(--primary-light) 18%, var(--accent-subtle));
+  --pp3-night-top: color-mix(in oklab, var(--primary-hover) 72%, var(--pp3-ink));
+  --pp3-night-low: color-mix(in oklab, var(--primary) 80%, var(--primary-light));
+  --pp3-grass: color-mix(in oklab, var(--pp3-green) 66%, color-mix(in oklab, var(--accent) 40%, var(--hero-text)));
+  --pp3-leaf: color-mix(in oklab, var(--pp3-green) 90%, var(--accent));
+  --pp3-trunk: color-mix(in oklab, var(--accent) 55%, var(--pp3-ink));
+  --pp3-pave: color-mix(in oklab, var(--pp3-ink) 18%, color-mix(in oklab, var(--accent) 14%, var(--hero-text)));
+  --pp3-kerb: color-mix(in oklab, var(--pp3-ink) 30%, var(--hero-text));
+  --pp3-road: color-mix(in oklab, var(--pp3-ink) 62%, color-mix(in oklab, var(--primary) 30%, var(--hero-text)));
+  --pp3-wall: color-mix(in oklab, var(--accent) 16%, var(--hero-text));
+  --pp3-stone: color-mix(in oklab, var(--pp3-ink) 16%, var(--pp3-wall));
+  --pp3-roof: color-mix(in oklab, var(--accent) 70%, var(--pp3-red));
+  --pp3-door: color-mix(in oklab, var(--primary) 85%, var(--hero-text));
+  --pp3-glass: color-mix(in oklab, var(--primary) 30%, var(--hero-text));
+  --pp3-warm: color-mix(in oklab, var(--accent) 45%, var(--hero-text));
+  --pp3-far: color-mix(in oklab, var(--primary-light) 30%, var(--pp3-sky-low));
+  --pp3-you: color-mix(in oklab, var(--primary) 78%, var(--hero-text));
+  --pp3-agent: var(--accent);
+  --pp3-officer: color-mix(in oklab, var(--accent) 35%, color-mix(in oklab, var(--pp3-ink) 30%, var(--hero-text)));
+  --pp3-skin: color-mix(in oklab, var(--accent) 62%, var(--hero-text));
+  --pp3-coin: var(--accent);
+  --pp3-folder: color-mix(in oklab, var(--accent) 70%, var(--hero-text));
+  --pp3-good: color-mix(in oklab, var(--pp3-green) 88%, var(--hero-text));
+  --pp3-bad: var(--pp3-red);
+  /* Buttons and the pressed state tile: the site's own button recipe in both themes, like Sign in and the active category chip. */
+  --color-button: var(--primary);
+  --color-button-2: var(--primary-hover);
+  --color-button-ink: var(--hero-text);
+}
+/* On the dark theme's stone the site's deep blue is too dark for text and strokes; the page takes the site's lighter
+   blue there, with dark ink on it. */
+:root[data-theme="dark"] .pp { --pp-dusk: color-mix(in oklab, var(--primary) 35%, var(--paper)); --pp-skin: color-mix(in oklab, var(--accent) 60%, var(--text)); --pp-hair: var(--paper); --pp-trouser: color-mix(in oklab, var(--primary-light) 40%, var(--paper));
+  --color-accent: var(--primary-light);
+  --color-accent-2: color-mix(in oklab, var(--primary-light) 80%, var(--text));
+  --color-accent-ink: var(--paper);
+  /* The 3D street on the dark theme: the same paint (the site's dark-theme greens and reds are pale, so they are
+     deepened), under an evening sky. */
+  --pp3-ink: var(--paper);
+  --pp3-green: color-mix(in oklab, var(--success-text) 35%, var(--success-bg));
+  --pp3-red: color-mix(in oklab, var(--error-text) 40%, var(--error-border));
+  --pp3-sky-top: color-mix(in oklab, var(--primary) 78%, var(--primary-light));
+  --pp3-sky-low: color-mix(in oklab, var(--accent) 34%, var(--primary-light));
+}
+
+/* The site's own bar and footer keep the site's colours; on this page they only take its typeface. */
+:root.route-product {
+  --font-heading: var(--font-face);
+  --font-body: var(--font-face);
+}
+:root.route-product body { font-stretch: 100%; }
+:root.route-product .brand-name { font-stretch: 80%; font-weight: 700; font-size: 1.15rem; }
+:root.route-product .brand-subtitle { letter-spacing: 0; }
+:root.route-product .nav-action { font-weight: 650; padding: 8px 24px; }
+:root.route-product .footer-nav-group h4 { font-weight: 650; }
+.pp ::selection { background: color-mix(in oklab, var(--color-accent) 45%, transparent); color: var(--color-ink); }
+
+/* --- The page --- */
+.pp {
+  font-family: var(--font-face);
+  font-stretch: 100%;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--color-ink-2);
+  background: var(--color-paper);
+  font-variant-numeric: lining-nums;
+}
+.pp :where(h1, h2, h3) {
+  font-family: var(--font-face);
+  font-stretch: 75%;
+  font-weight: 760;
+  line-height: 0.95;
+  letter-spacing: -0.012em;
+  color: var(--color-ink);
+  overflow-wrap: break-word;
+  min-width: 0;
+  text-wrap: balance;
+}
+.pp:lang(hi) :where(h1, h2, h3) { line-height: 1.18; letter-spacing: 0; }
+.pp:lang(hi) { line-height: 1.7; }
+.pp p { text-wrap: pretty; }
+.pp :where(a) { color: inherit; }
+.pp :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; box-shadow: none; border-radius: var(--pp-radius-control); }
+
+.pp-shell { width: 100%; max-width: calc(var(--pp-container) + 2 * var(--pp-gutter)); margin-inline: auto; padding-inline: var(--pp-gutter); }
+.pp-night { background: var(--color-night); color: var(--color-on-night-2); }
+.pp-night :where(h1, h2, h3) { color: var(--color-on-night); }
+.pp-day { background: var(--color-paper); }
+.pp-day-2 { background: var(--color-paper-2); }
+.pp-section { padding-block: clamp(80px, 11vw, 152px); position: relative; }
+.pp-h2 { font-size: clamp(2.4rem, 1.2rem + 4.2vw, 4.75rem); max-width: 16ch; }
+.pp-lead { font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem); line-height: 1.45; max-width: 46ch; }
+.pp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Buttons: one primary style, marigold on either ground. */
+.pp-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: 52px; padding: 0 28px;
+  border-radius: var(--pp-radius-control);
+  font: 650 1.05rem/1 var(--font-face); font-stretch: 90%;
+  text-decoration: none; cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: background-color var(--dur-short, 220ms) var(--pp-ease), color var(--dur-short, 220ms) var(--pp-ease), border-color var(--dur-short, 220ms) var(--pp-ease), transform 120ms var(--pp-ease);
+}
+.pp-btn:active { transform: scale(0.98); }
+.pp-btn--primary { background: var(--color-button); color: var(--color-button-ink); }
+.pp-btn--primary:hover { background: var(--color-button-2); text-decoration: none; }
+.pp-btn--ghost { background: transparent; color: currentColor; border-color: currentColor; }
+.pp-btn--ghost:hover { background: color-mix(in oklab, currentColor 10%, transparent); text-decoration: none; }
+.pp-btn svg { width: 18px; height: 18px; flex: none; }
+
+/* An official address: the tag every fact on this page carries. */
+.pp-addr {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 4px 8px 4px 8px;
+  border-radius: 4px;
+  font: 500 0.78rem/1.2 var(--font-face); font-stretch: 100%;
+  color: var(--color-violet);
+  background: var(--color-violet-tint);
+  white-space: nowrap;
+  max-width: 100%; overflow: hidden; text-overflow: ellipsis;
+}
+.pp-addr svg { width: 12px; height: 12px; flex: none; }
+
+/* --- Hero --- */
+.pp-hero { position: relative; overflow: clip; padding-block: clamp(48px, 7vw, 96px) clamp(64px, 8vw, 112px); min-height: min(820px, calc(100svh - 64px)); display: flex; align-items: center; }
+.pp-hero__grid { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--pp-col-gap); align-items: center; }
+.pp-hero__h { font-size: clamp(3rem, 1.6rem + 5vw, 6rem); max-width: 11ch; }
+/* Room above the text, taken back by the margin: Hindi vowel signs (the loop of ि) rise above the line box and would be clipped. */
+.pp-mask { display: block; overflow: clip; padding-block: 0.2em 0.06em; margin-top: -0.2em; }
+.pp-hero__line { display: block; }
+.pp-hero__lede { margin-top: 28px; font-size: clamp(1.15rem, 1rem + 0.55vw, 1.45rem); line-height: 1.4; color: var(--color-on-night-2); max-width: 34ch; }
+.pp-hero__actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 16px; }
+.pp-hero__count { margin-top: 20px; font-size: 0.95rem; color: var(--color-on-night-3); min-height: 1.5em; }
+.pp-hero .pp-btn--ghost { color: var(--color-on-night); }
+
+.pp-addrfield { position: absolute; inset: 0; z-index: 1; list-style: none; margin: 0; padding: 0; pointer-events: none; }
+.pp-addrfield li {
+  position: absolute;
+  font: 500 0.8rem/1 var(--font-face);
+  color: var(--color-on-night-3);
+  padding: 4px 8px; border: 1px solid var(--color-night-rule); border-radius: 4px;
+  white-space: nowrap; opacity: 0.55;
+}
+.pp-addrfield li:nth-child(3n) { opacity: 0.32; }
+.pp-addrfield li.is-match { color: var(--color-accent); border-color: color-mix(in oklab, var(--color-accent) 50%, transparent); opacity: 0.9; }
+
+.pp-sheet {
+  position: relative;
+  background: var(--color-paper);
+  color: var(--color-ink-2);
+  border-radius: var(--pp-radius-sheet);
+  padding: clamp(20px, 2.4vw, 32px);
+  box-shadow: var(--shadow-lg);
+}
+.pp-sheet__title { font: 760 clamp(1.6rem, 1.2rem + 1vw, 2.1rem)/1 var(--font-face); font-stretch: 75%; color: var(--color-ink); }
+.pp-sheet__checked { margin-top: 8px; font-size: 0.9rem; color: var(--color-muted); }
+.pp-facts { margin: 24px 0 0; display: grid; gap: 0; }
+.pp-fact { display: grid; grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr); align-items: baseline; gap: 12px; padding: 12px 0; border-top: 1px solid var(--color-rule); }
+.pp-fact dt { font-size: 0.92rem; color: var(--color-muted); }
+.pp-fact dd { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.pp-fact__value { font: 700 1.25rem/1.15 var(--font-face); font-stretch: 85%; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.pp-docs { list-style: none; margin: 4px 0 0; padding: 0; display: grid; }
+.pp-docs li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--color-rule); color: var(--color-ink); font-size: 1rem; }
+.pp-tick { width: 22px; height: 22px; border-radius: 5px; border: 1.5px solid var(--color-rule); display: grid; place-items: center; background: transparent; }
+.pp-tick svg { width: 14px; height: 14px; stroke: var(--color-accent-ink); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+.is-ticked > .pp-tick { background: var(--color-accent); border-color: var(--color-accent); }
+.is-ticked > .pp-tick svg { opacity: 1; }
+.pp-sheet__foot { margin-top: 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.pp-meter { flex: 1 1 140px; height: 8px; border-radius: 4px; background: var(--color-paper-3); overflow: clip; }
+.pp-meter > span { display: block; height: 100%; background: var(--color-accent); transform-origin: left center; border-radius: inherit; }
+.pp-sheet__status { font-size: 0.95rem; color: var(--color-ink); font-weight: 600; }
+
+/* --- The story as a film: one street, a home, a cyber café and a government office ---
+   A person (always in blue) walks between them while a camera follows; one plain sentence beside the film names each
+   step. Every colour below is a site token or a mix of two. */
+.pp-film { padding-block: clamp(64px, 7vw, 104px); --pp-card: var(--color-night-2); }
+.pp-film--guide { --pp-card: var(--color-paper-2); }
+.pp-film__head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--pp-col-gap); align-items: end; }
+.pp-film__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--pp-col-gap); align-items: center; margin-top: 32px; }
+.pp-film__stage { width: 100%; aspect-ratio: 1200 / 640; max-height: calc(100svh - 260px); min-height: 280px; border-radius: var(--pp-radius-sheet); overflow: clip; border: 1px solid var(--color-rule); background: var(--pp-sky); box-shadow: var(--shadow-lg); }
+.pp-film__svg { display: block; width: 100%; height: 100%; }
+/* Where the 3D street runs, its canvas lies under the drawing and the drawn street steps aside; the drawn calendar
+   and phone stay on top. */
+.pp-film__stage { position: relative; }
+.pp-film__gl { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.pp-film__stage:not(.is-3d) .pp-film__gl { visibility: hidden; }
+.pp-film__stage.is-3d .pp-film__svg { position: relative; }
+.pp-film__stage.is-3d .pp-cam { display: none; }
+.pp-film__steps { list-style: none; margin: 0; padding: 0; display: grid; }
+.pp-film__step { display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 16px 0; border-top: 1px solid var(--color-rule); }
+.pp-film__n { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--color-accent); color: var(--color-accent-ink); font: 760 1rem/1 var(--font-face); }
+.pp-film__step p { font-size: clamp(1.05rem, 0.98rem + 0.3vw, 1.25rem); line-height: 1.4; font-weight: 550; color: var(--color-ink); }
+.pp-film__step .pp-film__no { margin-top: 8px; font-size: 0.98rem; font-weight: 400; color: var(--color-muted); }
+.pp-film__nolabel { font-weight: 650; color: var(--color-strike); }
+.pp-film__no s { text-decoration-line: line-through; text-decoration-color: var(--color-strike); text-decoration-thickness: 2px; }
+.pp:lang(hi) .pp-film__step p { line-height: 1.55; }
+/* A line through Devanagari crosses the letters themselves; in Hindi the red "अब नहीं" says it on its own. */
+.pp:lang(hi) .pp-film__no s { text-decoration-line: none; }
+
+/* The street */
+.pp-film svg .pp-hide { opacity: 0; visibility: hidden; }
+.pp-g-sky1 { stop-color: color-mix(in oklab, var(--color-accent-tint) 68%, var(--color-accent)); }
+.pp-g-sky2 { stop-color: color-mix(in oklab, var(--color-paper) 74%, var(--color-coin)); }
+.pp-g-road1 { stop-color: color-mix(in oklab, var(--color-ink) 17%, var(--color-paper)); }
+.pp-g-road2 { stop-color: color-mix(in oklab, var(--color-ink) 30%, var(--color-paper)); }
+.pp-g-glow0 { stop-color: var(--color-coin); stop-opacity: 0.55; }
+.pp-g-glow1 { stop-color: var(--color-coin); stop-opacity: 0; }
+.pp-g-vig0 { stop-color: var(--pp-dusk); stop-opacity: 0; }
+.pp-g-vig1 { stop-color: var(--pp-dusk); stop-opacity: 0.2; }
+.pp-w-vignette { pointer-events: none; }
+.pp-w-sun { fill: color-mix(in oklab, var(--color-coin) 55%, var(--color-paper)); }
+.pp-w-moon { fill: var(--color-paper); opacity: 0; visibility: hidden; }
+.pp-w-cloud path { fill: var(--color-paper); opacity: 0.85; }
+.pp-w-far rect { fill: color-mix(in oklab, var(--color-accent) 14%, var(--pp-sky)); }
+.pp-w-pave { fill: color-mix(in oklab, var(--color-ink) 5%, var(--color-paper)); }
+.pp-w-pavejoint { fill: none; stroke: color-mix(in oklab, var(--color-ink) 12%, var(--color-paper)); stroke-width: 1.5; }
+.pp-w-kerb { fill: color-mix(in oklab, var(--color-ink) 22%, var(--color-paper)); }
+.pp-w-lane { fill: none; stroke: var(--color-paper); stroke-width: 5; stroke-dasharray: 34 28; opacity: 0.8; }
+.pp-w-ink { stroke: var(--color-ink); stroke-width: 2.5; stroke-linejoin: round; }
+.pp-w-wall { fill: var(--color-night-2); }
+.pp-w-shade { fill: color-mix(in oklab, var(--pp-dusk) 10%, var(--color-night-2)); }
+.pp-w-roofshade { fill: var(--pp-dusk); opacity: 0.14; }
+.pp-w-glow { opacity: 0; }
+.pp-w-lamppost { fill: none; stroke: var(--color-ink); stroke-width: 4; stroke-linecap: round; }
+.pp-w-lamphead { fill: var(--color-ink); }
+.pp-w-lampbulb { fill: color-mix(in oklab, var(--color-coin) 40%, var(--color-paper)); }
+.pp-w-roof { fill: var(--color-coin); }
+.pp-w-glass { fill: color-mix(in oklab, var(--color-accent) 22%, var(--pp-sky)); }
+.pp-w-lit { fill: color-mix(in oklab, var(--color-coin) 45%, var(--color-paper)); opacity: 0; }
+.pp-w-frame { fill: none; stroke: var(--color-ink); stroke-width: 2; stroke-linecap: round; }
+.pp-w-door { fill: var(--color-accent); }
+.pp-w-knob { fill: var(--color-coin); }
+.pp-w-trunk { fill: color-mix(in oklab, var(--color-coin) 45%, var(--color-ink)); }
+.pp-w-leaf { fill: color-mix(in oklab, var(--color-good) 55%, var(--color-paper)); }
+.pp-w-leaf--2 { fill: color-mix(in oklab, var(--color-good) 75%, var(--color-paper)); }
+.pp-w-inside { fill: color-mix(in oklab, var(--color-ink) 12%, var(--color-night-2)); }
+.pp-w-sign { fill: var(--color-ink); }
+.pp-w-signmark { fill: none; stroke: var(--pp-card); stroke-width: 2.5; }
+.pp-w-signmark-line { fill: none; stroke: var(--pp-card); stroke-width: 2.5; stroke-linecap: round; }
+.pp-w-signtext { fill: var(--color-coin); font: 760 26px/1 var(--font-face); }
+.pp-w-awning { fill: var(--color-coin); stroke: var(--color-ink); stroke-width: 2; stroke-linejoin: round; }
+.pp-w-awning--b { fill: var(--color-night-2); }
+.pp-w-screen { fill: var(--color-ink); }
+.pp-w-screenlit { fill: var(--color-accent-tint); }
+.pp-w-counter { fill: color-mix(in oklab, var(--color-coin) 25%, var(--color-night-2)); }
+.pp-w-top { fill: color-mix(in oklab, var(--color-coin) 55%, var(--color-night-2)); }
+.pp-w-coin circle { fill: var(--color-coin); stroke: color-mix(in oklab, var(--color-coin) 60%, var(--color-ink)); stroke-width: 2; }
+.pp-w-coin text { fill: var(--color-paper); font: 760 12px/1 var(--font-face); }
+.pp-w-shop--passed { opacity: 0.35; }
+.pp-w-pole { fill: none; stroke: var(--color-ink); stroke-width: 3; stroke-linecap: round; }
+.pp-w-flag { fill: var(--color-accent); }
+.pp-w-band { fill: color-mix(in oklab, var(--color-ink) 8%, var(--color-night-2)); }
+.pp-w-pillar { fill: var(--color-night-2); }
+.pp-w-pillarcap { fill: color-mix(in oklab, var(--color-ink) 10%, var(--color-night-2)); }
+.pp-w-doorway { fill: color-mix(in oklab, var(--color-ink) 22%, var(--color-night-2)); }
+.pp-w-step { fill: color-mix(in oklab, var(--color-ink) 5%, var(--color-night-2)); }
+.pp-w-paper { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 2; }
+.pp-w-rule { fill: none; stroke: var(--color-muted); stroke-width: 2; stroke-linecap: round; }
+.pp-w-bubble { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 2.5; stroke-linejoin: round; }
+.pp-w-q { fill: var(--color-accent); font: 760 24px/1 var(--font-face); }
+.pp-w-q--big { font-size: 40px; }
+.pp-w-backpath { fill: none; stroke: var(--color-strike); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 4 14; }
+.pp-w-backhead { stroke-dasharray: none; }
+.pp-w-gopath { fill: none; stroke: var(--color-good); stroke-width: 7; stroke-linecap: round; }
+.pp-w-stamp circle { fill: none; stroke-width: 6; }
+.pp-w-stamp path { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.pp-w-stamp--no circle, .pp-w-stamp--no path { stroke: var(--color-strike); }
+.pp-w-stamp--yes circle, .pp-w-stamp--yes path { stroke: var(--color-good); }
+.pp-w-rays path { fill: none; stroke: var(--color-good); stroke-width: 5; stroke-linecap: round; }
+.pp-w-seal { fill: var(--color-coin); }
+.pp-w-folder { fill: color-mix(in oklab, var(--color-coin) 40%, var(--color-paper)); stroke: var(--color-ink); stroke-width: 2; stroke-linejoin: round; }
+.pp-w-night { fill: var(--pp-dusk); opacity: 0; pointer-events: none; }
+.pp-w-cal { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 2.5; }
+.pp-w-calband { fill: var(--color-strike); }
+.pp-w-calring { fill: none; stroke: var(--color-ink); stroke-width: 6; stroke-linecap: round; }
+.pp-w-day { fill: var(--color-paper-2); stroke: var(--color-rule); stroke-width: 1.5; }
+.pp-w-dayx { fill: none; stroke: var(--color-strike); stroke-width: 4; stroke-linecap: round; }
+.pp-w-calbar { fill: var(--color-paper-3); }
+.pp-w-phonebody { fill: var(--color-ink); }
+.pp-w-phoneshadow { fill: var(--pp-dusk); opacity: 0.25; }
+.pp-w-phonescreen { fill: var(--color-paper); }
+.pp-w-phonebar { fill: var(--color-accent); }
+.pp-w-phonemark { fill: var(--color-paper); }
+.pp-w-phonemarktext { fill: var(--color-accent); font: 760 13px/1 var(--font-face); }
+.pp-w-phonetitle { fill: color-mix(in oklab, var(--color-paper) 70%, var(--color-accent)); }
+.pp-w-box { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 2.5; }
+.pp-w-rowline { fill: color-mix(in oklab, var(--color-ink) 22%, var(--color-paper)); }
+.pp-w-rowline--2 { fill: color-mix(in oklab, var(--color-ink) 10%, var(--color-paper)); }
+.pp-w-tick { fill: none; stroke: var(--color-good); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.pp-w-phonetrack { fill: var(--color-paper-3); }
+.pp-w-phonefill { fill: var(--color-good); }
+
+/* The people */
+.pp-a-shadow { fill: var(--pp-dusk); opacity: 0.18; }
+.pp-a-shade { fill: var(--pp-dusk); opacity: 0.16; }
+.pp-a-eye { fill: var(--pp-hair); }
+.pp-a-mouth { fill: none; stroke: var(--pp-hair); stroke-width: 2; stroke-linecap: round; }
+.pp-a-leg rect { fill: var(--pp-trouser); }
+.pp-a-body, .pp-a-arm rect { fill: var(--color-muted); }
+.pp-a--you .pp-a-body, .pp-a--you .pp-a-arm rect { fill: var(--color-accent); }
+.pp-a--officer .pp-a-body, .pp-a--officer .pp-a-arm rect { fill: color-mix(in oklab, var(--color-good) 55%, var(--color-ink)); }
+.pp-a-skin { fill: var(--pp-skin); }
+.pp-a-hair { fill: var(--pp-hair); }
+.pp-prop-phone rect { fill: var(--color-ink); }
+.pp-prop-phone .pp-prop-phonelit { fill: var(--color-accent-tint); }
+.pp-badge circle { stroke: var(--color-paper); stroke-width: 2.5; }
+.pp-badge path { fill: none; stroke: var(--color-paper); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.pp-badge--no circle { fill: var(--color-strike); }
+.pp-badge--yes circle { fill: var(--color-good); }
+
+/* --- The cut: the veil of the old way closes into the phone, where the guide opens --- */
+.pp-replace { overflow: clip; }
+/* The site's pale blue: on a light page the grey band would vanish against the paper. */
+.pp-replace__veil { position: absolute; inset: 0; background: var(--color-accent-tint); z-index: 3; pointer-events: none; clip-path: circle(0% at 50% 50%); }
+.pp-replace .pp-shell { position: relative; z-index: 2; }
+
+/* --- How it works --- */
+.pp-how__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--pp-col-gap); align-items: start; margin-top: 56px; }
+.pp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: step; }
+.pp-step { counter-increment: step; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 4px 16px; padding: 24px 0; border-top: 1px solid var(--color-rule); }
+.pp-step::before { content: counter(step); grid-row: span 2; font: 760 2.2rem/1 var(--font-face); font-stretch: 75%; color: var(--color-violet); }
+.pp-step h3 { font-size: clamp(1.5rem, 1.1rem + 1vw, 2rem); }
+.pp-step p { color: var(--color-ink-2); max-width: 40ch; }
+.pp-panels { display: grid; gap: 24px; }
+.pp-panel { background: var(--color-paper-2); border-radius: var(--pp-radius-sheet); padding: clamp(20px, 2.4vw, 32px); min-height: 0; }
+/* While the section is pinned, the three panels stack in one cell, as tall as the tallest, and cross-fade. */
+.pp-panels.is-staged { grid-template-areas: "stage"; }
+.pp-panels.is-staged .pp-panel { grid-area: stage; }
+.pp-field { display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 16px; border-radius: var(--pp-radius-control); border: 1.5px solid var(--color-ink); background: var(--color-paper); color: var(--color-ink); font-size: 1.15rem; }
+.pp-field svg { width: 20px; height: 20px; flex: none; color: var(--color-muted); }
+.pp-caret { display: inline-block; width: 2px; height: 1.2em; background: var(--color-violet); margin-left: 1px; vertical-align: -0.2em; }
+.pp-results { list-style: none; margin: 16px 0 0; padding: 0; display: grid; }
+.pp-results li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 4px; border-top: 1px solid var(--color-rule); color: var(--color-ink); }
+.pp-results li:first-child { border-top: none; }
+.pp-results small { color: var(--color-muted); font-size: 0.85rem; }
+.pp-panel__title { font: 760 1.6rem/1 var(--font-face); font-stretch: 75%; color: var(--color-ink); }
+.pp-sources { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pp-sources span:first-child { font-size: 0.92rem; color: var(--color-muted); margin-right: 4px; }
+.pp-ready { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 4px; background: var(--color-accent); color: var(--color-accent-ink); font-weight: 650; font-size: 0.95rem; }
+
+/* --- Your state --- */
+.pp-states__grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--pp-col-gap); align-items: start; margin-top: 56px; }
+.pp-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 40px; border-top: 4px solid var(--color-ink); }
+.pp-fig { padding: 20px 16px 0 0; }
+.pp-fig + .pp-fig { padding-left: 16px; border-left: 1px solid var(--color-rule); }
+.pp-fig b { display: block; font: 760 clamp(2.4rem, 1.5rem + 2.6vw, 3.6rem)/1 var(--font-face); font-stretch: 75%; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.pp-fig > span { display: block; margin-top: 8px; font-size: 0.95rem; color: var(--color-muted); line-height: 1.35; }
+.pp-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 28px; }
+.pp-tile { aspect-ratio: 1 / 0.82; border-radius: 6px; display: flex; flex-direction: column; justify-content: space-between; padding: 8px 8px; background: var(--color-paper); border: 1px solid var(--color-rule); color: var(--color-muted); font: 500 0.72rem/1.15 var(--font-face); text-align: left; min-width: 0; overflow: hidden; }
+.pp-tile b { font: 760 1.15rem/1 var(--font-face); font-stretch: 80%; color: var(--color-ink-2); }
+.pp-tile span { overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+/* Hindi names need taller lines and room above, or the clamp cuts the vowel signs (बिहार, दिल्ली). */
+.pp:lang(hi) .pp-tile { padding-block: 4px; }
+.pp:lang(hi) .pp-tile span { line-height: 1.45; padding-top: 0.2em; }
+button.pp-tile { cursor: pointer; background: var(--color-accent-tint); border-color: var(--color-accent-2); color: var(--color-ink); transition: border-color 160ms var(--pp-ease), box-shadow 160ms var(--pp-ease); }
+button.pp-tile b { color: var(--color-ink); }
+button.pp-tile[aria-pressed="true"] { background: var(--color-button); border-color: var(--color-button); color: var(--color-button-ink); }
+button.pp-tile[aria-pressed="true"] b { color: var(--color-button-ink); }
+/* The tiles land with a transform tween, so their hover stays off transform: a transition there would fight it. */
+button.pp-tile:hover { border-color: var(--color-ink); }
+button.pp-tile[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--color-paper-2), 0 0 0 5px var(--color-accent); }
+.pp-tiles__legend { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.92rem; color: var(--color-muted); }
+.pp-tiles__legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; background: var(--color-accent-tint); border: 1px solid var(--color-accent-2); }
+.pp-tiles__legend i.is-open { background: var(--color-paper); border: 1px solid var(--color-rule); }
+.pp-statecard { background: var(--color-paper); border-radius: var(--pp-radius-sheet); padding: clamp(20px, 2.4vw, 32px); border-top: 4px solid var(--color-accent); }
+.pp-statecard__state { font: 760 clamp(2rem, 1.4rem + 1.6vw, 2.8rem)/1 var(--font-face); font-stretch: 75%; color: var(--color-ink); }
+.pp-statecard__service { margin-top: 8px; color: var(--color-muted); font-size: 0.98rem; }
+.pp-statecard dl { margin: 20px 0 0; }
+.pp-statecard .pp-fact { grid-template-columns: minmax(0, 6.5rem) minmax(0, 1fr); }
+.pp-statecard .pp-fact__value { font-size: 1.1rem; font-weight: 650; }
+.pp-statecard__note { margin-top: 20px; font-size: 0.92rem; color: var(--color-muted); }
+
+/* --- Also in every guide --- */
+.pp-kit__grid { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--color-night-rule); border-block: 1px solid var(--color-night-rule); }
+.pp-kit__cell { padding: 32px 28px 36px; background: var(--color-night); min-width: 0; }
+.pp-kit__cell--hindi { grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column; }
+.pp-kit__cell--dated { grid-column: 1 / -1; display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; column-gap: var(--pp-col-gap); align-items: center; }
+.pp-kit__cell--dated h3 { margin-top: 0; }
+.pp-kit__date { font: 760 clamp(1.8rem, 1.2rem + 1.8vw, 3rem)/1 var(--font-face); font-stretch: 75%; color: var(--color-accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pp-kit__cell h3 { margin-top: 24px; font-size: clamp(1.45rem, 1.1rem + 0.9vw, 1.9rem); }
+.pp-kit__cell p { margin-top: 8px; color: var(--color-on-night-2); max-width: 32ch; }
+.pp-glyph { width: 64px; height: 64px; display: block; color: var(--color-accent); }
+.pp-glyph * { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.pp-glyph text { fill: currentColor; stroke: none; font-family: var(--font-face); font-weight: 760; }
+.pp-glyph .pp-dim { stroke: var(--color-on-night-3); }
+.pp-kit__cell .pp-flip { display: grid; margin-top: auto; padding-top: 40px; overflow: hidden; font: 760 clamp(2rem, 1.3rem + 2.2vw, 3.4rem)/1.15 var(--font-face); font-stretch: 80%; color: var(--color-accent); max-width: none; }
+.pp-flip span { grid-area: 1 / 1; }
+.pp-flip span + span { visibility: hidden; opacity: 0; }
+
+/* --- Who it is for --- */
+.pp-who__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--pp-col-gap); margin-top: 56px; }
+.pp-who__col { border-top: 4px solid var(--color-ink); padding-top: 28px; }
+.pp-who__col h3 { font-size: clamp(1.8rem, 1.2rem + 1.6vw, 2.6rem); }
+.pp-who__col p { margin-top: 16px; max-width: 44ch; }
+.pp-stack { position: relative; height: 200px; margin-top: 36px; }
+.pp-stack__sheet { position: absolute; left: 0; bottom: 0; width: min(280px, 80%); height: 170px; border-radius: 10px; background: var(--color-paper-2); border: 1px solid var(--color-rule); padding: 20px; display: grid; align-content: start; gap: 12px; transform-origin: 30% 100%; }
+.pp-stack__sheet i { display: block; height: 8px; border-radius: 4px; background: var(--color-paper-3); }
+.pp-stack__sheet i:first-child { width: 60%; height: 12px; background: var(--color-rule); }
+.pp-stack__sheet i.is-done { background: var(--color-accent); }
+.pp-stack__sheet:nth-child(1) { transform: rotate(-9deg) translateX(0); }
+.pp-stack__sheet:nth-child(2) { transform: rotate(-4deg) translateX(40px); }
+.pp-stack__sheet:nth-child(3) { transform: rotate(1deg) translateX(80px); }
+.pp-stack__sheet:nth-child(4) { transform: rotate(6deg) translateX(120px); }
+.pp-stack--one .pp-stack__sheet { transform: rotate(-2deg); }
+
+/* --- Find your service --- */
+.pp-find__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--pp-col-gap); align-items: start; }
+.pp-find__form { display: grid; gap: 16px; }
+.pp-find__form label { font-size: 0.95rem; color: var(--color-muted); }
+.pp-find__field { position: relative; }
+.pp-find__field svg { position: absolute; left: 16px; top: 50%; width: 22px; height: 22px; transform: translateY(-50%); color: var(--color-muted); pointer-events: none; }
+.pp-find__input {
+  width: 100%; height: 60px; padding: 0 20px 0 52px;
+  border-radius: var(--pp-radius-control); border: 1.5px solid var(--color-ink);
+  background: var(--color-paper);
+  color: var(--color-ink); font: 500 1.15rem/1 var(--font-face);
+  transition: border-color var(--dur-short, 220ms) var(--pp-ease);
+}
+.pp-find__input::placeholder { color: var(--color-muted); opacity: 1; }
+.pp-find__input:focus-visible { outline: none; border-color: var(--color-violet); box-shadow: 0 0 0 3px var(--color-violet-tint); }
+.pp-find__results { list-style: none; margin: 4px 0 0; padding: 0; display: grid; }
+.pp-find__results a { display: flex; justify-content: space-between; gap: 16px; padding: 16px 4px; border-top: 1px solid var(--color-rule); text-decoration: none; color: var(--color-ink); font-weight: 600; transition: color var(--dur-short, 220ms) var(--pp-ease); }
+.pp-find__results a:hover { color: var(--color-violet); text-decoration: none; }
+.pp-find__results small { color: var(--color-muted); font-weight: 400; font-size: 0.88rem; }
+.pp-find__empty { padding: 16px 4px; color: var(--color-muted); border-top: 1px solid var(--color-rule); }
+.pp-find__all { margin-top: 12px; justify-self: start; }
+.pp-open { margin-top: 28px; display: grid; gap: 16px; max-width: 46ch; }
+.pp-open p { color: var(--color-ink-2); }
+.pp-open small { display: block; color: var(--color-muted); font-size: 0.92rem; line-height: 1.5; }
+
+/* --- Narrow screens --- */
+@media (max-width: 960px) {
+  .pp-addrfield { inset: auto 0 0 0; height: 52%; }
+  .pp-hero { min-height: 0; }
+  .pp-hero__grid,
+  .pp-film__head,
+  .pp-how__grid,
+  .pp-states__grid,
+  .pp-find__grid { grid-template-columns: minmax(0, 1fr); }
+  .pp-hero__h { max-width: 12ch; }
+  .pp-addrfield li:nth-child(n + 15) { display: none; }
+  .pp-kit__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pp-kit__cell--hindi { grid-row: auto; }
+  .pp-kit__cell { padding: 28px 20px 32px; }
+  .pp-film__head .pp-lead { margin-top: 20px; }
+}
+@media (max-width: 640px) {
+  .pp-section { padding-block: 72px; }
+  .pp-hero__actions .pp-btn { flex: 1 1 100%; }
+  .pp-fact { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .pp-docs li { grid-template-columns: 24px minmax(0, 1fr); }
+  .pp-docs li .pp-addr { grid-column: 2; justify-self: start; }
+  .pp-figs { grid-template-columns: minmax(0, 1fr); }
+  .pp-fig + .pp-fig { padding-left: 0; border-left: none; border-top: 1px solid var(--color-rule); padding-bottom: 16px; }
+  .pp-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pp-kit__grid { grid-template-columns: minmax(0, 1fr); }
+  .pp-kit__cell--hindi { grid-column: auto; }
+  .pp-kit__cell--dated { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+  .pp-who__grid { grid-template-columns: minmax(0, 1fr); }
+  .pp-stack__sheet:nth-child(4) { display: none; }
+  /* The fan's first sheet tilts left past its column; room on the left keeps the whole fan on screen. */
+  .pp-stack--many { margin-left: 20px; }
+  .pp-stack--many .pp-stack__sheet { width: 72%; }
+}
+
+/* A wide screen gives the film most of the width; the sentences keep a comfortable column beside it. */
+@media (min-width: 1280px) {
+  .pp-film__grid { grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); }
+}
+
+/* A short, wide screen (a small laptop): the heading gets the wider column and smaller letters, so it takes fewer
+   lines and the whole film stays on screen under it. */
+@media (min-width: 961px) and (max-height: 780px) {
+  .pp-film { padding-block: 80px 40px; }
+  .pp-film__head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .pp-film .pp-h2 { font-size: clamp(2.2rem, 8svh, 4rem); max-width: 24ch; }
+  .pp-film__grid { margin-top: 20px; }
+  .pp-film__step { padding-block: 12px; }
+}
+
+/* Phones get the film's square middle (it is cut, not shrunk) and, while it plays, only the current sentence. */
+@media (max-width: 899.98px) {
+  .pp-film__grid { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 24px; }
+  .pp-film__stage { order: -1; aspect-ratio: 1 / 1; max-height: 48svh; }
+  .pp-film.is-live .pp-film__steps { grid-template-areas: "step"; }
+  .pp-film.is-live .pp-film__step { grid-area: step; border-top: none; padding-top: 4px; }
+}
+
+/* Nothing on this page is disabled today; if a control ever is, it reads as unavailable. */
+.pp-btn:disabled, .pp-btn[aria-disabled="true"], .pp-find__input:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+/* Reduced motion: the story is still told, by the finished drawings, with nothing moving. GSAP never starts here. */
+@media (prefers-reduced-motion: reduce) {
+  .pp *, .pp *::before, .pp *::after { transition-duration: 0.01ms !important; animation: none !important; scroll-behavior: auto !important; }
+  .pp-caret { display: none; }
+}
+
+@media print {
+  .pp-addrfield, .pp-replace__veil { display: none; }
+  .pp-film__stage { box-shadow: none; }
+  /* A 3D canvas prints blank, so paper gets the drawn street. */
+  .pp-film__gl { display: none; }
+  .pp-film__stage.is-3d .pp-cam { display: inline; }
+}

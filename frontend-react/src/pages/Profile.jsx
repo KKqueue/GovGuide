@@ -110,7 +110,7 @@ export default function Profile() {
           )}
 
           <div className="profile-quick-actions">
-            <Link to="/#services-section" className="button button-primary">{t("explore_services")}</Link>
+            <Link to="/services" className="button button-primary">{t("explore_services")}</Link>
           </div>
 
           {!loadingTasks && tasks.length > 0 && (
@@ -154,7 +154,7 @@ export default function Profile() {
           {!loadingTasks && !tasksError && tasks.length === 0 && (
             <div className="profile-section">
               <h3>{t("your_checklists")}</h3>
-              <p className="profile-empty">{t("no_checklists")} <Link to="/">{t("services")}</Link></p>
+              <p className="profile-empty">{t("no_checklists")} <Link to="/services">{t("services")}</Link></p>
             </div>
           )}
 

@@ -1,5 +1,5 @@
-import { describe, it, expect, vi } from "vitest";
-import { screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
+import { cleanup, screen, within } from "@testing-library/react";
 import { renderWithProviders } from "./test/utils";
 import App from "./App";
 
@@ -20,6 +20,19 @@ vi.mock("./api/services", () => ({
   fetchService: vi.fn(),
 }));
 
+// The catalogue's cards reveal themselves as they scroll in; jsdom has no IntersectionObserver.
+class NoObserver {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+}
+beforeEach(() => vi.stubGlobal("IntersectionObserver", NoObserver));
+// Unmount first: unmounting flushes the cards' last effects, which still need the stand-in observer.
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+});
+
 describe("App", () => {
   it("renders the header and footer", async () => {
     renderWithProviders(<App />);
@@ -27,9 +40,18 @@ describe("App", () => {
     expect(screen.getByText(/independent informational tool/i)).toBeInTheDocument();
   });
 
-  it("renders the home page hero", async () => {
+  it("opens on the product page, with sign-in in the header and the catalogue a link away", async () => {
     renderWithProviders(<App />);
-    expect(await screen.findByText(/know exactly what you need/i)).toBeInTheDocument();
+    // The page loads lazily with its motion library, so the first render can take a moment.
+    expect(await screen.findByRole("heading", { level: 1, name: /know what to bring/i }, { timeout: 8000 })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /sign in/i })).toBeInTheDocument();
+    expect(within(screen.getByRole("navigation", { name: "Primary navigation" })).getByRole("link", { name: "Services" })).toHaveAttribute("href", "/services");
+  }, 15000);
+
+  it("shows the catalogue at /services", async () => {
+    renderWithProviders(<App />, { route: "/services" });
+    expect(await screen.findByRole("heading", { level: 1, name: "Choose a service" })).toBeInTheDocument();
+    expect(within(screen.getByRole("navigation", { name: "Primary navigation" })).getByRole("link", { name: "Services" })).toHaveAttribute("aria-current", "page");
   });
 
   it("shows 404 for unknown routes", async () => {

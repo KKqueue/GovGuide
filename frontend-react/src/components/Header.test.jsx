@@ -1,7 +1,10 @@
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, afterEach } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
 import { renderWithProviders } from "../test/utils";
+import { LanguageProvider } from "../hooks/useLanguage";
 import Header from "./Header";
+
+afterEach(() => localStorage.clear());
 
 describe("Header", () => {
   it("renders the brand name", () => {
@@ -40,6 +43,40 @@ describe("Header", () => {
     renderWithProviders(<Header />);
     expect(screen.getByLabelText("Search services")).toBeInTheDocument();
     expect(screen.getByText("Ctrl K")).toBeInTheDocument();
+  });
+
+  it("switches language from a menu that lists every language in its own script", () => {
+    renderWithProviders(<LanguageProvider><Header /></LanguageProvider>);
+    const button = screen.getByRole("button", { name: "Language: English" });
+    expect(button).toHaveAttribute("aria-expanded", "false");
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
+
+    fireEvent.click(button);
+    expect(button).toHaveAttribute("aria-expanded", "true");
+    const english = screen.getByRole("menuitemradio", { name: "English" });
+    const hindi = screen.getByRole("menuitemradio", { name: "हिंदी Hindi" });
+    expect(english).toHaveAttribute("aria-checked", "true");
+    expect(english).toHaveFocus();
+    fireEvent.keyDown(english, { key: "ArrowDown" });
+    expect(hindi).toHaveFocus();
+
+    fireEvent.click(hindi);
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "भाषा: हिंदी" })).toHaveFocus();
+    expect(document.documentElement.lang).toBe("hi");
+    expect(localStorage.getItem("govguide-lang")).toBe("hi");
+  });
+
+  it("closes the language menu with Escape and with a click elsewhere", () => {
+    renderWithProviders(<LanguageProvider><Header /></LanguageProvider>);
+    const button = screen.getByRole("button", { name: "Language: English" });
+    fireEvent.click(button);
+    fireEvent.keyDown(screen.getByRole("menuitemradio", { name: "English" }), { key: "Escape" });
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
+    expect(button).toHaveFocus();
+    fireEvent.click(button);
+    fireEvent.pointerDown(document.body);
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
   });
 
   it("opens search overlay on Ctrl+K", async () => {
