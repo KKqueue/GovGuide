@@ -47,7 +47,7 @@ describe("Product page", { timeout: 15000 }, () => {
     expect(screen.getByRole("link", { name: "See how it works" })).toHaveAttribute("href", "#pp-how");
     expect(screen.getByRole("heading", { name: "Today, one paper can take many trips." })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "With the guide, you go once." })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "CSCs, cyber cafés and consultants" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "e-Seva centres, CSCs, cyber cafés and consultants" })).toBeInTheDocument();
     expect(screen.getByText("Guides are open to everyone. You never need to sign in to read one.")).toBeInTheDocument();
     expect(await screen.findByText("3 services, free, in English and Hindi")).toBeInTheDocument();
   });
