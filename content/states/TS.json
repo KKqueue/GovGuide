@@ -1,0 +1,1033 @@
+{
+  "stateCode": "TS",
+  "name": {
+    "en": "Telangana",
+    "hi": "तेलंगाना"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Issue of ARM License(Fresh)"
+        }
+      ]
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Prohibition & Excise Department portal (common login, EODB)",
+          "labelHi": "तेलंगाना निषेध और आबकारी विभाग पोर्टल (साझा लॉगिन, EODB)",
+          "url": "https://excise.telangana.gov.in/",
+          "sourceUrl": "https://excise.telangana.gov.in/",
+          "quote": "Common Login (Retailer/Revenue/EODB/Dept)"
+        }
+      ],
+      "office": {
+        "text": "Prohibition & Excise Department, Government of Telangana",
+        "textHi": "निषेध और आबकारी विभाग, तेलंगाना सरकार",
+        "sourceUrl": "https://excise.telangana.gov.in/",
+        "quote": "Official Website of Prohibition & Excise Department, Government of Telangana"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Hyderabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "MeeSeva centre (Hyderabad, GHMC)",
+          "labelHi": "मीसेवा केंद्र (हैदराबाद, GHMC)",
+          "sourceUrl": "https://www.ghmc.gov.in/Birth.aspx",
+          "quote": "For certificate citizen will approach to any Mee-Seva"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "GHMC: download an already registered certificate",
+          "labelHi": "GHMC: पहले से पंजीकृत प्रमाणपत्र डाउनलोड करें",
+          "url": "https://bnd.ghmc.gov.in/Birth_Certificate.aspx",
+          "sourceUrl": "https://www.ghmc.gov.in/Birth.aspx",
+          "quote": "get already registered Birth/Death Certificates through GHMCApp and GHMC website"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths / AMOH, Greater Hyderabad Municipal Corporation",
+        "textHi": "जन्म और मृत्यु पंजीयक / AMOH, ग्रेटर हैदराबाद नगर निगम",
+        "sourceUrl": "https://www.ghmc.gov.in/Birth.aspx",
+        "quote": "After approval by Registrar/AMOH and SMS alert send to Citizen."
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Boilers Department, Government of Telangana",
+        "textHi": "बॉयलर विभाग, तेलंगाना सरकार",
+        "sourceUrl": "https://peddapalli.telangana.gov.in/approvals-timelines/",
+        "quote": "Boiler Registration | Boilers Department | 14 days |"
+      },
+      "timeLimit": {
+        "days": 14,
+        "basis": "TG-iPASS time limits for operation, as published on the Peddapalli district 'Approvals & Timelines' page",
+        "basisHi": "संचालन के लिए TG-iPASS समय-सीमाएँ, जैसा पेद्दापल्ली जिले के 'मंज़ूरी और समय-सीमा' पृष्ठ पर प्रकाशित है",
+        "sourceUrl": "https://peddapalli.telangana.gov.in/approvals-timelines/",
+        "quote": "Boiler Registration | Boilers Department | 14 days |"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TG-bPASS (Telangana Building Permission Approval and Self Certification System)",
+          "labelHi": "TG-bPASS (तेलंगाना भवन अनुमति अनुमोदन और स्व-प्रमाणन प्रणाली)",
+          "url": "https://tgbpass.telangana.gov.in/others/timelines",
+          "sourceUrl": "https://tgbpass.telangana.gov.in/others/timelines",
+          "quote": "Telangana Building Permission Approval & Self Certification System"
+        }
+      ],
+      "office": {
+        "text": "Municipal Administration and Urban Development (MA&UD) through the municipal body, via TG-bPASS",
+        "textHi": "नगर प्रशासन और शहरी विकास (MA&UD), नगर निकाय के माध्यम से, TG-bPASS द्वारा",
+        "sourceUrl": "https://tgbpass.telangana.gov.in/others/timelines",
+        "quote": "all non-residential buildings irrespective of plot size and height of the buildings | MA&UD | 21 Days |"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Integrated Certificate (Caste-Nativity-Date of Birth) / Community and Date of Birth Certificate",
+      "localNameHi": "एकीकृत प्रमाणपत्र (जाति-स्थानीयता-जन्म तिथि) / समुदाय और जन्म तिथि प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Integrated Certificate (Caste-Nativity-Date of Birth)"
+        }
+      ]
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Issuance of Certificates for (Character, Antecedents, No objection for vehicle)"
+        }
+      ]
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-SahakaraSeva, Telangana Cooperation Department",
+          "labelHi": "ई-सहकारसेवा, तेलंगाना सहकारिता विभाग",
+          "url": "https://esahakaraseva.telangana.gov.in",
+          "sourceUrl": "https://esahakaraseva.telangana.gov.in",
+          "quote": "e-sahakara seva is an online platform for all the services rendered by the Cooperation Department"
+        }
+      ],
+      "office": {
+        "text": "Department of Cooperation, Government of Telangana",
+        "textHi": "सहकारिता विभाग, तेलंगाना सरकार",
+        "sourceUrl": "https://cooperation.telangana.gov.in/ContentData.aspx?MainMenu=10&MainMenuName=How+to+Register+Society",
+        "quote": "DEPARTMENT OF COOPERATION"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Hyderabad",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "MeeSeva centre (Hyderabad, GHMC)",
+          "labelHi": "मीसेवा केंद्र (हैदराबाद, GHMC)",
+          "sourceUrl": "https://www.ghmc.gov.in/Birth.aspx",
+          "quote": "In case of Home Death, the relatives of deceased person should take burial ground receipt"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "GHMC: download an already registered certificate",
+          "labelHi": "GHMC: पहले से पंजीकृत प्रमाणपत्र डाउनलोड करें",
+          "url": "https://bnd.ghmc.gov.in/Death_Certificate.aspx",
+          "sourceUrl": "https://www.ghmc.gov.in/Birth.aspx",
+          "quote": "For Death : https://bnd.ghmc.gov.in/Death_Certificate.aspx"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths / AMOH, Greater Hyderabad Municipal Corporation",
+        "textHi": "जन्म और मृत्यु पंजीयक / AMOH, ग्रेटर हैदराबाद नगर निगम",
+        "sourceUrl": "https://www.ghmc.gov.in/Birth.aspx",
+        "quote": "After approval by Registrar/AMOH and SMS alert send to Citizen."
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Residence Certificate",
+      "localNameHi": "निवास प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Residence Certificate -GENERAL"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Transport Department: permanent driving licence (slot booking)",
+          "labelHi": "तेलंगाना परिवहन विभाग: स्थायी ड्राइविंग लाइसेंस (स्लॉट बुकिंग)",
+          "url": "https://www.transport.telangana.gov.in/html/driving-licence-prmanent.html",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/driving-licence-prmanent.html",
+          "quote": "File an application online through Transport Department Portal Online Services for Scheduling an appointment for obtaining Permanent Driving Licence."
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Telangana (district / RTO offices)",
+        "textHi": "परिवहन विभाग, तेलंगाना सरकार (जिला / RTO कार्यालय)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "Providing citizen-centric services like issue of driving licences,"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "issue of learner's licence per class of vehicle (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "प्रत्येक वाहन श्रेणी के लिए लर्नर लाइसेंस जारी करना (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "Issue of learner's licence in Form 3 for each calss of vehicle | 150.00 |"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test or repeat test, per class of vehicle (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "ड्राइविंग योग्यता परीक्षा या दोबारा परीक्षा, प्रत्येक वाहन श्रेणी के लिए (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "For test, or repeat test, as the case may be, or competence to drive (for each class of vehicle) | 300.00 |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of driving licence (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "Issue of driving licence | 200.00 |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee when the licence is a smart card (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "लाइसेंस स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "Where a Smartcard Type driving licence is issued in Form 7, an additional fee of Rs.200/- shall be levied."
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Transport Department: renewal of driving licence (slot booking)",
+          "labelHi": "तेलंगाना परिवहन विभाग: ड्राइविंग लाइसेंस का नवीनीकरण (स्लॉट बुकिंग)",
+          "url": "https://www.transport.telangana.gov.in/html/driving-licence-renewal.html",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/driving-licence-renewal.html",
+          "quote": "CLICK HERE TO BOOK ONLINE SLOT"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Telangana (district / RTO offices)",
+        "textHi": "परिवहन विभाग, तेलंगाना सरकार (जिला / RTO कार्यालय)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "Providing citizen-centric services like issue of driving licences,"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "Renewal of driving licence | 200.00 |"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "additional fee for each year or part of a year of delay after the grace period (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "अनुग्रह अवधि के बाद देरी के प्रत्येक वर्ष या वर्ष के भाग के लिए अतिरिक्त शुल्क (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "Additional fee at the rate of Rs.1000/- for delay of each year or part thereof reckoned from the date of expiry of the grace period shall be levied."
+        }
+      ]
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Electrical Inspectorate: online licences and permits",
+          "labelHi": "तेलंगाना विद्युत निरीक्षणालय: ऑनलाइन लाइसेंस और परमिट",
+          "url": "https://tgceig.cgg.gov.in/ProcedureForLicensesPermits.do",
+          "sourceUrl": "https://tgceig.cgg.gov.in/ProcedureForLicensesPermits.do",
+          "quote": "Issue of A & B Grade Licenses and Supervisor & Wiremen permits:"
+        }
+      ],
+      "office": {
+        "text": "Department of Electrical Inspectorate (Electrical Licensing Board, Secretary), Government of Telangana",
+        "textHi": "विद्युत निरीक्षणालय विभाग (विद्युत लाइसेंसिंग बोर्ड, सचिव), तेलंगाना सरकार",
+        "sourceUrl": "https://tgceig.cgg.gov.in/ProcedureForLicensesPermits.do",
+        "quote": "Department of Electrical Inspectorate"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MeeSeva: new domestic connection (northern company, NPDCL)",
+          "labelHi": "मीसेवा: नया घरेलू कनेक्शन (उत्तरी कंपनी, NPDCL)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "New Connection Domestic -NPDCL"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MeeSeva: new domestic connection (CPDCL)",
+          "labelHi": "मीसेवा: नया घरेलू कनेक्शन (CPDCL)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "New Connection Domestic- CPDCL"
+        }
+      ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Directorate of Employment and Training job seeker portal",
+          "labelHi": "तेलंगाना रोज़गार और प्रशिक्षण निदेशालय नौकरी चाहने वाले का पोर्टल",
+          "url": "https://employment.telangana.gov.in/",
+          "sourceUrl": "https://employment.telangana.gov.in/",
+          "quote": "Login/Registration Login Job seeker Registration"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Employment & Training, Labour, Employment, Training and Factories Department",
+        "textHi": "रोज़गार और प्रशिक्षण निदेशालय, श्रम, रोज़गार, प्रशिक्षण और कारखाना विभाग",
+        "sourceUrl": "https://employment.telangana.gov.in/",
+        "quote": "Directorate of Employment & Training"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Registration & Stamps: Encumbrance Search (EC)",
+          "labelHi": "तेलंगाना पंजीकरण और स्टांप: भार खोज (EC)",
+          "url": "https://registration.telangana.gov.in/",
+          "sourceUrl": "https://registration.telangana.gov.in/",
+          "quote": "Market Value Search Encumbrance Search(EC) Certified Copy"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Factories Department (Labour, Employment Training and Factories), Government of Telangana",
+        "textHi": "कारखाना विभाग (श्रम, रोज़गार प्रशिक्षण और कारखाना), तेलंगाना सरकार",
+        "sourceUrl": "https://peddapalli.telangana.gov.in/approvals-timelines/",
+        "quote": "Factory Licence | Factories Department | 7 days |"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "TG-iPASS time limits for operation, as published on the Peddapalli district 'Approvals & Timelines' page (G.O. of 23.03.2026 listed on the page)",
+        "basisHi": "संचालन के लिए TG-iPASS समय-सीमाएँ, जैसा पेद्दापल्ली जिले के 'मंज़ूरी और समय-सीमा' पृष्ठ पर प्रकाशित है (पृष्ठ पर सूचीबद्ध 23.03.2026 का G.O.)",
+        "sourceUrl": "https://peddapalli.telangana.gov.in/approvals-timelines/",
+        "quote": "Factory Licence | Factories Department | 7 days |"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Fire Services Department online NOC",
+          "labelHi": "तेलंगाना अग्निशमन सेवा विभाग ऑनलाइन NOC",
+          "url": "https://fire.telangana.gov.in/",
+          "sourceUrl": "https://fire.telangana.gov.in/",
+          "quote": "Implementing online system for Fire License/NOC"
+        }
+      ],
+      "office": {
+        "text": "Telangana State Disaster Response and Fire Services Department",
+        "textHi": "तेलंगाना राज्य आपदा प्रतिक्रिया और अग्निशमन सेवा विभाग",
+        "sourceUrl": "https://fire.telangana.gov.in/",
+        "quote": "Telangana State Disaster Response and Fire Services Department"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Income Certificate"
+        }
+      ]
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Transport Department: International Driving Permit (online slot)",
+          "labelHi": "तेलंगाना परिवहन विभाग: अंतरराष्ट्रीय ड्राइविंग परमिट (ऑनलाइन स्लॉट)",
+          "url": "https://www.transport.telangana.gov.in/html/driving-licence-international-driving-permit.html",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/driving-licence-international-driving-permit.html",
+          "quote": "The application shall be made online by booking the slot through Transport Department Portal"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Telangana (district / RTO offices)",
+        "textHi": "परिवहन विभाग, तेलंगाना सरकार (जिला / RTO कार्यालय)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "Providing citizen-centric services like issue of driving licences,"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (central CMV Rule 32 fee, same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (केंद्रीय CMV नियम 32 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-licence.html",
+          "quote": "Issue of International Driving Permit | 1000.00 |"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Land Conversion"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Registration & Stamps: pre-registration with slot booking",
+          "labelHi": "तेलंगाना पंजीकरण और स्टांप: स्लॉट बुकिंग के साथ पूर्व-पंजीकरण",
+          "url": "https://registration.telangana.gov.in/",
+          "sourceUrl": "https://registration.telangana.gov.in/",
+          "quote": "Pre Registration (with slot booking)"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar of the area where the property lies",
+        "textHi": "उस क्षेत्र का उप-पंजीयक जहाँ संपत्ति स्थित है",
+        "sourceUrl": "https://registration.telangana.gov.in/propertyRegistrationChecklistTimelines.htm",
+        "quote": "Document is registered by Sub-Registrar by assigning the Regular Document number"
+      }
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Family Member Certificate",
+      "localNameHi": "परिवार सदस्य प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Family Member Certificate (Social security schemes & govt. employees / pensioners)"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Registration & Stamps: Hindu and Special Marriage pre-registration",
+          "labelHi": "तेलंगाना पंजीकरण और स्टांप: हिंदू और विशेष विवाह पूर्व-पंजीकरण",
+          "url": "https://registration.telangana.gov.in/marriageRegistration.htm",
+          "sourceUrl": "https://registration.telangana.gov.in/marriageRegistration.htm",
+          "quote": "Hindu Marriage Pre-Registration Special Marriage Pre-Registration"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Marriage Officer); in Greater Hyderabad also the Deputy Inspector General, Registration and Stamps",
+        "textHi": "उप-पंजीयक (विवाह अधिकारी); ग्रेटर हैदराबाद में उप महानिरीक्षक, पंजीकरण और स्टांप भी",
+        "sourceUrl": "https://registration.telangana.gov.in/faqsMarriage.htm",
+        "quote": "Sub Registrar who registers documents relating to immovable property is also the Marriage Officer."
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Mines and Geology: fresh quarry lease for other minor minerals (Form-B)",
+          "labelHi": "तेलंगाना खान और भूविज्ञान: अन्य गौण खनिजों के लिए नया खदान पट्टा (Form-B)",
+          "url": "https://mines.telangana.gov.in/MinesAndGeology/Views/OQLApplication_Instructions.aspx",
+          "sourceUrl": "https://mines.telangana.gov.in/MinesAndGeology/Views/OQLApplication_Instructions.aspx",
+          "quote": "Fill up application and upload requisite documents along with applied area sketch duly signed by Licensed Surveyor."
+        }
+      ],
+      "office": {
+        "text": "Mines and Geology Department, Government of Telangana",
+        "textHi": "खान और भूविज्ञान विभाग, तेलंगाना सरकार",
+        "sourceUrl": "https://mines.telangana.gov.in/MinesAndGeology/Views/OQLApplication_Instructions.aspx",
+        "quote": ":: Home | Mines and Geology Department ::"
+      },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "application fee and survey charges, fresh quarry lease for other minor minerals (paid online)",
+          "coversHi": "आवेदन शुल्क और सर्वेक्षण शुल्क, अन्य गौण खनिजों के लिए नया खदान पट्टा (ऑनलाइन भुगतान)",
+          "sourceUrl": "https://mines.telangana.gov.in/MinesAndGeology/Views/OQLApplication_Instructions.aspx",
+          "quote": "Application Fee & Survey Charges (Rs.1,500/-) through online payment."
+        },
+        {
+          "amount": 3500,
+          "unit": "INR",
+          "covers": "application fee and survey charges, the 31 listed minerals (paid online)",
+          "coversHi": "आवेदन शुल्क और सर्वेक्षण शुल्क, सूचीबद्ध 31 खनिज (ऑनलाइन भुगतान)",
+          "sourceUrl": "https://mines.telangana.gov.in/MinesAndGeology/Views/31MineralsApplication_Instructions.aspx",
+          "quote": "Application Fee & Survey Charges (Rs.3,500/-) are through online payment."
+        },
+        {
+          "amount": 7500,
+          "unit": "INR",
+          "covers": "application fee and survey charges, granite (plus 10,000 rupees per hectare as deposit; paid online)",
+          "coversHi": "आवेदन शुल्क और सर्वेक्षण शुल्क, ग्रेनाइट (साथ में प्रति हेक्टेयर 10,000 रुपये जमा राशि; ऑनलाइन भुगतान)",
+          "sourceUrl": "https://mines.telangana.gov.in/MinesAndGeology/Views/GraniteApplication_Instructions.aspx",
+          "quote": "Application Fee & Survey Charges (Rs.7,500/- along with Rs.10000/- per Hectare as deposit) through online payment."
+        }
+      ]
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Pollution Control Board: consent management through TG-iPASS",
+          "labelHi": "तेलंगाना प्रदूषण नियंत्रण बोर्ड: TG-iPASS के माध्यम से सहमति प्रबंधन",
+          "url": "https://tgpcb.cgg.gov.in/",
+          "sourceUrl": "https://tgpcb.cgg.gov.in/",
+          "quote": "Online Consent & Authorization Management(TG-iPASS)"
+        }
+      ],
+      "office": {
+        "text": "Telangana Pollution Control Board",
+        "textHi": "तेलंगाना प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://tgpcb.cgg.gov.in/",
+        "quote": "Telangana Pollution Control Board"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "BC (Backward Classes) certificate / OBC Certificate",
+      "localNameHi": "BC (पिछड़ा वर्ग) प्रमाणपत्र / OBC प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "OBC Certificate"
+        }
+      ]
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TG-bPASS occupancy certificate procedure",
+          "labelHi": "TG-bPASS अधिभोग प्रमाणपत्र प्रक्रिया",
+          "url": "https://tgbpass.telangana.gov.in/html/docs/Occupancy_chelcilist_1_1.pdf",
+          "sourceUrl": "https://tgbpass.telangana.gov.in/html/docs/Occupancy_chelcilist_1_1.pdf",
+          "quote": "The Applicant has to submit an online application for Occupancy Certificate after completion of construction of building"
+        }
+      ],
+      "office": {
+        "text": "Municipal Commissioner (final approval), via TG-bPASS",
+        "textHi": "नगर आयुक्त (अंतिम अनुमोदन), TG-bPASS द्वारा",
+        "sourceUrl": "https://tgbpass.telangana.gov.in/html/docs/Occupancy_chelcilist_1_1.pdf",
+        "quote": "send to Municipal Commissioner for final approval"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Police i-Verify (PCC)",
+          "labelHi": "तेलंगाना पुलिस i-Verify (PCC)",
+          "url": "https://pvc.tspolice.gov.in/",
+          "sourceUrl": "https://pvc.tspolice.gov.in/",
+          "quote": "Police Clearance Certificate (PCC) Individuals (For Study or Employment Abroad)"
+        }
+      ],
+      "office": {
+        "text": "Telangana State Police (i-Verify automated PVC and PCC system)",
+        "textHi": "तेलंगाना राज्य पुलिस (i-Verify स्वचालित PVC और PCC प्रणाली)",
+        "sourceUrl": "https://pvc.tspolice.gov.in/",
+        "quote": "Police Verification and Clearance Telangana State Police"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Registration & Stamps: pre-registration (GPA and attestation of SPA listed)",
+          "labelHi": "तेलंगाना पंजीकरण और स्टांप: पूर्व-पंजीकरण (GPA और SPA का सत्यापन सूचीबद्ध)",
+          "url": "https://registration.telangana.gov.in/",
+          "sourceUrl": "https://registration.telangana.gov.in/",
+          "quote": "Pre Registration (with slot booking)"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar / District Registrar",
+        "textHi": "उप-पंजीयक / जिला पंजीयक",
+        "sourceUrl": "https://registration.telangana.gov.in/faqsRegistration.htm",
+        "quote": "Special Power of Attorney requires attestation (As per Sec 32 and 33 of Registration Act)."
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Commercial Taxes Department: Profession Tax registration",
+          "labelHi": "तेलंगाना वाणिज्यिक कर विभाग: व्यवसाय कर पंजीकरण",
+          "url": "https://tgct.gov.in/Profession_Tax/Registration/Registration",
+          "sourceUrl": "https://tgct.gov.in/Profession_Tax/Registration/Registration",
+          "quote": "Application for Registration and Certificate for Enrolment/Revision of Certificate of Enrolment"
+        }
+      ],
+      "office": {
+        "text": "Commercial Taxes Department, Government of Telangana (Profession Tax Officer of the circle)",
+        "textHi": "वाणिज्यिक कर विभाग, तेलंगाना सरकार (सर्कल का व्यवसाय कर अधिकारी)",
+        "sourceUrl": "https://tgct.gov.in/Profession_Tax/Registration/Registration",
+        "quote": "COMMERCIAL TAXES DEPARTMENT"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "new registration of Profession Tax (employer-deductor): no fee is charged",
+          "coversHi": "व्यवसाय कर का नया पंजीकरण (नियोक्ता-कटौतीकर्ता): कोई शुल्क नहीं लगता",
+          "sourceUrl": "https://www.tgct.gov.in/tgportal/PT_Dashboard/PT_Dashboard_Info_Wizard.aspx",
+          "quote": "No Fee is Charged for Registration"
+        }
+      ],
+      "timeLimit": {
+        "days": 1,
+        "basis": "TG-iPASS time limits, Registration under Profession Tax, Commercial Tax Department (Peddapalli district page); the department's wizard says within 1 working day for the scrutiny stage",
+        "basisHi": "TG-iPASS समय-सीमाएँ, व्यवसाय कर के तहत पंजीकरण, वाणिज्यिक कर विभाग (पेद्दापल्ली जिला पृष्ठ); विभाग का विज़ार्ड जाँच चरण के लिए 1 कार्य दिवस के भीतर बताता है",
+        "sourceUrl": "https://peddapalli.telangana.gov.in/approvals-timelines/",
+        "quote": "Registration under Profession Tax | Commercial Tax Department | (1) day |"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bhu Bharati (Revenue Department land records portal)",
+          "labelHi": "भू भारती (राजस्व विभाग का भूमि अभिलेख पोर्टल)",
+          "url": "https://bhubharati.telangana.gov.in/",
+          "sourceUrl": "https://bhubharati.telangana.gov.in/",
+          "quote": "Application for Mutation process flow"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Mutation of entries in revenue Records"
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "New Ration Card (Pink) / Food Security Card",
+      "localNameHi": "नया राशन कार्ड (गुलाबी) / खाद्य सुरक्षा कार्ड",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva (apply at a MeeSeva centre or on the portal)",
+          "labelHi": "तेलंगाना मीसेवा (मीसेवा केंद्र पर या पोर्टल पर आवेदन करें)",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Issue of New Ration Card (Pink)"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar / ASO (Civil Supplies)",
+        "textHi": "तहसीलदार / ASO (नागरिक आपूर्ति)",
+        "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+        "quote": "apply for New Pink Ration Card. Service Category : B SLA : 30 Working Days Service Charge : Rs. 35/- Approval/Issuing Authority : Tahsildar/ASO"
+      },
+      "fees": [
+        {
+          "amount": 35,
+          "unit": "INR",
+          "covers": "MeeSeva service charge for a new (pink) ration card, as listed on the MeeSeva services page",
+          "coversHi": "नए (गुलाबी) राशन कार्ड के लिए मीसेवा सेवा शुल्क, जैसा मीसेवा सेवा पृष्ठ पर सूचीबद्ध है",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "apply for New Pink Ration Card. Service Category : B SLA : 30 Working Days Service Charge : Rs. 35/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MeeSeva department-wise services list, SLA 30 Working Days (working days; page is undated); issuing authority Tahsildar/ASO",
+        "basisHi": "मीसेवा विभागवार सेवा सूची, SLA 30 कार्य दिवस (कार्य दिवस; पृष्ठ पर तिथि नहीं है); जारी करने वाला प्राधिकारी तहसीलदार/ASO",
+        "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+        "quote": "apply for New Pink Ration Card. Service Category : B SLA : 30 Working Days"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Transport Department: ownership transfer, normal (online slot)",
+          "labelHi": "तेलंगाना परिवहन विभाग: स्वामित्व हस्तांतरण, सामान्य (ऑनलाइन स्लॉट)",
+          "url": "https://www.transport.telangana.gov.in/html/registration-ownershiptransfer-normal.html",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/registration-ownershiptransfer-normal.html",
+          "quote": "CLICK HERE TO BOOK ONLINE SLOT"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Telangana (district / RTO offices)",
+        "textHi": "परिवहन विभाग, तेलंगाना सरकार (जिला / RTO कार्यालय)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "registration of motor vehicles, grant of permits, etc."
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "TGRERA project registration (Registration Module 2.0)",
+          "labelHi": "TGRERA परियोजना पंजीकरण (पंजीकरण मॉड्यूल 2.0)",
+          "url": "https://rera.telangana.gov.in/",
+          "sourceUrl": "https://rera.telangana.gov.in/",
+          "quote": "Mandatory registration for plots, apartments & commercial developments exceeding 500 sq.m or 8 units under Section 3."
+        }
+      ],
+      "office": {
+        "text": "Telangana Real Estate Regulatory Authority (TGRERA)",
+        "textHi": "तेलंगाना रियल एस्टेट विनियामक प्राधिकरण (TGRERA)",
+        "sourceUrl": "https://rera.telangana.gov.in/",
+        "quote": "To promote transparency in the real estate sector by maintaining an online platform for project registration and information dissemination."
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Community and Date of Birth Certificate (SC / ST)",
+      "localNameHi": "समुदाय और जन्म तिथि प्रमाणपत्र (SC / ST)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana MeeSeva",
+          "labelHi": "तेलंगाना मीसेवा",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://narayanpet.telangana.gov.in/service/caste-certificate/",
+          "quote": "Some of the important services provided are Income, Caste, Family Member certificate, Late Birth Registration"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Labour Department: Shops and Establishments registration (procedure and checklist)",
+          "labelHi": "तेलंगाना श्रम विभाग: दुकान और प्रतिष्ठान पंजीकरण (प्रक्रिया और जाँच-सूची)",
+          "url": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "Fill the online application & Submit for registration"
+        }
+      ],
+      "office": {
+        "text": "Department of Labour, Government of Telangana",
+        "textHi": "श्रम विभाग, तेलंगाना सरकार",
+        "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+        "quote": "Every Shop and Establishments in State of Telangana Should Register under Shops and Establishment Act"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "registration certificate, establishment with 0 employees (paid online)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, 0 कर्मचारियों वाला प्रतिष्ठान (ऑनलाइन भुगतान)",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "0 Employees | ₹ 100/-"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "registration certificate, 1 to 5 employees",
+          "coversHi": "पंजीकरण प्रमाणपत्र, 1 से 5 कर्मचारी",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "1-5 Employees | ₹ 500/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration certificate, 6 to 10 employees",
+          "coversHi": "पंजीकरण प्रमाणपत्र, 6 से 10 कर्मचारी",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "6-10 Employees | ₹ 1000/-"
+        },
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "registration certificate, 11 to 20 employees",
+          "coversHi": "पंजीकरण प्रमाणपत्र, 11 से 20 कर्मचारी",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "11-20 Employees | ₹ 2000/-"
+        },
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "registration certificate, 21 to 50 employees",
+          "coversHi": "पंजीकरण प्रमाणपत्र, 21 से 50 कर्मचारी",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "21-50 Employees | ₹ 5000/-"
+        },
+        {
+          "amount": 10000,
+          "unit": "INR",
+          "covers": "registration certificate, 51 to 100 employees (101 and above: 10,000 plus 5,000 for each additional 50 persons)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, 51 से 100 कर्मचारी (101 और अधिक: 10,000 और प्रत्येक अतिरिक्त 50 व्यक्तियों पर 5,000)",
+          "sourceUrl": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+          "quote": "51-100 Employees | ₹ 10,000/-"
+        }
+      ]
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Registration of Societies (Telangana Societies Registration Act, 2001)",
+      "localNameHi": "सोसायटी का पंजीकरण (तेलंगाना सोसायटी पंजीकरण अधिनियम, 2001)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Registration & Stamps: e-Registration of Societies",
+          "labelHi": "तेलंगाना पंजीकरण और स्टांप: सोसायटी का ई-पंजीकरण",
+          "url": "https://registration.telangana.gov.in/societyRegistration.htm",
+          "sourceUrl": "https://registration.telangana.gov.in/societyRegistration.htm",
+          "quote": "e-Registration of Societies"
+        }
+      ],
+      "office": {
+        "text": "District Registrar (Registrar of Societies), Registration & Stamps Department",
+        "textHi": "जिला पंजीयक (सोसायटी पंजीयक), पंजीकरण और स्टांप विभाग",
+        "sourceUrl": "https://registration.telangana.gov.in/faqsSociety.htm",
+        "quote": "District Registrar and Registrar of Societies is competent authority to register."
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana e-STAMPS (Registration & Stamps Department)",
+          "labelHi": "तेलंगाना e-STAMPS (पंजीकरण और स्टांप विभाग)",
+          "url": "https://registration.telangana.gov.in/",
+          "sourceUrl": "https://registration.telangana.gov.in/",
+          "quote": "Payments here for non- registration services; For registration, payments must be made through Pre-Registration Modules."
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Hyderabad",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "GHMC trade licence online application",
+          "labelHi": "GHMC ट्रेड लाइसेंस ऑनलाइन आवेदन",
+          "url": "https://www.ghmc.gov.in/Trade.aspx",
+          "sourceUrl": "https://www.ghmc.gov.in/Trade.aspx",
+          "quote": "After Submission of the application, applicant has to pay Trade License fee through online payment gateway"
+        }
+      ],
+      "office": {
+        "text": "Greater Hyderabad Municipal Corporation (GHMC)",
+        "textHi": "ग्रेटर हैदराबाद नगर निगम (GHMC)",
+        "sourceUrl": "https://www.ghmc.gov.in/Trade.aspx",
+        "quote": "It is a License issued by the Local authority to run the listed business by the trader"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "GHMC trade licence dashboard: time limit under the Public Service Guarantee Act",
+        "basisHi": "GHMC ट्रेड लाइसेंस डैशबोर्ड: लोक सेवा गारंटी अधिनियम के तहत समय-सीमा",
+        "sourceUrl": "https://www.ghmc.gov.in/EODBReport.aspx",
+        "quote": "Time Limit prescribed as per the Public Service Guarantee Act | 1 Day |"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office (trust deed registration)",
+          "labelHi": "उप-पंजीयक कार्यालय (ट्रस्ट डीड पंजीकरण)",
+          "sourceUrl": "https://registration.telangana.gov.in/faqsSociety.htm",
+          "quote": "Trust deed can be registered in Office of the Sub Registrar |"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar, Registration & Stamps Department",
+        "textHi": "उप-पंजीयक, पंजीकरण और स्टांप विभाग",
+        "sourceUrl": "https://registration.telangana.gov.in/faqsSociety.htm",
+        "quote": "Trust deed can be registered in Office of the Sub Registrar |"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "office": {
+        "text": "Transport Department offices (RTO / unit offices headed by Motor Vehicle Inspector)",
+        "textHi": "परिवहन विभाग कार्यालय (RTO / इकाई कार्यालय, जिनके प्रमुख मोटर वाहन निरीक्षक होते हैं)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "Issue of Fitness Certificates, Issue of"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness for a motor vehicle (central CMV Rule 81 fee, same in every state)",
+          "coversHi": "मोटर वाहन के लिए फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (केंद्रीय CMV नियम 81 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-registration.html",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | 200/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "additional fee for each day of delay after the fitness certificate expires (central CMV Rule 81 fee, same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन का अतिरिक्त शुल्क (केंद्रीय CMV नियम 81 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-registration.html",
+          "quote": "Additional fee of fifty rupees (Rs.50/-) for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Transport Department: termination of hire purchase (online)",
+          "labelHi": "तेलंगाना परिवहन विभाग: किराया-खरीद की समाप्ति (ऑनलाइन)",
+          "url": "https://www.transport.telangana.gov.in/html/registration-hptermination.html",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/registration-hptermination.html",
+          "quote": "File an application online through Transport Department Portal Online Services for making an entry"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Telangana (district / RTO offices)",
+        "textHi": "परिवहन विभाग, तेलंगाना सरकार (जिला / RTO कार्यालय)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "registration of motor vehicles, grant of permits, etc."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Telangana Transport Department: permanent registration (online slot)",
+          "labelHi": "तेलंगाना परिवहन विभाग: स्थायी पंजीकरण (ऑनलाइन स्लॉट)",
+          "url": "https://www.transport.telangana.gov.in/html/registration-permanentregistration.html",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/registration-permanentregistration.html",
+          "quote": "File an application online through Transport Department Portal Online Services for registration of a Motor Vehicle in Form 20"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Telangana (district / RTO offices)",
+        "textHi": "परिवहन विभाग, तेलंगाना सरकार (जिला / RTO कार्यालय)",
+        "sourceUrl": "https://www.transport.telangana.gov.in/html/pdf/citizen-charter.pdf",
+        "quote": "registration of motor vehicles, grant of permits, etc."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee when the registration certificate is a smart card (central CMV Rule 81 fee, same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (केंद्रीय CMV नियम 81 शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://www.transport.telangana.gov.in/html/fees-registration.html",
+          "quote": "Additional fee of two hundred rupees shall be levied if the certificate of registration is a smart card type issued or renewed in Form 23A."
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Hyderabad",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MeeSeva: Hyderabad Metropolitan Water Supply & Sewerage Board (HMWSSB) new water connection",
+          "labelHi": "मीसेवा: हैदराबाद महानगर जलापूर्ति और सीवरेज बोर्ड (HMWSSB) नया जल कनेक्शन",
+          "url": "https://ts.meeseva.telangana.gov.in/",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/TSDeptPortal/UserInterface/Services.html",
+          "quote": "Application For New Water Connection"
+        }
+      ]
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Any District Registrar or Sub-Registrar office",
+          "labelHi": "कोई भी जिला पंजीयक या उप-पंजीयक कार्यालय",
+          "sourceUrl": "https://registration.telangana.gov.in/faqsRegistration.htm",
+          "quote": "It can be registered in any office of the District Registrar/Sub Registrar"
+        }
+      ],
+      "office": {
+        "text": "District Registrar / Sub-Registrar",
+        "textHi": "जिला निबंधक / उप-निबंधक",
+        "sourceUrl": "https://registration.telangana.gov.in/faqsRegistration.htm",
+        "quote": "It can be registered in any office of the District Registrar/Sub Registrar"
+      }
+    }
+  }
+}

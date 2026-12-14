@@ -1,0 +1,1241 @@
+{
+  "stateCode": "HR",
+  "name": {
+    "en": "Haryana",
+    "hi": "हरियाणा"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (arms licence services; Police page also names HarSamay)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (शस्त्र लाइसेंस सेवाएँ; पुलिस पृष्ठ पर HarSamay का भी नाम है)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=11590001",
+          "quote": "Registration of Renewal of Fresh Arms License"
+        }
+      ],
+      "office": {
+        "text": "Police Department (arms licensing branch of the district police; Police Commissioner/Joint Commissioner in commissionerates such as Gurugram)",
+        "textHi": "पुलिस विभाग (जिला पुलिस की शस्त्र लाइसेंस शाखा; गुरुग्राम जैसे आयुक्तालयों में पुलिस आयुक्त/संयुक्त आयुक्त)",
+        "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=11590001",
+        "quote": "LINE DEPARTMENT - Police Department"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (Birth Certificate)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (जन्म प्रमाणपत्र)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=9480012",
+          "quote": "Application For Birth Certificate Issuance"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Urban Local Bodies Department online services (Birth & Death Certificate, urban areas)",
+          "labelHi": "शहरी स्थानीय निकाय विभाग की ऑनलाइन सेवाएँ (जन्म और मृत्यु प्रमाणपत्र, शहरी क्षेत्र)",
+          "url": "https://ulbharyana.gov.in/501",
+          "sourceUrl": "https://ulbharyana.gov.in/501",
+          "quote": "Application for Birth and Death Certificate, Correction in Birth/Death Record, Delayed Birth/Death Registration, Inclusion of Child Name in Birth Record"
+        }
+      ],
+      "office": {
+        "text": "Health Services Department (line department on SARAL); registered with the local Registrar of Births and Deaths",
+        "textHi": "स्वास्थ्य सेवा विभाग (SARAL पर संबंधित विभाग); स्थानीय जन्म और मृत्यु पंजीयक के पास पंजीकृत",
+        "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=9480012",
+        "quote": "LINE DEPARTMENT - Health Services Department"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "one free copy of the certificate if taken at the time of registration (event reported within 21 days)",
+          "coversHi": "पंजीकरण के समय लेने पर प्रमाणपत्र की एक निशुल्क प्रति (घटना 21 दिन के भीतर सूचित की गई हो)",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "Free copy of the certificate can be obtained at the time."
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late fee for registering 21 to 30 days after the birth",
+          "coversHi": "जन्म के 21 से 30 दिन बाद पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "21-30 | 10/-"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "late fee for registering after 30 days and up to 1 year",
+          "coversHi": "30 दिन के बाद और 1 वर्ष तक पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "31- 1 year | 25/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for registering after 1 year",
+          "coversHi": "1 वर्ष के बाद पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": ">1 year | 50/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "adding the child's name after 1 year (free within 12 months of registration)",
+          "coversHi": "1 वर्ष के बाद बच्चे का नाम जोड़ना (पंजीकरण के 12 महीने के भीतर निशुल्क)",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "After 1 year (Name Addition) | 50/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "each extra certificate copy",
+          "coversHi": "प्रमाणपत्र की प्रत्येक अतिरिक्त प्रति",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "Certificate Copy per copy | 50/-"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Boiler Inspectorate, Haryana (application with challan fee)",
+          "labelHi": "बॉयलर निरीक्षणालय, हरियाणा (चालान शुल्क के साथ आवेदन)",
+          "sourceUrl": "https://haryanaindustries.gov.in/msme/site/faq",
+          "quote": "fee for registration through challan & ownership undertaking are to be submitted to Boiler Inspectorate."
+        }
+      ],
+      "office": {
+        "text": "Boiler Inspectorate, Haryana (Industries and Commerce Department)",
+        "textHi": "बॉयलर निरीक्षणालय, हरियाणा (उद्योग और वाणिज्य विभाग)",
+        "sourceUrl": "https://haryanaindustries.gov.in/msme/site/faq",
+        "quote": "fee for registration through challan & ownership undertaking are to be submitted to Boiler Inspectorate."
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Urban Local Bodies, Haryana (Commissioner of the Municipal Corporation, Executive Officer of the Council, Secretary of the Committee)",
+        "textHi": "शहरी स्थानीय निकाय विभाग, हरियाणा (नगर निगम आयुक्त, परिषद के कार्यकारी अधिकारी, समिति के सचिव)",
+        "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+        "quote": "Department of Urban Local Bodies, Haryana"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s31c6a0198177bfcc9bd93f6aab94aad3c/uploads/2025/02/202502141913316163.pdf",
+          "quote": "The Caste Certificate shall now be issued to eligible residents of Haryana based on PPN through the SARAL portal"
+        }
+      ],
+      "office": {
+        "text": "ADC-cum-DCRIO (Additional Deputy Commissioner-cum-District Citizen Resources Information Officer) of the district, or head of the department",
+        "textHi": "जिले के ADC-cum-DCRIO (अतिरिक्त उपायुक्त-सह-जिला नागरिक संसाधन सूचना अधिकारी), या विभाग प्रमुख",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s31c6a0198177bfcc9bd93f6aab94aad3c/uploads/2025/02/202502141913316163.pdf",
+        "quote": "facsimile signed by ADC-cum-DCRIO (Additional Deputy Commissioner-cum-District Citizen Resources"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Haryana Right to Service Act time limit, working days (Scheduled Caste and Backward Class certificates), as printed in the Revenue and Disaster Management Department RTI manual 2022-23; designated officer not shown there",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (अनुसूचित जाति और पिछड़ा वर्ग प्रमाणपत्र), जैसा राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23 में छपा है; वहाँ निर्दिष्ट अधिकारी नहीं दिखाया गया",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "15 Schedule caste certificate 7 Days 30 SARAL"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (the Police page also names the HarSamay portal and the JanSahayak app)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (पुलिस पृष्ठ पर HarSamay पोर्टल और JanSahayak ऐप का भी नाम है)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+          "quote": "Character Certificate | HarSamay, eSaral portals & JanSahayak App | 21 days | Rs. 50/-"
+        }
+      ],
+      "office": {
+        "text": "Haryana Police (district police, verification done by the police)",
+        "textHi": "हरियाणा पुलिस (जिला पुलिस, सत्यापन पुलिस द्वारा किया जाता है)",
+        "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+        "quote": "List of 29 Citizen Servies available on 'HarSamay24*7' Citizen Portal"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "character certificate fee, applied online",
+          "coversHi": "चरित्र प्रमाणपत्र शुल्क, ऑनलाइन आवेदन",
+          "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+          "quote": "Character Certificate | HarSamay, eSaral portals & JanSahayak App | 21 days | Rs. 50/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Haryana Police list of citizen services, 'Stipulated time as per RTS Act' column (days not stated as working or calendar)",
+        "basisHi": "हरियाणा पुलिस की नागरिक सेवा सूची, 'RTS अधिनियम के अनुसार निर्धारित समय' कॉलम (दिन कार्य दिवस हैं या कैलेंडर दिन, यह नहीं बताया गया)",
+        "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+        "quote": "Character Certificate | HarSamay, eSaral portals & JanSahayak App | 21 days | Rs. 50/-"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (birth and death certificates)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (जन्म और मृत्यु प्रमाणपत्र)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://rewari.gov.in/service/apply-for-death-certificate/",
+          "quote": "Visit : https://saralharyana.gov.in"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Urban Local Bodies Department online services (Birth & Death Certificate, urban areas)",
+          "labelHi": "शहरी स्थानीय निकाय विभाग की ऑनलाइन सेवाएँ (जन्म और मृत्यु प्रमाणपत्र, शहरी क्षेत्र)",
+          "url": "https://ulbharyana.gov.in/501",
+          "sourceUrl": "https://ulbharyana.gov.in/501",
+          "quote": "Application for Birth and Death Certificate, Correction in Birth/Death Record, Delayed Birth/Death Registration, Inclusion of Child Name in Birth Record"
+        }
+      ],
+      "office": {
+        "text": "Health Services Department; registered with the local Registrar of Births and Deaths (municipal body in towns)",
+        "textHi": "स्वास्थ्य सेवा विभाग; स्थानीय जन्म और मृत्यु पंजीयक के पास पंजीकृत (शहरों में नगर निकाय)",
+        "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+        "quote": "Registration of every birth and death is compulsory under these provisions."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "one free copy of the certificate if taken at the time of registration (event reported within 21 days)",
+          "coversHi": "पंजीकरण के समय लेने पर प्रमाणपत्र की एक निशुल्क प्रति (घटना 21 दिन के भीतर सूचित की गई हो)",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "Free copy of the certificate can be obtained at the time."
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late fee for registering 21 to 30 days after the death",
+          "coversHi": "मृत्यु के 21 से 30 दिन बाद पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "21-30 | 10/-"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "late fee for registering after 30 days and up to 1 year",
+          "coversHi": "30 दिन के बाद और 1 वर्ष तक पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "31- 1 year | 25/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for registering after 1 year",
+          "coversHi": "1 वर्ष के बाद पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": ">1 year | 50/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "each extra certificate copy",
+          "coversHi": "प्रमाणपत्र की प्रत्येक अतिरिक्त प्रति",
+          "sourceUrl": "https://haryanahealth.gov.in/service/civil-registration-system/",
+          "quote": "Certificate Copy per copy | 50/-"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Resident Certificate",
+      "localNameHi": "निवास प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (Revenue Department services)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (राजस्व विभाग की सेवाएँ)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+          "quote": "Services of Revenue and Disaster Department available on SARAL Portal , Web-Halris"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "REVENUE AND DISASTER MANAGEMENT DEPARTMENT, HARYANA, CHANDIGARH"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Haryana Right to Service Act time limit, working days (Resident Certificate), Revenue and Disaster Management Department RTI manual 2022-23",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (निवास प्रमाणपत्र), राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "22 Resident Certificate 7 Days 30 SARAL"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Haryana: Application for New Learner Licence",
+          "labelHi": "परिवहन सारथी, हरियाणा: नए लर्नर लाइसेंस के लिए आवेदन",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "quote": "Application for New Learner Licence"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Haryana: New Driving Licence",
+          "labelHi": "परिवहन सारथी, हरियाणा: नया ड्राइविंग लाइसेंस",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "quote": "New Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence issue, per class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test or repeat test, per class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग दक्षता टेस्ट या दोबारा टेस्ट, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "(for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Haryana: Services on DL (Renewal/Duplicate/AEDL/IDP/Others)",
+          "labelHi": "परिवहन सारथी, हरियाणा: DL पर सेवाएँ (नवीनीकरण/डुप्लीकेट/AEDL/IDP/अन्य)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period (same in every state)",
+          "coversHi": "अनुग्रह अवधि के बाद नवीनीकरण के लिए आवेदन (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "extra late fee for each year or part of a year after the grace period ends (same in every state)",
+          "coversHi": "अनुग्रह अवधि समाप्त होने के बाद प्रत्येक वर्ष या वर्ष के भाग के लिए अतिरिक्त विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Additional fee at the rate of Rupees One Thousand Only for delay of each year or part thereof"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Food and Drugs Administration Haryana (retail / wholesale drug licence notice)",
+          "labelHi": "खाद्य एवं औषधि प्रशासन हरियाणा (खुदरा / थोक दवा लाइसेंस सूचना)",
+          "url": "https://fdaharyana.gov.in/",
+          "sourceUrl": "https://fdaharyana.gov.in/",
+          "quote": "Visit the following website investharyana.in . HEPC Toll Free No. 18001802132"
+        }
+      ],
+      "office": {
+        "text": "Food and Drugs Administration, Haryana",
+        "textHi": "खाद्य एवं औषधि प्रशासन, हरियाणा",
+        "sourceUrl": "https://fdaharyana.gov.in/",
+        "quote": "Food and Drugs Administration, Haryana"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Haryana Employment Exchange portal (job seeker registration)",
+          "labelHi": "हरियाणा रोज़गार कार्यालय पोर्टल (नौकरी चाहने वाले का पंजीकरण)",
+          "url": "https://hrex.gov.in/",
+          "sourceUrl": "https://mahendragarh.gov.in/service/employment-exchange-registration/",
+          "quote": "Visit : http://www.hrex.gov.in"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Employment Office",
+          "labelHi": "जिला रोज़गार कार्यालय",
+          "sourceUrl": "https://mahendragarh.gov.in/service/employment-exchange-registration/",
+          "quote": "Registration of applicants and their placement, providing vocational guidance to job seekers"
+        }
+      ],
+      "office": {
+        "text": "District Employment Office / Employment Exchange, Employment Department",
+        "textHi": "जिला रोज़गार कार्यालय / रोज़गार कार्यालय, रोज़गार विभाग",
+        "sourceUrl": "https://mahendragarh.gov.in/service/employment-exchange-registration/",
+        "quote": "District Employment Office, Narnaul"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "employment exchange services for job seekers",
+          "coversHi": "नौकरी चाहने वालों के लिए रोज़गार कार्यालय की सेवाएँ",
+          "sourceUrl": "https://mahendragarh.gov.in/service/employment-exchange-registration/",
+          "quote": "The Employment Exchanges are rendering free services to employers as well as to job seekers."
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (Encumbrance Certificate)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (भार प्रमाणपत्र)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=18110001",
+          "quote": "Encumbrance Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Web-HALRIS / Jamabandi portal: Encumbrance Certificate (apply new, view status)",
+          "labelHi": "Web-HALRIS / जमाबंदी पोर्टल: भार प्रमाणपत्र (नया आवेदन, स्थिति देखें)",
+          "url": "https://jamabandi.nic.in/",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Encumbrance Certificate Procedure to obtain Encumbrance Certificate Apply New View Status"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Sub-Registrar office)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (उप-पंजीयक कार्यालय)",
+        "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=18110001",
+        "quote": "LINE DEPARTMENT - Revenue and Disaster Management Department"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Haryana Right to Service Act time limit, working days (Encumbrance certificate), Revenue and Disaster Management Department RTI manual 2022-23",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (भार प्रमाणपत्र), राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "44 Encumbrance certificate 7 Days"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate for Economically Weaker Sections (EWS)",
+      "localNameHi": "आर्थिक रूप से कमज़ोर वर्ग (EWS) के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (Revenue Department services)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (राजस्व विभाग की सेवाएँ)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+          "quote": "Services of Revenue and Disaster Department available on SARAL Portal , Web-Halris"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "REVENUE AND DISASTER MANAGEMENT DEPARTMENT, HARYANA, CHANDIGARH"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department Haryana: online factory registration, licence and renewal (Factories Act, 1948)",
+          "labelHi": "श्रम विभाग हरियाणा: ऑनलाइन कारखाना पंजीकरण, लाइसेंस और नवीनीकरण (कारखाना अधिनियम, 1948)",
+          "url": "https://hrylabour.gov.in/factory/factory/factory_terms",
+          "sourceUrl": "https://hrylabour.gov.in/factory/factory/factory_terms",
+          "quote": "Registration/Licensing/ Renewal under the Factories Act 1948"
+        }
+      ],
+      "office": {
+        "text": "Addl. Director-cum-Addl. Chief Inspector of Factories, Haryana (Labour Department)",
+        "textHi": "अपर निदेशक-सह-अपर मुख्य कारखाना निरीक्षक, हरियाणा (श्रम विभाग)",
+        "sourceUrl": "https://hrylabour.gov.in/content/rts",
+        "quote": "Addl. Director-cum-Addl. Chief Inspector of Factories, Haryana"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Haryana Right to Service Act, 2014 list on the Labour Department site (designated officer: Addl. Director-cum-Addl. Chief Inspector of Factories, Haryana); list undated",
+        "basisHi": "श्रम विभाग की साइट पर हरियाणा सेवा का अधिकार अधिनियम, 2014 की सूची (निर्दिष्ट अधिकारी: अपर निदेशक-सह-अपर मुख्य कारखाना निरीक्षक, हरियाणा); सूची पर तिथि नहीं है",
+        "sourceUrl": "https://hrylabour.gov.in/factory/factory/factory_terms",
+        "quote": "45 days (Pursuance to the provisions stipulated under section 6 of Factories Act, 1948"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (Revenue Department services)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (राजस्व विभाग की सेवाएँ)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+          "quote": "Services of Revenue and Disaster Department available on SARAL Portal , Web-Halris"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (issued with the ADC-cum-DCRIO facsimile signature under the PPN system)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (PPN प्रणाली के तहत ADC-cum-DCRIO के प्रतिरूप हस्ताक्षर सहित जारी)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "REVENUE AND DISASTER MANAGEMENT DEPARTMENT, HARYANA, CHANDIGARH"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Haryana Right to Service Act time limit, working days (Issue of income Certificate), Revenue and Disaster Management Department RTI manual 2022-23",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (आय प्रमाणपत्र जारी करना), राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "10 Issue of income Certificate 15 Days 30 SARAL"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Haryana: Apply for International Driving Permit (IDP)",
+          "labelHi": "परिवहन सारथी, हरियाणा: अंतरराष्ट्रीय ड्राइविंग परमिट (IDP) के लिए आवेदन",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Change of Land Use (CLU) permission",
+      "localNameHi": "भूमि उपयोग परिवर्तन (CLU) अनुमति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Town and Country Planning Department Haryana (CLU applications); the ULB Department also lists the service",
+          "labelHi": "नगर एवं ग्राम योजना विभाग हरियाणा (CLU आवेदन); ULB विभाग भी इस सेवा को सूचीबद्ध करता है",
+          "url": "https://tcpharyana.gov.in/",
+          "sourceUrl": "https://ulbharyana.gov.in/501",
+          "quote": "Change of land use permission for the units situated within various controlled areas of the State"
+        }
+      ],
+      "office": {
+        "text": "Director, Town and Country Planning Department (through the field and circle offices)",
+        "textHi": "निदेशक, नगर एवं ग्राम योजना विभाग (क्षेत्र और सर्कल कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://tcpharyana.gov.in/FunctionAndPolicy.html",
+        "quote": "is required to submit his application on prescribed form CLU-I to Director, as provide under rule 26-A"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Deed registration (Web-HALRIS)",
+      "localNameHi": "दस्तावेज़ पंजीकरण (Web-HALRIS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Web-HALRIS / Jamabandi portal: deed registration appointment",
+          "labelHi": "Web-HALRIS / जमाबंदी पोर्टल: दस्तावेज़ पंजीकरण की अपॉइंटमेंट",
+          "url": "https://jamabandi.nic.in/",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Property Registration Deed Registration Appointment"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar / Joint Sub-Registrar office where the property is situated",
+          "labelHi": "संपत्ति जिस क्षेत्र में स्थित है वहाँ का उप-पंजीयक / संयुक्त उप-पंजीयक कार्यालय",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "The document has to be presented before the concerned Sub-Registrar/Joint Sub Registrar in whose jurisdiction the property is situated."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar / Joint Sub-Registrar of the area where the property is situated (Revenue Department)",
+        "textHi": "संपत्ति जिस क्षेत्र में स्थित है वहाँ का उप-पंजीयक / संयुक्त उप-पंजीयक (राजस्व विभाग)",
+        "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+        "quote": "The document has to be presented before the concerned Sub-Registrar/Joint Sub Registrar in whose jurisdiction the property is situated."
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage Registration (Haryana Compulsory Registration of Marriages Act, 2008)",
+      "localNameHi": "विवाह पंजीकरण (हरियाणा विवाह अनिवार्य पंजीकरण अधिनियम, 2008)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (the ULB Department also links its Marriage Registration service)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (ULB विभाग अपनी विवाह पंजीकरण सेवा का लिंक भी देता है)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://ulbharyana.gov.in/501",
+          "quote": "Apply for Registration of Marriage or tracking of marriage application"
+        }
+      ],
+      "office": {
+        "text": "Urban Local Bodies Department (registration in towns)",
+        "textHi": "शहरी स्थानीय निकाय विभाग (शहरों में पंजीकरण)",
+        "sourceUrl": "https://ulbharyana.gov.in/Website/DynamicUploadContent/CONTENTFILES/435c34de-a050-4302-9dad-ecd0e05811ad.pdf",
+        "quote": "Registration of Marriage in Urban Local Bodies is being carried out under The Haryana Compulsory"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Mines and Geology Department Haryana: mining leases and forms",
+          "labelHi": "खान और भूविज्ञान विभाग हरियाणा: खनन पट्टे और फ़ॉर्म",
+          "url": "https://minesharyana.gov.in/en/mineral-concession/mining-leases",
+          "sourceUrl": "https://minesharyana.gov.in/en/mineral-concession/mining-leases",
+          "quote": "Major Mineral (Now Minor Mineral) Mining leases granted on application"
+        }
+      ],
+      "office": {
+        "text": "Mines and Geology Department, Government of Haryana",
+        "textHi": "खान और भूविज्ञान विभाग, हरियाणा सरकार",
+        "sourceUrl": "https://minesharyana.gov.in/en/mineral-concession/mining-leases",
+        "quote": "Mines and Geology Department , Government of Haryana , India"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "localName": "Change of Name (Haryana Government Gazette)",
+      "localNameHi": "नाम परिवर्तन (हरियाणा सरकार राजपत्र)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Haryana eGazette (Printing and Stationery Department)",
+          "labelHi": "हरियाणा eGazette (मुद्रण और लेखन सामग्री विभाग)",
+          "url": "https://egazetteharyana.gov.in/",
+          "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=8470006",
+          "quote": "The URL at which more information about service are available : http://www.egazetteharyana.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Printing and Stationery Department",
+        "textHi": "मुद्रण और लेखन सामग्री विभाग",
+        "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=8470006",
+        "quote": "LINE DEPARTMENT - Printing and Stationery Department"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Other Backward Class Certificate (also Backward Class Certificate)",
+      "localNameHi": "अन्य पिछड़ा वर्ग प्रमाणपत्र (पिछड़ा वर्ग प्रमाणपत्र भी)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s31c6a0198177bfcc9bd93f6aab94aad3c/uploads/2025/02/202502141913316163.pdf",
+          "quote": "The Caste Certificate shall now be issued to eligible residents of Haryana based on PPN through the SARAL portal"
+        }
+      ],
+      "office": {
+        "text": "ADC-cum-DCRIO (Additional Deputy Commissioner-cum-District Citizen Resources Information Officer) of the district",
+        "textHi": "जिले के ADC-cum-DCRIO (अतिरिक्त उपायुक्त-सह-जिला नागरिक संसाधन सूचना अधिकारी)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s31c6a0198177bfcc9bd93f6aab94aad3c/uploads/2025/02/202502141913316163.pdf",
+        "quote": "facsimile signed by ADC-cum-DCRIO (Additional Deputy Commissioner-cum-District Citizen Resources"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Haryana Right to Service Act time limit, working days (Other backward Class Certificate), Revenue and Disaster Management Department RTI manual 2022-23",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (अन्य पिछड़ा वर्ग प्रमाणपत्र), राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "17 Other backward Class Certificate 7 Days 30 SARAL"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "localName": "Occupation Certificate",
+      "localNameHi": "अधिभोग प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Concerned Municipality",
+          "labelHi": "संबंधित नगरपालिका",
+          "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+          "quote": "Submit application in the concerned Municipality"
+        }
+      ],
+      "office": {
+        "text": "Commissioner of the Municipal Corporation (first officer); Director Urban Local Bodies for some CLU sites",
+        "textHi": "नगर निगम आयुक्त (पहले अधिकारी); कुछ CLU स्थलों के लिए शहरी स्थानीय निकाय निदेशक",
+        "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+        "quote": "Commissioner in case of Municipal Corporation"
+      },
+      "timeLimit": {
+        "days": 18,
+        "basis": "working days, ULB consolidated RTS list (updated up to 24.02.2023), items 35 to 37, counted from receipt of complete documents",
+        "basisHi": "कार्य दिवस, ULB समेकित RTS सूची (24.02.2023 तक अद्यतन), क्रम 35 से 37, पूरे दस्तावेज़ मिलने से गिने गए",
+        "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+        "quote": "18 Days from receipt of complete documents"
+      }
+    },
+    "PNG_CONNECTION": {
+      "scope": "VARIES",
+      "office": {
+        "text": "City gas distribution company authorised for the area; for example Haryana City Gas Distribution Limited for Gurugram-2",
+        "textHi": "क्षेत्र के लिए अधिकृत सिटी गैस वितरण कंपनी; उदाहरण के लिए गुरुग्राम-2 के लिए हरियाणा सिटी गैस डिस्ट्रीब्यूशन लिमिटेड",
+        "sourceUrl": "https://pngrb.gov.in/eng-web/emergency-customer-care-number.html",
+        "quote": "Gurugram-2 | Haryana City Gas Distribution Limited"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (the Police page also names the HarSamay portal and the JanSahayak app)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (पुलिस पृष्ठ पर HarSamay पोर्टल और JanSahayak ऐप का भी नाम है)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+          "quote": "Police Clearance Certificate | HarSamay, eSaral portals & JanSahayak App | 21 days | Rs. 50/-"
+        }
+      ],
+      "office": {
+        "text": "Haryana Police (district police)",
+        "textHi": "हरियाणा पुलिस (जिला पुलिस)",
+        "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+        "quote": "List of 29 Citizen Servies available on 'HarSamay24*7' Citizen Portal"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "police clearance certificate fee, applied online",
+          "coversHi": "पुलिस क्लीयरेंस प्रमाणपत्र शुल्क, ऑनलाइन आवेदन",
+          "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+          "quote": "Police Clearance Certificate | HarSamay, eSaral portals & JanSahayak App | 21 days | Rs. 50/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Haryana Police list of citizen services, 'Stipulated time as per RTS Act' column (days not stated as working or calendar)",
+        "basisHi": "हरियाणा पुलिस की नागरिक सेवा सूची, 'RTS अधिनियम के अनुसार निर्धारित समय' कॉलम (दिन कार्य दिवस हैं या कैलेंडर दिन, यह नहीं बताया गया)",
+        "sourceUrl": "https://www.haryanapolice.gov.in/RTI/rtipart1",
+        "quote": "Police Clearance Certificate | HarSamay, eSaral portals & JanSahayak App | 21 days | Rs. 50/-"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Web-HALRIS deed registration appointment (for registering a power of attorney)",
+          "labelHi": "Web-HALRIS दस्तावेज़ पंजीकरण अपॉइंटमेंट (पावर ऑफ अटॉर्नी के पंजीकरण के लिए)",
+          "url": "https://jamabandi.nic.in/",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Property Registration Deed Registration Appointment"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar / Joint Sub-Registrar (Revenue Department)",
+        "textHi": "उप-पंजीयक / संयुक्त उप-पंजीयक (राजस्व विभाग)",
+        "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+        "quote": "Q9. Is a power of attorney compulsorily registerable document?"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Mutation (intkal)",
+      "localNameHi": "नामांतरण (इंतकाल)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Web-HALRIS / Jamabandi portal: check mutation of deed, raise objection, track status",
+          "labelHi": "Web-HALRIS / जमाबंदी पोर्टल: दस्तावेज़ का नामांतरण देखें, आपत्ति दर्ज करें, स्थिति ट्रैक करें",
+          "url": "https://jamabandi.nic.in/",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Check Mutation of Deed and Raise Objection"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (tehsil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "REVENUE AND DISASTER MANAGEMENT DEPARTMENT, HARYANA, CHANDIGARH"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Haryana Right to Service Act time limit, working days (attestation of uncontested mutations only), Revenue and Disaster Management Department RTI manual 2022-23",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (केवल निर्विवाद नामांतरण का सत्यापन), राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "8 Attestation of uncontested 30 Days"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://haryanafood.gov.in/",
+          "quote": "To avail any scheme or service, Please visit Antyodaya SARAL"
+        }
+      ],
+      "office": {
+        "text": "Food, Civil Supplies and Consumer Affairs Department (District Food and Supplies Controller)",
+        "textHi": "खाद्य, नागरिक आपूर्ति और उपभोक्ता मामले विभाग (जिला खाद्य एवं आपूर्ति नियंत्रक)",
+        "sourceUrl": "https://haryanafood.gov.in/",
+        "quote": "Enforcement of National Food Security Act, 2013 and operation of Public Distribution System (PDS)"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): vehicle services (choose Haryana)",
+          "labelHi": "वाहन (परिवहन): वाहन सेवाएँ (हरियाणा चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "quote": "Choose option to avail Services"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Haryana Real Estate Regulatory Authority (Panchkula and Gurugram)",
+          "labelHi": "हरियाणा रियल एस्टेट विनियामक प्राधिकरण (पंचकूला और गुरुग्राम)",
+          "url": "https://haryanarera.gov.in/",
+          "sourceUrl": "https://haryanarera.gov.in/",
+          "quote": "Haryana Real Estate Regulatory Authority"
+        }
+      ],
+      "office": {
+        "text": "HRERA Gurugram (Gurugram district) or HRERA Panchkula (rest of the state)",
+        "textHi": "HRERA गुरुग्राम (गुरुग्राम जिला) या HRERA पंचकूला (राज्य का शेष भाग)",
+        "sourceUrl": "https://haryanarera.gov.in/",
+        "quote": "one for the district Gurugram and another for rest of the State"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Caste Certificate",
+      "localNameHi": "अनुसूचित जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s31c6a0198177bfcc9bd93f6aab94aad3c/uploads/2025/02/202502141913316163.pdf",
+          "quote": "The Caste Certificate shall now be issued to eligible residents of Haryana based on PPN through the SARAL portal"
+        }
+      ],
+      "office": {
+        "text": "ADC-cum-DCRIO (Additional Deputy Commissioner-cum-District Citizen Resources Information Officer) of the district",
+        "textHi": "जिले के ADC-cum-DCRIO (अतिरिक्त उपायुक्त-सह-जिला नागरिक संसाधन सूचना अधिकारी)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s31c6a0198177bfcc9bd93f6aab94aad3c/uploads/2025/02/202502141913316163.pdf",
+        "quote": "facsimile signed by ADC-cum-DCRIO (Additional Deputy Commissioner-cum-District Citizen Resources"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Haryana Right to Service Act time limit, working days (Schedule caste certificate), Revenue and Disaster Management Department RTI manual 2022-23",
+        "basisHi": "हरियाणा सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस (अनुसूचित जाति प्रमाणपत्र), राजस्व और आपदा प्रबंधन विभाग की RTI पुस्तिका 2022-23",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2024/10/202410211194807692.pdf",
+        "quote": "15 Schedule caste certificate 7 Days 30 SARAL"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Identity Card",
+      "localNameHi": "वरिष्ठ नागरिक पहचान पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana portal (new or duplicate senior citizen identity card)",
+          "labelHi": "अंत्योदय SARAL हरियाणा पोर्टल (नया या डुप्लीकेट वरिष्ठ नागरिक पहचान पत्र)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=12720009",
+          "quote": "Issuance of New or Duplicate senior citizen identity card"
+        }
+      ],
+      "office": {
+        "text": "Social Justice and Empowerment Department",
+        "textHi": "सामाजिक न्याय और अधिकारिता विभाग",
+        "sourceUrl": "https://saralharyana.gov.in/getServiceDesc.html?serviceId=12720009",
+        "quote": "LINE DEPARTMENT - Social Justice & Empowerment"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Labour Inspector of the area (Labour Department Haryana)",
+          "labelHi": "क्षेत्र का श्रम निरीक्षक (श्रम विभाग हरियाणा)",
+          "sourceUrl": "https://hrylabour.gov.in/content/rts",
+          "quote": "Labour Inspector"
+        }
+      ],
+      "office": {
+        "text": "Labour Inspector (designated officer), Labour Department Haryana",
+        "textHi": "श्रम निरीक्षक (निर्दिष्ट अधिकारी), श्रम विभाग हरियाणा",
+        "sourceUrl": "https://hrylabour.gov.in/content/rts",
+        "quote": "Labour Inspector"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Haryana Right to Service Act, 2014 list on the Labour Department site (designated officer: Labour Inspector); list undated",
+        "basisHi": "श्रम विभाग की साइट पर हरियाणा सेवा का अधिकार अधिनियम, 2014 की सूची (निर्दिष्ट अधिकारी: श्रम निरीक्षक); सूची पर तिथि नहीं है",
+        "sourceUrl": "https://hrylabour.gov.in/content/rts",
+        "quote": "Shop Registration under Haryana Shops and Commercial Establishment Act, 1958 (Punjab Act 15 of 1958) | 1 day"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Registration under the Haryana Registration and Regulation of Societies Act, 2012",
+      "localNameHi": "हरियाणा सोसायटी पंजीकरण और विनियमन अधिनियम, 2012 के तहत पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Registrar of the district (Form II)",
+          "labelHi": "जिले के जिला पंजीयक (Form II)",
+          "sourceUrl": "https://haryanaindustries.gov.in/themes/backend/uploads/Societies_Rules_English-merged.pdf",
+          "quote": "An application for the registration of a Society under sub section (2) of section 8 of the"
+        }
+      ],
+      "office": {
+        "text": "District Registrar concerned",
+        "textHi": "संबंधित जिला पंजीयक",
+        "sourceUrl": "https://haryanaindustries.gov.in/themes/backend/uploads/Societies_Rules_English-merged.pdf",
+        "quote": "An application for the registration of a Society under sub section (2) of section 8 of the"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "localName": "Stamp duty on sale deed",
+      "localNameHi": "बिक्री विलेख पर स्टांप शुल्क",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Web-HALRIS stamp duty and registration fee calculator",
+          "labelHi": "Web-HALRIS स्टांप शुल्क और पंजीकरण शुल्क कैलकुलेटर",
+          "url": "https://jamabandi.nic.in/",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Stamp Duty and Registration Fees Stamp Duty Calculator Collector Rates"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Stamp papers from treasuries, sub-treasuries or stamp vendors",
+          "labelHi": "कोषागार, उप-कोषागार या स्टांप विक्रेताओं से स्टांप पेपर",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Stamps of different kinds are made available in all the Government Treasuries and Sub Treasuries"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar / Joint Sub-Registrar (Revenue Department)",
+        "textHi": "उप-पंजीयक / संयुक्त उप-पंजीयक (राजस्व विभाग)",
+        "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+        "quote": "Purchaser has to pay stamp duty on sale/conveyance deeds."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty on sale/conveyance deeds, rural areas",
+          "coversHi": "बिक्री/हस्तांतरण विलेख पर स्टांप शुल्क, ग्रामीण क्षेत्र",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "(i) @ 5% in Rural areas and @ 7% in urban areas."
+        },
+        {
+          "amount": 7,
+          "unit": "percent",
+          "covers": "stamp duty on sale/conveyance deeds, urban areas",
+          "coversHi": "बिक्री/हस्तांतरण विलेख पर स्टांप शुल्क, शहरी क्षेत्र",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "(i) @ 5% in Rural areas and @ 7% in urban areas."
+        },
+        {
+          "amount": 3,
+          "unit": "percent",
+          "covers": "stamp duty if the sale is in favour of a woman, rural areas",
+          "coversHi": "बिक्री महिला के पक्ष में होने पर स्टांप शुल्क, ग्रामीण क्षेत्र",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "(iii) @ 3% in Rural areas and @ 5% in urban areas."
+        },
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty if the sale is in favour of a woman, urban areas",
+          "coversHi": "बिक्री महिला के पक्ष में होने पर स्टांप शुल्क, शहरी क्षेत्र",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "(iii) @ 3% in Rural areas and @ 5% in urban areas."
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Antyodaya SARAL Haryana (all urban local bodies, Department of Urban Local Bodies)",
+          "labelHi": "अंत्योदय SARAL हरियाणा (सभी शहरी स्थानीय निकाय, शहरी स्थानीय निकाय विभाग)",
+          "url": "https://saralharyana.gov.in/",
+          "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+          "quote": "Issue of trade license"
+        }
+      ],
+      "office": {
+        "text": "Zonal Taxation Officer (Municipal Corporations Gurugram and Faridabad); Joint Commissioner and Commissioner are appeal levels",
+        "textHi": "ज़ोनल कर अधिकारी (नगर निगम गुरुग्राम और फरीदाबाद); संयुक्त आयुक्त और आयुक्त अपील के स्तर हैं",
+        "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+        "quote": "Zonal Taxation Officer in case of Municipal Corporations, Gurugram and Faridabad."
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "working days, consolidated list of services notified under the Haryana Right to Service Act, 2014 (Dept of Urban Local Bodies, updated up to 24.02.2023); designated officer Zonal Taxation Officer",
+        "basisHi": "कार्य दिवस, हरियाणा सेवा का अधिकार अधिनियम, 2014 के तहत अधिसूचित सेवाओं की समेकित सूची (शहरी स्थानीय निकाय विभाग, 24.02.2023 तक अद्यतन); निर्दिष्ट अधिकारी ज़ोनल कर अधिकारी",
+        "sourceUrl": "https://www.ulbharyana.gov.in/TestingUlbWebsite/RightToService",
+        "quote": "Issue of trade license | 15 days"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Trade Unions, Labour Department, 30 Bays Building, Sector 17, Chandigarh",
+          "labelHi": "ट्रेड यूनियन पंजीयक, श्रम विभाग, 30 बेज़ बिल्डिंग, सेक्टर 17, चंडीगढ़",
+          "sourceUrl": "https://hrylabour.gov.in/content/trade_union",
+          "quote": "30 Bays Building, Ist Floor, Sector-17 Chandigarh in Form-A(TU)"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner, Haryana (Registrar of Trade Unions)",
+        "textHi": "श्रम आयुक्त, हरियाणा (ट्रेड यूनियन पंजीयक)",
+        "sourceUrl": "https://hrylabour.gov.in/content/trade_union",
+        "quote": "The Labour Commissioner, Haryana is appointed by the State Government as Registrar of Trade unions"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): vehicle services (choose Haryana)",
+          "labelHi": "वाहन (परिवहन): वाहन सेवाएँ (हरियाणा चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "quote": "Choose option to avail Services"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day after the fitness certificate expires (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद प्रत्येक दिन के लिए विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Rupees Fifty Only for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): vehicle services (choose Haryana)",
+          "labelHi": "वाहन (परिवहन): वाहन सेवाएँ (हरियाणा चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "quote": "Choose option to avail Services"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan): Apply For New Registration (choose Haryana)",
+          "labelHi": "वाहन (परिवहन): नए पंजीकरण के लिए आवेदन (हरियाणा चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "quote": "Apply For New Registration"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Haryana (through the Regional / Sub-Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, हरियाणा सरकार (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालयों के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HR",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF HARYANA"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, motorcycle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, मोटर साइकिल (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, three-wheeler / quadricycle / light motor vehicle, non-transport (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, तिपहिया / चौपहिया हल्का / हल्का मोटर वाहन, गैर-परिवहन (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Public Health Engineering Department citizen services portal: apply new water/sewer connection",
+          "labelHi": "जन स्वास्थ्य अभियांत्रिकी विभाग नागरिक सेवा पोर्टल: नया जल/सीवर कनेक्शन के लिए आवेदन",
+          "url": "https://services.phedharyana.gov.in/",
+          "sourceUrl": "https://services.phedharyana.gov.in/",
+          "quote": "Apply New Water/Sewer Connection"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Urban Local Bodies Department online services: water and sewer connection (Municipal Corporations only)",
+          "labelHi": "शहरी स्थानीय निकाय विभाग की ऑनलाइन सेवाएँ: जल और सीवर कनेक्शन (केवल नगर निगम)",
+          "url": "https://ulbharyana.gov.in/501",
+          "sourceUrl": "https://ulbharyana.gov.in/501",
+          "quote": "Water Supply & Sewerage Connection (Applicable in Municipal Corporation, Faridabad, Sonipat, Panipat and Karnal only)"
+        }
+      ],
+      "office": {
+        "text": "Sub Divisional Engineer, Public Health Engineering Department",
+        "textHi": "उप-मंडल अभियंता, जन स्वास्थ्य अभियांत्रिकी विभाग",
+        "sourceUrl": "https://phedharyana.gov.in/Documents/CITIZEN%20CHARTER.pdf",
+        "quote": "Authority for sanctioning private connections water Sub Divisional Engineer"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Any Registrar or Sub-Registrar",
+          "labelHi": "कोई भी पंजीयक या उप-पंजीयक",
+          "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+          "quote": "Wills can be presented at any time before any Registrar or Sub Registrar by the testator"
+        }
+      ],
+      "office": {
+        "text": "Registrar / Sub-Registrar (Revenue Department)",
+        "textHi": "पंजीयक / उप-पंजीयक (राजस्व विभाग)",
+        "sourceUrl": "https://jamabandi.nic.in/DefaultPages/FAQS",
+        "quote": "Wills can be presented at any time before any Registrar or Sub Registrar by the testator"
+      }
+    }
+  }
+}

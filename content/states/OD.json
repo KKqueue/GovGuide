@@ -1,0 +1,1343 @@
+{
+  "stateCode": "OD",
+  "name": {
+    "en": "Odisha",
+    "hi": "ओडिशा"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha Excise Directorate eAbkari portal",
+          "labelHi": "ओडिशा आबकारी निदेशालय eAbkari पोर्टल",
+          "url": "https://stateexcise.odisha.gov.in/CommonUser/ModuleStructure.aspx",
+          "sourceUrl": "https://stateexcise.odisha.gov.in/CommonUser/ModuleStructure.aspx",
+          "quote": "URL- http://stateexcise.odisha.gov.in/UserLogIn/Login.aspx"
+        }
+      ],
+      "office": {
+        "text": "Collector of the district (retail liquor licences); Excise Commissioner and State Government sanction for new IMFL 'ON' shops",
+        "textHi": "जिला कलेक्टर (खुदरा शराब लाइसेंस); नई IMFL 'ON' दुकानों के लिए आबकारी आयुक्त और राज्य सरकार की मंज़ूरी",
+        "sourceUrl": "https://stateexcise.odisha.gov.in/CommonUser/ModuleStructure.aspx",
+        "quote": "Renewal licenses of all types of excise retail shops are issued by the concerned Collector as per the"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Birth and Death Odisha portal",
+          "labelHi": "जन्म और मृत्यु ओडिशा पोर्टल",
+          "url": "https://www.birthdeath.odisha.gov.in/",
+          "sourceUrl": "https://khordha.odisha.gov.in/en/more/servicesbirth-and-death-certificate-4",
+          "quote": "Visit : https://www.birthdeath.odisha.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Respective Municipality Office (urban); in Bhubaneswar the City Health Officer is the Registrar",
+        "textHi": "संबंधित नगरपालिका कार्यालय (शहरी); भुवनेश्वर में शहर स्वास्थ्य अधिकारी पंजीयक है",
+        "sourceUrl": "https://khordha.odisha.gov.in/en/more/servicesbirth-and-death-certificate-4",
+        "quote": "Location : Respective Municipality Office"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PAReSHRAM portal, 'Registration/ Renewal of boiler under the Boilers Act, 1923'",
+          "labelHi": "PAReSHRAM पोर्टल, 'बॉयलर अधिनियम, 1923 के तहत बॉयलर का पंजीकरण/नवीनीकरण'",
+          "url": "https://pareshram-labour.odisha.gov.in/",
+          "sourceUrl": "https://pareshram-labour.odisha.gov.in/",
+          "quote": "Registration/ Renewal of boiler under the Boilers Act, 1923"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Factories & Boilers, Labour & ESI Department",
+        "textHi": "कारखाना और बॉयलर निदेशालय, श्रम और ESI विभाग",
+        "sourceUrl": "https://pareshram-labour.odisha.gov.in/",
+        "quote": "Directorate of Factories & Boilers"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Bhubaneswar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bhubaneswar Municipal Corporation: BPAS-Online (Citizen)",
+          "labelHi": "भुवनेश्वर नगर निगम: BPAS-ऑनलाइन (नागरिक)",
+          "url": "https://www.bmc.gov.in/",
+          "sourceUrl": "https://www.bmc.gov.in/",
+          "quote": "BPAS-Online (Citizen)"
+        }
+      ],
+      "office": {
+        "text": "Bhubaneswar Municipal Corporation, BMC - ICOMC Tower, Unit-IX, Janpath, Bhubaneswar",
+        "textHi": "भुवनेश्वर नगर निगम, BMC - ICOMC टावर, यूनिट-IX, जनपथ, भुवनेश्वर",
+        "sourceUrl": "https://www.bmc.gov.in/services/e-services",
+        "quote": "Bhubaneswar Municipal Corporation, BMC - ICOMC Tower, Unit-IX, In front of Satya Nagar Kali Temple on Janpath"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Scheduled Caste, Scheduled Tribe, OBC and SEBC certificates",
+      "localNameHi": "अनुसूचित जाति, अनुसूचित जनजाति, OBC और SEBC प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge for SC, ST, OBC and SEBC certificates (no fee)",
+          "coversHi": "SC, ST, OBC और SEBC प्रमाणपत्रों के लिए सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "SC Certificate | Procedure in PDF | No Fee | 15 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Odisha Right to Public Services Act time limit, working days, e-District Odisha service page (undated), SC, ST, OBC and SEBC alike",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, e-District ओडिशा सेवा पृष्ठ (बिना तिथि), SC, ST, OBC और SEBC सभी के लिए समान",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 15 working days the service will be delivered."
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha Police Citizen Portal - Character Certificate Request",
+          "labelHi": "ओडिशा पुलिस नागरिक पोर्टल - चरित्र प्रमाणपत्र अनुरोध",
+          "url": "https://citizenportal-op.gov.in/citizen/AboutCharacterCertificate.aspx",
+          "sourceUrl": "https://citizenportal-op.gov.in/citizen/AboutCharacterCertificate.aspx",
+          "quote": "Request for Character Certificate is among one of the citizen services provided by Odisha Police under CCTNS Project."
+        }
+      ],
+      "office": {
+        "text": "Odisha Police (State Crime Records Bureau citizen portal)",
+        "textHi": "ओडिशा पुलिस (राज्य अपराध रिकॉर्ड ब्यूरो नागरिक पोर्टल)",
+        "sourceUrl": "https://citizenportal-op.gov.in/citizen/AboutCharacterCertificate.aspx",
+        "quote": "Government of Odisha, Home Dept., Odisha Police, State Crime Records Bureau"
+      }
+    },
+    "CINEMA_LICENSE": {
+      "scope": "CITY:Bhubaneswar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-ABEDAN, Commissionerate Police Bhubaneswar-Cuttack: cinema hall licence",
+          "labelHi": "e-ABEDAN, आयुक्तालय पुलिस भुवनेश्वर-कटक: सिनेमा हॉल लाइसेंस",
+          "url": "https://eabedan-cpbbsrctc.odisha.gov.in/CinemaHall/CinemaHallInstruction",
+          "sourceUrl": "https://eabedan-cpbbsrctc.odisha.gov.in/CinemaHall/CinemaHallInstruction",
+          "quote": "STEP 1: Apply Permission For Cinema Hall Licence"
+        }
+      ],
+      "office": {
+        "text": "Commissionerate Police, Bhubaneswar-Cuttack (licensing authority for the twin city area)",
+        "textHi": "आयुक्तालय पुलिस, भुवनेश्वर-कटक (जुड़वाँ शहर क्षेत्र के लिए लाइसेंसिंग प्राधिकारी)",
+        "sourceUrl": "https://eabedan-cpbbsrctc.odisha.gov.in/CinemaHall/CinemaHallInstruction",
+        "quote": "Commissionerate Police Bhubaneswar, Cuttack - Odisha"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registrar of Cooperative Societies, Odisha: Cooperative Societies Registration",
+          "labelHi": "सहकारी समिति पंजीयक, ओडिशा: सहकारी समिति पंजीकरण",
+          "url": "https://rcs.odisha.gov.in/",
+          "sourceUrl": "https://rcs.odisha.gov.in/",
+          "quote": "Cooperative Societies Registration"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Cooperative Societies, Odisha, Bhubaneswar",
+        "textHi": "सहकारी समिति पंजीयक, ओडिशा, भुवनेश्वर",
+        "sourceUrl": "https://rcs.odisha.gov.in/",
+        "quote": "Registrar of Cooperative Societies, Odisha"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Birth and Death Odisha portal",
+          "labelHi": "जन्म और मृत्यु ओडिशा पोर्टल",
+          "url": "https://www.birthdeath.odisha.gov.in/",
+          "sourceUrl": "https://khordha.odisha.gov.in/en/more/servicesbirth-and-death-certificate-4",
+          "quote": "Visit : https://www.birthdeath.odisha.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Respective Municipality Office (urban); in Bhubaneswar the City Health Officer is the Registrar",
+        "textHi": "संबंधित नगरपालिका कार्यालय (शहरी); भुवनेश्वर में शहर स्वास्थ्य अधिकारी पंजीयक है",
+        "sourceUrl": "https://khordha.odisha.gov.in/en/more/servicesbirth-and-death-certificate-4",
+        "quote": "Location : Respective Municipality Office"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Resident Certificate",
+      "localNameHi": "निवास प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge (no fee)",
+          "coversHi": "सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "Resident Certificate | Procedure in PDF | No Fee | 10 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Odisha Right to Public Services Act time limit, working days, as shown on the e-District Odisha service page (undated); first officer is the Designated Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, जैसा e-District ओडिशा सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है; पहला अधिकारी निर्दिष्ट अधिकारी है",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 10 working days the service will be delivered."
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, state Odisha (Odisha Motor Vehicle Department guide)",
+          "labelHi": "परिवहन सारथी, राज्य ओडिशा (ओडिशा मोटर वाहन विभाग मार्गदर्शिका)",
+          "url": "https://parivahan.gov.in/parivahan/",
+          "sourceUrl": "https://odishatransport.gov.in/content/Issuance-of-Driving-License/1",
+          "quote": "Application Through Online https://parivahan.gov.in/parivahan/"
+        }
+      ],
+      "office": {
+        "text": "MVI / Addl. RTO / RTO (Odisha Motor Vehicle Department)",
+        "textHi": "MVI / अपर RTO / RTO (ओडिशा मोटर वाहन विभाग)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "8. Issue of Driving License 5 days MVI / Addl. RTO / RTO RTO / Sub-Collector"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state); the driving test fee is separate",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान); ड्राइविंग टेस्ट शुल्क अलग है",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "4 | Issue of a driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test, for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग योग्यता परीक्षा, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "3 | For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 5,
+        "basis": "Odisha Right to Public Services Act notified services list (Commerce & Transport Department), published on ortpsa.odisha.gov.in; first officer MVI / Addl. RTO / RTO; 5 days counted after passing the test",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की अधिसूचित सेवा सूची (वाणिज्य और परिवहन विभाग), ortpsa.odisha.gov.in पर प्रकाशित; पहला अधिकारी MVI / अपर RTO / RTO; टेस्ट पास करने के बाद 5 दिन गिने जाते हैं",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "8. Issue of Driving License 5 days MVI / Addl. RTO / RTO RTO / Sub-Collector"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, state Odisha (Odisha Motor Vehicle Department guide)",
+          "labelHi": "परिवहन सारथी, राज्य ओडिशा (ओडिशा मोटर वाहन विभाग मार्गदर्शिका)",
+          "url": "https://parivahan.gov.in/parivahan/",
+          "sourceUrl": "https://odishatransport.gov.in/content/Renewal-of-DL/1",
+          "quote": "Application Through Online https://parivahan.gov.in/parivahan/"
+        }
+      ],
+      "office": {
+        "text": "MVI / Addl. RTO / RTO (Odisha Motor Vehicle Department)",
+        "textHi": "MVI / अपर RTO / RTO (ओडिशा मोटर वाहन विभाग)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "9. Renewal of Driving License 5 days"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of a driving licence (same in every state); late renewal after the grace period costs more",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान); अनुग्रह अवधि के बाद देर से नवीनीकरण में अधिक शुल्क लगता है",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "8 | Renewal of driving licence | Rs. 200.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 5,
+        "basis": "Odisha Right to Public Services Act notified services list (Commerce & Transport Department), published on ortpsa.odisha.gov.in; first officer MVI / Addl. RTO / RTO",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की अधिसूचित सेवा सूची (वाणिज्य और परिवहन विभाग), ortpsa.odisha.gov.in पर प्रकाशित; पहला अधिकारी MVI / अपर RTO / RTO",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "9. Renewal of Driving License 5 days"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Drugs Controller / Drugs Controller, Odisha (Licensing Authority); Directorate of Drug Control Administration, Health & Family Welfare Department",
+        "textHi": "उप औषधि नियंत्रक / औषधि नियंत्रक, ओडिशा (लाइसेंसिंग प्राधिकारी); औषधि नियंत्रण प्रशासन निदेशालय, स्वास्थ्य और परिवार कल्याण विभाग",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "5. Issue of licenses for Retail 40 days Dy. Drugs Controller"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Odisha Right to Public Services list: licence for a retail or wholesale medical store",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार सूची: खुदरा या थोक दवा दुकान का लाइसेंस",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "5. Issue of licenses for Retail 40 days Dy. Drugs Controller"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Electrical Licensing Board, Odisha: online application for a new contractor licence (instructions)",
+          "labelHi": "विद्युत लाइसेंसिंग बोर्ड, ओडिशा: नए ठेकेदार लाइसेंस के लिए ऑनलाइन आवेदन (निर्देश)",
+          "url": "https://eicelectricityodisha.nic.in/DownloadForm/instruction_cont.PDF",
+          "sourceUrl": "https://eicelectricityodisha.nic.in/DownloadForm/instruction_cont.PDF",
+          "quote": "Instructions for online application for grant of New Contractor License"
+        }
+      ],
+      "office": {
+        "text": "SE-cum-EI office (Electrical Inspectorate) for verification; Electrical Licensing Board (ELBO)",
+        "textHi": "सत्यापन के लिए SE-cum-EI कार्यालय (विद्युत निरीक्षणालय); विद्युत लाइसेंसिंग बोर्ड (ELBO)",
+        "sourceUrl": "https://eicelectricityodisha.nic.in/DownloadForm/instruction_cont.PDF",
+        "quote": "submit the hard copy to the respective S.E-Cum-E.I office, where physical"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Employment, Odisha - Employment Exchange portal (JobSeeker Registration)",
+          "labelHi": "रोज़गार निदेशालय, ओडिशा - रोज़गार कार्यालय पोर्टल (नौकरी चाहने वाले का पंजीकरण)",
+          "url": "https://empmission.odisha.gov.in/Exchange/Entry.jsp",
+          "sourceUrl": "https://empmission.odisha.gov.in/Exchange/Entry.jsp",
+          "quote": "The minimum age limit for registration is 14 years."
+        }
+      ],
+      "office": {
+        "text": "Employment Exchange under whose jurisdiction the candidate resides (Directorate of Employment)",
+        "textHi": "वह रोज़गार कार्यालय जिसके क्षेत्राधिकार में उम्मीदवार रहता है (रोज़गार निदेशालय)",
+        "sourceUrl": "https://empmission.odisha.gov.in/Exchange/Entry.jsp",
+        "quote": "A candidate can register his name only with the Employment Exchange under whose jurisdiction he resides."
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Odisha - Online Encumbrance Certificate",
+          "labelHi": "IGR ओडिशा - ऑनलाइन भार प्रमाणपत्र",
+          "url": "https://igrodisha.gov.in/",
+          "sourceUrl": "https://igrodisha.gov.in/",
+          "quote": "Online Encumbrance Certificate"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering officer (District Sub-Registrar / Sub-Registrar) office",
+          "labelHi": "पंजीकरण अधिकारी (जिला उप-पंजीयक / उप-पंजीयक) कार्यालय",
+          "sourceUrl": "https://igrodisha.gov.in/pdf/Registration_Documents.pdf",
+          "quote": "Presentation of document along with its true copy before the Registering Officer by the party."
+        }
+      ],
+      "office": {
+        "text": "Inspector General of Registration, Revenue & Disaster Management Department; DSR / Sub-Registrar office",
+        "textHi": "पंजीकरण महानिरीक्षक, राजस्व और आपदा प्रबंधन विभाग; DSR / उप-पंजीयक कार्यालय",
+        "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+        "quote": "Inspector General of Registration Revenue & Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "general search, first year",
+          "coversHi": "सामान्य खोज, पहला वर्ष",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "General Search for First Year | Rs. 25.00 | For every Subsequent year | Rs. 15.00"
+        },
+        {
+          "amount": 15,
+          "unit": "INR",
+          "covers": "general search, each subsequent year",
+          "coversHi": "सामान्य खोज, प्रत्येक अगला वर्ष",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "General Search for First Year | Rs. 25.00 | For every Subsequent year | Rs. 15.00"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "IGR Odisha Public Service Delivery Timeline (ORTPS, undated); designated officer DSR/SR",
+        "basisHi": "IGR ओडिशा लोक सेवा वितरण समय-सीमा (ORTPS, बिना तिथि); निर्दिष्ट अधिकारी DSR/SR",
+        "sourceUrl": "https://igrodisha.gov.in/pdf/PublicServicesDeliveryTimeLine.pdf",
+        "quote": "Issue of Encumbrance Certificate 7 days"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate (EWS)",
+      "localNameHi": "आय और संपत्ति प्रमाणपत्र (EWS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge (no fee)",
+          "coversHi": "सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "Income & Asset Certificate (EWS Category) | Procedure in PDF | No Fee | 10 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Odisha Right to Public Services Act time limit, working days, as shown on the e-District Odisha service page (undated); first officer is the Designated Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, जैसा e-District ओडिशा सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है; पहला अधिकारी निर्दिष्ट अधिकारी है",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 10 working days the service will be delivered."
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PAReSHRAM portal, Labour & ESI Department (Factories & Boilers services)",
+          "labelHi": "PAReSHRAM पोर्टल, श्रम और ESI विभाग (कारखाना और बॉयलर सेवाएँ)",
+          "url": "https://pareshram-labour.odisha.gov.in/",
+          "sourceUrl": "https://pareshram-labour.odisha.gov.in/",
+          "quote": "Grant of Factory license under the Factories Act, 1948"
+        }
+      ],
+      "office": {
+        "text": "Director of Factories & Boilers, Odisha, Bhubaneswar",
+        "textHi": "कारखाना और बॉयलर निदेशक, ओडिशा, भुवनेश्वर",
+        "sourceUrl": "https://pareshram-labour.odisha.gov.in/sites/default/files/2020-08/Procedure%20for%20Registration%20of%20Factories_Renewal.pdf",
+        "quote": "in shape of Treasury Chalan in the office of Director of Factories & Boilers, Odisha, Bhubaneswar."
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Odisha Right to Public Services list, Labour & ESI Department notification of 16 December 2025; first officer Assistant Director, Factories and Boilers",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार सूची, श्रम और ESI विभाग की 16 दिसंबर 2025 की अधिसूचना; पहला अधिकारी सहायक निदेशक, कारखाना और बॉयलर",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "Registration and licencing of factory under the Factories Act, 1948 30 days"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "office": {
+        "text": "Odisha Fire Service: Deputy Fire Officer for buildings below 15 m; Range Fire Officer for 15 to 35 m; Chief Fire Officer for taller buildings",
+        "textHi": "ओडिशा अग्निशमन सेवा: 15 मीटर से नीचे की इमारतों के लिए उप अग्निशमन अधिकारी; 15 से 35 मीटर के लिए रेंज अग्निशमन अधिकारी; इससे ऊँची इमारतों के लिए मुख्य अग्निशमन अधिकारी",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "ii. Buildings from 15 mtrs. to less 18 Days Range Fire Officer Chief Fire Officer"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge (no fee)",
+          "coversHi": "सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "Income Certificate | Procedure in PDF | No Fee | 10 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Odisha Right to Public Services Act time limit, working days, as shown on the e-District Odisha service page (undated); first officer is the Designated Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, जैसा e-District ओडिशा सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है; पहला अधिकारी निर्दिष्ट अधिकारी है",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 10 working days the service will be delivered."
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, state Odisha, 'Apply for International Driving Permit (IDP)'",
+          "labelHi": "परिवहन सारथी, राज्य ओडिशा, 'अंतरराष्ट्रीय ड्राइविंग परमिट (IDP) के लिए आवेदन'",
+          "url": "https://parivahan.gov.in/parivahan/",
+          "sourceUrl": "https://odishatransport.gov.in/content/Issue-International-Driving-Permit/1",
+          "quote": "Application Through Online (https://parivahan.gov.in/)"
+        }
+      ],
+      "office": {
+        "text": "Govt. Driving Training School, Bhubaneswar (verification and approval)",
+        "textHi": "सरकारी ड्राइविंग प्रशिक्षण स्कूल, भुवनेश्वर (सत्यापन और अनुमोदन)",
+        "sourceUrl": "https://odishatransport.gov.in/content/Issue-International-Driving-Permit/1",
+        "quote": "Visit Govt. Driving Training School Bhubaneswar on the booked slot Date and Time for Verification and Approval."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of an International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "5 | Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Change of Land Use (Conversion of Land)",
+      "localNameHi": "भूमि उपयोग परिवर्तन (भूमि रूपांतरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha Revenue Services (online conversion, LRMS)",
+          "labelHi": "ओडिशा राजस्व सेवाएँ (ऑनलाइन रूपांतरण, LRMS)",
+          "url": "https://odisharevenueservices.nic.in/",
+          "sourceUrl": "https://revenue.odisha.gov.in/sites/default/files/2020-05/46382_26_12_18.pdf",
+          "quote": "apply online from anywhere over the internet for mutation"
+        }
+      ],
+      "timeLimit": {
+        "days": 60,
+        "basis": "Revenue & Disaster Management ORTPS time limit shown on the department's Land Record Services page (undated)",
+        "basisHi": "राजस्व और आपदा प्रबंधन ORTPS समय-सीमा, जैसा विभाग के भूमि अभिलेख सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है",
+        "sourceUrl": "https://odisharevenueservices.nic.in/LandRecordServices.html",
+        "quote": "Change of Land Use (Conversion of Land) | Procedure in PDF | Fee Structure | 60 Days"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Odisha - online slot booking for deed registration",
+          "labelHi": "IGR ओडिशा - दस्तावेज़ पंजीकरण के लिए ऑनलाइन स्लॉट बुकिंग",
+          "url": "https://igrodisha.gov.in/",
+          "sourceUrl": "https://igrodisha.gov.in/",
+          "quote": "Online Slot Booking For Deed"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering officer (District Sub-Registrar / Sub-Registrar) office",
+          "labelHi": "पंजीकरण अधिकारी (जिला उप-पंजीयक / उप-पंजीयक) कार्यालय",
+          "sourceUrl": "https://igrodisha.gov.in/pdf/Registration_Documents.pdf",
+          "quote": "Presentation of document along with its true copy before the Registering Officer by the party."
+        }
+      ],
+      "office": {
+        "text": "Inspector General of Registration, Revenue & Disaster Management Department; DSR / Sub-Registrar office",
+        "textHi": "पंजीकरण महानिरीक्षक, राजस्व और आपदा प्रबंधन विभाग; DSR / उप-पंजीयक कार्यालय",
+        "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+        "quote": "Inspector General of Registration Revenue & Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed of immovable property (the 'Stamp Fee %' column)",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर स्टांप शुल्क ('स्टांप शुल्क %' कॉलम)",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "SALE IMMOVABLE | ₹0 | 5 | 2% | ₹20 | ₹40 | ₹80"
+        },
+        {
+          "amount": 2,
+          "unit": "percent",
+          "covers": "registration fee on a sale deed of immovable property",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर पंजीकरण शुल्क",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "SALE IMMOVABLE | ₹0 | 5 | 2% | ₹20 | ₹40 | ₹80"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "IGR Odisha Public Service Delivery Timeline (ORTPS, undated), registration of documents; designated officer DSR/SR",
+        "basisHi": "IGR ओडिशा लोक सेवा वितरण समय-सीमा (ORTPS, बिना तिथि), दस्तावेज़ों का पंजीकरण; निर्दिष्ट अधिकारी DSR/SR",
+        "sourceUrl": "https://igrodisha.gov.in/pdf/PublicServicesDeliveryTimeLine.pdf",
+        "quote": "Registration of documents 3 days"
+      }
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge (no fee)",
+          "coversHi": "सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "Legal Heir Certificate | Procedure in PDF | No Fee | 30 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Odisha Right to Public Services Act time limit, working days, as shown on the e-District Odisha service page (undated); first officer is the Designated Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, जैसा e-District ओडिशा सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है; पहला अधिकारी निर्दिष्ट अधिकारी है",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 30 working days the service will be delivered."
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Odisha - Online Marriage Application (Special Marriage Act)",
+          "labelHi": "IGR ओडिशा - ऑनलाइन विवाह आवेदन (विशेष विवाह अधिनियम)",
+          "url": "https://igrodisha.gov.in/",
+          "sourceUrl": "https://igrodisha.gov.in/",
+          "quote": "Online Marriage Application"
+        }
+      ],
+      "office": {
+        "text": "Marriage Officer: District Sub-Registrar / Sub-Registrar (Special Marriage Act); urban local body for Hindu Marriage Act registration",
+        "textHi": "विवाह अधिकारी: जिला उप-पंजीयक / उप-पंजीयक (विशेष विवाह अधिनियम); हिंदू विवाह अधिनियम पंजीकरण के लिए शहरी स्थानीय निकाय",
+        "sourceUrl": "https://igrodisha.gov.in/pdf/PublicServicesDeliveryTimeLine.pdf",
+        "quote": "marriage certificate under Spl. 40 days DSR/SR"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Steel and Mines, Odisha: mining lease bids (auction notices)",
+          "labelHi": "इस्पात और खान विभाग, ओडिशा: खनन पट्टा बोलियाँ (नीलामी सूचनाएँ)",
+          "url": "https://odishaminerals.gov.in/",
+          "sourceUrl": "https://odishaminerals.gov.in/",
+          "quote": "Invitation of bids for grant of Mining Lease for Bauxite and Limestone."
+        }
+      ],
+      "office": {
+        "text": "Department of Steel and Mines, Government of Odisha (Directorate of Mines)",
+        "textHi": "इस्पात और खान विभाग, ओडिशा सरकार (खान निदेशालय)",
+        "sourceUrl": "https://odishaminerals.gov.in/",
+        "quote": "Department of Steel and Mines, Goverenment of Odisha"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online Consent Management & Monitoring System (OCMMS), Odisha State Pollution Control Board",
+          "labelHi": "ऑनलाइन सहमति प्रबंधन और निगरानी प्रणाली (OCMMS), ओडिशा राज्य प्रदूषण नियंत्रण बोर्ड",
+          "url": "https://odocmms.nic.in/OCMMS/",
+          "sourceUrl": "https://odocmms.nic.in/OCMMS/",
+          "quote": "Online Consent Management & Monitoring System"
+        }
+      ],
+      "office": {
+        "text": "State Pollution Control Board, Odisha, Bhubaneswar (Head Office)",
+        "textHi": "राज्य प्रदूषण नियंत्रण बोर्ड, ओडिशा, भुवनेश्वर (मुख्य कार्यालय)",
+        "sourceUrl": "https://ospcboard.odisha.gov.in/fees-charges",
+        "quote": "State Pollution Control Board, Odisha Bhubaneswar (Head Office )"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC Certificate (and SEBC Certificate for the State list)",
+      "localNameHi": "OBC प्रमाणपत्र (और राज्य सूची के लिए SEBC प्रमाणपत्र)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge (no fee)",
+          "coversHi": "सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "OBC Certificate | Procedure in PDF | No Fee | 15 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Odisha Right to Public Services Act time limit, working days, as shown on the e-District Odisha service page (undated); first officer is the Designated Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, जैसा e-District ओडिशा सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है; पहला अधिकारी निर्दिष्ट अधिकारी है",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 15 working days the service will be delivered."
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "CITY:Bhubaneswar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bhubaneswar Municipal Corporation: BPAS-Online (Citizen)",
+          "labelHi": "भुवनेश्वर नगर निगम: BPAS-ऑनलाइन (नागरिक)",
+          "url": "https://www.bmc.gov.in/",
+          "sourceUrl": "https://www.bmc.gov.in/",
+          "quote": "BPAS-Online (Citizen)"
+        }
+      ],
+      "office": {
+        "text": "Bhubaneswar Municipal Corporation, BMC - ICOMC Tower, Unit-IX, Janpath, Bhubaneswar",
+        "textHi": "भुवनेश्वर नगर निगम, BMC - ICOMC टावर, यूनिट-IX, जनपथ, भुवनेश्वर",
+        "sourceUrl": "https://www.bmc.gov.in/services/e-services",
+        "quote": "Bhubaneswar Municipal Corporation, BMC - ICOMC Tower, Unit-IX, In front of Satya Nagar Kali Temple on Janpath"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Odisha Right to Public Services list, for the Bhubaneswar Development Authority",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार सूची, भुवनेश्वर विकास प्राधिकरण के लिए",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "2. Issue of Occupancy Certificate 7 days"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Agriculture Officer (DAO) / Deputy Director of Agriculture (Plant Protection)",
+        "textHi": "जिला कृषि अधिकारी (DAO) / कृषि उप निदेशक (पौध संरक्षण)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "3. Pesticide License 45 days DAO / DDA (PP)"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Odisha Right to Public Services Act notified services list, published on ortpsa.odisha.gov.in; first officer DAO / DDA (PP), Agriculture and Farmers' Empowerment Department",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की अधिसूचित सेवा सूची, ortpsa.odisha.gov.in पर प्रकाशित; पहला अधिकारी DAO / DDA (PP), कृषि और किसान सशक्तिकरण विभाग",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "3. Pesticide License 45 days DAO / DDA (PP)"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Odisha - online slot booking for deed registration",
+          "labelHi": "IGR ओडिशा - दस्तावेज़ पंजीकरण के लिए ऑनलाइन स्लॉट बुकिंग",
+          "url": "https://igrodisha.gov.in/",
+          "sourceUrl": "https://igrodisha.gov.in/",
+          "quote": "Online Slot Booking For Deed"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering officer (District Sub-Registrar / Sub-Registrar) office",
+          "labelHi": "पंजीकरण अधिकारी (जिला उप-पंजीयक / उप-पंजीयक) कार्यालय",
+          "sourceUrl": "https://igrodisha.gov.in/pdf/Registration_Documents.pdf",
+          "quote": "Presentation of document along with its true copy before the Registering Officer by the party."
+        }
+      ],
+      "office": {
+        "text": "Inspector General of Registration, Revenue & Disaster Management Department; DSR / Sub-Registrar office",
+        "textHi": "पंजीकरण महानिरीक्षक, राजस्व और आपदा प्रबंधन विभाग; DSR / उप-पंजीयक कार्यालय",
+        "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+        "quote": "Inspector General of Registration Revenue & Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "minimum stamp amount for a general power of attorney without property",
+          "coversHi": "संपत्ति के बिना सामान्य पावर ऑफ अटॉर्नी के लिए न्यूनतम स्टांप राशि",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "GENERAL POA WITHOUT PROPERTY | ₹100 | 0 | ₹250"
+        },
+        {
+          "amount": 250,
+          "unit": "INR",
+          "covers": "registration fee for a general power of attorney without property",
+          "coversHi": "संपत्ति के बिना सामान्य पावर ऑफ अटॉर्नी का पंजीकरण शुल्क",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "GENERAL POA WITHOUT PROPERTY | ₹100 | 0 | ₹250"
+        }
+      ]
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha CT & GST Commissionerate: Professional Tax e-Registration",
+          "labelHi": "ओडिशा CT & GST आयुक्तालय: व्यवसाय कर ई-पंजीकरण",
+          "url": "https://www.odishatax.gov.in/e_registration.php",
+          "sourceUrl": "https://www.odishatax.gov.in/professional_tax.php",
+          "quote": "Click Here to go to the new Registration / Enrollment Page."
+        }
+      ],
+      "office": {
+        "text": "Commissionerate of CT & GST, Odisha (Finance Department)",
+        "textHi": "CT & GST आयुक्तालय, ओडिशा (वित्त विभाग)",
+        "sourceUrl": "https://www.odishatax.gov.in/",
+        "quote": "Commissionerate of CT & GST, Odisha"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying for registration or enrolment under the Professional Tax Act",
+          "coversHi": "व्यवसाय कर अधिनियम के तहत पंजीकरण या नामांकन के लिए आवेदन",
+          "sourceUrl": "https://www.odishatax.gov.in/professional_tax.php",
+          "quote": "There is NO FEE for applying for Registration / Enrollment under Professional Tax Act."
+        },
+        {
+          "amount": 2500,
+          "unit": "INR",
+          "covers": "yearly professional tax for entities registered under GST or VAT",
+          "coversHi": "GST या VAT में पंजीकृत इकाइयों के लिए वार्षिक व्यवसाय कर",
+          "sourceUrl": "https://www.odishatax.gov.in/professional_tax.php",
+          "quote": "pay a fixed sum of Rs. 2500/- (Rupees Two Thousand Five Hundred Only) per annum, each year."
+        }
+      ]
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha Revenue Services (online mutation, LRMS)",
+          "labelHi": "ओडिशा राजस्व सेवाएँ (ऑनलाइन नामांतरण, LRMS)",
+          "url": "https://odisharevenueservices.nic.in/",
+          "sourceUrl": "https://odisharevenueservices.nic.in/LandRecordServices.html",
+          "quote": "Mutation | Procedure in PDF | Fee Structure | 7 Days (Uncontested mutation cases) | odisharevenueservices.nic.in"
+        }
+      ],
+      "office": {
+        "text": "Tahasildar (Tahasil Office), Revenue & Disaster Management Department",
+        "textHi": "तहसीलदार (तहसील कार्यालय), राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://revenue.odisha.gov.in/sites/default/files/2020-05/46382_26_12_18.pdf",
+        "quote": "Office to the Tahasil Office for initiation of mutation case."
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Authorised pollution testing centre (list on the Odisha Motor Vehicle Department site)",
+          "labelHi": "अधिकृत प्रदूषण परीक्षण केंद्र (सूची ओडिशा मोटर वाहन विभाग की साइट पर)",
+          "url": "https://odishatransport.gov.in/content/Pollution-Testing-Fee/1",
+          "sourceUrl": "https://odishatransport.gov.in/content/Pollution-Testing-Fee/1",
+          "quote": "the vehicle has to obtain PUC Certificate from an agency authorized for this purpose"
+        }
+      ],
+      "office": {
+        "text": "Odisha Motor Vehicle Department (authorised pollution testing centres)",
+        "textHi": "ओडिशा मोटर वाहन विभाग (अधिकृत प्रदूषण परीक्षण केंद्र)",
+        "sourceUrl": "https://odishatransport.gov.in/content/Pollution-Testing-Fee/1",
+        "quote": "the vehicle has to obtain PUC Certificate from an agency authorized for this purpose"
+      },
+      "fees": [
+        {
+          "amount": 60,
+          "unit": "INR",
+          "covers": "PUC test for two and three wheelers, plus GST as applicable",
+          "coversHi": "दोपहिया और तिपहिया के लिए PUC जाँच, साथ में लागू GST",
+          "sourceUrl": "https://odishatransport.gov.in/content/Pollution-Testing-Fee/1",
+          "quote": "The PUC Certificate testing fees for Two & three wheelers is Rs 60.00"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "PUC test for a light motor vehicle, plus GST as applicable",
+          "coversHi": "हल्के मोटर वाहन के लिए PUC जाँच, साथ में लागू GST",
+          "sourceUrl": "https://odishatransport.gov.in/content/Pollution-Testing-Fee/1",
+          "quote": "for Light Motor Vehicle is Rs. 100.00"
+        },
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "PUC test for a medium or heavy motor vehicle, plus GST as applicable",
+          "coversHi": "मध्यम या भारी मोटर वाहन के लिए PUC जाँच, साथ में लागू GST",
+          "sourceUrl": "https://odishatransport.gov.in/content/Pollution-Testing-Fee/1",
+          "quote": "for Medium & Heavy Motor Vehicle is Rs. 150.00 and GST as applicable"
+        }
+      ]
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan, vehicle related services, state Odisha",
+          "labelHi": "परिवहन वाहन, वाहन संबंधी सेवाएँ, राज्य ओडिशा",
+          "url": "https://parivahan.gov.in/parivahan/",
+          "sourceUrl": "https://odishatransport.gov.in/content/Transfer-of-Ownership/1",
+          "quote": "Choose website https://parivahan.gov.in/parivahan/"
+        }
+      ],
+      "office": {
+        "text": "MVI / Addl. RTO / RTO (Odisha Motor Vehicle Department)",
+        "textHi": "MVI / अपर RTO / RTO (ओडिशा मोटर वाहन विभाग)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "6. Transfer of Ownership of 4 days MVI / Addl. RTO / RTO RTO / Sub-Collector"
+      },
+      "timeLimit": {
+        "days": 4,
+        "basis": "Odisha Right to Public Services list: counted from when both seller and buyer appear",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार सूची: विक्रेता और खरीदार दोनों के उपस्थित होने से गिना जाता है",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "6. Transfer of Ownership of 4 days MVI / Addl. RTO / RTO RTO / Sub-Collector"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Odisha Real Estate Regulatory Authority, Plot No.371, Vivekananda Marg, Bhubaneswar",
+        "textHi": "ओडिशा रियल एस्टेट विनियामक प्राधिकरण, प्लॉट नं. 371, विवेकानंद मार्ग, भुवनेश्वर",
+        "sourceUrl": "https://urban.odisha.gov.in/sites/default/files/2021-05/Regulations_Odisha%20RERA%20Regulations_2017.pdf",
+        "quote": "ODISHA REAL ESTATE REGULATORY AUTHORITY (Plot No.371, Vivekananda Marg, Bhubaneswar-751014)"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Caste / Scheduled Tribe Certificate",
+      "localNameHi": "अनुसूचित जाति / अनुसूचित जनजाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Odisha e-District (ServicePlus) citizen certificates",
+          "labelHi": "ओडिशा e-District (ServicePlus) नागरिक प्रमाणपत्र",
+          "url": "https://edistrict.odisha.gov.in/",
+          "sourceUrl": "https://edistrict.odisha.gov.in/",
+          "quote": "the Government of Odisha has implemented the ServicePlus platform of NIC to provide services to citizens."
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (Tahasil)",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग (तहसील)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "It is a ORTPS Service for Revenue and Disaster Management Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government service charge (no fee)",
+          "coversHi": "सरकारी सेवा शुल्क (कोई शुल्क नहीं)",
+          "sourceUrl": "https://odisharevenueservices.nic.in/CertificateServices.html",
+          "quote": "ST Certificate | Procedure in PDF | No Fee | 15 Days"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Odisha Right to Public Services Act time limit, working days, as shown on the e-District Odisha service page (undated); first officer is the Designated Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की समय-सीमा, कार्य दिवस, जैसा e-District ओडिशा सेवा पृष्ठ (बिना तिथि) पर दिखाया गया है; पहला अधिकारी निर्दिष्ट अधिकारी है",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "In 15 working days the service will be delivered."
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Agriculture Officer (DAO) / Joint Director of Agriculture (Fertiliser & Seeds)",
+        "textHi": "जिला कृषि अधिकारी (DAO) / कृषि संयुक्त निदेशक (उर्वरक और बीज)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "1. Seed License 45 days DAO / JDA (F&S)"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Odisha Right to Public Services Act notified services list, published on ortpsa.odisha.gov.in; first officer DAO / JDA (F&S), Agriculture and Farmers' Empowerment Department",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की अधिसूचित सेवा सूची, ortpsa.odisha.gov.in पर प्रकाशित; पहला अधिकारी DAO / JDA (F&S), कृषि और किसान सशक्तिकरण विभाग",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "1. Seed License 45 days DAO / JDA (F&S)"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PAReSHRAM portal, 'New Registration of Establishment'",
+          "labelHi": "PAReSHRAM पोर्टल, 'प्रतिष्ठान का नया पंजीकरण'",
+          "url": "https://pareshram-labour.odisha.gov.in/",
+          "sourceUrl": "https://pareshram-labour.odisha.gov.in/",
+          "quote": "New Registration of Establishment"
+        }
+      ],
+      "office": {
+        "text": "District Labour Officer / Assistant Labour Officer, Labour & ESI Department",
+        "textHi": "जिला श्रम अधिकारी / सहायक श्रम अधिकारी, श्रम और ESI विभाग",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "1. Disposal of application for 15 days District Labour Officer /"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Odisha Right to Public Services list, Labour & ESI Department notification of 16 December 2025; first officer District Labour Officer / Assistant Labour Officer",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार सूची, श्रम और ESI विभाग की 16 दिसंबर 2025 की अधिसूचना; पहला अधिकारी जिला श्रम अधिकारी / सहायक श्रम अधिकारी",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "Registration under the Odisha Shops and Commercial Establishment Act, 1956 7 days"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Inspector General of Registration, Odisha: Society Registration",
+          "labelHi": "पंजीकरण महानिरीक्षक, ओडिशा: सोसायटी पंजीकरण",
+          "url": "https://www.igrodisha.gov.in/Society.aspx",
+          "sourceUrl": "https://www.igrodisha.gov.in/Society.aspx",
+          "quote": "Society Registration"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Societies (Inspector General of Registration, Odisha)",
+        "textHi": "सोसायटी पंजीयक (पंजीकरण महानिरीक्षक, ओडिशा)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "Registrar of Societies"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration of a society",
+          "coversHi": "समिति का पंजीकरण",
+          "sourceUrl": "https://www.igrodisha.gov.in/FeeDetails.aspx?fee=DOCF",
+          "quote": "REGISTRATION OF SOCIETY | ₹1000 |"
+        },
+        {
+          "amount": 250,
+          "unit": "INR",
+          "covers": "user fee for the first 10 pages, then Rs 15 for each further page",
+          "coversHi": "पहले 10 पृष्ठों के लिए उपयोगकर्ता शुल्क, फिर प्रत्येक अतिरिक्त पृष्ठ के लिए ₹15",
+          "sourceUrl": "https://www.igrodisha.gov.in/FeeDetails.aspx?fee=DOCF",
+          "quote": "Rs. 250.00 /- For 10 pages and Rs. 15.00 /- thereafter for each page."
+        }
+      ]
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Odisha - online payment of stamp duty (e-Stamping)",
+          "labelHi": "IGR ओडिशा - स्टांप शुल्क का ऑनलाइन भुगतान (ई-स्टांपिंग)",
+          "url": "https://igrodisha.gov.in/",
+          "sourceUrl": "https://igrodisha.gov.in/",
+          "quote": "Online Payment of Stamp Duty"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering officer (District Sub-Registrar / Sub-Registrar) office",
+          "labelHi": "पंजीकरण अधिकारी (जिला उप-पंजीयक / उप-पंजीयक) कार्यालय",
+          "sourceUrl": "https://igrodisha.gov.in/pdf/Registration_Documents.pdf",
+          "quote": "Presentation of document along with its true copy before the Registering Officer by the party."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "e-Stamp certificate from Stock Holding offices or e-stamp counters in registration offices",
+          "labelHi": "स्टॉक होल्डिंग कार्यालयों या पंजीकरण कार्यालयों के ई-स्टांप काउंटरों से ई-स्टांप प्रमाणपत्र",
+          "sourceUrl": "https://igrodisha.gov.in/pdf/Registration_Documents.pdf",
+          "quote": "Through e-Stamping by purchasing e-Stamp certificate from the offices of StockHolidng located at Bhubaneswar"
+        }
+      ],
+      "office": {
+        "text": "Inspector General of Registration, Revenue & Disaster Management Department; DSR / Sub-Registrar office",
+        "textHi": "पंजीकरण महानिरीक्षक, राजस्व और आपदा प्रबंधन विभाग; DSR / उप-पंजीयक कार्यालय",
+        "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+        "quote": "Inspector General of Registration Revenue & Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed of immovable property (example; rates differ by deed type)",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर स्टांप शुल्क (उदाहरण; दरें विलेख के प्रकार के अनुसार अलग हैं)",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "SALE IMMOVABLE | ₹0 | 5 | 2% | ₹20 | ₹40 | ₹80"
+        }
+      ]
+    },
+    "SUCCESSION_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Civil Court (not a state revenue officer)",
+        "textHi": "दीवानी न्यायालय (राज्य का राजस्व अधिकारी नहीं)",
+        "sourceUrl": "https://edistrict.odisha.gov.in/",
+        "quote": "Succession Certificates, which are governed under the provisions of the Indian Succession Act, 1925 shall not be granted by the Revenue Officers."
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Bhubaneswar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bhubaneswar Municipal Corporation citizen services: Trade License",
+          "labelHi": "भुवनेश्वर नगर निगम नागरिक सेवाएँ: ट्रेड लाइसेंस",
+          "url": "https://www.bmc.gov.in/",
+          "sourceUrl": "https://www.bmc.gov.in/",
+          "quote": "Trade License"
+        }
+      ],
+      "office": {
+        "text": "Bhubaneswar Municipal Corporation, BMC - ICOMC Tower, Unit-IX, Janpath, Bhubaneswar",
+        "textHi": "भुवनेश्वर नगर निगम, BMC - ICOMC टावर, यूनिट-IX, जनपथ, भुवनेश्वर",
+        "sourceUrl": "https://www.bmc.gov.in/services/e-services",
+        "quote": "Bhubaneswar Municipal Corporation, BMC - ICOMC Tower, Unit-IX, In front of Satya Nagar Kali Temple on Janpath"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PAReSHRAM portal, Trade Unions Act: 'Grant of Certificate of Registration'",
+          "labelHi": "PAReSHRAM पोर्टल, ट्रेड यूनियन अधिनियम: 'पंजीकरण प्रमाणपत्र प्रदान करना'",
+          "url": "https://pareshram-labour.odisha.gov.in/",
+          "sourceUrl": "https://pareshram-labour.odisha.gov.in/",
+          "quote": "Grant of Certificate of Registration"
+        }
+      ],
+      "office": {
+        "text": "ARTU (approving authority under the Trade Unions Act, 1926), Labour & ESI Department; the District Labour Officer only forwards the file",
+        "textHi": "ARTU (ट्रेड यूनियन अधिनियम, 1926 के तहत अनुमोदन प्राधिकारी), श्रम और ESI विभाग; जिला श्रम अधिकारी केवल फ़ाइल आगे भेजता है",
+        "sourceUrl": "https://pareshram-labour.odisha.gov.in/",
+        "quote": "They can only forward the document to the ARTU."
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan, 'Apply for Fitness Renewal', state Odisha",
+          "labelHi": "परिवहन वाहन, 'फिटनेस नवीनीकरण के लिए आवेदन', राज्य ओडिशा",
+          "url": "https://parivahan.gov.in/parivahan/",
+          "sourceUrl": "https://odishatransport.gov.in/content/Apply-for-Fitness-Renewal/1",
+          "quote": "Then you can able to make application and pay fee Online"
+        }
+      ],
+      "office": {
+        "text": "Junior MVI / MVI (Odisha Motor Vehicle Department)",
+        "textHi": "जूनियर MVI / MVI (ओडिशा मोटर वाहन विभाग)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "13. Issue of Fitness Certificate for 3 days Junior MVI / MVI"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of a certificate of fitness (same in every state); the vehicle test fee is separate and depends on class",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान); वाहन परीक्षण शुल्क अलग है और श्रेणी पर निर्भर करता है",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Odisha Right to Public Services list: fitness certificate for a transport vehicle, counted from when the vehicle is produced for inspection",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार सूची: परिवहन वाहन का फिटनेस प्रमाणपत्र, वाहन निरीक्षण के लिए प्रस्तुत करने से गिना जाता है",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "13. Issue of Fitness Certificate for 3 days Junior MVI / MVI"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan, 'Hypothecation (Termination)', state Odisha",
+          "labelHi": "परिवहन वाहन, 'हाइपोथेकेशन (समाप्ति)', राज्य ओडिशा",
+          "url": "https://parivahan.gov.in/parivahan/",
+          "sourceUrl": "https://odishatransport.gov.in/content/Hypothecation/1",
+          "quote": "Choose website https://parivahan.gov.in/parivahan/"
+        }
+      ],
+      "office": {
+        "text": "MVI / Addl. RTO / RTO (Odisha Motor Vehicle Department)",
+        "textHi": "MVI / अपर RTO / RTO (ओडिशा मोटर वाहन विभाग)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "Cancellation of hypothecation 5 days MVI / Addl. RTO / RTO"
+      },
+      "timeLimit": {
+        "days": 5,
+        "basis": "Odisha Right to Public Services Act notified services list (Commerce & Transport Department), published on ortpsa.odisha.gov.in; first officer MVI / Addl. RTO / RTO; counted from filing the documents and verification from the financier",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की अधिसूचित सेवा सूची (वाणिज्य और परिवहन विभाग), ortpsa.odisha.gov.in पर प्रकाशित; पहला अधिकारी MVI / अपर RTO / RTO; दस्तावेज़ जमा करने और फाइनेंसर से सत्यापन से गिना जाता है",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "Cancellation of hypothecation 5 days MVI / Addl. RTO / RTO"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "office": {
+        "text": "MVI / Addl. RTO / RTO (Odisha Motor Vehicle Department)",
+        "textHi": "MVI / अपर RTO / RTO (ओडिशा मोटर वाहन विभाग)",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "2. Registration of vehicles 5 days MVI / Addl. RTO / RTO RTO / Sub-Collector"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate for a motor cycle (same in every state)",
+          "coversHi": "मोटर साइकिल के लिए पंजीकरण प्रमाणपत्र (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate for a non-transport three wheeler, quadricycle or light motor vehicle (same in every state)",
+          "coversHi": "गैर-परिवहन तिपहिया, चौपहिया या हल्के मोटर वाहन के लिए पंजीकरण प्रमाणपत्र (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra charge if the certificate is a smart card (same in every state)",
+          "coversHi": "प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type issued or renewed in Form 23A."
+        }
+      ],
+      "timeLimit": {
+        "days": 5,
+        "basis": "Odisha Right to Public Services Act notified services list (Commerce & Transport Department), published on ortpsa.odisha.gov.in; first officer MVI / Addl. RTO / RTO",
+        "basisHi": "ओडिशा लोक सेवा का अधिकार अधिनियम की अधिसूचित सेवा सूची (वाणिज्य और परिवहन विभाग), ortpsa.odisha.gov.in पर प्रकाशित; पहला अधिकारी MVI / अपर RTO / RTO",
+        "sourceUrl": "https://ortpsa.odisha.gov.in/assets_web/website/Notification_of_445_number_of_Public_Services_under_ORTPSA_as_on_16.12.2025.pdf",
+        "quote": "2. Registration of vehicles 5 days MVI / Addl. RTO / RTO RTO / Sub-Collector"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Bhubaneswar",
+      "office": {
+        "text": "State Public Health Engineering Department (PHEO) supplies most of Bhubaneswar; BMC supplies some fringe areas",
+        "textHi": "राज्य जन स्वास्थ्य अभियांत्रिकी विभाग (PHEO) भुवनेश्वर के अधिकांश हिस्से में आपूर्ति करता है; BMC कुछ बाहरी इलाकों में आपूर्ति करता है",
+        "sourceUrl": "https://www.bmc.gov.in/services/water-supply-services",
+        "quote": "Water supply to most parts of the City is being maintained by the State P.H.E.D"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "IGR Odisha - online slot booking for deed registration",
+          "labelHi": "IGR ओडिशा - दस्तावेज़ पंजीकरण के लिए ऑनलाइन स्लॉट बुकिंग",
+          "url": "https://igrodisha.gov.in/",
+          "sourceUrl": "https://igrodisha.gov.in/",
+          "quote": "Online Slot Booking For Deed"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering officer (District Sub-Registrar / Sub-Registrar) office",
+          "labelHi": "पंजीकरण अधिकारी (जिला उप-पंजीयक / उप-पंजीयक) कार्यालय",
+          "sourceUrl": "https://igrodisha.gov.in/pdf/Registration_Documents.pdf",
+          "quote": "Presentation of document along with its true copy before the Registering Officer by the party."
+        }
+      ],
+      "office": {
+        "text": "Inspector General of Registration, Revenue & Disaster Management Department; DSR / Sub-Registrar office",
+        "textHi": "पंजीकरण महानिरीक्षक, राजस्व और आपदा प्रबंधन विभाग; DSR / उप-पंजीयक कार्यालय",
+        "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+        "quote": "Inspector General of Registration Revenue & Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration fee for an open will (no stamp duty)",
+          "coversHi": "खुली वसीयत का पंजीकरण शुल्क (कोई स्टांप शुल्क नहीं)",
+          "sourceUrl": "https://igrodisha.gov.in/GovtFeeDtls.aspx",
+          "quote": "OPEN WILL | ₹0 | 0 | ₹300"
+        }
+      ]
+    }
+  }
+}
