@@ -1,0 +1,1354 @@
+{
+  "stateCode": "KL",
+  "name": {
+    "en": "Kerala",
+    "hi": "केरल"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arms Licence Online (NDAL-ALIS), Ministry of Home Affairs; same national portal in every state",
+          "labelHi": "आर्म्स लाइसेंस ऑनलाइन (NDAL-ALIS), गृह मंत्रालय; हर राज्य में एक ही राष्ट्रीय पोर्टल",
+          "url": "https://ndal-alis.gov.in/",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/contactUs",
+          "quote": "ARMS LICENCE ONLINE Ministry of Home Affairs, Government of India."
+        }
+      ],
+      "office": {
+        "text": "Home Department, Government of Kerala, Thiruvananthapuram (state nodal office); district licensing authority is the District Collector",
+        "textHi": "गृह विभाग, केरल सरकार, तिरुवनंतपुरम (राज्य नोडल कार्यालय); जिला लाइसेंसिंग प्राधिकारी जिला कलेक्टर है",
+        "sourceUrl": "https://ndal-alis.gov.in/armslicence/contactUs",
+        "quote": "Home(f) Department, Govt. Secretariat, Thiruvananthapuram, Kerela"
+      }
+    },
+    "BAR_LICENSE": {
+      "localName": "FL 3 licence (serving liquor in a hotel)",
+      "localNameHi": "FL 3 लाइसेंस (होटल में शराब परोसना)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kerala Excise Department licensing portal",
+          "labelHi": "केरल आबकारी विभाग लाइसेंसिंग पोर्टल",
+          "url": "https://services.keralaexcise.gov.in/",
+          "sourceUrl": "https://services.keralaexcise.gov.in/",
+          "quote": "Fresh Licence for serving liquor in a hotel-FL 3"
+        }
+      ]
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART (municipalities and corporations); ILGMS for gram panchayats",
+          "labelHi": "K-SMART (नगरपालिकाएँ और निगम); ग्राम पंचायतों के लिए ILGMS",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://lsgd.kerala.gov.in/en/civil-registrations/birth-and-death-registration/",
+          "quote": "In Municipal Corporations and Municipalities it is through the K Smart application."
+        }
+      ],
+      "office": {
+        "text": "Local registration unit (gram panchayat, municipality, municipal corporation or Kannur Cantonment Board) where the birth occurred",
+        "textHi": "स्थानीय पंजीकरण इकाई (ग्राम पंचायत, नगरपालिका, नगर निगम या कन्नूर छावनी बोर्ड) जहाँ जन्म हुआ",
+        "sourceUrl": "https://lsgd.kerala.gov.in/en/civil-registrations/birth-and-death-registration/",
+        "quote": "941 gram panchayats, 87 municipalities, 6 municipal corporations and Kannur Cantonment Board are the Local Registration units."
+      },
+      "fees": [
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "late fine for registering a birth after 21 days and up to 30 days",
+          "coversHi": "21 दिन के बाद और 30 दिन तक जन्म पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://lsgd.kerala.gov.in/en/birth-registration/",
+          "quote": "registration can be done at the registration units after paying a fine of Rs. 2."
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Factories and Boilers, Kerala: FABOS online form B1",
+          "labelHi": "कारखाना और बॉयलर विभाग, केरल: FABOS ऑनलाइन फ़ॉर्म B1",
+          "url": "https://www.fabkerala.gov.in/eng/",
+          "sourceUrl": "https://fabkerala.gov.in/eng/images/Boiler/boilerregistration.pdf",
+          "quote": "Application in Form B 1 - online form in FABOS"
+        }
+      ],
+      "office": {
+        "text": "Director of Factories and Boilers, Kerala",
+        "textHi": "कारखाना और बॉयलर निदेशक, केरल",
+        "sourceUrl": "https://fabkerala.gov.in/eng/images/Boiler/boilerregistration.pdf",
+        "quote": "application gets submitted to Director of Factories and Boilers."
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Building Permit (Kerala Municipality Building Rules, 2019 / Kerala Panchayat Building Rules, 2019)",
+      "localNameHi": "भवन अनुमति (केरल नगरपालिका भवन नियम, 2019 / केरल पंचायत भवन नियम, 2019)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART, Local Self Government Department (statewide for panchayats, municipalities and corporations)",
+          "labelHi": "K-SMART, स्थानीय स्वशासन विभाग (पंचायतों, नगरपालिकाओं और निगमों के लिए पूरे राज्य में)",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "Submission of application in Appendix-A1 along with al related document"
+        }
+      ],
+      "office": {
+        "text": "Secretary of the municipality, corporation or panchayat (or the officer he authorises)",
+        "textHi": "नगरपालिका, निगम या पंचायत के सचिव (या उनके द्वारा अधिकृत अधिकारी)",
+        "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+        "quote": "Enquiry / Inspection by the Secretary/ the officer authorised by Secretary."
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste certificate (OBC, SEBC, OEC, General), issued by the Village Officer",
+      "localNameHi": "जाति प्रमाणपत्र (OBC, SEBC, OEC, सामान्य), ग्राम अधिकारी द्वारा जारी",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Office (prescribed form); the e-District portal is also named by the department",
+          "labelHi": "ग्राम कार्यालय (निर्धारित फ़ॉर्म); विभाग e-District पोर्टल का भी नाम देता है",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "Application for caste certificate should be submitted in the prescribed form to the village officer or through e-District portal."
+        }
+      ],
+      "office": {
+        "text": "Village Officer (Tahsildar for certificates needed by central government organisations)",
+        "textHi": "ग्राम अधिकारी (केंद्र सरकार के संगठनों को चाहिए तो तहसीलदार)",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "Certificates are issued by the village officer after scrutinizing the evidence produced and local enquiry."
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Kerala Right to Service Act 2012, Revenue Department list of village office services (designated officer Village Officer, appeal to Tahsildar); list is undated on the page; certificate valid 3 years",
+        "basisHi": "केरल सेवा का अधिकार अधिनियम 2012, राजस्व विभाग की ग्राम कार्यालय सेवाओं की सूची (निर्दिष्ट अधिकारी ग्राम अधिकारी, अपील तहसीलदार को); पृष्ठ पर सूची पर तिथि नहीं है; प्रमाणपत्र 3 वर्ष मान्य",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/right_to_service.php?nm=771771Choondalvillageoffice%3D",
+        "quote": "Caste Certificate (OBC, SEBC, OEC,General) | 3 days"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Revenue Divisional Officer (RDO) office, for attestation of a character certificate",
+          "labelHi": "राजस्व मंडल अधिकारी (RDO) कार्यालय, चरित्र प्रमाणपत्र के सत्यापन के लिए",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "The application may be submitted to the RDO. The certificate shall be issued within 7 days of receipt of the application."
+        }
+      ],
+      "office": {
+        "text": "Revenue Divisional Officer (RDO), Revenue Department (attests a character certificate issued by the concerned authority)",
+        "textHi": "राजस्व मंडल अधिकारी (RDO), राजस्व विभाग (संबंधित प्राधिकारी द्वारा जारी चरित्र प्रमाणपत्र का सत्यापन करता है)",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "RDO is authorized to attest the character certificate issued by the concerned authority."
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Revenue Department services page (Land Revenue portal), for the RDO's character and antecedents certificate; undated page",
+        "basisHi": "राजस्व विभाग सेवा पृष्ठ (भू-राजस्व पोर्टल), RDO के चरित्र और पूर्ववृत्त प्रमाणपत्र के लिए; पृष्ठ पर तिथि नहीं है",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "The certificate shall be issued within 7 days of receipt of the application."
+      }
+    },
+    "CINEMA_LICENSE": {
+      "localName": "Licence to show cinema under the Kerala Cinemas (Regulation) Rules, 1988 (local body)",
+      "localNameHi": "केरल सिनेमा (विनियमन) नियम, 1988 के तहत सिनेमा दिखाने का लाइसेंस (स्थानीय निकाय)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART / ILGMS online system, Local Self Government Department (gram panchayat service)",
+          "labelHi": "K-SMART / ILGMS ऑनलाइन प्रणाली, स्थानीय स्वशासन विभाग (ग्राम पंचायत सेवा)",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "u) Service Integration Status: Online -ILGMS, ( not Integrated with KSWIFT)"
+        }
+      ],
+      "office": {
+        "text": "Secretary of the gram panchayat (or the officer he authorises), who inspects the site",
+        "textHi": "ग्राम पंचायत के सचिव (या उनके द्वारा अधिकृत अधिकारी), जो स्थल का निरीक्षण करते हैं",
+        "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+        "quote": "Site Inspection by Secretary or authorised officer within 15 days"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "localName": "Registration of a co-operative society under the Kerala Co-operative Societies Act, 1969",
+      "localNameHi": "केरल सहकारी समिति अधिनियम, 1969 के तहत सहकारी समिति का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Office of the Registrar of Co-operative Societies / Joint Registrar (General) of the district, Department of Co-operation",
+          "labelHi": "सहकारी समिति पंजीयक / जिले के संयुक्त पंजीयक (सामान्य) का कार्यालय, सहकारिता विभाग",
+          "sourceUrl": "https://cooperation.kerala.gov.in/",
+          "quote": "Office of the Registrar of Co-operative Societies"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Co-operative Societies (state-wide societies) or Joint Registrar (General) of the district (societies within one district), Department of Co-operation",
+        "textHi": "सहकारी समिति पंजीयक (राज्यव्यापी समितियाँ) या जिले के संयुक्त पंजीयक (सामान्य) (एक जिले की समितियाँ), सहकारिता विभाग",
+        "sourceUrl": "https://cooperation.kerala.gov.in/",
+        "quote": "Office of the Registrar of Co-operative Societies"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART (municipalities and corporations); ILGMS for gram panchayats",
+          "labelHi": "K-SMART (नगरपालिकाएँ और निगम); ग्राम पंचायतों के लिए ILGMS",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://lsgd.kerala.gov.in/en/civil-registrations/birth-and-death-registration/",
+          "quote": "In Municipal Corporations and Municipalities it is through the K Smart application."
+        }
+      ],
+      "office": {
+        "text": "Local registration unit (gram panchayat, municipality, municipal corporation or Kannur Cantonment Board) where the death occurred",
+        "textHi": "स्थानीय पंजीकरण इकाई (ग्राम पंचायत, नगरपालिका, नगर निगम या कन्नूर छावनी बोर्ड) जहाँ मृत्यु हुई",
+        "sourceUrl": "https://lsgd.kerala.gov.in/en/civil-registrations/birth-and-death-registration/",
+        "quote": "941 gram panchayats, 87 municipalities, 6 municipal corporations and Kannur Cantonment Board are the Local Registration units."
+      },
+      "fees": [
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "late fine for registering a death after 21 days and up to 30 days",
+          "coversHi": "21 दिन के बाद और 30 दिन तक मृत्यु पंजीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://lsgd.kerala.gov.in/en/birth-registration/",
+          "quote": "registration can be done at the registration units after paying a fine of Rs. 2."
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 5,
+        "basis": "Kerala Right to Service Act 2012, Revenue Department list of village office services (designated officer Village Officer, appeal to Tahsildar); list undated; valid for life",
+        "basisHi": "केरल सेवा का अधिकार अधिनियम 2012, राजस्व विभाग की ग्राम कार्यालय सेवाओं की सूची (निर्दिष्ट अधिकारी ग्राम अधिकारी, अपील तहसीलदार को); सूची पर तिथि नहीं है; आजीवन मान्य",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/right_to_service.php?nm=771771Choondalvillageoffice%3D",
+        "quote": "Domicile Certificate | 5 days"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Kerala (Transport Department, Government of Kerala)",
+          "labelHi": "परिवहन सारथी, केरल (परिवहन विभाग, केरल सरकार)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "quote": "Application for New Learner Licence"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Kerala: new driving licence",
+          "labelHi": "सारथी केरल: नया ड्राइविंग लाइसेंस",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "quote": "New Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department (Regional Transport Offices), headed by the Transport Commissioner",
+        "textHi": "मोटर वाहन विभाग (क्षेत्रीय परिवहन कार्यालय), परिवहन आयुक्त की अध्यक्षता में",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Rendering services like grant of driving licences, issue of certificate of fitness, grant of permits to vehicles, etc."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "issue of learner's licence, per class of vehicle (same in every state; central rules)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/- |"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test fee or repeat test fee (same in every state; central rules)",
+          "coversHi": "लर्नर लाइसेंस परीक्षा शुल्क या दोबारा परीक्षा शुल्क (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/- |"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, for each class of vehicle (same in every state; central rules)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/- |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (licence fee only, same in every state; central rules; the smart card charge is not included)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (केवल लाइसेंस शुल्क, हर राज्य में समान; केंद्रीय नियम; स्मार्ट कार्ड शुल्क शामिल नहीं)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/- |"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Kerala: services on DL (renewal)",
+          "labelHi": "परिवहन सारथी, केरल: DL पर सेवाएँ (नवीनीकरण)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department (Regional Transport Offices), headed by the Transport Commissioner",
+        "textHi": "मोटर वाहन विभाग (क्षेत्रीय परिवहन कार्यालय), परिवहन आयुक्त की अध्यक्षता में",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Rendering services like grant of driving licences, issue of certificate of fitness, grant of permits to vehicles, etc."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state; central rules)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/- |"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period, plus Rs 1,000 for each year or part of a year of delay (same in every state; central rules)",
+          "coversHi": "अनुग्रह अवधि के बाद नवीनीकरण के लिए आवेदन, साथ में देरी के प्रत्येक वर्ष या वर्ष के भाग के लिए ₹1,000 (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "localName": "Drug sale licence (retail / wholesale) under the Drugs and Cosmetics Act, 1940",
+      "localNameHi": "औषधि और प्रसाधन सामग्री अधिनियम, 1940 के तहत दवा बिक्री लाइसेंस (खुदरा / थोक)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online National Drug Licensing System (ONDLS), linked from the Kerala Drugs Control Department",
+          "labelHi": "ऑनलाइन राष्ट्रीय औषधि लाइसेंसिंग प्रणाली (ONDLS), केरल औषधि नियंत्रण विभाग से जुड़ी",
+          "url": "https://www.statedrugs.gov.in/SFDA/Homepage",
+          "sourceUrl": "https://dc.kerala.gov.in/en/online-licensing/",
+          "quote": "Online National Drug Licensing System. (ONDLS)"
+        }
+      ],
+      "office": {
+        "text": "Drugs Control Department, Kerala (Drugs Controller and regional offices)",
+        "textHi": "औषधि नियंत्रण विभाग, केरल (औषधि नियंत्रक और क्षेत्रीय कार्यालय)",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "Retail Drug License | Drugs Control Department | 90 Days"
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "K-SWIFT department-wise clearance list, Drugs Control Department (retail, wholesale and manufacturing drug licences all 90 days)",
+        "basisHi": "K-SWIFT विभागवार मंज़ूरी सूची, औषधि नियंत्रण विभाग (खुदरा, थोक और विनिर्माण दवा लाइसेंस सभी 90 दिन)",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "Retail Drug License | Drugs Control Department | 90 Days"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "localName": "Electrical Contractor licence, Grade A, B or C (Kerala State Electricity Licensing Board)",
+      "localNameHi": "विद्युत ठेकेदार लाइसेंस, ग्रेड A, B या C (केरल राज्य विद्युत लाइसेंसिंग बोर्ड)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "SAMRAKSHA e-services, Department of Electrical Inspectorate: application for fresh contractor licence",
+          "labelHi": "SAMRAKSHA ई-सेवाएँ, विद्युत निरीक्षणालय विभाग: नए ठेकेदार लाइसेंस के लिए आवेदन",
+          "url": "https://samraksha.ceikerala.gov.in/",
+          "sourceUrl": "https://samraksha.ceikerala.gov.in/",
+          "quote": "Application for Fresh Licence (Contractor Grade ‘A’, ‘B’, ‘C’, Cinema Operator)"
+        }
+      ],
+      "office": {
+        "text": "Chief Electrical Inspector to Government of Kerala (Department of Electrical Inspectorate); licences are granted through the Kerala State Electricity Licensing Board",
+        "textHi": "केरल सरकार के मुख्य विद्युत निरीक्षक (विद्युत निरीक्षणालय विभाग); लाइसेंस केरल राज्य विद्युत लाइसेंसिंग बोर्ड के माध्यम से दिए जाते हैं",
+        "sourceUrl": "https://samraksha.ceikerala.gov.in/",
+        "quote": "Chief Electrical Inspector to Government of Kerala is the Head of the Department."
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "e-Employment Exchange (Employment@KERALA)",
+      "localNameHi": "ई-रोज़गार कार्यालय (Employment@KERALA)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Employment Exchange Kerala portal",
+          "labelHi": "ई-रोज़गार कार्यालय केरल पोर्टल",
+          "url": "https://www.eemployment.kerala.gov.in/",
+          "sourceUrl": "https://www.eemployment.kerala.gov.in/",
+          "quote": "ഇ-എംപ്ലോയ്മെന്റ് എക്സ്ചേഞ്ച്"
+        }
+      ],
+      "office": {
+        "text": "Employment Exchanges under the Employment Department (109 offices at 89 locations)",
+        "textHi": "रोज़गार विभाग के अंतर्गत रोज़गार कार्यालय (89 स्थानों पर 109 कार्यालय)",
+        "sourceUrl": "https://www.eemployment.kerala.gov.in/",
+        "quote": "Employment Department Office in Kerala 109 Offices at 89 Locations"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PEARL portal, Registration Department: Apply for Encumbrance Certificate",
+          "labelHi": "PEARL पोर्टल, पंजीकरण विभाग: भार प्रमाणपत्र के लिए आवेदन",
+          "url": "https://pearl.registration.kerala.gov.in/",
+          "sourceUrl": "https://registration.kerala.gov.in/en/encumbrance-certificate/",
+          "quote": "Apply for Encumbrance Certificate"
+        }
+      ],
+      "office": {
+        "text": "Sub Registrar Office (certificate digitally signed and issued by the Sub Registrar, Superintendent or Head Clerk)",
+        "textHi": "उप-पंजीयक कार्यालय (प्रमाणपत्र उप-पंजीयक, अधीक्षक या प्रधान लिपिक द्वारा डिजिटल हस्ताक्षर के साथ जारी)",
+        "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/SOP_EC_2024.pdf",
+        "quote": "The Digitally Signed Certificate will be issued by SR/Superintendents/ Head Clerk"
+      },
+      "fees": [
+        {
+          "amount": 105,
+          "unit": "INR",
+          "covers": "search fee for a single or general search covering the first 5 years (Registration Department table of fees as on 1 April 2024)",
+          "coversHi": "पहले 5 वर्ष को कवर करने वाली एकल या सामान्य खोज का शुल्क (पंजीकरण विभाग की शुल्क तालिका, 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "77 Search fee for Single Search / General Search for first 5 years Nil XI(1)&(2)a ₹ 105/-"
+        },
+        {
+          "amount": 265,
+          "unit": "INR",
+          "covers": "search fee for a single or general search covering 6 to 30 years (table of fees as on 1 April 2024)",
+          "coversHi": "6 से 30 वर्ष को कवर करने वाली एकल या सामान्य खोज का शुल्क (शुल्क तालिका, 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "78 Search fee for Single Search / General Search for 6 to 30 years Nil XI(1)& (2)b ₹ 265/-"
+        },
+        {
+          "amount": 15,
+          "unit": "INR",
+          "covers": "application fee for a certified copy and encumbrance certificate (table of fees as on 1 April 2024)",
+          "coversHi": "प्रमाणित प्रति और भार प्रमाणपत्र के लिए आवेदन शुल्क (शुल्क तालिका, 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "80 Application fee for certified copy & Encumbrance Certificate ( single Nil XI (3) ₹15/-"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "localName": "Factory licence (Department of Factories and Boilers)",
+      "localNameHi": "कारखाना लाइसेंस (कारखाना और बॉयलर विभाग)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Factories and Boilers, Kerala: online application through the single window portal (FABOS)",
+          "labelHi": "कारखाना और बॉयलर विभाग, केरल: सिंगल विंडो पोर्टल (FABOS) के माध्यम से ऑनलाइन आवेदन",
+          "url": "https://www.fabkerala.gov.in/eng/",
+          "sourceUrl": "https://www.fabkerala.gov.in/images/downloads/user-guides/Standard_Operating_Procedure_and_Checklist_-_Factories_and_Boilers.pdf",
+          "quote": "Step1: Submission of online application along with supporting documents and required fees through Single window portal."
+        }
+      ],
+      "office": {
+        "text": "Regional Joint Director, Department of Factories and Boilers",
+        "textHi": "क्षेत्रीय संयुक्त निदेशक, कारखाना और बॉयलर विभाग",
+        "sourceUrl": "https://www.fabkerala.gov.in/images/downloads/user-guides/Standard_Operating_Procedure_and_Checklist_-_Factories_and_Boilers.pdf",
+        "quote": "Review of application at the office of the Regional Joint Director"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Fire and Rescue clearance (site clearance and final clearance)",
+      "localNameHi": "अग्निशमन और बचाव मंज़ूरी (स्थल मंज़ूरी और अंतिम मंज़ूरी)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SWIFT single window clearance portal, Kerala (Department of Fire and Rescue Services)",
+          "labelHi": "K-SWIFT सिंगल विंडो मंज़ूरी पोर्टल, केरल (अग्निशमन और बचाव सेवा विभाग)",
+          "url": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "quote": "Final Clearance | Department of Fire and Rescue Services | 30 days"
+        }
+      ],
+      "office": {
+        "text": "Department of Fire and Rescue Services, Kerala (local fire station officer)",
+        "textHi": "अग्निशमन और बचाव सेवा विभाग, केरल (स्थानीय फायर स्टेशन अधिकारी)",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "Site Clearance | Department of Fire and Rescue Services | 30 days"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Office (prescribed form); e-District also named by the department",
+          "labelHi": "ग्राम कार्यालय (निर्धारित फ़ॉर्म); विभाग e-District का भी नाम देता है",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "Application may be submitted via e-District portal or in the prescribed form."
+        }
+      ],
+      "office": {
+        "text": "Village Officer, Revenue Department",
+        "textHi": "ग्राम अधिकारी, राजस्व विभाग",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "The Village Officer issues the certificate after scrutinizing the evidence produced and local enquiry."
+      },
+      "timeLimit": {
+        "days": 6,
+        "basis": "Kerala Right to Service Act 2012, Revenue Department list of village office services (designated officer Village Officer, appeal to Tahsildar); list undated; valid 1 year",
+        "basisHi": "केरल सेवा का अधिकार अधिनियम 2012, राजस्व विभाग की ग्राम कार्यालय सेवाओं की सूची (निर्दिष्ट अधिकारी ग्राम अधिकारी, अपील तहसीलदार को); सूची पर तिथि नहीं है; 1 वर्ष मान्य",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/right_to_service.php?nm=771771Choondalvillageoffice%3D",
+        "quote": "Income Certificate | 6 days"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Kerala: apply for International Driving Permit",
+          "labelHi": "परिवहन सारथी, केरल: अंतरराष्ट्रीय ड्राइविंग परमिट के लिए आवेदन",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=KL",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department (Regional Transport Offices), headed by the Transport Commissioner",
+        "textHi": "मोटर वाहन विभाग (क्षेत्रीय परिवहन कार्यालय), परिवहन आयुक्त की अध्यक्षता में",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Rendering services like grant of driving licences, issue of certificate of fitness, grant of permits to vehicles, etc."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state; central rules)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/- |"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Collector or Revenue Divisional Officer (RDO), Revenue Department; the Village Officer reports on the land",
+        "textHi": "जिला कलेक्टर या राजस्व मंडल अधिकारी (RDO), राजस्व विभाग; ग्राम अधिकारी भूमि पर रिपोर्ट देता है",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "without prior permission of the District Collector/RDO, is prohibited."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PEARL portal, Registration Department (user registration, e-payment and slot booking)",
+          "labelHi": "PEARL पोर्टल, पंजीकरण विभाग (उपयोगकर्ता पंजीकरण, ई-भुगतान और स्लॉट बुकिंग)",
+          "url": "https://pearl.registration.kerala.gov.in/",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/SOP_Regn_2024.pdf",
+          "quote": "Step 3: User Registration in the department portal."
+        }
+      ],
+      "office": {
+        "text": "Sub Registrar Office (Registration Department)",
+        "textHi": "उप-पंजीयक कार्यालय (पंजीकरण विभाग)",
+        "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/SOP_Regn_2024.pdf",
+        "quote": "Sub Registrar – Receives the Document presented for registration and forwards it to the clerk for verification"
+      },
+      "fees": [
+        {
+          "amount": 8,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed, on the fair value or consideration whichever is higher (table row for property in a panchayat area; the municipality and corporation rows give the same 8 rupees per 100)",
+          "coversHi": "बिक्री विलेख पर स्टांप शुल्क, उचित मूल्य या प्रतिफल, जो भी अधिक हो, पर (पंचायत क्षेत्र की संपत्ति की तालिका पंक्ति; नगरपालिका और निगम की पंक्तियों में भी प्रति 100 पर वही 8 रुपये है)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "21 8 rupees for every ₹100 or part thereof of the fair value I(a)1 2% of the fair value or consideration whichever is"
+        },
+        {
+          "amount": 2,
+          "unit": "percent",
+          "covers": "registration fee on a sale deed, on the fair value or consideration whichever is higher (ready reckoner as on 1 April 2024)",
+          "coversHi": "बिक्री विलेख पर पंजीकरण शुल्क, उचित मूल्य या प्रतिफल, जो भी अधिक हो, पर (रेडी रेकनर 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "I(a)1 2% of the fair value or consideration whichever is"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Registration Department Standard Operating Procedure for document registration (2024), department's stated timeline for property registration",
+        "basisHi": "दस्तावेज़ पंजीकरण के लिए पंजीकरण विभाग की मानक संचालन प्रक्रिया (2024), संपत्ति पंजीकरण के लिए विभाग की बताई समय-सीमा",
+        "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/SOP_Regn_2024.pdf",
+        "quote": "3 days for Property Registration"
+      }
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Legal Heirship Certificate",
+      "localNameHi": "कानूनी वारिस प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Officer / Tahsildar, prescribed form",
+          "labelHi": "ग्राम अधिकारी / तहसीलदार, निर्धारित फ़ॉर्म",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "Application may be submitted in the prescribed form after affixing court fees stamp for Rs. 5, before the Village Officer/Tahsildar."
+        }
+      ],
+      "office": {
+        "text": "Tahsildar, Revenue Department (after enquiry through the Village Officer)",
+        "textHi": "तहसीलदार, राजस्व विभाग (ग्राम अधिकारी के माध्यम से जाँच के बाद)",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "Tahsildar issues this certificate after due enquiry via the Village Officer."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "court fee stamp affixed on the application",
+          "coversHi": "आवेदन पर लगाया गया कोर्ट फ़ीस स्टांप",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "Application may be submitted in the prescribed form after affixing court fees stamp for Rs. 5, before the Village Officer/Tahsildar."
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART marriage registration (local bodies)",
+          "labelHi": "K-SMART विवाह पंजीकरण (स्थानीय निकाय)",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://lsgd.kerala.gov.in/en/civil-registrations/marriage-registration/",
+          "quote": "Under K-SMART, registration of marriage can be applied for and completed from anywhere in the world."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Marriage Officer (District Registrar or Sub Registrar) for marriages under the Special Marriage Act",
+          "labelHi": "विवाह अधिकारी (जिला पंजीयक या उप-पंजीयक), विशेष विवाह अधिनियम के तहत विवाहों के लिए",
+          "sourceUrl": "https://registration.kerala.gov.in/en/marriage-registration/",
+          "quote": "The District Registrars and Sub Registrars are Marriage Officers as per the Act."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Marriages at the local body (secretary or health officer); District Registrar or Sub Registrar for the Special Marriage Act",
+        "textHi": "स्थानीय निकाय के विवाह पंजीयक (सचिव या स्वास्थ्य अधिकारी); विशेष विवाह अधिनियम के लिए जिला पंजीयक या उप-पंजीयक",
+        "sourceUrl": "https://registration.kerala.gov.in/en/marriage-registration/",
+        "quote": "The District Registrars and Sub Registrars are Marriage Officers as per the Act."
+      },
+      "fees": [
+        {
+          "amount": 110,
+          "unit": "INR",
+          "covers": "notice of intended marriage, Special Marriage Act (Registration Department)",
+          "coversHi": "इच्छित विवाह की सूचना, विशेष विवाह अधिनियम (पंजीकरण विभाग)",
+          "sourceUrl": "https://registration.kerala.gov.in/en/marriage-registration/",
+          "quote": "A fee of Rs. 110/- has to be paid for publication of notice."
+        },
+        {
+          "amount": 1103,
+          "unit": "INR",
+          "covers": "registration of the marriage under the Special Marriage Act (Registration Department)",
+          "coversHi": "विशेष विवाह अधिनियम के तहत विवाह का पंजीकरण (पंजीकरण विभाग)",
+          "sourceUrl": "https://registration.kerala.gov.in/en/marriage-registration/",
+          "quote": "A fee for Rs. 1103/-has to be paid for registration."
+        }
+      ]
+    },
+    "MINING_LICENSE": {
+      "localName": "Quarrying permit / mining lease for minor minerals (Department of Mining and Geology)",
+      "localNameHi": "गौण खनिजों के लिए खदान अनुमति / खनन पट्टा (खनन और भूविज्ञान विभाग)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SWIFT single window clearance portal, Kerala (quarrying permit for ordinary earth removal, Department of Mining and Geology)",
+          "labelHi": "K-SWIFT सिंगल विंडो मंज़ूरी पोर्टल, केरल (साधारण मिट्टी हटाने के लिए खदान अनुमति, खनन और भूविज्ञान विभाग)",
+          "url": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "quote": "Quarrying Permit For Ordinary Earth Removal | Department of Mining and Geology | 90 days"
+        }
+      ],
+      "office": {
+        "text": "Department of Mining and Geology, Kerala",
+        "textHi": "खनन और भूविज्ञान विभाग, केरल",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "Quarrying Permit For Ordinary Earth Removal | Department of Mining and Geology | 90 days"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kerala Gazette COMPOSE portal (citizen services: change of name)",
+          "labelHi": "केरल राजपत्र COMPOSE पोर्टल (नागरिक सेवाएँ: नाम परिवर्तन)",
+          "url": "https://compose.kerala.gov.in/home",
+          "sourceUrl": "https://compose.kerala.gov.in/home",
+          "quote": "Citizen services covers Change of Name, Signature, Religion and Correction of Caste."
+        }
+      ],
+      "office": {
+        "text": "Printing Department, Government of Kerala (Kerala Gazette)",
+        "textHi": "मुद्रण विभाग, केरल सरकार (केरल राजपत्र)",
+        "sourceUrl": "https://compose.kerala.gov.in/home",
+        "quote": "Work Flow Based System for Printing Department and Government Presses"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Consent to Operate (Kerala State Pollution Control Board)",
+      "localNameHi": "स्थापना की सहमति / संचालन की सहमति (केरल राज्य प्रदूषण नियंत्रण बोर्ड)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "KSPCB Integrated Web Portal (iPAM-Kerala), consent management login",
+          "labelHi": "KSPCB एकीकृत वेब पोर्टल (iPAM-Kerala), सहमति प्रबंधन लॉगिन",
+          "url": "https://kspcbipam.kerala.gov.in/",
+          "sourceUrl": "https://kspcbipam.kerala.gov.in/",
+          "quote": "The activities include the issue of integrated consent to industrial and non industrial units"
+        }
+      ],
+      "office": {
+        "text": "Kerala State Pollution Control Board, Plamoodu, Pattom, Thiruvananthapuram",
+        "textHi": "केरल राज्य प्रदूषण नियंत्रण बोर्ड, पलामोडु, पट्टम, तिरुवनंतपुरम",
+        "sourceUrl": "https://kspcb.kerala.gov.in/rts",
+        "quote": "Kerala State Pollution Control Board Plamoodu, Pattom P.O Thiruvananthapuram, Kerala - 695004"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Office / Taluk office, prescribed form",
+          "labelHi": "ग्राम कार्यालय / तालुक कार्यालय, निर्धारित फ़ॉर्म",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "The application for this certificate is submitted in the prescribed form."
+        }
+      ],
+      "office": {
+        "text": "Village Officer (state government purposes); Tahsildar (central government purposes)",
+        "textHi": "ग्राम अधिकारी (राज्य सरकार के उद्देश्यों के लिए); तहसीलदार (केंद्र सरकार के उद्देश्यों के लिए)",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "Village officers issue this certificate for state government purposes and Tahsildar, for central government purposes."
+      },
+      "timeLimit": {
+        "days": 6,
+        "basis": "Kerala Right to Service Act 2012, Revenue Department list of village office services (designated officer Village Officer, appeal to Tahsildar); list undated; valid 1 year",
+        "basisHi": "केरल सेवा का अधिकार अधिनियम 2012, राजस्व विभाग की ग्राम कार्यालय सेवाओं की सूची (निर्दिष्ट अधिकारी ग्राम अधिकारी, अपील तहसीलदार को); सूची पर तिथि नहीं है; 1 वर्ष मान्य",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/right_to_service.php?nm=771771Choondalvillageoffice%3D",
+        "quote": "Non Creamy layer Certificate | 6 days"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Caste certificate (OBC, SEBC, OEC, General)",
+      "localNameHi": "जाति प्रमाणपत्र (OBC, SEBC, OEC, सामान्य)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Office (prescribed form); e-District also named",
+          "labelHi": "ग्राम कार्यालय (निर्धारित फ़ॉर्म); e-District का भी नाम है",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "Application for caste certificate should be submitted in the prescribed form to the village officer or through e-District portal."
+        }
+      ],
+      "office": {
+        "text": "Village Officer",
+        "textHi": "ग्राम अधिकारी",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "Certificates are issued by the village officer after scrutinizing the evidence produced and local enquiry."
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Kerala Right to Service Act 2012, Revenue Department list of village office services (designated officer Village Officer, appeal to Tahsildar); list undated on page",
+        "basisHi": "केरल सेवा का अधिकार अधिनियम 2012, राजस्व विभाग की ग्राम कार्यालय सेवाओं की सूची (निर्दिष्ट अधिकारी ग्राम अधिकारी, अपील तहसीलदार को); पृष्ठ पर सूची पर तिथि नहीं है",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/right_to_service.php?nm=771771Choondalvillageoffice%3D",
+        "quote": "Caste Certificate (OBC, SEBC, OEC,General) | 3 days"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "localName": "Completion/Occupancy Certificate",
+      "localNameHi": "समापन/अधिभोग प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART, Local Self Government Department (completion report in Appendix E1)",
+          "labelHi": "K-SMART, स्थानीय स्वशासन विभाग (परिशिष्ट E1 में समापन रिपोर्ट)",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "Submission of Completion Report in Appendix -E1 and other"
+        }
+      ],
+      "office": {
+        "text": "Secretary of the municipality or corporation (or the officer he authorises), who inspects the completed building",
+        "textHi": "नगरपालिका या निगम के सचिव (या उनके द्वारा अधिकृत अधिकारी), जो बने हुए भवन का निरीक्षण करते हैं",
+        "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+        "quote": "Inspection by Secretary / the officer authorised by the Secretary"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "completion / occupancy certificate (urban local bodies)",
+          "coversHi": "समापन / अधिभोग प्रमाणपत्र (शहरी स्थानीय निकाय)",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "Report in Appendix -E1, Completion Plan f) Statutory Form: Form No Appendix -E1. g) Fee Structure: Nil"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Know Your Approval document (statutory timeline as per Right to Service) for urban bodies; K-SWIFT clearance list also gives 15 days for both urban and panchayat",
+        "basisHi": "शहरी निकायों के लिए अपनी मंज़ूरी जानें दस्तावेज़ (सेवा का अधिकार के अनुसार वैधानिक समय-सीमा); K-SWIFT मंज़ूरी सूची में भी शहरी और पंचायत दोनों के लिए 15 दिन दिए हैं",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "Occupancy Certificate | Department of Local Self Government(Directorate of Urban Affairs) | 15 days"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "localName": "Licence to sell, stock or exhibit for sale or distribute insecticides (retail / wholesale)",
+      "localNameHi": "कीटनाशक बेचने, भंडारण, बिक्री के लिए प्रदर्शित करने या वितरित करने का लाइसेंस (खुदरा / थोक)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SWIFT single window clearance portal, Kerala (Department of Agriculture)",
+          "labelHi": "K-SWIFT सिंगल विंडो मंज़ूरी पोर्टल, केरल (कृषि विभाग)",
+          "url": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "quote": "License to Sell/Stock or Exhibit for Sale or Distribute Insecticides Retail | Department of Agriculture | 45 days"
+        }
+      ],
+      "office": {
+        "text": "Department of Agriculture, Kerala",
+        "textHi": "कृषि विभाग, केरल",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "License to Sell/Stock or Exhibit for Sale or Distribute Insecticides Retail | Department of Agriculture | 45 days"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "K-SWIFT department-wise clearance list, Department of Agriculture (retail and wholesale insecticide licences both 45 days)",
+        "basisHi": "K-SWIFT विभागवार मंज़ूरी सूची, कृषि विभाग (खुदरा और थोक दोनों कीटनाशक लाइसेंस 45 दिन)",
+        "sourceUrl": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+        "quote": "License to Sell/Stock or Exhibit for Sale or Distribute Insecticides Retail | Department of Agriculture | 45 days"
+      }
+    },
+    "PNG_CONNECTION": {
+      "scope": "VARIES",
+      "office": {
+        "text": "Authorised city gas distributor for the district: AGP City Gas Private Limited for Alappuzha, Kollam and Thiruvananthapuram",
+        "textHi": "जिले के लिए अधिकृत सिटी गैस वितरक: अलप्पुझा, कोल्लम और तिरुवनंतपुरम के लिए AGP सिटी गैस प्राइवेट लिमिटेड",
+        "sourceUrl": "https://pngrb.gov.in/pdf/faqs/List_entities_with_States&GA's.pdf",
+        "quote": "Alapuzzha, Kollam and Thiruvananthapuram Alapuzzha District AGP City Gas Private Limited"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Non Involvement in Offence (NIO) certificate, formerly Police Clearance Certificate, for use within India",
+      "localNameHi": "अपराध में अलिप्तता (NIO) प्रमाणपत्र, पहले पुलिस क्लीयरेंस प्रमाणपत्र, भारत के भीतर उपयोग के लिए",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kerala Police THUNA citizen portal (or the Pol-App mobile app)",
+          "labelHi": "केरल पुलिस THUNA नागरिक पोर्टल (या Pol-App मोबाइल ऐप)",
+          "url": "https://thuna.keralapolice.gov.in/",
+          "sourceUrl": "https://keralapolice.gov.in/page/guidelines-to-pcc",
+          "quote": "THUNA&nbsp(https://thuna.keralapolice.gov.in/)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Police Office or Police Station",
+          "labelHi": "जिला पुलिस कार्यालय या पुलिस थाना",
+          "sourceUrl": "https://keralapolice.gov.in/page/guidelines-to-pcc",
+          "quote": "THUNA&nbsp(https://thuna.keralapolice.gov.in/)"
+        }
+      ],
+      "office": {
+        "text": "District Police Office / Station House Officer (SHO), Kerala Police",
+        "textHi": "जिला पुलिस कार्यालय / थाना प्रभारी (SHO), केरल पुलिस",
+        "sourceUrl": "https://wayanad.keralapolice.gov.in/right-to-service",
+        "quote": "Police Clearance Certificate | Enquiry report 15 days | District Police Office"
+      },
+      "fees": [
+        {
+          "amount": 700,
+          "unit": "INR",
+          "covers": "certificate fee, paid online when applying through THUNA/Pol-App, or at the treasury (challan) when applying offline; subject to government orders",
+          "coversHi": "प्रमाणपत्र शुल्क, THUNA/Pol-App से आवेदन पर ऑनलाइन, या ऑफ़लाइन आवेदन पर कोषागार (चालान) में जमा; सरकारी आदेशों के अधीन",
+          "sourceUrl": "https://keralapolice.gov.in/page/guidelines-to-pcc",
+          "quote": "സർട്ടിഫിക്കറ്റിനുള്ള ഫീസ് 700/- ആയിരിക്കും"
+        }
+      ]
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "stamp duty on a power of attorney 'in any other case', for each person authorised (Registration Department table as on 1 April 2024; other types of power of attorney have other rates)",
+          "coversHi": "'किसी अन्य मामले में' पावर ऑफ अटॉर्नी पर स्टांप शुल्क, प्रत्येक अधिकृत व्यक्ति के लिए (पंजीकरण विभाग तालिका 1 अप्रैल 2024 के अनुसार; पावर ऑफ अटॉर्नी के अन्य प्रकारों की दरें अलग हैं)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "49 Power of Attorney - in any other case 44 (h) ₹ 600/- for each person authorized I a (2) ₹ 210/-"
+        },
+        {
+          "amount": 210,
+          "unit": "INR",
+          "covers": "registration fee for the same type of power of attorney ('in any other case'; table as on 1 April 2024)",
+          "coversHi": "उसी प्रकार की पावर ऑफ अटॉर्नी ('किसी अन्य मामले में') का पंजीकरण शुल्क (तालिका 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "49 Power of Attorney - in any other case 44 (h) ₹ 600/- for each person authorized I a (2) ₹ 210/-"
+        }
+      ]
+    },
+    "PROFESSIONAL_TAX": {
+      "localName": "Profession tax (levied by local bodies: Kerala Panchayat Raj and Kerala Municipality Profession Tax Rules)",
+      "localNameHi": "व्यवसाय कर (स्थानीय निकायों द्वारा लगाया गया: केरल पंचायत राज और केरल नगरपालिका व्यवसाय कर नियम)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SWIFT / local body portal, Kerala: profession tax (urban local bodies)",
+          "labelHi": "K-SWIFT / स्थानीय निकाय पोर्टल, केरल: व्यवसाय कर (शहरी स्थानीय निकाय)",
+          "url": "https://kswift.kerala.gov.in/index/department-wise-clearance-permit.php",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "c) Service Integration Status: Online K-Swift"
+        }
+      ],
+      "office": {
+        "text": "Secretary of the municipality or corporation (urban); the tax is levied by local bodies, not by a state tax department",
+        "textHi": "नगरपालिका या निगम के सचिव (शहरी); कर स्थानीय निकाय लगाते हैं, राज्य कर विभाग नहीं",
+        "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+        "quote": "Issuance of demand notice by secretary, ULB in Form No III/"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Transfer of Registry (TR)",
+      "localNameHi": "रजिस्ट्री का हस्तांतरण (TR)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Office (application for Transfer of Registry)",
+          "labelHi": "ग्राम कार्यालय (रजिस्ट्री हस्तांतरण के लिए आवेदन)",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "The application for TR is presented before the Village Officer."
+        }
+      ],
+      "office": {
+        "text": "Village Officer, Revenue Department",
+        "textHi": "ग्राम अधिकारी, राजस्व विभाग",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "The application for TR is presented before the Village Officer."
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Registration Department SOP for document registration (2024), stated timeline for completion of the mutation process",
+        "basisHi": "दस्तावेज़ पंजीकरण के लिए पंजीकरण विभाग SOP (2024), नामांतरण प्रक्रिया पूरी होने की बताई समय-सीमा",
+        "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/SOP_Regn_2024.pdf",
+        "quote": "30 days for the completion of mutation process"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Authorised pollution testing centres listed by Kerala MVD (south, central I and II, north zones)",
+          "labelHi": "केरल MVD द्वारा सूचीबद्ध अधिकृत प्रदूषण परीक्षण केंद्र (दक्षिण, मध्य I और II, उत्तर क्षेत्र)",
+          "sourceUrl": "https://mvd.kerala.gov.in/en/pollutiontestingcentres",
+          "quote": "AUTHORISED POLLUTION TESTING CENTRES - SOUTH ZONE"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department, Kerala lists the authorised pollution testing centres by zone",
+        "textHi": "केरल मोटर वाहन विभाग क्षेत्र के अनुसार अधिकृत प्रदूषण परीक्षण केंद्र सूचीबद्ध करता है",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/pollutiontestingcentres",
+        "quote": "AUTHORISED POLLUTION TESTING CENTRES - NORTH ZONE"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kerala Civil Supplies e-Services (Ration Card Management System), citizen login",
+          "labelHi": "केरल नागरिक आपूर्ति ई-सेवाएँ (राशन कार्ड प्रबंधन प्रणाली), नागरिक लॉगिन",
+          "url": "https://ecitizen.civilsupplieskerala.gov.in/",
+          "sourceUrl": "https://ecitizen.civilsupplieskerala.gov.in/index.php/c_registration",
+          "quote": "e-Services - Ration Card Management System"
+        }
+      ],
+      "office": {
+        "text": "Taluk Supply Office (TSO) / City Rationing Office, Civil Supplies Department (applicant selects the TSO when registering)",
+        "textHi": "तालुक आपूर्ति कार्यालय (TSO) / शहर राशन कार्यालय, नागरिक आपूर्ति विभाग (आवेदक पंजीकरण के समय TSO चुनता है)",
+        "sourceUrl": "https://ecitizen.civilsupplieskerala.gov.in/index.php/c_registration",
+        "quote": "Select TSO : *"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan citizen services (choose state Kerala, then the RTO)",
+          "labelHi": "परिवहन वाहन नागरिक सेवाएँ (राज्य केरल चुनें, फिर RTO)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/",
+          "quote": "Choose option to avail Services"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department, Kerala (Regional Transport Offices)",
+        "textHi": "मोटर वाहन विभाग, केरल (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Registration of vehicles"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Village Office / Taluk (Tahsildar) in prescribed form",
+          "labelHi": "ग्राम कार्यालय / तालुक (तहसीलदार), निर्धारित फ़ॉर्म में",
+          "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+          "quote": "Application for caste certificate should be submitted in the prescribed form to the village officer or through e-District portal."
+        }
+      ],
+      "office": {
+        "text": "Tahsildar, Revenue Department, on the report of the Village Officer",
+        "textHi": "तहसीलदार, राजस्व विभाग, ग्राम अधिकारी की रिपोर्ट पर",
+        "sourceUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/services.php",
+        "quote": "Certificates for scheduled caste/scheduled tribe are issued by the Tahsildar, based on the report from the concerned Village Officer."
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "localName": "Registration under the Kerala Shops and Commercial Establishments Act, 1960",
+      "localNameHi": "केरल दुकान और वाणिज्यिक प्रतिष्ठान अधिनियम, 1960 के तहत पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department online services (LCAS 2.0), online registration",
+          "labelHi": "श्रम विभाग ऑनलाइन सेवाएँ (LCAS 2.0), ऑनलाइन पंजीकरण",
+          "url": "https://lcas.lc.kerala.gov.in/office/onlinehome.php",
+          "sourceUrl": "https://lcas.lc.kerala.gov.in/office/onlinehome.php",
+          "quote": "Registration under Various Acts handled by Labour Department"
+        }
+      ],
+      "office": {
+        "text": "Assistant Labour Officer (Grade II), Labour Department",
+        "textHi": "सहायक श्रम अधिकारी (ग्रेड II), श्रम विभाग",
+        "sourceUrl": "https://lc.kerala.gov.in/ml/node/308",
+        "quote": "1 day | Assistant Labour Officer(Grade II)"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Labour Department 'Know your approval' service table (time limit column), designated officer Assistant Labour Officer (Grade II); page updated 2026",
+        "basisHi": "श्रम विभाग की 'अपनी मंज़ूरी जानें' सेवा तालिका (समय-सीमा कॉलम), निर्दिष्ट अधिकारी सहायक श्रम अधिकारी (ग्रेड II); पृष्ठ 2026 में अद्यतन",
+        "sourceUrl": "https://lc.kerala.gov.in/ml/node/308",
+        "quote": "1 day | Assistant Labour Officer(Grade II)"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Registration under the Kerala Societies Registration Act, 2025",
+      "localNameHi": "केरल सोसायटी पंजीकरण अधिनियम, 2025 के तहत पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Office of the District Registrar (General) of the district (Registration Department)",
+          "labelHi": "जिले के जिला पंजीयक (सामान्य) का कार्यालय (पंजीकरण विभाग)",
+          "sourceUrl": "http://registration.kerala.gov.in/wp-content/uploads/2024/07/Society-Registrar.pdf",
+          "quote": "hereby appoint the District Registrar (General) in each district as Registrar under this Act for the respective district"
+        }
+      ],
+      "office": {
+        "text": "District Registrar (General) of the district, Registration Department",
+        "textHi": "जिले के जिला पंजीयक (सामान्य), पंजीकरण विभाग",
+        "sourceUrl": "http://registration.kerala.gov.in/wp-content/uploads/2024/07/Society-Registrar.pdf",
+        "quote": "hereby appoint the District Registrar (General) in each district as Registrar under this Act for the respective district"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-stamp generated through the PEARL portal during document registration",
+          "labelHi": "दस्तावेज़ पंजीकरण के दौरान PEARL पोर्टल से बना ई-स्टांप",
+          "url": "https://pearl.registration.kerala.gov.in/",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/SOP_Regn_2024.pdf",
+          "quote": "Stamp Duty for Rs.One Lakh and above – e-Stamping mandatory"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 8,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed, on the fair value or consideration whichever is higher (ready reckoner as on 1 April 2024)",
+          "coversHi": "बिक्री विलेख पर स्टांप शुल्क, उचित मूल्य या प्रतिफल, जो भी अधिक हो, पर (रेडी रेकनर 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "21 8 rupees for every ₹100 or part thereof of the fair value I(a)1 2% of the fair value or consideration whichever is"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "localName": "Licence to factories, trades, entrepreneurship activities and other services",
+      "localNameHi": "कारखानों, व्यापारों, उद्यमिता गतिविधियों और अन्य सेवाओं के लिए लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "K-SMART, Local Self Government Department (statewide for panchayats, municipalities and corporations)",
+          "labelHi": "K-SMART, स्थानीय स्वशासन विभाग (पंचायतों, नगरपालिकाओं और निगमों के लिए पूरे राज्य में)",
+          "url": "https://ksmart.lsgkerala.gov.in/",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "Investor visits Single window Portal."
+        }
+      ],
+      "office": {
+        "text": "Secretary of the local body (municipality, corporation or gram panchayat)",
+        "textHi": "स्थानीय निकाय (नगरपालिका, निगम या ग्राम पंचायत) के सचिव",
+        "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+        "quote": "Site Inspection by the Secretary or authorised officer"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "annual licence fee that may be charged by a municipality or corporation, micro enterprise (Schedule III)",
+          "coversHi": "नगरपालिका या निगम द्वारा लिया जा सकने वाला वार्षिक लाइसेंस शुल्क, सूक्ष्म उद्यम (अनुसूची III)",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "(where the capital investment is not exceeding twenty five lakh rupees in ₹500/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "annual licence fee that may be charged by a municipality or corporation, mini enterprise (Schedule III)",
+          "coversHi": "नगरपालिका या निगम द्वारा लिया जा सकने वाला वार्षिक लाइसेंस शुल्क, लघु उद्यम (अनुसूची III)",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "exceeding one crore rupees in the case of manufacturing sector and ₹1000/-"
+        },
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "annual licence fee that may be charged by a municipality or corporation, small enterprise (Schedule III)",
+          "coversHi": "नगरपालिका या निगम द्वारा लिया जा सकने वाला वार्षिक लाइसेंस शुल्क, छोटा उद्यम (अनुसूची III)",
+          "sourceUrl": "https://cdn.ksmart.lsgkerala.gov.in/business-facilitation/KnowYourApproval.pdf",
+          "quote": "exceeding five crore rupees in the case of manufacturing sector and ₹5000/-"
+        }
+      ]
+    },
+    "TRADE_UNION": {
+      "localName": "Registration under the Trade Unions Act, 1926",
+      "localNameHi": "ट्रेड यूनियन अधिनियम, 1926 के तहत पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department online services (LCAS 2.0): online trade unions registration",
+          "labelHi": "श्रम विभाग ऑनलाइन सेवाएँ (LCAS 2.0): ऑनलाइन ट्रेड यूनियन पंजीकरण",
+          "url": "https://lcas.lc.kerala.gov.in/office/onlinehome.php",
+          "sourceUrl": "https://lcas.lc.kerala.gov.in/office/onlinehome.php",
+          "quote": "Register Trade Unions under Labour Department"
+        }
+      ],
+      "office": {
+        "text": "District Labour Officer (General), Labour Department",
+        "textHi": "जिला श्रम अधिकारी (सामान्य), श्रम विभाग",
+        "sourceUrl": "https://lc.kerala.gov.in/ml/node/308",
+        "quote": "60 days | District Labour Officer(General)"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Labour Department 'Know your approval' service table (time limit column), designated officer District Labour Officer (General)",
+        "basisHi": "श्रम विभाग की 'अपनी मंज़ूरी जानें' सेवा तालिका (समय-सीमा कॉलम), निर्दिष्ट अधिकारी जिला श्रम अधिकारी (सामान्य)",
+        "sourceUrl": "https://lc.kerala.gov.in/ml/node/308",
+        "quote": "60 days | District Labour Officer(General)"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan citizen services (choose state Kerala, then the RTO)",
+          "labelHi": "परिवहन वाहन नागरिक सेवाएँ (राज्य केरल चुनें, फिर RTO)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/",
+          "quote": "Choose option to avail Services"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department, Kerala (Regional Transport Offices)",
+        "textHi": "मोटर वाहन विभाग, केरल (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Rendering services like grant of driving licences, issue of certificate of fitness, grant of permits to vehicles, etc."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness for a motor vehicle (same in every state; central rules; test fee extra)",
+          "coversHi": "मोटर वाहन के लिए फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान; केंद्रीय नियम; परीक्षण शुल्क अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only. |"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the certificate of fitness expires (same in every state; central rules)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन का विलंब शुल्क (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Rupees Fifty Only for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan citizen services (choose state Kerala, then the RTO)",
+          "labelHi": "परिवहन वाहन नागरिक सेवाएँ (राज्य केरल चुनें, फिर RTO)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/",
+          "quote": "Choose option to avail Services"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department, Kerala (Regional Transport Offices)",
+        "textHi": "मोटर वाहन विभाग, केरल (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Registration of vehicles"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Vahan citizen services (choose state Kerala, then the RTO)",
+          "labelHi": "परिवहन वाहन नागरिक सेवाएँ (राज्य केरल चुनें, फिर RTO)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/",
+          "quote": "Apply For New Registration"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Department, Kerala (Regional Transport Offices)",
+        "textHi": "मोटर वाहन विभाग, केरल (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://mvd.kerala.gov.in/en/services",
+        "quote": "Registration of vehicles"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "issue of certificate of registration and registration mark, motor cycle (same in every state; central rules; excludes tax)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और पंजीकरण चिह्न जारी करना, मोटर साइकिल (हर राज्य में समान; केंद्रीय नियम; कर शामिल नहीं)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only |"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "issue of certificate of registration and registration mark, non-transport three wheeler / quadricycle / light motor vehicle (same in every state; central rules; excludes tax)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और पंजीकरण चिह्न जारी करना, गैर-परिवहन तिपहिया / चौपहिया हल्का / हल्का मोटर वाहन (हर राज्य में समान; केंद्रीय नियम; कर शामिल नहीं)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee if the certificate of registration is a smart card (same in every state; central rules)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (हर राज्य में समान; केंद्रीय नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Kerala Water Authority eTapp portal (create an account, then apply for a new water connection)",
+          "labelHi": "केरल जल प्राधिकरण eTapp पोर्टल (खाता बनाएँ, फिर नए जल कनेक्शन के लिए आवेदन करें)",
+          "url": "https://etapp.kwa.kerala.gov.in/",
+          "sourceUrl": "https://kwa.kerala.gov.in/en/service/new-water-connection/",
+          "quote": "Application for water/ Sewer connections shall be submitted through eTapp online web portal."
+        }
+      ],
+      "office": {
+        "text": "Kerala Water Authority section/sub-division office (designated officer: Assistant Engineer for a house, Executive Engineer for flats and villas)",
+        "textHi": "केरल जल प्राधिकरण अनुभाग/उप-मंडल कार्यालय (निर्दिष्ट अधिकारी: घर के लिए सहायक अभियंता, फ्लैट और विला के लिए कार्यकारी अभियंता)",
+        "sourceUrl": "https://kwa.kerala.gov.in/en/know-your-service/",
+        "quote": "Domestic - House - Asst. Engineer, Flat,Villa - Exe. Engineer."
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "connection fee for a domestic water connection (the estimate for pipe and work is charged separately and varies)",
+          "coversHi": "घरेलू जल कनेक्शन का कनेक्शन शुल्क (पाइप और काम का अनुमान अलग से लगता है और अलग-अलग होता है)",
+          "sourceUrl": "https://kwa.kerala.gov.in/en/services-dashboard/",
+          "quote": "Fee for Domestic connections - ₹500/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "connection fee for a non-domestic water connection (estimate charged separately)",
+          "coversHi": "गैर-घरेलू जल कनेक्शन का कनेक्शन शुल्क (अनुमान अलग से लगता है)",
+          "sourceUrl": "https://kwa.kerala.gov.in/en/services-dashboard/",
+          "quote": "Fee for Non-domestic connections - ₹1000/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Kerala Right to Service Act 2012, Kerala Water Authority services list (Assistant Executive Engineer / Assistant Engineer as designated officer; appeal to Executive Engineer)",
+        "basisHi": "केरल सेवा का अधिकार अधिनियम 2012, केरल जल प्राधिकरण सेवा सूची (सहायक कार्यकारी अभियंता / सहायक अभियंता निर्दिष्ट अधिकारी; अपील कार्यकारी अभियंता को)",
+        "sourceUrl": "https://kwa.kerala.gov.in/en/services-dashboard/",
+        "quote": "Time limit for providing water connections as per Right to Service Act - 15 Days"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 525,
+          "unit": "INR",
+          "covers": "registration fee for registering a will or opening a sealed cover, per testator; no stamp duty (Registration Department table as on 1 April 2024)",
+          "coversHi": "वसीयत पंजीकृत कराने या सीलबंद लिफ़ाफ़ा खोलने का पंजीकरण शुल्क, प्रति वसीयतकर्ता; कोई स्टांप शुल्क नहीं (पंजीकरण विभाग तालिका 1 अप्रैल 2024 के अनुसार)",
+          "sourceUrl": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+          "quote": "67 Will registration / opening a sealed cover Nil ₹525/-"
+        }
+      ]
+    }
+  }
+}
