@@ -1,0 +1,1163 @@
+{
+  "stateCode": "RJ",
+  "name": {
+    "en": "Rajasthan",
+    "hi": "राजस्थान"
+  },
+  "checkedOn": "2026-12-13",
+  "services": {
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Rajasthan Excise Department portal IEMS 2.0 (sign-in with SSO ID)",
+          "labelHi": "राजस्थान आबकारी विभाग पोर्टल IEMS 2.0 (SSO ID से साइन-इन)",
+          "url": "https://excise.rajasthan.gov.in/",
+          "sourceUrl": "https://excise.rajasthan.gov.in/",
+          "quote": "विभाग के नवीन पोर्टल IEMS 2.0 पर SSO ID"
+        }
+      ],
+      "office": {
+        "text": "Rajasthan Excise Department (Excise Commissioner; District Excise Officer)",
+        "textHi": "राजस्थान आबकारी विभाग (आबकारी आयुक्त; जिला आबकारी अधिकारी)",
+        "sourceUrl": "https://excise.rajasthan.gov.in/Downloads/RSED/PDF/NewLicanseFee.pdf",
+        "quote": "RAJASTHAN EXCISE DEPARTMENT DETAILS OF THE FEES"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth registration (Pehchan)",
+      "localNameHi": "जन्म पंजीकरण (पहचान)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Pehchan portal (Directorate of Economics and Statistics, Rajasthan)",
+          "labelHi": "पहचान पोर्टल (अर्थ एवं सांख्यिकी निदेशालय, राजस्थान)",
+          "url": "https://pehchan.rajasthan.gov.in/",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "Website : https://pehchan.rajasthan.gov.in"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths of the local area; the state Chief Registrar is the Directorate of Economics and Statistics, Jaipur",
+        "textHi": "स्थानीय क्षेत्र के जन्म-मृत्यु रजिस्ट्रार; राज्य के मुख्य रजिस्ट्रार अर्थ एवं सांख्यिकी निदेशालय, जयपुर हैं",
+        "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+        "quote": "Directorate, Economics and Statistics, Rajasthan, Jaipur"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registering the event within the time allowed (the Registrar enters it without fee)",
+          "coversHi": "अनुमत समय के भीतर घटना का पंजीकरण (रजिस्ट्रार इसे बिना शुल्क दर्ज करता है)",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "Every Registrar shall, without fee or reward, enter in the register"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee when reported after 30 days but within 1 year (needs written permission of the District Registrar or Block Statistical Officer), Rajasthan Amendment Rules 2025",
+          "coversHi": "30 दिन के बाद लेकिन 1 वर्ष के भीतर सूचना देने पर विलंब शुल्क (जिला रजिस्ट्रार या ब्लॉक सांख्यिकी अधिकारी की लिखित अनुमति आवश्यक), राजस्थान संशोधन नियम 2025",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "on payment of a late fee of ﬁfty rupees"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "late fee when reported after 1 year (needs an order of the District, Sub-Divisional or authorised Executive Magistrate), Rajasthan Amendment Rules 2025",
+          "coversHi": "1 वर्ष के बाद सूचना देने पर विलंब शुल्क (जिला, उप-विभागीय या अधिकृत कार्यकारी मजिस्ट्रेट का आदेश आवश्यक), राजस्थान संशोधन नियम 2025",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "on payment of a late fee of one hundred rupees"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Factories and Boilers Inspectorate, Government of Rajasthan",
+        "textHi": "कारखाना एवं बॉयलर निरीक्षणालय, राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "FACTORIES AND BOILERS INSPECTORATE | Boilers Registration/ Renewal | REGISTRATION OF BOILER UNDER BOILERS ACT, 2025"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Boilers Registration/ Renewal | REGISTRATION OF BOILER UNDER BOILERS ACT, 2025 | 30"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (building plan approval, Local Self Government / Urban Development and Housing; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (भवन नक्शा मंज़ूरी, स्वायत्त शासन / नगरीय विकास एवं आवासन; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Local Self Government Department / the urban local body (municipal corporation, council or board) of the town",
+        "textHi": "स्वायत्त शासन विभाग / शहर का शहरी स्थानीय निकाय (नगर निगम, परिषद या बोर्ड)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | BUILDING PLAN APPROVAL/ ALTERATION (ADDITION/REVISION/REVALIDATION) AND DEMOLITION AND RECONSTRUCTION | 30"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | BUILDING PLAN APPROVAL/ ALTERATION (ADDITION/REVISION/REVALIDATION) AND DEMOLITION AND RECONSTRUCTION | 30"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Jati Praman Patra (caste certificate)",
+      "localNameHi": "जाति प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Mitra (Rajasthan) - caste certificate application forms, Revenue Department",
+          "labelHi": "ई-मित्र (राजस्थान) - जाति प्रमाणपत्र आवेदन पत्र, राजस्व विभाग",
+          "url": "https://emitra.rajasthan.gov.in/",
+          "sourceUrl": "https://emitraapp.rajasthan.gov.in/emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2019/8/8/GAndE_1565244525127.pdf",
+          "quote": "APPLICATION FORM FOR CASTE CERTIFICATE - OBC FOR STATE"
+        }
+      ]
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Digital character certificate (Rajasthan Police)",
+      "localNameHi": "डिजिटल चरित्र प्रमाणपत्र (राजस्थान पुलिस)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Mitra (Rajasthan) - Rajasthan Police digital character certificate",
+          "labelHi": "ई-मित्र (राजस्थान) - राजस्थान पुलिस डिजिटल चरित्र प्रमाणपत्र",
+          "url": "https://emitra.rajasthan.gov.in/",
+          "sourceUrl": "https://emitraapp.rajasthan.gov.in/emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2019/8/8/GAndE_1565244525127.pdf",
+          "quote": "POLICE - DIGITAL CHARACTER CERTIFICATE"
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Rajasthan Home Department licence for cinema house (online application, user manual)",
+          "labelHi": "सिनेमा घर के लिए राजस्थान गृह विभाग का लाइसेंस (ऑनलाइन आवेदन, उपयोगकर्ता मैनुअल)",
+          "url": "https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/usermanual/manualCinema.pdf",
+          "sourceUrl": "https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/usermanual/manualCinema.pdf",
+          "quote": "shall apply to the District Magistrate/Commissioner of Police in FORM-A annexed in this rule with required documents."
+        }
+      ],
+      "office": {
+        "text": "District Magistrate / Commissioner of Police, under the Rajasthan Cinemas (Regulation) Act, 1952",
+        "textHi": "जिला मजिस्ट्रेट / पुलिस आयुक्त, राजस्थान सिनेमा (विनियमन) अधिनियम, 1952 के तहत",
+        "sourceUrl": "https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/usermanual/manualCinema.pdf",
+        "quote": "obtain a license from District Magistrate / Commissioner of Police under Rajasthan Cinemas (Regulation) Act, 1952"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Home | Home | LICENSE FOR CINEMATOGRPAHY | 30"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Co-operative Department (Registrar, Co-operative Societies), Government of Rajasthan",
+        "textHi": "सहकारिता विभाग (रजिस्ट्रार, सहकारी समितियाँ), राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Co-operative | Co-operative | SOCIETY REGISTRATION ACT 2001 (RAJASTHAN COPERATIVE ACT 2001) | 60"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "SOCIETY REGISTRATION ACT 2001 (RAJASTHAN COPERATIVE ACT 2001) | 60"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death registration (Pehchan)",
+      "localNameHi": "मृत्यु पंजीकरण (पहचान)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Pehchan portal (Directorate of Economics and Statistics, Rajasthan)",
+          "labelHi": "पहचान पोर्टल (अर्थ एवं सांख्यिकी निदेशालय, राजस्थान)",
+          "url": "https://pehchan.rajasthan.gov.in/",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "Website : https://pehchan.rajasthan.gov.in"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths of the local area; the state Chief Registrar is the Directorate of Economics and Statistics, Jaipur",
+        "textHi": "स्थानीय क्षेत्र के जन्म-मृत्यु रजिस्ट्रार; राज्य के मुख्य रजिस्ट्रार अर्थ एवं सांख्यिकी निदेशालय, जयपुर हैं",
+        "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+        "quote": "Directorate, Economics and Statistics, Rajasthan, Jaipur"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registering the event within the time allowed (the Registrar enters it without fee)",
+          "coversHi": "अनुमत समय के भीतर घटना का पंजीकरण (रजिस्ट्रार इसे बिना शुल्क दर्ज करता है)",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "Every Registrar shall, without fee or reward, enter in the register"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee when reported after 30 days but within 1 year (needs written permission of the District Registrar or Block Statistical Officer), Rajasthan Amendment Rules 2025",
+          "coversHi": "30 दिन के बाद लेकिन 1 वर्ष के भीतर सूचना देने पर विलंब शुल्क (जिला रजिस्ट्रार या ब्लॉक सांख्यिकी अधिकारी की लिखित अनुमति आवश्यक), राजस्थान संशोधन नियम 2025",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "on payment of a late fee of ﬁfty rupees"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "late fee when reported after 1 year (needs an order of the District, Sub-Divisional or authorised Executive Magistrate), Rajasthan Amendment Rules 2025",
+          "coversHi": "1 वर्ष के बाद सूचना देने पर विलंब शुल्क (जिला, उप-विभागीय या अधिकृत कार्यकारी मजिस्ट्रेट का आदेश आवश्यक), राजस्थान संशोधन नियम 2025",
+          "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+          "quote": "on payment of a late fee of one hundred rupees"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Rajasthan (Transport Department, Government of Rajasthan)",
+          "labelHi": "परिवहन सारथी, राजस्थान (परिवहन विभाग, राजस्थान सरकार)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF RAJASTHAN"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi: Application for New Learner Licence / New Driving Licence",
+          "labelHi": "सारथी: नए लर्नर लाइसेंस / नए ड्राइविंग लाइसेंस के लिए आवेदन",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "quote": "Application for New Learner Licence"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence issue, per class of vehicle (same in every state, central rule 32 of CMV Rules)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रति वाहन श्रेणी (हर राज्य में समान, CMV नियमों का केंद्रीय नियम 32)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | One Hundred and Fifty rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Learner's Licence test fees or repeat test fee as the case may be | Fifty rupees"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test or repeat test, per class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग दक्षता टेस्ट या दोबारा टेस्ट, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "For test or repeat test, as the case may be of competence to drive (for each class of vehicle) | Three hundred rupees"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Issue of a driving licence | Two hundred rupees"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Rajasthan: Services on DL (Renewal/Duplicate/AEDL/IDP/Others)",
+          "labelHi": "परिवहन सारथी, राजस्थान: DL पर सेवाएँ (नवीनीकरण/डुप्लिकेट/AEDL/IDP/अन्य)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Renewal of driving licence | Two hundred rupees"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal when applied after the grace period (same in every state)",
+          "coversHi": "छूट अवधि के बाद आवेदन करने पर नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Three hundred rupees."
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "extra late fee for each year or part of a year after the grace period expires (same in every state)",
+          "coversHi": "छूट अवधि समाप्त होने के बाद प्रत्येक वर्ष या वर्ष के हिस्से के लिए अतिरिक्त विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Additional fee at the rate of one Thousand rupees for delay of each year or part thereof"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Drug Control Organization licences; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (औषधि नियंत्रण संगठन के लाइसेंस; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Drug Control Organization, Medical & Health Department, Government of Rajasthan",
+        "textHi": "औषधि नियंत्रण संगठन, चिकित्सा एवं स्वास्थ्य विभाग, राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Medical & Health | Drug Control Organization | GODOWN LICENSE | 20"
+      },
+      "fees": [
+        {
+          "amount": 3000,
+          "unit": "INR",
+          "covers": "retail drug sale licence (Forms 20 and 21, Rs 1500 each)",
+          "coversHi": "खुदरा दवा बिक्री लाइसेंस (Form 20 और 21, प्रत्येक ₹1500)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "RETAIL LICENCE: (1500 FOR 20, 1500 FOR 21) | NA | 3000 | 3000"
+        },
+        {
+          "amount": 3000,
+          "unit": "INR",
+          "covers": "wholesale drug sale licence (Forms 20B and 21B, Rs 1500 each)",
+          "coversHi": "थोक दवा बिक्री लाइसेंस (Form 20B और 21B, प्रत्येक ₹1500)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "WHOLESALE LICENCE: (1500 FOR 20B & 1500 FOR 21B) | NA | 3000 | 3000"
+        },
+        {
+          "amount": 6000,
+          "unit": "INR",
+          "covers": "retail and wholesale licence together",
+          "coversHi": "खुदरा और थोक लाइसेंस एक साथ",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "RETAIL & WHOLESALE LICENCE: (1500 FOR 20, 1500 FOR 21, 1500 FOR 20B & 1500 FOR 21B) | NA | 6000 | 6000"
+        }
+      ],
+      "timeLimit": {
+        "days": 20,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Medical & Health | Drug Control Organization | GODOWN LICENSE | 20"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Job seeker registration (Employment Department, EEMS)",
+      "localNameHi": "नौकरी चाहने वालों का पंजीकरण (रोज़गार विभाग, EEMS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Job Seeker Registration through the Employment application in RajSSO",
+          "labelHi": "RajSSO में रोज़गार एप्लिकेशन के माध्यम से नौकरी चाहने वालों का पंजीकरण",
+          "url": "https://employment.livelihoods.rajasthan.gov.in/",
+          "sourceUrl": "https://employment.livelihoods.rajasthan.gov.in/website/CMS/ShowFile.aspx?DocID=244",
+          "quote": "Job Seeker Registration – Online application for registration of candidates in employment department."
+        }
+      ]
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and asset certificate for Economically Weaker Sections",
+      "localNameHi": "आर्थिक रूप से कमज़ोर वर्गों के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Mitra (Rajasthan) - EWS income and asset certificate application",
+          "labelHi": "ई-मित्र (राजस्थान) - EWS आय और संपत्ति प्रमाणपत्र आवेदन",
+          "url": "https://emitra.rajasthan.gov.in/",
+          "sourceUrl": "https://emitraapp.rajasthan.gov.in/emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2019/8/8/GAndE_1565244525127.pdf",
+          "quote": "CERTIFICATE FOR ECONOMICALLY WEAKER"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Factories and Boilers Inspectorate, Government of Rajasthan",
+        "textHi": "कारखाना एवं बॉयलर निरीक्षणालय, राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "FACTORIES AND BOILERS INSPECTORATE | Factories License | AMENDMENT OF FACTORY LICENSE UNDER OSHWC CODE, 2020"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "percent",
+          "covers": "original factory licence costs 50% more than the renewal fee (renewal scale itself not seen)",
+          "coversHi": "मूल कारखाना लाइसेंस नवीनीकरण शुल्क से 50% अधिक का होता है (नवीनीकरण की दर-सूची स्वयं नहीं देखी गई)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "THE FEES FOR GRANT OF ORIGINAL LICENCE SHALL BE 50% MORE THAN THE FEES PAYABLE FOR RENEWAL OF LICENCE."
+        }
+      ]
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Local Self Government Department / the urban local body (municipal corporation, council or board) of the town",
+        "textHi": "स्वायत्त शासन विभाग / शहर का शहरी स्थानीय निकाय (नगर निगम, परिषद या बोर्ड)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | FIRE NOC | 15"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | FIRE NOC | 15"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Rajasthan: Services on DL (includes IDP)",
+          "labelHi": "परिवहन सारथी, राजस्थान: DL पर सेवाएँ (IDP सहित)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=RJ",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Issue of International Driving Permit | One Thousand rupees"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Conversion of agricultural land for non-agricultural use (rural areas, Rules 2007)",
+      "localNameHi": "कृषि भूमि का गैर-कृषि उपयोग के लिए रूपांतरण (ग्रामीण क्षेत्र, नियम 2007)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Revenue (Land Conversion) application through RajSSO",
+          "labelHi": "राजस्व (भूमि रूपांतरण) आवेदन RajSSO के माध्यम से",
+          "url": "https://sso.rajasthan.gov.in/",
+          "sourceUrl": "https://landrevenue.rajasthan.gov.in/content/dam/landrevenue/revenuedepartment/Revenue-New/Portal-Documents/Revenue_Land_Conversion_Portal_Required_Documents_Details.pdf",
+          "quote": "RajSSO (https://sso.rajasthan.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Physical application in Form-A to the prescribed authority",
+          "labelHi": "निर्धारित प्राधिकारी को Form-A में भौतिक आवेदन",
+          "sourceUrl": "https://landrevenue.rajasthan.gov.in/content/dam/landrevenue/revenuedepartment/Revenue-New/Portal-Documents/Prescribed-Authority-and-Timeline-for-conversion-updated.pdf",
+          "quote": "seeking permission for conversion of agricultural land for any non- agricultural purpose shall submit an application online or in physical format"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar (residential unit, small area), Sub-Divisional Officer, Collector or State Government depending on purpose and area",
+        "textHi": "तहसीलदार (आवासीय इकाई, छोटा क्षेत्र), उप-विभागीय अधिकारी, कलेक्टर या राज्य सरकार, उद्देश्य और क्षेत्र के अनुसार",
+        "sourceUrl": "https://landrevenue.rajasthan.gov.in/content/dam/landrevenue/revenuedepartment/Revenue-New/Portal-Documents/Prescribed-Authority-and-Timeline-for-conversion-updated.pdf",
+        "quote": "Collector- Where total area does not exceed 50,000 square meters."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "conversion charge for a residential unit, per sq m (or 5% of the DLC rate/sale price if higher), rural areas",
+          "coversHi": "आवासीय इकाई के लिए रूपांतरण शुल्क, प्रति वर्ग मीटर (या DLC दर/बिक्री मूल्य का 5%, जो अधिक हो), ग्रामीण क्षेत्र",
+          "sourceUrl": "https://landrevenue.rajasthan.gov.in/content/dam/landrevenue/revenuedepartment/Revenue-New/Portal-Documents/Land-Revenue-Conversion-charges-updated.pdf",
+          "quote": "Residential unit Rs.5/-per sq.mts. or 5% amount of the DLC rate of agriculture land"
+        },
+        {
+          "amount": 7.5,
+          "unit": "INR",
+          "covers": "conversion charge for a residential colony/project, per sq m (or 7.5% of the DLC rate/sale price)",
+          "coversHi": "आवासीय कॉलोनी/परियोजना के लिए रूपांतरण शुल्क, प्रति वर्ग मीटर (या DLC दर/बिक्री मूल्य का 7.5%)",
+          "sourceUrl": "https://landrevenue.rajasthan.gov.in/content/dam/landrevenue/revenuedepartment/Revenue-New/Portal-Documents/Land-Revenue-Conversion-charges-updated.pdf",
+          "quote": "Residential Colony/ Project Rs.7.50 per sq. mtrs.or 7.5% amount of the DLC rate of"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "conversion charge for commercial purpose, per sq m (or 10% of the DLC rate/sale price)",
+          "coversHi": "वाणिज्यिक उद्देश्य के लिए रूपांतरण शुल्क, प्रति वर्ग मीटर (या DLC दर/बिक्री मूल्य का 10%)",
+          "sourceUrl": "https://landrevenue.rajasthan.gov.in/content/dam/landrevenue/revenuedepartment/Revenue-New/Portal-Documents/Land-Revenue-Conversion-charges-updated.pdf",
+          "quote": "Commercial purpose Rs.10/- per sq. mtr. or 10% amount of the DLC rate of"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Sale deed registration",
+      "localNameHi": "बिक्री विलेख पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office (anywhere-registration scheme available)",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय (कहीं भी पंजीकरण की योजना उपलब्ध)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "Document registered under Anywhere Registration Scheme"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 6,
+          "unit": "percent",
+          "covers": "stamp duty on a sale/conveyance deed, as a share of market value (general rate; table applicable on 01-05-2024)",
+          "coversHi": "बिक्री/हस्तांतरण विलेख पर स्टाम्प शुल्क, बाज़ार मूल्य के हिस्से के रूप में (सामान्य दर; 01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "Sale Deed /Conveyance Deed 21 6% of market value"
+        },
+        {
+          "amount": 30,
+          "unit": "percent",
+          "covers": "surcharge on the stamp duty amount (table applicable on 01-05-2024)",
+          "coversHi": "स्टाम्प शुल्क की राशि पर अधिभार (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "Surcharge on Stamp Duty 10+20 = 30%"
+        },
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "general registration fee on documents (table applicable on 01-05-2024)",
+          "coversHi": "दस्तावेज़ों पर सामान्य पंजीकरण शुल्क (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "General Rate of Registration fees (RF) @ 1%"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "copying, scanning and indexing (CSI) charge, common to all documents (table applicable on 01-05-2024)",
+          "coversHi": "नकल, स्कैनिंग और अनुक्रमण (CSI) शुल्क, सभी दस्तावेज़ों के लिए समान (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "CSI Charges Rs. 300/-"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage registration (Rajasthan Compulsory Registration of Marriages Act, 2009)",
+      "localNameHi": "विवाह पंजीकरण (राजस्थान विवाह का अनिवार्य पंजीकरण अधिनियम, 2009)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Mitra (Rajasthan) - marriage registration, Directorate of Economics and Statistics",
+          "labelHi": "ई-मित्र (राजस्थान) - विवाह पंजीकरण, अर्थ एवं सांख्यिकी निदेशालय",
+          "url": "https://emitra.rajasthan.gov.in/",
+          "sourceUrl": "https://emitraapp.rajasthan.gov.in/emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2019/8/8/GAndE_1565244525127.pdf",
+          "quote": "DIRECTORATE OF DES MARRIAGE REGISTRATION"
+        }
+      ],
+      "office": {
+        "text": "Registrar of marriages appointed by the state; District Marriage Registration Officer monitors",
+        "textHi": "राज्य द्वारा नियुक्त विवाह रजिस्ट्रार; जिला विवाह पंजीकरण अधिकारी निगरानी करता है",
+        "sourceUrl": "https://pehchan.rajasthan.gov.in/pehchan9/Download/BIRTH_DEATH_ACTAndRULES_2025.pdf",
+        "quote": "Appointment of District Marriage Registration Oﬃcer.- The state Government may"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Mines & Geology, Rajasthan: notices inviting bids (auction of mining leases and quarry licences)",
+          "labelHi": "खान एवं भूविज्ञान विभाग, राजस्थान: बोली आमंत्रण सूचनाएँ (खनन पट्टों और खदान लाइसेंसों की नीलामी)",
+          "url": "https://mines.rajasthan.gov.in/",
+          "sourceUrl": "https://mines.rajasthan.gov.in/",
+          "quote": "Documents related to the auction of 04 Limestone Blocks pursuant to NIB dated 09.12.2026"
+        }
+      ],
+      "office": {
+        "text": "Mining Engineer or Assistant Mining Engineer concerned (Department of Mines & Geology), for minor minerals under the Rajasthan Minor Mineral Concession Rules, 2017",
+        "textHi": "संबंधित खनन अभियंता या सहायक खनन अभियंता (खान एवं भूविज्ञान विभाग), राजस्थान गौण खनिज रियायत नियम, 2017 के तहत गौण खनिजों के लिए",
+        "sourceUrl": "https://mines.rajasthan.gov.in/dmgcms/download_file?downloadFileId=337",
+        "quote": "submitted to Mining Engineer or Assistant Mining Engineer concerned"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Rajasthan State Pollution Control Board: Consent to Establish (CTE) and Consent to Operate (CTO) online",
+          "labelHi": "राजस्थान राज्य प्रदूषण नियंत्रण बोर्ड: स्थापना की सहमति (CTE) और संचालन की सहमति (CTO) ऑनलाइन",
+          "url": "https://environment.rajasthan.gov.in/content/environment/en/rajasthan-state-pollution-control-board/clearances/guidelines/Guidelines.html",
+          "sourceUrl": "https://environment.rajasthan.gov.in/content/environment/en/rajasthan-state-pollution-control-board/clearances/guidelines/Guidelines.html",
+          "quote": "Procedure for Online Application of Consent to Establish under Water Act, 1974 or Air Act, 1981 or both"
+        }
+      ],
+      "office": {
+        "text": "Rajasthan State Pollution Control Board (RSPCB), Jaipur",
+        "textHi": "राजस्थान राज्य प्रदूषण नियंत्रण बोर्ड (RSPCB), जयपुर",
+        "sourceUrl": "https://environment.rajasthan.gov.in/content/environment/en/rajasthan-state-pollution-control-board/clearances/guidelines/Guidelines.html",
+        "quote": "Designation of Nodal Officer: ACP (Dy. Director), RPCB, Jaipur"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC caste certificate (state)",
+      "localNameHi": "OBC जाति प्रमाणपत्र (राज्य)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Mitra (Rajasthan) - OBC (state) caste certificate application form",
+          "labelHi": "ई-मित्र (राजस्थान) - OBC (राज्य) जाति प्रमाणपत्र आवेदन पत्र",
+          "url": "https://emitra.rajasthan.gov.in/",
+          "sourceUrl": "https://emitraapp.rajasthan.gov.in/emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2019/8/8/GAndE_1565244525127.pdf",
+          "quote": "APPLICATION FORM FOR CASTE CERTIFICATE - OBC FOR STATE"
+        }
+      ]
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Local Self Government Department / the urban local body (municipal corporation, council or board) of the town",
+        "textHi": "स्वायत्त शासन विभाग / शहर का शहरी स्थानीय निकाय (नगर निगम, परिषद या बोर्ड)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | OCCUPANCY CERTIFICATE | 7"
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "occupancy certificate, per square metre, uses other than commercial and mixed (maximum Rs 1 lakh); local bodies under the Local Self Government department",
+          "coversHi": "अधिभोग प्रमाणपत्र, प्रति वर्ग मीटर, वाणिज्यिक और मिश्रित के अलावा अन्य उपयोग (अधिकतम ₹1 लाख); स्वायत्त शासन विभाग के अंतर्गत स्थानीय निकाय",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "USES OTHER THAN COMMERCIAL AND MIXED.-05/- PER SQ. M. . UPTO A MAXIMUM OF 1.0 LAKHS"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "occupancy certificate, per square metre, commercial and mixed uses (maximum Rs 2 lakh)",
+          "coversHi": "अधिभोग प्रमाणपत्र, प्रति वर्ग मीटर, वाणिज्यिक और मिश्रित उपयोग (अधिकतम ₹2 लाख)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "COMMERCIAL AND MIXED USES -10/- PER SQ. M. . UPTO A MAXIMUM OF 2.0 LAKHS"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | OCCUPANCY CERTIFICATE | 7"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Rajasthan SSO portal, e-Mitra, Agriculture services (online application for insecticide licences; sign-in with SSO ID)",
+          "labelHi": "राजस्थान SSO पोर्टल, ई-मित्र, कृषि सेवाएँ (कीटनाशक लाइसेंस के लिए ऑनलाइन आवेदन; SSO ID से साइन-इन)",
+          "url": "https://sso.rajasthan.gov.in/signin",
+          "sourceUrl": "https://www.tourism.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/ecitizen/agriculture-inputs/pesticides/Pesticides_online_appliocation_process_and_checklist.pdf",
+          "quote": "Application for new sale license in form no. II (online on SSO)"
+        }
+      ],
+      "office": {
+        "text": "Agriculture Department, Government of Rajasthan",
+        "textHi": "कृषि विभाग, राजस्थान सरकार",
+        "sourceUrl": "https://swcs.rajasthan.gov.in/Upload/Comprehensive%20List.pdf",
+        "quote": "LICENSE TO MANUFACTURE / IMPORT PESTICIDES UNDER AGRICULTURE"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "general registration fee on documents (table applicable on 01-05-2024)",
+          "coversHi": "दस्तावेज़ों पर सामान्य पंजीकरण शुल्क (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "General Rate of Registration fees (RF) @ 1%"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "copying, scanning and indexing (CSI) charge, common to all documents (table applicable on 01-05-2024)",
+          "coversHi": "नकल, स्कैनिंग और अनुक्रमण (CSI) शुल्क, सभी दस्तावेज़ों के लिए समान (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "CSI Charges Rs. 300/-"
+        }
+      ]
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Namantaran (mutation of agricultural land records)",
+      "localNameHi": "नामांतरण (कृषि भूमि अभिलेखों का नामांतरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apna Khata - online application for mutation (Revenue Board)",
+          "labelHi": "अपना खाता - नामांतरण के लिए ऑनलाइन आवेदन (राजस्व बोर्ड)",
+          "url": "https://apnakhata.rajasthan.gov.in/publicApplication.aspx",
+          "sourceUrl": "https://apnakhata.rajasthan.gov.in/publicApplication.aspx",
+          "quote": "नामांतरण के लिये ऑनलाइन आवेदन"
+        }
+      ]
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan PUC portal (linked from the Rajasthan transport portal)",
+          "labelHi": "परिवहन PUC पोर्टल (राजस्थान परिवहन पोर्टल से जुड़ा हुआ)",
+          "url": "https://puc.parivahan.gov.in/puc/",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+          "quote": "Link of PUC portal"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "Khadya Suraksha (NFSA) ration card",
+      "localNameHi": "खाद्य सुरक्षा (NFSA) राशन कार्ड",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Rajasthan NFSA application form (ration card portal)",
+          "labelHi": "राजस्थान NFSA आवेदन पत्र (राशन कार्ड पोर्टल)",
+          "url": "https://rrcc.rajasthan.gov.in/",
+          "sourceUrl": "https://rrcc.rajasthan.gov.in/",
+          "quote": "खाद्य सुरक्षा योजना (NFSA) के लिए आवेदन फॉर्म"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Apply for a new ration card through RajSSO / e-Mitra",
+          "labelHi": "RajSSO / ई-मित्र के माध्यम से नए राशन कार्ड के लिए आवेदन करें",
+          "url": "https://sso.rajasthan.gov.in/",
+          "sourceUrl": "https://food.rajasthan.gov.in/",
+          "quote": "नया राशन कार्ड बनवाने के लिए आवेदन"
+        }
+      ],
+      "office": {
+        "text": "Municipal Executive Officer/Commissioner in municipal areas; Vikas Adhikari for rural areas (Panchayat Samiti); district-headquarters municipal body for the district town",
+        "textHi": "नगरपालिका क्षेत्रों में नगरपालिका कार्यकारी अधिकारी/आयुक्त; ग्रामीण क्षेत्रों में विकास अधिकारी (पंचायत समिति); जिला मुख्यालय की नगरपालिका निकाय जिला शहर के लिए",
+        "sourceUrl": "https://food.rajasthan.gov.in/RationCard.aspx",
+        "quote": "नगरपालिका बोर्ड अधिशाषी अधिकारी/आयुक्त"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan) registration, as listed on the Rajasthan transport portal",
+          "labelHi": "वाहन (परिवहन) पंजीकरण, जैसा राजस्थान परिवहन पोर्टल पर सूचीबद्ध है",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/vehiclereg.html",
+          "quote": "Vahan Registration With Procedure"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "SC/ST caste certificate (resident of Rajasthan)",
+      "localNameHi": "SC/ST जाति प्रमाणपत्र (राजस्थान का निवासी)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Mitra (Rajasthan) - SC/ST certificate application form",
+          "labelHi": "ई-मित्र (राजस्थान) - SC/ST प्रमाणपत्र आवेदन पत्र",
+          "url": "https://emitra.rajasthan.gov.in/",
+          "sourceUrl": "https://emitraapp.rajasthan.gov.in/emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2019/8/8/GAndE_1565244525127.pdf",
+          "quote": "SC/ST (RESIDENT OF RAJASTHAN)"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Government of Rajasthan",
+        "textHi": "श्रम विभाग, राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Labour | Registration/ Renewal under various Acts | REGISTRATION UNDER RAJASTHAN SHOPS AND COMMERCIAL ESTABLISHMENTS ACTS, 1958"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "REGISTRATION UNDER RAJASTHAN SHOPS AND COMMERCIAL ESTABLISHMENTS ACTS, 1958 | 1"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Co-operative Department (Registrar of Societies), Government of Rajasthan",
+        "textHi": "सहकारिता विभाग (सोसायटी रजिस्ट्रार), राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Co-operative | Co-operative | SOCIETY REGISTRATION ACT 1958 (NGO, SCHOOL ETC) | 30"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "SOCIETY REGISTRATION ACT 1958 (NGO, SCHOOL ETC) | 30"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 6,
+          "unit": "percent",
+          "covers": "stamp duty on a sale/conveyance deed, share of market value (general rate; table applicable on 01-05-2024)",
+          "coversHi": "बिक्री/हस्तांतरण विलेख पर स्टाम्प शुल्क, बाज़ार मूल्य का हिस्सा (सामान्य दर; 01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "Sale Deed /Conveyance Deed 21 6% of market value"
+        },
+        {
+          "amount": 30,
+          "unit": "percent",
+          "covers": "surcharge on the stamp duty amount (table applicable on 01-05-2024)",
+          "coversHi": "स्टाम्प शुल्क की राशि पर अधिभार (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "Surcharge on Stamp Duty 10+20 = 30%"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (trade licence from the urban local body; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (शहरी स्थानीय निकाय से व्यापार लाइसेंस; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Local Self Government Department / the urban local body (municipal corporation, council or board) of the town",
+        "textHi": "स्वायत्त शासन विभाग / शहर का शहरी स्थानीय निकाय (नगर निगम, परिषद या बोर्ड)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | TRADE LICENCE | 7"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Local Self Government (LSG) | LSG | TRADE LICENCE | 7"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Raj Nivesh (Rajasthan single-window clearance portal; sign-in with SSO ID needed)",
+          "labelHi": "राज निवेश (राजस्थान सिंगल-विंडो क्लीयरेंस पोर्टल; SSO ID से साइन-इन आवश्यक)",
+          "url": "https://rajnivesh.rajasthan.gov.in/",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/",
+          "quote": "RAJ NIVESH portal provides a single point (online) interface and a time-bound clearance system"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Government of Rajasthan",
+        "textHi": "श्रम विभाग, राजस्थान सरकार",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "Labour | Registration/ Renewal under various Acts | REGISTRATION UNDER TRADE UNIONS ACT, 1926"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "registration of a trade union under Trade Unions Act, 1926",
+          "coversHi": "ट्रेड यूनियन अधिनियम, 1926 के तहत ट्रेड यूनियन का पंजीकरण",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/DepartmentWiseFee",
+          "quote": "REGISTRATION UNDER TRADE UNIONS ACT, 1926 | FEES FOR REGISTRATION | 1 OR MORE THAN 1 EMPLOYEE - RS 100/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Raj Nivesh single-window services list, 'Timelines (Days)' column (page undated, read 13 Dec 2026)",
+        "basisHi": "राज निवेश सिंगल-विंडो सेवा सूची, 'समय-सीमा (दिन)' स्तंभ (पृष्ठ बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Home/Services",
+        "quote": "REGISTRATION UNDER TRADE UNIONS ACT, 1926 | 15"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan), as listed on the Rajasthan transport portal (Fitness Certificate)",
+          "labelHi": "वाहन (परिवहन), जैसा राजस्थान परिवहन पोर्टल पर सूचीबद्ध है (फिटनेस प्रमाणपत्र)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/vehiclereg.html",
+          "quote": "Fitness Certificate"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness for a motor vehicle (same in every state)",
+          "coversHi": "मोटर वाहन के लिए फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/Registration_fee.html.html",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Two hundred rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day after the fitness certificate expires (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद प्रत्येक दिन के लिए विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/Registration_fee.html.html",
+          "quote": "Additional fee of fifty rupees for each day of delay after expiry of certificate of fitness shall be levied."
+        },
+        {
+          "amount": 400,
+          "unit": "INR",
+          "covers": "fitness test, three-wheeler or light motor vehicle, manual test (600 if automated)",
+          "coversHi": "फिटनेस टेस्ट, तिपहिया या हल्का मोटर वाहन, मैन्युअल टेस्ट (स्वचालित होने पर 600)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/Registration_fee.html.html",
+          "quote": "(b) Three-wheeled or Light motor vehicle or quadricycle | (i) Manual - 400/- (ii) Automated - 600/-"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan), as listed on the Rajasthan transport portal (Higher Purchase Agreement)",
+          "labelHi": "वाहन (परिवहन), जैसा राजस्थान परिवहन पोर्टल पर सूचीबद्ध है (किराया-खरीद अनुबंध)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/vehiclereg.html",
+          "quote": "Higher Purchase Agreement"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan) registration, as listed on the Rajasthan transport portal",
+          "labelHi": "वाहन (परिवहन) पंजीकरण, जैसा राजस्थान परिवहन पोर्टल पर सूचीबद्ध है",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/vehiclereg.html",
+          "quote": "Vahan Registration With Procedure"
+        }
+      ],
+      "office": {
+        "text": "Transport and Road Safety Department, Government of Rajasthan (issued through the Regional/District Transport Offices)",
+        "textHi": "परिवहन एवं सड़क सुरक्षा विभाग, राजस्थान सरकार (क्षेत्रीय/जिला परिवहन कार्यालयों के माध्यम से जारी)",
+        "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/farefeesandtax/licencefee.html",
+        "quote": "This site belongs to Transport and Road Safety Department. Of Rajasthan"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, motorcycle (same in every state, CMV Rule 81)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, मोटरसाइकिल (हर राज्य में समान, CMV नियम 81)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/Registration_fee.html.html",
+          "quote": "(b)Motor cycle | Three Hundred rupees"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, light motor vehicle / three-wheeler / quadricycle, non-transport (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, हल्का मोटर वाहन / तिपहिया / क्वाड्रिसाइकिल, गैर-परिवहन (हर राज्य में समान)",
+          "sourceUrl": "https://transport.rajasthan.gov.in/content/transportportal/en/transport/Registration_fee.html.html",
+          "quote": "(i) Non-Transport | Six hundred rupees"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "localName": "New water connection (PHED, Jalmitra)",
+      "localNameHi": "नया जल कनेक्शन (PHED, जलमित्र)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PHED Rajasthan - new domestic water connection application form",
+          "labelHi": "PHED राजस्थान - नए घरेलू जल कनेक्शन का आवेदन पत्र",
+          "url": "https://phedwater.rajasthan.gov.in/",
+          "sourceUrl": "https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Public-Health-Engineering-Department/PDF2022/doemstic-Water%20Connection%20Procedure-New.pdf",
+          "quote": "apply for new water connection at his premises by filing up the application form available on the department website"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Nearest PHED sub-division office (form is free)",
+          "labelHi": "निकटतम PHED उप-मंडल कार्यालय (फ़ॉर्म निःशुल्क है)",
+          "sourceUrl": "https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Public-Health-Engineering-Department/PDF2022/doemstic-Water%20Connection%20Procedure-New.pdf",
+          "quote": "or from any nearby sub division office free of cost"
+        }
+      ],
+      "office": {
+        "text": "Assistant Engineer of the concerned PHED sub-division",
+        "textHi": "संबंधित PHED उप-मंडल के सहायक अभियंता",
+        "sourceUrl": "https://phedwater.rajasthan.gov.in/content/dam/doitassets/water/Public-Health-Engineering-Department/PDF2022/doemstic-Water%20Connection%20Procedure-New.pdf",
+        "quote": "The concerned Assistant Engineer shall issue a signed certificate to the applicant for release of new water connection."
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "copying, scanning and indexing (CSI) charge, common to all documents (table applicable on 01-05-2024)",
+          "coversHi": "नकल, स्कैनिंग और अनुक्रमण (CSI) शुल्क, सभी दस्तावेज़ों के लिए समान (01-05-2024 से लागू तालिका)",
+          "sourceUrl": "https://rajnivesh.rajasthan.gov.in/Uploads/3fc839e7-2e7f-44c0-8e19-9c539e5b7f7b.pdf",
+          "quote": "CSI Charges Rs. 300/-"
+        }
+      ]
+    }
+  }
+}

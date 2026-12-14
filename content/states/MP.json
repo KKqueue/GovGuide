@@ -1,0 +1,1003 @@
+{
+  "stateCode": "MP",
+  "name": {
+    "en": "Madhya Pradesh",
+    "hi": "मध्य प्रदेश"
+  },
+  "checkedOn": "2026-12-13",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "National Database of Arms Licences (ALIS), applied via the District Collector",
+          "labelHi": "शस्त्र लाइसेंसों का राष्ट्रीय डेटाबेस (ALIS), जिला कलेक्टर के माध्यम से आवेदन",
+          "url": "https://ndal-alis.gov.in/armslicence/",
+          "sourceUrl": "https://indore.nic.in/en/service/arms-licence-online/",
+          "quote": "Visit : https://ndal-alis.gov.in/armslicence/"
+        }
+      ],
+      "office": {
+        "text": "District Collector (District Magistrate) licence branch, e.g. Collector Office Indore",
+        "textHi": "जिला कलेक्टर (जिला मजिस्ट्रेट) की लाइसेंस शाखा, जैसे कलेक्टर कार्यालय इंदौर",
+        "sourceUrl": "https://indore.nic.in/en/service/arms-licence-online/",
+        "quote": "Collector Helpline, Collector Office New Administrative Sankul Indore"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Ward / area / head office of the local body",
+          "labelHi": "स्थानीय निकाय का वार्ड / क्षेत्र / मुख्य कार्यालय",
+          "sourceUrl": "https://maihar.nic.in/en/scheme/registration-for-birth-certificate/",
+          "quote": "Birth registration application form can be filled in person at the ward/area/head office, or also online on the portal with scanned copies of documents."
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Boilers, Madhya Pradesh: e-services, Boiler Registration",
+          "labelHi": "बॉयलर निदेशालय, मध्य प्रदेश: ई-सेवाएँ, बॉयलर पंजीकरण",
+          "url": "https://db.mp.gov.in/content.aspx?page=boiler-registration&number=KXtUfENuI85sZYXl+cB96Q%3D%3D",
+          "sourceUrl": "https://db.mp.gov.in/content.aspx?page=boiler-registration&number=KXtUfENuI85sZYXl+cB96Q%3D%3D",
+          "quote": "Boiler Registration"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Boilers, Government of Madhya Pradesh",
+        "textHi": "बॉयलर निदेशालय, मध्य प्रदेश सरकार",
+        "sourceUrl": "https://db.mp.gov.in/content.aspx?page=boiler-registration&number=KXtUfENuI85sZYXl+cB96Q%3D%3D",
+        "quote": "Directorate of Boilers"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Urban Development & Housing Department, MP: Bhawan Anugya (building permission) link",
+          "labelHi": "नगरीय विकास एवं आवास विभाग, MP: भवन अनुज्ञा (भवन निर्माण की अनुमति) लिंक",
+          "url": "https://www.mpurban.gov.in/",
+          "sourceUrl": "https://www.mpurban.gov.in/",
+          "quote": "भवन अनुज्ञा"
+        }
+      ]
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "जाति प्रमाण पत्र (Caste certificate)",
+      "localNameHi": "जाति प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra / MPOnline kiosk / CSC",
+          "labelHi": "लोक सेवा केंद्र / MPOnline कियोस्क / CSC",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "General Administration Department, Madhya Pradesh (notified service on the Lok Seva Guarantee portal)",
+        "textHi": "सामान्य प्रशासन विभाग, मध्य प्रदेश (लोक सेवा गारंटी पोर्टल पर अधिसूचित सेवा)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+        "quote": "सामान्य प्रशासन , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+        "quote": "30 कार्य दिवस"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "localName": "Registration of co-operative societies",
+      "localNameHi": "सहकारी समितियों का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Co-operative Department portal icmis.mp.gov.in",
+          "labelHi": "सहकारिता विभाग पोर्टल icmis.mp.gov.in",
+          "url": "https://icmis.mp.gov.in/",
+          "sourceUrl": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?status=BySchemeFor&pointvalue=0&Schemeid=354",
+          "quote": "आवेदक द्वारा ऑनलाइन विभागीय पोर्टल: icmis.mp.gov.in पर ऑनलाइन आवेदन करना"
+        }
+      ],
+      "office": {
+        "text": "Deputy / Assistant Registrar, district office (Joint Registrar for divisional, Registrar at headquarters), Co-operative Department",
+        "textHi": "उप / सहायक रजिस्ट्रार, जिला कार्यालय (संभागीय के लिए संयुक्त रजिस्ट्रार, मुख्यालय में रजिस्ट्रार), सहकारिता विभाग",
+        "sourceUrl": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?status=BySchemeFor&pointvalue=0&Schemeid=354",
+        "quote": "उप/सहायक पंजीयक, जिला कार्यालय,"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee (share capital and entry fee are separate)",
+          "coversHi": "आवेदन शुल्क (अंश पूंजी और प्रवेश शुल्क अलग हैं)",
+          "sourceUrl": "https://cmhelpline.mp.gov.in/KnowYourEntitleDetail.aspx?status=BySchemeFor&pointvalue=0&Schemeid=354",
+          "quote": "निशुल्क"
+        }
+      ]
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Chief Officer of the Municipal Corporation / local body",
+        "textHi": "नगर निगम / स्थानीय निकाय के मुख्य नगर पालिका अधिकारी",
+        "sourceUrl": "https://maihar.nic.in/en/scheme/registration-for-death-certificate/",
+        "quote": "The Municipal Corporation Chief Officer is authorized to issue death certificates."
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "स्थानीय निवासी प्रमाण-पत्र (local resident)",
+      "localNameHi": "स्थानीय निवासी प्रमाण-पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra / MPOnline kiosk / CSC",
+          "labelHi": "लोक सेवा केंद्र / MPOnline कियोस्क / CSC",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "General Administration Department, Madhya Pradesh (notified service on the Lok Seva Guarantee portal)",
+        "textHi": "सामान्य प्रशासन विभाग, मध्य प्रदेश (लोक सेवा गारंटी पोर्टल पर अधिसूचित सेवा)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+        "quote": "सामान्य प्रशासन , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=3Dsf31RQXOO1Oysa3kAYN2WvYTFQlGKrXjsw/BnC7ooxpF+N6vZOzz4xcQtXWuzdbKCaLWJ50ik=",
+        "quote": "7 कार्य दिवस"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Madhya Pradesh page",
+          "labelHi": "सारथी (परिवहन), मध्य प्रदेश पृष्ठ",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=MP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=MP",
+          "quote": "Apply for Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Transport Office (RTO / District Transport Office), Transport Department, Madhya Pradesh",
+        "textHi": "परिवहन कार्यालय (RTO / जिला परिवहन कार्यालय), परिवहन विभाग, मध्य प्रदेश",
+        "sourceUrl": "https://seoni.nic.in/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B9%E0%A4%A8/",
+        "quote": "परिवहन कार्यालय में 18 वर्ष पूर्ण करने के उपरांत आवेदकों को शिक्षार्थी उपरांत स्था्ई लायसेंस जारी किये जाते है।"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence, each class of vehicle (same in every state; MP Transport's own site transport.mp.gov.in could not be read: expired certificate)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान; MP परिवहन की अपनी साइट transport.mp.gov.in प्रमाणपत्र की अवधि समाप्त होने के कारण नहीं खुल सकी)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, each class of vehicle (same in every state; MP Transport's own site transport.mp.gov.in could not be read: expired certificate)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान; MP परिवहन की अपनी साइट transport.mp.gov.in प्रमाणपत्र की अवधि समाप्त होने के कारण नहीं खुल सकी)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle)"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state; MP Transport's own site transport.mp.gov.in could not be read: expired certificate)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान; MP परिवहन की अपनी साइट transport.mp.gov.in प्रमाणपत्र की अवधि समाप्त होने के कारण नहीं खुल सकी)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Madhya Pradesh page",
+          "labelHi": "सारथी (परिवहन), मध्य प्रदेश पृष्ठ",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=MP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=MP",
+          "quote": "Apply for DL Renewal"
+        }
+      ],
+      "office": {
+        "text": "Transport Office (RTO / District Transport Office), Transport Department, Madhya Pradesh",
+        "textHi": "परिवहन कार्यालय (RTO / जिला परिवहन कार्यालय), परिवहन विभाग, मध्य प्रदेश",
+        "sourceUrl": "https://seoni.nic.in/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B9%E0%A4%A8/",
+        "quote": "परिवहन कार्यालय में 18 वर्ष पूर्ण करने के उपरांत आवेदकों को शिक्षार्थी उपरांत स्था्ई लायसेंस जारी किये जाते है।"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state; MP Transport's own site transport.mp.gov.in could not be read: expired certificate)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान; MP परिवहन की अपनी साइट transport.mp.gov.in प्रमाणपत्र की अवधि समाप्त होने के कारण नहीं खुल सकी)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period, plus Rs 1000 for each year of delay (same in every state; MP Transport's own site transport.mp.gov.in could not be read: expired certificate)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण के लिए आवेदन करने पर, देरी के प्रत्येक वर्ष के लिए ₹1000 अतिरिक्त (हर राज्य में समान; MP परिवहन की अपनी साइट transport.mp.gov.in प्रमाणपत्र की अवधि समाप्त होने के कारण नहीं खुल सकी)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "localName": "Drug sale licence (retail / wholesale)",
+      "localNameHi": "दवा बिक्री लाइसेंस (खुदरा / थोक)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MP Food & Drugs Administration, Drugs Sale Licence (MPOnline)",
+          "labelHi": "MP खाद्य एवं औषधि प्रशासन, औषधि बिक्री लाइसेंस (MPOnline)",
+          "url": "https://fdamp.mponline.gov.in/portal/home.aspx",
+          "sourceUrl": "https://fdamp.mponline.gov.in/portal/home.aspx",
+          "quote": "Apply for New of Licence"
+        }
+      ],
+      "office": {
+        "text": "Food and Drugs Administration, Madhya Pradesh (Drugs Controller)",
+        "textHi": "खाद्य एवं औषधि प्रशासन, मध्य प्रदेश (औषधि नियंत्रक)",
+        "sourceUrl": "https://fdamp.mponline.gov.in/portal/home.aspx",
+        "quote": "Food And Drugs Administration, Madhya Pradesh"
+      },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "new retail sale licence, Form 20 (Form 21 another Rs 1500); government fee",
+          "coversHi": "नया खुदरा बिक्री लाइसेंस, Form 20 (Form 21 के लिए अतिरिक्त ₹1500); सरकारी शुल्क",
+          "sourceUrl": "https://fdamp.mponline.gov.in/Portal/Services/FDA/Drug/UserManual/FeeStructure.aspx",
+          "quote": "Retail sales drug Licence"
+        },
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "MPOnline portal fee on a new sale licence (Rs 100 on renewal)",
+          "coversHi": "नए बिक्री लाइसेंस पर MPOnline पोर्टल शुल्क (नवीनीकरण पर ₹100)",
+          "sourceUrl": "https://fdamp.mponline.gov.in/Portal/Services/FDA/Drug/UserManual/FeeStructure.aspx",
+          "quote": "Portal Fee"
+        }
+      ]
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "office": {
+        "text": "Electrical Inspectorate (विद्युत निरीक्षकालय), Energy Department, Madhya Pradesh",
+        "textHi": "विद्युत निरीक्षकालय, ऊर्जा विभाग, मध्य प्रदेश",
+        "sourceUrl": "https://esd.mponline.gov.in/",
+        "quote": "मध्यप्रदेश विद्युत निरीक्षकालय का गठन"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra / MPOnline kiosk / CSC",
+          "labelHi": "लोक सेवा केंद्र / MPOnline कियोस्क / CSC",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=ICGY7bWkfEu8XHHn3AV+UZeDuezpKHhO",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=ICGY7bWkfEu8XHHn3AV+UZeDuezpKHhO",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "Energy Department (distribution companies); notified under the Lok Seva Guarantee Act",
+        "textHi": "ऊर्जा विभाग (वितरण कंपनियाँ); लोक सेवा गारंटी अधिनियम के तहत अधिसूचित",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=ICGY7bWkfEu8XHHn3AV+UZeDuezpKHhO",
+        "quote": "ऊर्जा, मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=ICGY7bWkfEu8XHHn3AV+UZeDuezpKHhO",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=ICGY7bWkfEu8XHHn3AV+UZeDuezpKHhO",
+          "quote": "निशुल्क"
+        }
+      ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Employment Office (example: Indore, near Pologround, District Udyog Kendra)",
+        "textHi": "जिला रोज़गार कार्यालय (उदाहरण: इंदौर, पोलोग्राउंड के पास, जिला उद्योग केंद्र)",
+        "sourceUrl": "https://indore.nic.in/en/service/employment-exchange-registration/",
+        "quote": "District Employment Office ,10 Near Pologround District Udyog Kendra Indore"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "आय एवं संपत्ति प्रमाण पत्र (EWS)",
+      "localNameHi": "आय एवं संपत्ति प्रमाण पत्र (EWS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra",
+          "labelHi": "लोक सेवा केंद्र",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=pnmCj3xt+I7Zs14GKL2t5j0h7wXM/OfAwOwsSjKsV+LdTbnQUHyj7SOlv8B0rN+IF4NTYNuJcS8=",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=pnmCj3xt+I7Zs14GKL2t5j0h7wXM/OfAwOwsSjKsV+LdTbnQUHyj7SOlv8B0rN+IF4NTYNuJcS8=",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "General Administration Department, Madhya Pradesh (notified service on the Lok Seva Guarantee portal)",
+        "textHi": "सामान्य प्रशासन विभाग, मध्य प्रदेश (लोक सेवा गारंटी पोर्टल पर अधिसूचित सेवा)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=pnmCj3xt+I7Zs14GKL2t5j0h7wXM/OfAwOwsSjKsV+LdTbnQUHyj7SOlv8B0rN+IF4NTYNuJcS8=",
+        "quote": "सामान्य प्रशासन , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=pnmCj3xt+I7Zs14GKL2t5j0h7wXM/OfAwOwsSjKsV+LdTbnQUHyj7SOlv8B0rN+IF4NTYNuJcS8=",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=pnmCj3xt+I7Zs14GKL2t5j0h7wXM/OfAwOwsSjKsV+LdTbnQUHyj7SOlv8B0rN+IF4NTYNuJcS8=",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=pnmCj3xt+I7Zs14GKL2t5j0h7wXM/OfAwOwsSjKsV+LdTbnQUHyj7SOlv8B0rN+IF4NTYNuJcS8=",
+        "quote": "15 कार्य दिवस"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application in Form 4 with prescribed fee to the Chief Inspector (Directorate of Industrial Health & Safety); Shram Sewa portal login at factory.mponline.gov.in",
+          "labelHi": "Form 4 में निर्धारित शुल्क के साथ मुख्य निरीक्षक (औद्योगिक स्वास्थ्य एवं सुरक्षा निदेशालय) को आवेदन; factory.mponline.gov.in पर श्रम सेवा पोर्टल लॉगिन",
+          "sourceUrl": "https://factory.mponline.gov.in/Portal/Services/FactoryReg/frmDocPreview.aspx?Flag=LwBRAHUAaQBjAGsAIABMAGkAbgBrAHMALwBGAGEAYwB0AG8AcgB5AFIAZQBnAC8AVQBzAGUAcgBNAGEAbgB1AGEAbAAvAEYAQQBRAC4AcABkAGYA",
+          "quote": "application for registration and grant of licence"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Factories, Directorate of Industrial Health & Safety, Government of Madhya Pradesh",
+        "textHi": "मुख्य कारखाना निरीक्षक, औद्योगिक स्वास्थ्य एवं सुरक्षा निदेशालय, मध्य प्रदेश सरकार",
+        "sourceUrl": "https://factory.mponline.gov.in/Portal/Services/FactoryReg/frmDocPreview.aspx?Flag=LwBRAHUAaQBjAGsAIABMAGkAbgBrAHMALwBGAGEAYwB0AG8AcgB5AFIAZQBnAC8AVQBzAGUAcgBNAGEAbgB1AGEAbAAvAEYAQQBRAC4AcABkAGYA",
+        "quote": "DIRECTORATE OF INDUSTRIAL HEALTH & SAFETY"
+      },
+      "fees": [
+        {
+          "amount": 25,
+          "unit": "percent",
+          "covers": "late fee on renewal, as % of the licence fee for a calendar year, if renewal is applied for after 1 December",
+          "coversHi": "यदि नवीनीकरण के लिए 1 दिसंबर के बाद आवेदन किया जाए तो नवीनीकरण पर विलंब शुल्क, कैलेंडर वर्ष के लिए लाइसेंस शुल्क के % के रूप में",
+          "sourceUrl": "https://factory.mponline.gov.in/Portal/Services/FactoryReg/frmDocPreview.aspx?Flag=LwBRAHUAaQBjAGsAIABMAGkAbgBrAHMALwBGAGEAYwB0AG8AcgB5AFIAZQBnAC8AVQBzAGUAcgBNAGEAbgB1AGEAbAAvAEYAQQBRAC4AcABkAGYA",
+          "quote": "a late fee @25% of the fee payable for a calendar year is"
+        }
+      ]
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "आय प्रमाण पत्र",
+      "localNameHi": "आय प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra / MPOnline kiosk / CSC",
+          "labelHi": "लोक सेवा केंद्र / MPOnline कियोस्क / CSC",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "General Administration Department, Madhya Pradesh (notified service on the Lok Seva Guarantee portal)",
+        "textHi": "सामान्य प्रशासन विभाग, मध्य प्रदेश (लोक सेवा गारंटी पोर्टल पर अधिसूचित सेवा)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+        "quote": "सामान्य प्रशासन , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=RPHRgd+Li7SZ0odQdPFH65e+iRG20XlCxnPxcTXgMZSXESXt4CA3COaZ38kSVzt45+v656Nzl6w=",
+        "quote": "3 कार्य दिवस"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Madhya Pradesh page",
+          "labelHi": "सारथी (परिवहन), मध्य प्रदेश पृष्ठ",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=MP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=MP",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Transport Office (RTO / District Transport Office), Transport Department, Madhya Pradesh",
+        "textHi": "परिवहन कार्यालय (RTO / जिला परिवहन कार्यालय), परिवहन विभाग, मध्य प्रदेश",
+        "sourceUrl": "https://seoni.nic.in/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B9%E0%A4%A8/",
+        "quote": "परिवहन कार्यालय में 18 वर्ष पूर्ण करने के उपरांत आवेदकों को शिक्षार्थी उपरांत स्था्ई लायसेंस जारी किये जाते है।"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state; MP Transport's own site transport.mp.gov.in could not be read: expired certificate)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान; MP परिवहन की अपनी साइट transport.mp.gov.in प्रमाणपत्र की अवधि समाप्त होने के कारण नहीं खुल सकी)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "RCMS - Vyapartan (land diversion) notice",
+          "labelHi": "RCMS - व्यपवर्तन (भूमि डायवर्जन) सूचना",
+          "url": "https://rcms.mp.gov.in/citizen/NamantaranType.aspx",
+          "sourceUrl": "https://rcms.mp.gov.in/citizen/NamantaranType.aspx",
+          "quote": "व्यपर्तन (सूचना)"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "विवाह का पंजीयन",
+      "localNameHi": "विवाह का पंजीयन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra",
+          "labelHi": "लोक सेवा केंद्र",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=lwmFplq+htfVBco6zjtvebjOC2/dNmsA9CNYmYg1NGqA/DydutbEp333J66++/F+m/iQnaNbXScrwomTmyV4JJJnWNd7uR0+1vyMddsL8CY=",
+          "quote": "लोक सेवा केंद्र"
+        }
+      ],
+      "office": {
+        "text": "Planning, Economic and Statistics Department (designated registration office)",
+        "textHi": "योजना, आर्थिक एवं सांख्यिकी विभाग (नामित पंजीयन कार्यालय)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=lwmFplq+htfVBco6zjtvebjOC2/dNmsA9CNYmYg1NGqA/DydutbEp333J66++/F+m/iQnaNbXScrwomTmyV4JJJnWNd7uR0+1vyMddsL8CY=",
+        "quote": "योजना, आर्थिक और सांख्यिकी , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=lwmFplq+htfVBco6zjtvebjOC2/dNmsA9CNYmYg1NGqA/DydutbEp333J66++/F+m/iQnaNbXScrwomTmyV4JJJnWNd7uR0+1vyMddsL8CY=",
+          "quote": "20/- #"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=lwmFplq+htfVBco6zjtvebjOC2/dNmsA9CNYmYg1NGqA/DydutbEp333J66++/F+m/iQnaNbXScrwomTmyV4JJJnWNd7uR0+1vyMddsL8CY=",
+        "quote": "30 कार्य दिवस"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Operate (CTE/CTO)",
+      "localNameHi": "स्थापना / संचालन की सहमति (CTE/CTO)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MPPCB: Apply For Consent (online consent management)",
+          "labelHi": "MPPCB: सहमति के लिए आवेदन करें (ऑनलाइन सहमति प्रबंधन)",
+          "url": "https://mppcb.mp.gov.in/",
+          "sourceUrl": "https://mppcb.mp.gov.in/",
+          "quote": "Apply For Consent"
+        }
+      ],
+      "office": {
+        "text": "Madhya Pradesh Pollution Control Board, Bhopal (Environment Department)",
+        "textHi": "मध्य प्रदेश प्रदूषण नियंत्रण बोर्ड, भोपाल (पर्यावरण विभाग)",
+        "sourceUrl": "https://mppcb.mp.gov.in/",
+        "quote": "Madhya Pradesh Pollution Control Board"
+      },
+      "fees": [
+        {
+          "amount": 0.04,
+          "unit": "percent",
+          "covers": "CTE/CTO per year, investment under Rs 1 crore, maximum Rs 3,000",
+          "coversHi": "CTE/CTO प्रति वर्ष, ₹1 करोड़ से कम निवेश, अधिकतम ₹3,000",
+          "sourceUrl": "https://www.mppcb.mp.gov.in/Fee_Structure.aspx",
+          "quote": "0.04% of Investment, Max Fees 3000"
+        },
+        {
+          "amount": 0.03,
+          "unit": "percent",
+          "covers": "CTE/CTO per year, Rs 1 crore to under Rs 10 crore, maximum Rs 15,000",
+          "coversHi": "CTE/CTO प्रति वर्ष, ₹1 करोड़ से ₹10 करोड़ से कम, अधिकतम ₹15,000",
+          "sourceUrl": "https://www.mppcb.mp.gov.in/Fee_Structure.aspx",
+          "quote": "0.03% of Investment, Max Fees 15000"
+        },
+        {
+          "amount": 0.02,
+          "unit": "percent",
+          "covers": "CTE/CTO per year, Rs 10 crore to under Rs 50 crore, maximum Rs 50,000",
+          "coversHi": "CTE/CTO प्रति वर्ष, ₹10 करोड़ से ₹50 करोड़ से कम, अधिकतम ₹50,000",
+          "sourceUrl": "https://www.mppcb.mp.gov.in/Fee_Structure.aspx",
+          "quote": "0.02% of Investment, Max Fees 50000"
+        },
+        {
+          "amount": 0.01,
+          "unit": "percent",
+          "covers": "CTE/CTO per year, Rs 50 crore and above, maximum Rs 50 lakh",
+          "coversHi": "CTE/CTO प्रति वर्ष, ₹50 करोड़ और उससे अधिक, अधिकतम ₹50 लाख",
+          "sourceUrl": "https://www.mppcb.mp.gov.in/Fee_Structure.aspx",
+          "quote": "0.01% of Investment, Max Fees 50 Lacs"
+        }
+      ]
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "अन्य पिछड़ा वर्ग जाति प्रमाण पत्र",
+      "localNameHi": "अन्य पिछड़ा वर्ग जाति प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra",
+          "labelHi": "लोक सेवा केंद्र",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "General Administration Department, Madhya Pradesh (notified service on the Lok Seva Guarantee portal)",
+        "textHi": "सामान्य प्रशासन विभाग, मध्य प्रदेश (लोक सेवा गारंटी पोर्टल पर अधिसूचित सेवा)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+        "quote": "सामान्य प्रशासन , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=iCoFEcVNnpk1iYzmNZ1haAeeyrqCKMoBMpJYxI6S+WMEm2WDPLy5xaKpf2vzl0WFzj6HDSEc1Fc=",
+        "quote": "30 कार्य दिवस"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "localName": "Chemical pesticide sale licence",
+      "localNameHi": "रासायनिक कीटनाशक बिक्री लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MP Lok Sewa Guarantee portal / MP e-District (service 13.1(B))",
+          "labelHi": "MP लोक सेवा गारंटी पोर्टल / MP e-District (सेवा 13.1(B))",
+          "url": "https://mpedistrict.gov.in/MPL/Index.aspx",
+          "sourceUrl": "https://mpedistrict.gov.in/Public/CitizenServicesDetails.aspx",
+          "quote": "13.1(B) रासायनिक कीटनाशक विक्रय लायसेन्स जारी करना"
+        }
+      ]
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "RCMS (Revenue Case Monitoring System) - Namantaran application",
+          "labelHi": "RCMS (राजस्व प्रकरण निगरानी प्रणाली) - नामांतरण आवेदन",
+          "url": "https://rcms.mp.gov.in/citizen/NamantaranType.aspx",
+          "sourceUrl": "https://rcms.mp.gov.in/citizen/NamantaranType.aspx",
+          "quote": "नामान्तरण"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department (Tehsildar); listed under 'Revenue' in the Lok Seva Guarantee portal",
+        "textHi": "राजस्व विभाग (तहसीलदार); लोक सेवा गारंटी पोर्टल में 'राजस्व' के अंतर्गत सूचीबद्ध",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ServiceList.aspx",
+        "quote": "(4.14) अविवादित नामान्तरण करना (RCMS)"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "PUCC (Parivahan)",
+          "labelHi": "PUCC (परिवहन)",
+          "url": "https://puc.parivahan.gov.in/puc/",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "PUCC"
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Food, Civil Supplies and Consumer Protection Department, Government of Madhya Pradesh",
+        "textHi": "खाद्य, नागरिक आपूर्ति एवं उपभोक्ता संरक्षण विभाग, मध्य प्रदेश सरकार",
+        "sourceUrl": "https://csmsmpscsc.mp.gov.in/rationmitra/",
+        "quote": "Department of Food, Civil Supplies & Consumer Protection, Govt. of Madhya Pradesh"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan) - Transfer of Ownership",
+          "labelHi": "वाहन (परिवहन) - स्वामित्व हस्तांतरण",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Transfer Of Ownership"
+        }
+      ]
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Real Estate Regulatory Authority, Madhya Pradesh",
+          "labelHi": "रियल एस्टेट विनियामक प्राधिकरण, मध्य प्रदेश",
+          "url": "https://rera.mp.gov.in/",
+          "sourceUrl": "https://rera.mp.gov.in/",
+          "quote": "रेरा में प्रोजेक्ट पंजीकरण प्रक्रिया अब पेपरलेस कर दी गयी है"
+        }
+      ],
+      "office": {
+        "text": "Madhya Pradesh Real Estate Regulatory Authority (RERA), Bhopal",
+        "textHi": "मध्य प्रदेश रियल एस्टेट विनियामक प्राधिकरण (RERA), भोपाल",
+        "sourceUrl": "https://rera.mp.gov.in/",
+        "quote": "मध्यप्रदेश भू-संपदा विनियामक प्राधिकरण (रेरा), भोपाल"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "अनुसूचित जाति / जनजाति जाति प्रमाण पत्र",
+      "localNameHi": "अनुसूचित जाति / जनजाति जाति प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra / MPOnline kiosk / CSC",
+          "labelHi": "लोक सेवा केंद्र / MPOnline कियोस्क / CSC",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "General Administration Department, Madhya Pradesh (notified service on the Lok Seva Guarantee portal)",
+        "textHi": "सामान्य प्रशासन विभाग, मध्य प्रदेश (लोक सेवा गारंटी पोर्टल पर अधिसूचित सेवा)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+        "quote": "सामान्य प्रशासन , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=2U5Q1Bm0F0LoQqmhK/+yXzWcO9/N8E88SYggG3Pw4St4azWB8HIdR7tyaJrtt1DLcO3gjAXUm8s=",
+        "quote": "30 कार्य दिवस"
+      }
+    },
+    "SEED_LICENSE": {
+      "localName": "Seed sale licence (बीज विक्रय लायसेन्स)",
+      "localNameHi": "बीज विक्रय लायसेन्स",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MP Lok Sewa Guarantee portal / MP e-District (service 13.1(C))",
+          "labelHi": "MP लोक सेवा गारंटी पोर्टल / MP e-District (सेवा 13.1(C))",
+          "url": "https://mpedistrict.gov.in/MPL/Index.aspx",
+          "sourceUrl": "https://mpedistrict.gov.in/Public/CitizenServicesDetails.aspx",
+          "quote": "13.1(C) बीज विक्रय लायसेन्स जारी करना"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Madhya Pradesh Labour Services (Shram Sewa) portal",
+          "labelHi": "मध्य प्रदेश श्रम सेवाएँ (श्रम सेवा) पोर्टल",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/Default.aspx",
+          "sourceUrl": "https://www.labour.mp.gov.in/labourcommissioner/staticpages/registrationdocuments.aspx",
+          "quote": "Apply Online for new Registration/Renewal/Amendment/Renewal with Amendment"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner, Government of Madhya Pradesh, Indore",
+        "textHi": "श्रम आयुक्त, मध्य प्रदेश सरकार, इंदौर",
+        "sourceUrl": "https://labour.mponline.gov.in/Portal/Services/Shram/Default.aspx",
+        "quote": "श्रम आयुक्त, मध्य प्रदेश शासन"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Society registration under the Madhya Pradesh Societies Registration Act, 1973",
+      "localNameHi": "मध्य प्रदेश सोसायटी पंजीकरण अधिनियम, 1973 के तहत सोसायटी का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MPOnline Registration of Firms & Societies portal",
+          "labelHi": "MPOnline फर्म एवं सोसायटी पंजीकरण पोर्टल",
+          "url": "https://rfs.mponline.gov.in/Portal/Services/FirmsAndSociety/Homenew.aspx",
+          "sourceUrl": "https://rfs.mponline.gov.in/Portal/Services/FirmsAndSociety/Homenew.aspx",
+          "quote": "मध्य प्रदेश सोसायटी रजिस्ट्रीकरण अधिनियम , 1973"
+        }
+      ]
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan) - Vehicle Fitness Testing",
+          "labelHi": "वाहन (परिवहन) - वाहन फिटनेस टेस्ट",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Vehicle Fitness Testing"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan (Parivahan) - HP Termination",
+          "labelHi": "वाहन (परिवहन) - HP समाप्ति",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "HP Termination"
+        }
+      ]
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan-4 portal (new vehicles are registered through the dealer)",
+          "labelHi": "वाहन-4 पोर्टल (नए वाहन डीलर के माध्यम से पंजीकृत होते हैं)",
+          "url": "https://vahan.parivahan.gov.in/",
+          "sourceUrl": "https://dhar.nic.in/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B9%E0%A4%A8-%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97-%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8-4-%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2/",
+          "quote": "नवीन गैर परिवहन मोटरयानों और नवीन वाहनों का पंजीयन वाहन-4 पोर्टल के माध्यम से किया जा रहा है"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lok Seva Kendra / MPOnline kiosk / CSC",
+          "labelHi": "लोक सेवा केंद्र / MPOnline कियोस्क / CSC",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=sTZVM14WFMYA+dU1QSddvOWjL0EbN7XjZFCWnM77eJdxAt5hwAah552xV0zXoZSk/Fu07lSgfESfP1vXQAp7AJnelimXlzRy",
+          "quote": "लोक सेवा केंद्र"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "MP e-District (Lok Seva Guarantee portal)",
+          "labelHi": "MP e-District (लोक सेवा गारंटी पोर्टल)",
+          "url": "https://mpedistrict.gov.in/",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=sTZVM14WFMYA+dU1QSddvOWjL0EbN7XjZFCWnM77eJdxAt5hwAah552xV0zXoZSk/Fu07lSgfESfP1vXQAp7AJnelimXlzRy",
+          "quote": "ऑनलाइन आवेदन"
+        }
+      ],
+      "office": {
+        "text": "Urban local body (Urban Administration and Development Department)",
+        "textHi": "शहरी स्थानीय निकाय (नगरीय प्रशासन एवं विकास विभाग)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=sTZVM14WFMYA+dU1QSddvOWjL0EbN7XjZFCWnM77eJdxAt5hwAah552xV0zXoZSk/Fu07lSgfESfP1vXQAp7AJnelimXlzRy",
+        "quote": "नगरीय प्रशासन एवं विकास , मध्यप्रदेश"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "service charge when applying through a Lok Seva Kendra, MPOnline kiosk or CSC (the page marks it as 'fee as per tender'; it also shows 'legal fee' as a footnote for some services)",
+          "coversHi": "लोक सेवा केंद्र, MPOnline कियोस्क या CSC के माध्यम से आवेदन करने पर सेवा शुल्क (पृष्ठ इसे 'निविदा के अनुसार शुल्क' बताता है; कुछ सेवाओं के लिए यह फ़ुटनोट में 'विधिक शुल्क' भी दिखाता है)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=sTZVM14WFMYA+dU1QSddvOWjL0EbN7XjZFCWnM77eJdxAt5hwAah552xV0zXoZSk/Fu07lSgfESfP1vXQAp7AJnelimXlzRy",
+          "quote": "20/- #"
+        },
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "applying online yourself ('Apply Online' row)",
+          "coversHi": "स्वयं ऑनलाइन आवेदन करना ('ऑनलाइन आवेदन करें' पंक्ति)",
+          "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=sTZVM14WFMYA+dU1QSddvOWjL0EbN7XjZFCWnM77eJdxAt5hwAah552xV0zXoZSk/Fu07lSgfESfP1vXQAp7AJnelimXlzRy",
+          "quote": "निशुल्क"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MP Lok Seva Guarantee list on mpedistrict.gov.in (working days)",
+        "basisHi": "mpedistrict.gov.in पर मध्य प्रदेश लोक सेवा गारंटी सूची (कार्य दिवस)",
+        "sourceUrl": "https://mpedistrict.gov.in/MPL/ShowServiceDetail.aspx?param=sTZVM14WFMYA+dU1QSddvOWjL0EbN7XjZFCWnM77eJdxAt5hwAah552xV0zXoZSk/Fu07lSgfESfP1vXQAp7AJnelimXlzRy",
+        "quote": "30 कार्य दिवस"
+      }
+    }
+  }
+}

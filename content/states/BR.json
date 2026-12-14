@@ -1,0 +1,1345 @@
+{
+  "stateCode": "BR",
+  "name": {
+    "en": "Bihar",
+    "hi": "बिहार"
+  },
+  "checkedOn": "2026-12-13",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arms Licence Online (Ministry of Home Affairs)",
+          "labelHi": "शस्त्र लाइसेंस ऑनलाइन (गृह मंत्रालय)",
+          "url": "https://ndal-alis.gov.in/",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/feeStructure",
+          "quote": "ARMS LICENCE ONLINE Ministry of Home Affairs, Government of India."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: Application for Arms Licence (Ministry of Home Affairs)",
+          "labelHi": "बिहार RTPS पोर्टल: शस्त्र लाइसेंस के लिए आवेदन (गृह मंत्रालय)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Ministry of Home Affairs, Govt. of India Other Services 1. Applicatio for Arms Licence"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "licence fee at grant for a handgun (revolver or pistol) under the Arms Rules 2016 (same in every state)",
+          "coversHi": "शस्त्र नियम 2016 के तहत हैंडगन (रिवॉल्वर या पिस्तौल) के लिए जारी करते समय लाइसेंस शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/feeStructure",
+          "quote": "Handguns - Revolvers/Pistols (both restricted or permissible) | 1000 | 500 | 1500"
+        }
+      ]
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Patna",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Civil Registration System (CRS) portal, linked from the Patna district page",
+          "labelHi": "नागरिक पंजीकरण प्रणाली (CRS) पोर्टल, पटना जिला पृष्ठ से जुड़ा हुआ",
+          "url": "https://dc.crsorgi.gov.in/crs/home",
+          "sourceUrl": "https://patna.nic.in/service/birth-death-certificate/",
+          "quote": "Visit : https://dc.crsorgi.gov.in/crs/home"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal (Issuance of Birth Certificate from RTPS Counter; Online application from CRS)",
+          "labelHi": "बिहार RTPS पोर्टल (RTPS काउंटर से जन्म प्रमाणपत्र जारी करना; CRS से ऑनलाइन आवेदन)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Birth Certificate (From RTPS Counter) Issuance of Death Certificate (From RTPS Counter) Online Application for Birth/Death Certificate (From CRS)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Patna Municipal Corporation circle offices",
+          "labelHi": "पटना नगर निगम के अंचल कार्यालय",
+          "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+          "quote": "the benefit of the same can be availed from any of the circle offices"
+        }
+      ],
+      "office": {
+        "text": "Patna Municipal Corporation (for births within PMC limits)",
+        "textHi": "पटना नगर निगम (PMC सीमा के भीतर जन्म के लिए)",
+        "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+        "quote": "The registration of the births and the deaths within PMC limit is by law duty of Patna Municipal Corporation."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration within 21 days of birth (Patna Municipal Corporation)",
+          "coversHi": "जन्म के 21 दिन के भीतर पंजीकरण (पटना नगर निगम)",
+          "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+          "quote": "within 21 days of birth as well as incidence of death within 21 days from the death without fee"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "delayed fee for registering a birth after 21 days but within 30/31 days (Patna Municipal Corporation)",
+          "coversHi": "21 दिन के बाद लेकिन 30/31 दिन के भीतर जन्म पंजीकरण के लिए विलंब शुल्क (पटना नगर निगम)",
+          "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+          "quote": "but within 30/31 days, the birth registration can be made by paying Rs. 10.00 as delayed fee."
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "a copy of a birth certificate (first copy is free) (Patna Municipal Corporation)",
+          "coversHi": "जन्म प्रमाणपत्र की प्रति (पहली प्रति निःशुल्क) (पटना नगर निगम)",
+          "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+          "quote": "On payment of Rs. 05.00, a copy of birth & death certificate is available."
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServiceOnline portal (Labour Resources Department): registration of boilers",
+          "labelHi": "बिहार RTPS सर्विसऑनलाइन पोर्टल (श्रम संसाधन विभाग): बॉयलरों का पंजीकरण",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "वाष्पित्र के निबंधन हेतु आवेदन"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Boilers, Bihar (Inspectorate of Boilers, Labour Resources Department)",
+        "textHi": "मुख्य बॉयलर निरीक्षक, बिहार (बॉयलर निरीक्षणालय, श्रम संसाधन विभाग)",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/resources/homePage/10/Document/Bihar_Other_LRD_Services.pdf",
+        "quote": "CIB Chief Inspector of Boilers, Bihar"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Patna",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Patna Municipal Corporation AutoMap (Building Plan Approval System)",
+          "labelHi": "पटना नगर निगम ऑटोमैप (भवन नक्शा स्वीकृति प्रणाली)",
+          "url": "https://automap.bihar.gov.in/PATNABPASPORTAL/Home",
+          "sourceUrl": "https://automap.bihar.gov.in/PATNABPASPORTAL/Home",
+          "quote": "Automap (Building Plan Approval System)"
+        }
+      ],
+      "office": {
+        "text": "Patna Municipal Corporation",
+        "textHi": "पटना नगर निगम",
+        "sourceUrl": "https://automap.bihar.gov.in/PATNABPASPORTAL/Home",
+        "quote": "Patna Municipal Corporation Online Building Permit Approval System"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Jati Praman Patra (Caste Certificate)",
+      "localNameHi": "जाति प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServicePlus portal (Issuance of Caste Certificate)",
+          "labelHi": "बिहार RTPS सर्विसप्लस पोर्टल (जाति प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Caste Certificate Block Level Sub-Division Level District Level"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Patna district page: caste, income, residence, OBC, NCL, EWS certificates via the RTPS portal",
+          "labelHi": "पटना जिला पृष्ठ: RTPS पोर्टल के माध्यम से जाति, आय, निवास, OBC, NCL, EWS प्रमाणपत्र",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://patna.nic.in/service/residence-caste-certificate/",
+          "quote": "Issuance of Caste/Income/Residence/Character/OBC/NCL/EWS etc Visit : https://serviceonline.bihar.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Anchal Adhikari); also Sub-Divisional Officer or an officer authorised by the Sub-Divisional Officer, or an officer authorised by the District Magistrate, depending on level",
+        "textHi": "अंचल अधिकारी; स्तर के अनुसार उप-विभागीय अधिकारी या उप-विभागीय अधिकारी द्वारा अधिकृत अधिकारी, या जिला मजिस्ट्रेट द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "जाति प्रमाण पत्र निर्गत करना | (i) अंचलाधिकारी स्‍तर पर | अंचलाधिकारी | 10 कार्यदिवस"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list (working days, when the Circle Officer issues it)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस, जब अंचल अधिकारी जारी करें)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "अंचलाधिकारी | 10 कार्यदिवस"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Aacharan Praman Patra (Character Certificate)",
+      "localNameHi": "चरित्र प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServicePlus portal (Home Department: Issuance of Character Certificate)",
+          "labelHi": "बिहार RTPS सर्विसप्लस पोर्टल (गृह विभाग: चरित्र प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Home Department Issuance of Character Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Patna district page: Character certificate via the RTPS portal",
+          "labelHi": "पटना जिला पृष्ठ: RTPS पोर्टल के माध्यम से चरित्र प्रमाणपत्र",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://patna.nic.in/service/residence-caste-certificate/",
+          "quote": "Issuance of Caste/Income/Residence/Character/OBC/NCL/EWS etc Visit : https://serviceonline.bihar.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Home Department; police verification by the Superintendent of Police office",
+        "textHi": "गृह विभाग; पुलिस अधीक्षक कार्यालय द्वारा पुलिस सत्यापन",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "आरक्षी अधीक्षक के कार्यालय में प्राप्‍त चरित्र सत्‍यापन प्रतिवेदन (पासपोर्ट, नौकरी इत्‍यादि) के आवेदनों का निस्‍तार ।"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar Co-operative Department: registration of co-operative societies link",
+          "labelHi": "बिहार सहकारिता विभाग: सहकारी समितियों के पंजीकरण का लिंक",
+          "url": "https://betastate.bihar.gov.in/cooperative/",
+          "sourceUrl": "https://betastate.bihar.gov.in/cooperative/",
+          "quote": "Click here for registration of co-operative societies"
+        }
+      ],
+      "office": {
+        "text": "Registrar, Co-operative Societies, Co-operative Department, Government of Bihar",
+        "textHi": "रजिस्ट्रार, सहकारी समितियाँ, सहकारिता विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/cooperative/",
+        "quote": "REGISTRAR COOPERATIVE SOCIETIES"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Patna",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Civil Registration System (CRS) portal, linked from the Patna district page",
+          "labelHi": "नागरिक पंजीकरण प्रणाली (CRS) पोर्टल, पटना जिला पृष्ठ से जुड़ा हुआ",
+          "url": "https://dc.crsorgi.gov.in/crs/home",
+          "sourceUrl": "https://patna.nic.in/service/birth-death-certificate/",
+          "quote": "Visit : https://dc.crsorgi.gov.in/crs/home"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal (Issuance of Death Certificate from RTPS Counter; Online application from CRS)",
+          "labelHi": "बिहार RTPS पोर्टल (RTPS काउंटर से मृत्यु प्रमाणपत्र जारी करना; CRS से ऑनलाइन आवेदन)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Death Certificate (From RTPS Counter) Online Application for Birth/Death Certificate (From CRS)"
+        }
+      ],
+      "office": {
+        "text": "Patna Municipal Corporation (for deaths within PMC limits)",
+        "textHi": "पटना नगर निगम (PMC सीमा के भीतर मृत्यु के लिए)",
+        "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+        "quote": "The registration of the births and the deaths within PMC limit is by law duty of Patna Municipal Corporation."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration of a death within 21 days (Patna Municipal Corporation)",
+          "coversHi": "21 दिन के भीतर मृत्यु का पंजीकरण (पटना नगर निगम)",
+          "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+          "quote": "within 21 days of birth as well as incidence of death within 21 days from the death without fee"
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "a copy of a death certificate (first copy is free) (Patna Municipal Corporation)",
+          "coversHi": "मृत्यु प्रमाणपत्र की प्रति (पहली प्रति निःशुल्क) (पटना नगर निगम)",
+          "sourceUrl": "https://pmc.bihar.gov.in/birth-certificate.aspx",
+          "quote": "On payment of Rs. 05.00, a copy of birth & death certificate is available."
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Awasiya Praman Patra (Residential Certificate)",
+      "localNameHi": "आवासीय प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServicePlus portal (Issuance of Residential Certificate)",
+          "labelHi": "बिहार RTPS सर्विसप्लस पोर्टल (आवासीय प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Residential Certificate Block Level Sub-Division Level District Level"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Anchal Adhikari); also Sub-Divisional Officer or an officer authorised by the Sub-Divisional Officer, or an officer authorised by the District Magistrate, depending on level",
+        "textHi": "अंचल अधिकारी; स्तर के अनुसार उप-विभागीय अधिकारी या उप-विभागीय अधिकारी द्वारा अधिकृत अधिकारी, या जिला मजिस्ट्रेट द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "आवासीय प्रमाण-पत्र निर्गत करना | (i) अंचलाधिकारी स्‍तर पर | अंचलाधिकारी | 10 कार्यदिवस"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list (working days, when the Circle Officer issues it)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस, जब अंचल अधिकारी जारी करें)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "अंचलाधिकारी | 10 कार्यदिवस"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Bihar (Transport Department, Government of Bihar): New Driving Licence",
+          "labelHi": "परिवहन सारथी, बिहार (परिवहन विभाग, बिहार सरकार): नया ड्राइविंग लाइसेंस",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=BR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=BR",
+          "quote": "New Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "District Transport Office (DTO) in each district, Transport Department, Government of Bihar",
+        "textHi": "प्रत्येक जिले में जिला परिवहन कार्यालय (DTO), परिवहन विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "in each district Transport Office of the transport department"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence in Form 3, for each class of vehicle (same in every state)",
+          "coversHi": "Form 3 में लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list, Transport Department (working days; list uploaded June 2025)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची, परिवहन विभाग (कार्य दिवस; सूची जून 2025 में अपलोड की गई)",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jun/24-Jun-2025/29/DyPage/cf1413e3-1415-4e3d-b012-163a42b6306f.pdf",
+        "quote": "different types of 10 working days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Bihar (Transport Department, Government of Bihar): Apply for DL Renewal",
+          "labelHi": "परिवहन सारथी, बिहार (परिवहन विभाग, बिहार सरकार): DL नवीनीकरण के लिए आवेदन",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=BR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=BR",
+          "quote": "Apply for DL Renewal"
+        }
+      ],
+      "office": {
+        "text": "District Transport Office (DTO) in each district, Transport Department, Government of Bihar",
+        "textHi": "प्रत्येक जिले में जिला परिवहन कार्यालय (DTO), परिवहन विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "in each district Transport Office of the transport department"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period, plus Rs 1000 for each year or part of a year of delay (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण के लिए आवेदन करने पर, देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1000 अतिरिक्त (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list, Transport Department (working days; list uploaded June 2025)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची, परिवहन विभाग (कार्य दिवस; सूची जून 2025 में अपलोड की गई)",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jun/24-Jun-2025/29/DyPage/cf1413e3-1415-4e3d-b012-163a42b6306f.pdf",
+        "quote": "different types of 10 working days"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Electrical Inspectorate, Energy Department, Bihar: online application and registration portal",
+          "labelHi": "विद्युत निरीक्षणालय, ऊर्जा विभाग, बिहार: ऑनलाइन आवेदन और पंजीकरण पोर्टल",
+          "url": "https://electricalinspectorate.bihar.gov.in/Energy/",
+          "sourceUrl": "https://electricalinspectorate.bihar.gov.in/Energy/",
+          "quote": "Renewal of Licenses"
+        }
+      ],
+      "office": {
+        "text": "Electrical Inspectorate, Energy Department, Government of Bihar",
+        "textHi": "विद्युत निरीक्षणालय, ऊर्जा विभाग, बिहार सरकार",
+        "sourceUrl": "https://electricalinspectorate.bihar.gov.in/energy",
+        "quote": "Framing of the rules for licensing of electrical contractors, grants of certificate and permit."
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: new connection with North Bihar Power Distribution Company Ltd.",
+          "labelHi": "बिहार RTPS पोर्टल: नॉर्थ बिहार पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड के साथ नया कनेक्शन",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Application for New Electricit Connection (North Bihar Power Distribution Company Ltd.)"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: new connection with South Bihar Power Distribution Company Ltd.",
+          "labelHi": "बिहार RTPS पोर्टल: साउथ बिहार पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड के साथ नया कनेक्शन",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Application for New Electricit Connection (South Bihar Power Distribution Company Ltd.)"
+        }
+      ],
+      "office": {
+        "text": "North Bihar Power Distribution Company Ltd. (NBPDCL) or South Bihar Power Distribution Company Ltd. (SBPDCL), by area",
+        "textHi": "नॉर्थ बिहार पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड (NBPDCL) या साउथ बिहार पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड (SBPDCL), क्षेत्र के अनुसार",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/",
+        "quote": "Application for New Electricit Connection (South Bihar Power Distribution Company Ltd.)"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Bihar Rojgar Setu (employment registration)",
+      "localNameHi": "बिहार रोजगार सेतु (रोज़गार पंजीकरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar Rojgar Setu portal (job seeker registration)",
+          "labelHi": "बिहार रोजगार सेतु पोर्टल (नौकरी चाहने वालों का पंजीकरण)",
+          "url": "https://detjob.bihar.gov.in/",
+          "sourceUrl": "https://detjob.bihar.gov.in/",
+          "quote": "Those who wish to register for employment, check available jobs or apply for a job, click here."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "National Career Service portal, linked from the Nalanda district employment page",
+          "labelHi": "राष्ट्रीय कैरियर सेवा पोर्टल, नालंदा जिला रोज़गार पृष्ठ से जुड़ा हुआ",
+          "url": "https://www.ncs.gov.in/Pages/default.aspx",
+          "sourceUrl": "https://nalanda.nic.in/en/service/employment-exchange-registration/",
+          "quote": "Visit : https://www.ncs.gov.in/Pages/default.aspx"
+        }
+      ],
+      "office": {
+        "text": "Youth, Employment and Skill Development Department (District Employment Offices)",
+        "textHi": "युवा, रोज़गार एवं कौशल विकास विभाग (जिला रोज़गार कार्यालय)",
+        "sourceUrl": "https://detjob.bihar.gov.in/",
+        "quote": "Youth, Employment and Skill Development Department"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration on the National Career Service portal (Nalanda district page, last updated 21.11.2019)",
+          "coversHi": "राष्ट्रीय कैरियर सेवा पोर्टल पर पंजीकरण (नालंदा जिला पृष्ठ, अंतिम बार 21.11.2019 को अद्यतन)",
+          "sourceUrl": "https://nalanda.nic.in/en/service/employment-exchange-registration/",
+          "quote": "Registration is online and free of charge."
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Sampatti Avbhar Praman Patra / Rin Avbhar Praman Patra",
+      "localNameHi": "संपत्ति अवभार प्रमाण पत्र / ऋण अवभार प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar e-Registration portal (eNibandhan): Encumbrance Certificate",
+          "labelHi": "बिहार ई-रजिस्ट्रेशन पोर्टल (ई-निबंधन): ऋणभार प्रमाणपत्र",
+          "url": "https://enibandhan.bihar.gov.in/",
+          "sourceUrl": "https://enibandhan.bihar.gov.in/",
+          "quote": "Certified Copy Encumbrance Certificate Marriage Registration"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: Loan Encumbrance Certificate Application",
+          "labelHi": "बिहार RTPS पोर्टल: ऋण भार प्रमाणपत्र आवेदन",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "6. Loan Encumbrance Certificate Application"
+        }
+      ],
+      "office": {
+        "text": "District Registrar / Sub-Registrar",
+        "textHi": "जिला निबंधक / उप-निबंधक",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "सम्‍पति अवभार प्रमाण-पत्र | जिला निबंधक/अवर निबंधक"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Bihar Right to Public Services list (working days, from computerised records)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस, कंप्यूटरीकृत अभिलेखों से)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "क) कम्‍प्‍यूटरीकृत अभिलेख से-3 कार्यदिवस"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate for Economically Weaker Section",
+      "localNameHi": "आर्थिक रूप से कमज़ोर वर्ग के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal (Issuance of Income & Asset Certificate for Economically Weaker Section)",
+          "labelHi": "बिहार RTPS पोर्टल (आर्थिक रूप से कमज़ोर वर्ग के लिए आय एवं संपत्ति प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Income & Asset Certificate for Economically Weaker Section Block Level"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServiceOnline portal (Labour Resources Department): grant of factory licence, Form XXIII",
+          "labelHi": "बिहार RTPS सर्विसऑनलाइन पोर्टल (श्रम संसाधन विभाग): कारखाना लाइसेंस जारी करना, Form XXIII",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Application for Grant of License of Factory Form no - XXIII"
+        }
+      ],
+      "office": {
+        "text": "Inspector of Factories (Factory Inspector of Circle); approved by Chief Inspector of Factories, Labour Resources Department",
+        "textHi": "कारखाना निरीक्षक (मंडल के कारखाना निरीक्षक); श्रम संसाधन विभाग के मुख्य कारखाना निरीक्षक द्वारा अनुमोदित",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/resources/homePage/10/Document/Bihar_Other_LRD_Services.pdf",
+        "quote": "in the office of the Inspector of Factories"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Bihar RTPS online services portal (ServiceOnline), service description page: days after submission, excluding government holidays (registration and grant of licence of factory)",
+        "basisHi": "बिहार RTPS ऑनलाइन सेवा पोर्टल (सर्विसऑनलाइन), सेवा विवरण पृष्ठ: आवेदन जमा करने के बाद के दिन, सरकारी छुट्टियों को छोड़कर (कारखाने का पंजीकरण और लाइसेंस जारी करना)",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/getServiceDesc.html?serviceId=5200004",
+        "quote": "after application submission? 15 Day Note: The time period given is excluding the Government holiday list"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar Fire Service: Online Fire NOC & Audit Portal",
+          "labelHi": "बिहार अग्निशमन सेवा: ऑनलाइन फायर NOC और ऑडिट पोर्टल",
+          "url": "https://firenoc.bihar.gov.in/noc/introduction.php",
+          "sourceUrl": "https://firenoc.bihar.gov.in/noc/introduction.php",
+          "quote": "Online Fire NOC & Audit Portal"
+        }
+      ],
+      "office": {
+        "text": "Bihar Fire Service, Government of Bihar (Home Guards and Fire Services)",
+        "textHi": "बिहार अग्निशमन सेवा, बिहार सरकार (गृह रक्षा वाहिनी एवं अग्निशमन सेवाएँ)",
+        "sourceUrl": "https://firenoc.bihar.gov.in/noc/introduction.php",
+        "quote": "बिहार अग्निशमन सेवा (Bihar Fire Service), Govt. of Bihar"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Aay Praman Patra",
+      "localNameHi": "आय प्रमाण पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServicePlus portal (Issuance of Income Certificate)",
+          "labelHi": "बिहार RTPS सर्विसप्लस पोर्टल (आय प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Income Certificate Block Level Sub-Division Level District Level"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Anchal Adhikari); also Sub-Divisional Officer or an officer authorised by the Sub-Divisional Officer, or an officer authorised by the District Magistrate, depending on level",
+        "textHi": "अंचल अधिकारी; स्तर के अनुसार उप-विभागीय अधिकारी या उप-विभागीय अधिकारी द्वारा अधिकृत अधिकारी, या जिला मजिस्ट्रेट द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "आय प्रमाण्‍-पत्र निर्गत करना | (i) अंचलाधिकारी स्‍तर पर | अंचलाधिकारी | 10 कार्यदिवस"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list (working days, when the Circle Officer issues it)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस, जब अंचल अधिकारी जारी करें)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "अंचलाधिकारी | 10 कार्यदिवस"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi, Bihar (Transport Department, Government of Bihar): Apply for International Driving Permit (IDP)",
+          "labelHi": "परिवहन सारथी, बिहार (परिवहन विभाग, बिहार सरकार): अंतरराष्ट्रीय ड्राइविंग परमिट (IDP) के लिए आवेदन",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=BR",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=BR",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO), Transport Department, Government of Bihar",
+        "textHi": "जिला परिवहन अधिकारी (DTO), परिवहन विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jun/24-Jun-2025/29/DyPage/cf1413e3-1415-4e3d-b012-163a42b6306f.pdf",
+        "quote": "District Transport Officer"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Bihar Right to Public Services list, Transport Department (working days; list uploaded June 2025)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची, परिवहन विभाग (कार्य दिवस; सूची जून 2025 में अपलोड की गई)",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jun/24-Jun-2025/29/DyPage/cf1413e3-1415-4e3d-b012-163a42b6306f.pdf",
+        "quote": "15 working days"
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Conversion of agricultural land for non-agricultural purposes",
+      "localNameHi": "कृषि भूमि का गैर-कृषि प्रयोजनों के लिए रूपांतरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application in Form 1 to the Sub-Divisional Officer under the Bihar Agriculture Land (Conversion for Non Agriculture Purposes) Rules, 2011",
+          "labelHi": "बिहार कृषि भूमि (गैर-कृषि प्रयोजनों के लिए रूपांतरण) नियम, 2011 के तहत उप-विभागीय अधिकारी को Form 1 में आवेदन",
+          "sourceUrl": "https://dlrs.bihar.gov.in/attachments/Rule/33.pdf",
+          "quote": "shall be made before the competent authority in Form 1"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer of the area where the land lies",
+        "textHi": "उस क्षेत्र का उप-विभागीय अधिकारी जहाँ भूमि स्थित है",
+        "sourceUrl": "https://dlrs.bihar.gov.in/attachments/Rule/33.pdf",
+        "quote": "means the Sub-Divisional Officer in whose jurisdiction the concerning agriculture land or a part thereof is situate."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Nibandhan (document registration)",
+      "localNameHi": "निबंधन (दस्तावेज़ पंजीकरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar e-Registration portal (eNibandhan): Document Registration",
+          "labelHi": "बिहार ई-रजिस्ट्रेशन पोर्टल (ई-निबंधन): दस्तावेज़ पंजीकरण",
+          "url": "https://enibandhan.bihar.gov.in/",
+          "sourceUrl": "https://enibandhan.bihar.gov.in/",
+          "quote": "SERV ICES Document Registration Certified Copy Encumbrance Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: booking a slot for land / flat registration",
+          "labelHi": "बिहार RTPS पोर्टल: भूमि / फ्लैट पंजीकरण के लिए स्लॉट बुक करना",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "2. Booking slot for Land / Flat Registration"
+        }
+      ],
+      "office": {
+        "text": "Prohibition, Excise and Registration Department; document registered by the District Registrar / Sub-Registrar (141 registry offices)",
+        "textHi": "मद्य निषेध, उत्पाद एवं निबंधन विभाग; दस्तावेज़ का पंजीकरण जिला निबंधक / उप-निबंधक द्वारा (141 निबंधन कार्यालय)",
+        "sourceUrl": "https://enibandhan.bihar.gov.in/",
+        "quote": "In the entire state a total of 141 registry offices are working smoothly."
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Vivah Nibandhan (Marriage Registration)",
+      "localNameHi": "विवाह निबंधन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar e-Registration portal (eNibandhan): Marriage Registration",
+          "labelHi": "बिहार ई-रजिस्ट्रेशन पोर्टल (ई-निबंधन): विवाह पंजीकरण",
+          "url": "https://enibandhan.bihar.gov.in/",
+          "sourceUrl": "https://enibandhan.bihar.gov.in/",
+          "quote": "Encumbrance Certificate Marriage Registration Online Payment"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: Application for Marriage Registration",
+          "labelHi": "बिहार RTPS पोर्टल: विवाह पंजीकरण के लिए आवेदन",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "7. Application for Marriage Registration"
+        }
+      ],
+      "office": {
+        "text": "Prohibition, Excise and Registration Department (registry offices)",
+        "textHi": "मद्य निषेध, उत्पाद एवं निबंधन विभाग (निबंधन कार्यालय)",
+        "sourceUrl": "https://enibandhan.bihar.gov.in/",
+        "quote": "PROHIBITION, EXCISE & REGISTRATION DEPARTMENT Govt. of Bihar"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Mines & Geology Department, Bihar: Khanan Soft portal, new user registration",
+          "labelHi": "खान एवं भूविज्ञान विभाग, बिहार: खनन सॉफ्ट पोर्टल, नया उपयोगकर्ता पंजीकरण",
+          "url": "https://khanansoft.bihar.gov.in/portal/common/OnlineRegistration.aspx?regid=2",
+          "sourceUrl": "https://khanansoft.bihar.gov.in/portal/common/OnlineRegistration.aspx?regid=2",
+          "quote": "New User Registration"
+        }
+      ],
+      "office": {
+        "text": "Department of Mines & Geology, Government of Bihar (District Mining Offices)",
+        "textHi": "खान एवं भूविज्ञान विभाग, बिहार सरकार (जिला खनन कार्यालय)",
+        "sourceUrl": "https://khanansoft.bihar.gov.in/portal/common/OnlineRegistration.aspx?regid=2",
+        "quote": "Department of Mines & Geology, Government of Bihar"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Bihar Secretariat Printing Press, Gulzarbagh, Patna (Finance Department), which publishes the Bihar Gazette",
+        "textHi": "बिहार सचिवालय मुद्रणालय, गुलज़ारबाग, पटना (वित्त विभाग), जो बिहार राजपत्र प्रकाशित करता है",
+        "sourceUrl": "https://egazette.bihar.gov.in/",
+        "quote": "The Bihar Secretariat Printing Press , Gulzarbagh works under the Finance Department, Government of Bihar, Patna."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar State Pollution Control Board: Online Consent Management and Monitoring System (OCMMS)",
+          "labelHi": "बिहार राज्य प्रदूषण नियंत्रण पर्षद: ऑनलाइन सहमति प्रबंधन और निगरानी प्रणाली (OCMMS)",
+          "url": "https://bspcb.bihar.gov.in/",
+          "sourceUrl": "https://bspcb.bihar.gov.in/86-Citizens%20Charter.pdf",
+          "quote": "Online Consent Management and Monitoring System (OCMMS) is a"
+        }
+      ],
+      "office": {
+        "text": "Bihar State Pollution Control Board, Patna",
+        "textHi": "बिहार राज्य प्रदूषण नियंत्रण पर्षद, पटना",
+        "sourceUrl": "https://bspcb.bihar.gov.in/86-Citizens%20Charter.pdf",
+        "quote": "Consent-to-Establish granted by the State Pollution Control Board"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "Non Creamy Layer (Creamy Layer Rahit) certificate",
+      "localNameHi": "गैर-क्रीमी लेयर (क्रीमी लेयर रहित) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: NCL certificate for Government of Bihar purposes",
+          "labelHi": "बिहार RTPS पोर्टल: बिहार सरकार के प्रयोजनों के लिए NCL प्रमाणपत्र",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Non Creamy Layer Certificate (For the purpose of Govt. of Bihar) Block Level"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: NCL certificate for Government of India purposes",
+          "labelHi": "बिहार RTPS पोर्टल: भारत सरकार के प्रयोजनों के लिए NCL प्रमाणपत्र",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Non Creamy Layer Certificate (For the purpose of Govt. of India) Block Level"
+        }
+      ]
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Jati Praman Patra (caste certificate covering BC/EBC)",
+      "localNameHi": "जाति प्रमाण पत्र (BC/EBC को शामिल करने वाला)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServicePlus portal (Issuance of Caste Certificate)",
+          "labelHi": "बिहार RTPS सर्विसप्लस पोर्टल (जाति प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Caste Certificate Block Level Sub-Division Level District Level"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Anchal Adhikari); also Sub-Divisional Officer or an officer authorised by the Sub-Divisional Officer, or an officer authorised by the District Magistrate, depending on level",
+        "textHi": "अंचल अधिकारी; स्तर के अनुसार उप-विभागीय अधिकारी या उप-विभागीय अधिकारी द्वारा अधिकृत अधिकारी, या जिला मजिस्ट्रेट द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "जाति प्रमाण पत्र निर्गत करना | (i) अंचलाधिकारी स्‍तर पर | अंचलाधिकारी | 10 कार्यदिवस"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list (working days, when the Circle Officer issues it)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस, जब अंचल अधिकारी जारी करें)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "अंचलाधिकारी | 10 कार्यदिवस"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "CITY:Patna",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Patna Municipal Corporation AutoMap: completion/occupancy applications",
+          "labelHi": "पटना नगर निगम ऑटोमैप: समापन/अधिभोग आवेदन",
+          "url": "https://automap.bihar.gov.in/PATNABPASPORTAL/Portal/HowToApply",
+          "sourceUrl": "https://automap.bihar.gov.in/PATNABPASPORTAL/Portal/HowToApply",
+          "quote": "Applying for a Occupancy Certificate"
+        }
+      ],
+      "office": {
+        "text": "Patna Municipal Corporation",
+        "textHi": "पटना नगर निगम",
+        "sourceUrl": "https://automap.bihar.gov.in/PATNABPASPORTAL/Home",
+        "quote": "Patna Municipal Corporation Online Building Permit Approval System"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar Agriculture Department licence portal (DBT Cell): online insecticide (pesticide) licence application",
+          "labelHi": "बिहार कृषि विभाग लाइसेंस पोर्टल (DBT सेल): कीटनाशक (पेस्टिसाइड) लाइसेंस के लिए ऑनलाइन आवेदन",
+          "url": "https://dbtagriculture.bihar.gov.in/licence/homenew.aspx",
+          "sourceUrl": "https://dbtagriculture.bihar.gov.in/licence/homenew.aspx",
+          "quote": "Insecticides"
+        }
+      ]
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar e-Registration portal (eNibandhan): Document Registration",
+          "labelHi": "बिहार ई-रजिस्ट्रेशन पोर्टल (ई-निबंधन): दस्तावेज़ पंजीकरण",
+          "url": "https://enibandhan.bihar.gov.in/",
+          "sourceUrl": "https://enibandhan.bihar.gov.in/",
+          "quote": "SERV ICES Document Registration Certified Copy Encumbrance Certificate"
+        }
+      ],
+      "office": {
+        "text": "Prohibition, Excise and Registration Department; document registered by the District Registrar / Sub-Registrar (141 registry offices)",
+        "textHi": "मद्य निषेध, उत्पाद एवं निबंधन विभाग; दस्तावेज़ का पंजीकरण जिला निबंधक / उप-निबंधक द्वारा (141 निबंधन कार्यालय)",
+        "sourceUrl": "https://enibandhan.bihar.gov.in/",
+        "quote": "In the entire state a total of 141 registry offices are working smoothly."
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "office": {
+        "text": "Commercial Taxes Department, Government of Bihar (Bihar Tax on Professions, Trades, Callings and Employments Act, 2011)",
+        "textHi": "वाणिज्यिक कर विभाग, बिहार सरकार (बिहार वृत्ति, व्यापार, पेशा एवं नियोजन कर अधिनियम, 2011)",
+        "sourceUrl": "https://betastate.bihar.gov.in/biharcommercialtax/",
+        "quote": "Professional Tax Schedule"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Dakhil-Kharij",
+      "localNameHi": "दाखिल-खारिज",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar Bhumi portal: online Dakhil-Kharij application (applicant's own login)",
+          "labelHi": "बिहार भूमि पोर्टल: ऑनलाइन दाखिल-खारिज आवेदन (आवेदक का अपना लॉगिन)",
+          "url": "https://biharbhumi.bihar.gov.in/",
+          "sourceUrl": "https://biharbhumi.bihar.gov.in/biharbhumi/FAQ/13.html",
+          "quote": "बिहार में दाखिल-खारिज के लिए आवेदन केवल ऑनलाइन माध्यम से किया जा सकता है"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Patna Municipal Corporation: Mutation (Online), for urban property in Patna city",
+          "labelHi": "पटना नगर निगम: नामांतरण (ऑनलाइन), पटना शहर की शहरी संपत्ति के लिए",
+          "url": "https://pmc.bihar.gov.in/mutation/mobile.aspx",
+          "sourceUrl": "https://pmc.bihar.gov.in/",
+          "quote": "Mutation (Online)"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Anchal Adhikari)",
+        "textHi": "अंचल अधिकारी",
+        "sourceUrl": "https://biharbhumi.bihar.gov.in/biharbhumi/FAQ/13.html",
+        "quote": "जैसा अंचल अधिकारी उचित समझे वैसा आदेश पारित कर"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan PUC portal (central; for all states)",
+          "labelHi": "परिवहन PUC पोर्टल (केंद्रीय; सभी राज्यों के लिए)",
+          "url": "https://puc.parivahan.gov.in/puc/",
+          "sourceUrl": "https://puc.parivahan.gov.in/puc/",
+          "quote": "Online PUC Application"
+        }
+      ],
+      "office": {
+        "text": "Authorised pollution check centres, Bihar Transport Department with Bihar State Pollution Control Board",
+        "textHi": "अधिकृत प्रदूषण जाँच केंद्र, बिहार परिवहन विभाग, बिहार राज्य प्रदूषण नियंत्रण पर्षद के साथ",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "Pollution Control Certificates are issued after proper testing of the vehicles with the cooperation of Bihar State Pollution Control Board"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal, Food & Consumer Protection Department: Application for Ration Card (links to rconline.bihar.gov.in)",
+          "labelHi": "बिहार RTPS पोर्टल, खाद्य एवं उपभोक्ता संरक्षण विभाग: राशन कार्ड के लिए आवेदन (rconline.bihar.gov.in से जुड़ता है)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Food & Consumer Protection Department RTPS Services 1. Application for Ration Card"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer (Anumandal Padadhikari)",
+        "textHi": "उप-विभागीय अधिकारी (अनुमंडल पदाधिकारी)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "जन वितरण प्रणाली | नये राशन कार्डों के आवेदन पर निर्णय | अनुमंडल पदाधिकारी"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Bihar Right to Public Services list (working days)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "नये राशन कार्डों के आवेदन पर निर्णय | अनुमंडल पदाधिकारी | 60 कार्यदिवस"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office (DTO) of your district",
+          "labelHi": "आपके जिले का जिला परिवहन कार्यालय (DTO)",
+          "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+          "quote": "every motor vehicle is registered by the District Transport Officer (DTO) of each district under transport department"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan: transfer of ownership guidance (Vahan; central portal for all states)",
+          "labelHi": "परिवहन: स्वामित्व हस्तांतरण मार्गदर्शन (वाहन; सभी राज्यों के लिए केंद्रीय पोर्टल)",
+          "url": "https://parivahan.gov.in/en/content/ownership-transfer",
+          "sourceUrl": "https://parivahan.gov.in/en/content/ownership-transfer",
+          "quote": "Pay appropriate fee and tax as specified in rule 81 of the Central Motor Vehicle Rules 1989"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of each district, Transport Department, Government of Bihar",
+        "textHi": "प्रत्येक जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "every motor vehicle is registered by the District Transport Officer (DTO) of each district under transport department"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Real Estate Regulatory Authority, Bihar: project registration",
+          "labelHi": "रियल एस्टेट विनियामक प्राधिकरण, बिहार: परियोजना पंजीकरण",
+          "url": "https://rera.bihar.gov.in/",
+          "sourceUrl": "https://rera.bihar.gov.in/",
+          "quote": "Common Query (Project Registration)"
+        }
+      ],
+      "office": {
+        "text": "Real Estate Regulatory Authority, Bihar (Bihar RERA), Patna",
+        "textHi": "रियल एस्टेट विनियामक प्राधिकरण, बिहार (बिहार RERA), पटना",
+        "sourceUrl": "https://rera.bihar.gov.in/",
+        "quote": "Real Estate Regulatory Authority, Bihar"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Bihar RERA FAQ citing Section 5(1) of the RERA Act 2016 (30 working days; central Act)",
+        "basisHi": "RERA अधिनियम 2016 की धारा 5(1) का हवाला देने वाला बिहार RERA FAQ (30 कार्य दिवस; केंद्रीय अधिनियम)",
+        "sourceUrl": "https://rera.bihar.gov.in/images/FAQ1.pdf",
+        "quote": "the Authority shall, within thirty working days"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Jati Praman Patra (caste certificate covering SC/ST)",
+      "localNameHi": "जाति प्रमाण पत्र (SC/ST को शामिल करने वाला)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServicePlus portal (Issuance of Caste Certificate)",
+          "labelHi": "बिहार RTPS सर्विसप्लस पोर्टल (जाति प्रमाणपत्र जारी करना)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Issuance of Caste Certificate Block Level Sub-Division Level District Level"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Anchal Adhikari); also Sub-Divisional Officer or an officer authorised by the Sub-Divisional Officer, or an officer authorised by the District Magistrate, depending on level",
+        "textHi": "अंचल अधिकारी; स्तर के अनुसार उप-विभागीय अधिकारी या उप-विभागीय अधिकारी द्वारा अधिकृत अधिकारी, या जिला मजिस्ट्रेट द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "जाति प्रमाण पत्र निर्गत करना | (i) अंचलाधिकारी स्‍तर पर | अंचलाधिकारी | 10 कार्यदिवस"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Bihar Right to Public Services list (working days, when the Circle Officer issues it)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची (कार्य दिवस, जब अंचल अधिकारी जारी करें)",
+        "sourceUrl": "https://rtps.bihar.gov.in/rtps/GeneralInformation.aspx",
+        "quote": "अंचलाधिकारी | 10 कार्यदिवस"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar Agriculture Department licence portal (DBT Cell): online new, renewal and endorsement for seed licences",
+          "labelHi": "बिहार कृषि विभाग लाइसेंस पोर्टल (DBT सेल): बीज लाइसेंस के लिए ऑनलाइन नया, नवीनीकरण और पृष्ठांकन",
+          "url": "https://dbtagriculture.bihar.gov.in/licence/homenew.aspx",
+          "sourceUrl": "https://dbtagriculture.bihar.gov.in/licence/homenew.aspx",
+          "quote": "Online New/Renewal/Endorsement Apply"
+        }
+      ],
+      "office": {
+        "text": "Joint Director Agriculture (Seed) issues the e-signed licence; district licences go through the District Agriculture Officer / Seed Inspector, Agriculture Department",
+        "textHi": "संयुक्त निदेशक कृषि (बीज) ई-हस्ताक्षरित लाइसेंस जारी करते हैं; जिला लाइसेंस जिला कृषि अधिकारी / बीज निरीक्षक, कृषि विभाग के माध्यम से जाते हैं",
+        "sourceUrl": "https://dbtagriculture.bihar.gov.in/Licence/Document/Process.pdf",
+        "quote": "JDA issue e-Signed Licence and"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServiceOnline portal (Labour Resources Department): shops and establishments services",
+          "labelHi": "बिहार RTPS सर्विसऑनलाइन पोर्टल (श्रम संसाधन विभाग): दुकान और प्रतिष्ठान सेवाएँ",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/getServiceDesc.html?serviceId=5290002",
+          "quote": "Shops and Establishment Act - Application for Digitization of Existing Shops and Establishments"
+        }
+      ],
+      "office": {
+        "text": "District Labour Superintendent (DLS), Labour Resources Department (Bihar Shops and Establishments Act, 1953)",
+        "textHi": "जिला श्रम अधीक्षक (DLS), श्रम संसाधन विभाग (बिहार दुकान एवं प्रतिष्ठान अधिनियम, 1953)",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/resources/homePage/10/Document/Bihar_Other_LRD_Services.pdf",
+        "quote": "DLS District Labour Superintendent"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServiceOnline portal: registration of society or firm (links to Registration Department's nibandhan site)",
+          "labelHi": "बिहार RTPS सर्विसऑनलाइन पोर्टल: सोसायटी या फर्म का पंजीकरण (निबंधन विभाग की निबंधन साइट से जुड़ता है)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Registration of Society / Firm"
+        }
+      ],
+      "office": {
+        "text": "Officer-In-Charge, Registration Department at headquarters (Prohibition, Excise and Registration Department); appeal to Inspector General, Registration",
+        "textHi": "प्रभारी अधिकारी, निबंधन विभाग मुख्यालय (मद्य निषेध, उत्पाद एवं निबंधन विभाग); अपील निबंधन महानिरीक्षक के पास",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Feb/10-Feb-2025/28/DyPage/98d0f0e4-fafc-4caf-9ac0-fae003c3313c.pdf",
+        "quote": "Registration Officer-In- 15 working days"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Bihar Registration Department list of services under the Bihar Right to Public Services Act 2011 (PDF, February 2025), working days",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार अधिनियम 2011 के तहत बिहार निबंधन विभाग की सेवाओं की सूची (PDF, फरवरी 2025), कार्य दिवस",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Feb/10-Feb-2025/28/DyPage/98d0f0e4-fafc-4caf-9ac0-fae003c3313c.pdf",
+        "quote": "Registration Officer-In- 15 working days"
+      }
+    },
+    "SOIL_CONSERVATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Deputy Director / Assistant Director, Soil Conservation (Agriculture Department)",
+          "labelHi": "जिला उप निदेशक / सहायक निदेशक, मृदा संरक्षण (कृषि विभाग)",
+          "sourceUrl": "https://betastate.bihar.gov.in/krishi/DyPageView?PageTitleID=10264",
+          "quote": "This scheme is being implemented by Deputy Director / Assistant Director, Soil Conservation on district level."
+        }
+      ],
+      "office": {
+        "text": "Directorate of Soil Conservation, Agriculture Department, Government of Bihar",
+        "textHi": "मृदा संरक्षण निदेशालय, कृषि विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/krishi/DyPageView?PageTitleID=10264",
+        "quote": "Directorate of Soil Conservation was established in year 1968"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS portal: E-Payment for Registration (stamp duty and registration charges)",
+          "labelHi": "बिहार RTPS पोर्टल: पंजीकरण के लिए ई-भुगतान (स्टाम्प शुल्क और पंजीकरण शुल्क)",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "1. E-Payment for Registration"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Bihar e-Registration portal (eNibandhan): Online Payment",
+          "labelHi": "बिहार ई-रजिस्ट्रेशन पोर्टल (ई-निबंधन): ऑनलाइन भुगतान",
+          "url": "https://enibandhan.bihar.gov.in/",
+          "sourceUrl": "https://enibandhan.bihar.gov.in/",
+          "quote": "Marriage Registration Online Payment Society Registration"
+        }
+      ],
+      "office": {
+        "text": "Prohibition, Excise and Registration Department; document registered by the District Registrar / Sub-Registrar (141 registry offices)",
+        "textHi": "मद्य निषेध, उत्पाद एवं निबंधन विभाग; दस्तावेज़ का पंजीकरण जिला निबंधक / उप-निबंधक द्वारा (141 निबंधन कार्यालय)",
+        "sourceUrl": "https://enibandhan.bihar.gov.in/",
+        "quote": "In the entire state a total of 141 registry offices are working smoothly."
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Patna",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Patna Municipal Corporation property tax and trade services portal: Trade Services, New License",
+          "labelHi": "पटना नगर निगम संपत्ति कर और व्यापार सेवा पोर्टल: व्यापार सेवाएँ, नया लाइसेंस",
+          "url": "https://pmcptax.bihar.gov.in/pmc/public",
+          "sourceUrl": "https://pmcptax.bihar.gov.in/pmc/public",
+          "quote": "Trade Services New License"
+        }
+      ],
+      "office": {
+        "text": "Patna Municipal Corporation (Urban Development and Housing Department, Government of Bihar)",
+        "textHi": "पटना नगर निगम (नगर विकास एवं आवास विभाग, बिहार सरकार)",
+        "sourceUrl": "https://pmcptax.bihar.gov.in/pmc/public",
+        "quote": "Patna Municipal Corporation is always devoted for your service."
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar RTPS ServiceOnline portal (Labour Resources Department): registration of trade unions",
+          "labelHi": "बिहार RTPS सर्विसऑनलाइन पोर्टल (श्रम संसाधन विभाग): ट्रेड यूनियनों का पंजीकरण",
+          "url": "https://serviceonline.bihar.gov.in/",
+          "sourceUrl": "https://serviceonline.bihar.gov.in/",
+          "quote": "Application for Registration of Trade Unions"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Trade Unions (Labour Commissioner, Bihar), Labour Resources Department",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार (श्रम आयुक्त, बिहार), श्रम संसाधन विभाग",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/resources/homePage/10/Document/Bihar_Other_LRD_Services.pdf",
+        "quote": "LC Labour Commissioner, Bihar"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Bihar RTPS online services portal (ServiceOnline), service description page: days after submission, excluding government holidays (registration of trade unions)",
+        "basisHi": "बिहार RTPS ऑनलाइन सेवा पोर्टल (सर्विसऑनलाइन), सेवा विवरण पृष्ठ: आवेदन जमा करने के बाद के दिन, सरकारी छुट्टियों को छोड़कर (ट्रेड यूनियनों का पंजीकरण)",
+        "sourceUrl": "https://serviceonline.bihar.gov.in/getServiceDesc.html?serviceId=5170002",
+        "quote": "after application submission? 15 Day Note: The time period given is excluding the Government holiday list"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office; fitness tested by Motor Vehicle Inspector",
+          "labelHi": "जिला परिवहन कार्यालय; फिटनेस की जाँच मोटर वाहन निरीक्षक द्वारा",
+          "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+          "quote": "fitness of passenger/carrier vehicles is tested in the prescribed period by MVI under the provision of the Motor Vehicles Act"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspector (MVI) and District Transport Officer, Transport Department",
+        "textHi": "मोटर वाहन निरीक्षक (MVI) और जिला परिवहन अधिकारी, परिवहन विभाग",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "fitness of passenger/carrier vehicles is tested in the prescribed period by MVI under the provision of the Motor Vehicles Act"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state); Rs 50 for each day of delay",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान); देरी के प्रत्येक दिन के लिए ₹50",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "fitness test fee, medium or heavy motor vehicle, manual test (Rs 1000 automated) (same in every state)",
+          "coversHi": "फिटनेस टेस्ट शुल्क, मध्यम या भारी मोटर वाहन, मैन्युअल टेस्ट (स्वचालित में ₹1000) (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(i) Manual: Rupees Six Hundred Only"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Bihar Right to Public Services list, Transport Department: Motor Vehicle Inspector (working days; list uploaded June 2025)",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची, परिवहन विभाग: मोटर वाहन निरीक्षक (कार्य दिवस; सूची जून 2025 में अपलोड की गई)",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jun/24-Jun-2025/29/DyPage/cf1413e3-1415-4e3d-b012-163a42b6306f.pdf",
+        "quote": "7 working days"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan: HP termination guidance (Vahan; central portal for all states)",
+          "labelHi": "परिवहन: HP समाप्ति मार्गदर्शन (वाहन; सभी राज्यों के लिए केंद्रीय पोर्टल)",
+          "url": "https://parivahan.gov.in/en/content/hp-termination",
+          "sourceUrl": "https://parivahan.gov.in/en/content/hp-termination",
+          "quote": "Apply for making an entry of hire-purchase, lease or hypothecation agreement in the certificate of registration"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office (registering authority)",
+          "labelHi": "जिला परिवहन कार्यालय (पंजीकरण प्राधिकारी)",
+          "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+          "quote": "every motor vehicle is registered by the District Transport Officer (DTO) of each district under transport department"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of each district, Transport Department, Government of Bihar",
+        "textHi": "प्रत्येक जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "every motor vehicle is registered by the District Transport Officer (DTO) of each district under transport department"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office (DTO) of your district",
+          "labelHi": "आपके जिले का जिला परिवहन कार्यालय (DTO)",
+          "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+          "quote": "every motor vehicle is registered by the District Transport Officer (DTO) of each district under transport department"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan: permanent registration guidance (Vahan; central portal for all states)",
+          "labelHi": "परिवहन: स्थायी पंजीकरण मार्गदर्शन (वाहन; सभी राज्यों के लिए केंद्रीय पोर्टल)",
+          "url": "https://parivahan.gov.in/en/content/permanent-registration",
+          "sourceUrl": "https://parivahan.gov.in/en/content/permanent-registration",
+          "quote": "Apply for permanent registration of a motor vehicle in Form 20 to the Registering Authority"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of each district, Transport Department, Government of Bihar",
+        "textHi": "प्रत्येक जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, बिहार सरकार",
+        "sourceUrl": "https://betastate.bihar.gov.in/transport/citizencharter.aspx",
+        "quote": "every motor vehicle is registered by the District Transport Officer (DTO) of each district under transport department"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, motorcycle (same in every state; road tax is extra)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, मोटरसाइकिल (हर राज्य में समान; रोड टैक्स अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate and mark, non-transport light motor vehicle or three-wheeler (same in every state; road tax is extra)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और चिह्न, गैर-परिवहन हल्का मोटर वाहन या तिपहिया वाहन (हर राज्य में समान; रोड टैक्स अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee if the registration certificate is a smart card (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड होने पर अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Bihar Right to Public Services list, Transport Department (working days; list uploaded June 2025), 7 for private and 10 for commercial vehicles",
+        "basisHi": "बिहार लोक सेवाओं का अधिकार सूची, परिवहन विभाग (कार्य दिवस; सूची जून 2025 में अपलोड की गई), निजी वाहनों के लिए 7 और वाणिज्यिक वाहनों के लिए 10",
+        "sourceUrl": "https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jun/24-Jun-2025/29/DyPage/cf1413e3-1415-4e3d-b012-163a42b6306f.pdf",
+        "quote": "7 working days (Private)"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Patna",
+      "office": {
+        "text": "Patna Municipal Corporation, Water Supply Branch (Patna Water Board)",
+        "textHi": "पटना नगर निगम, जलापूर्ति शाखा (पटना जल बोर्ड)",
+        "sourceUrl": "https://pmc.bihar.gov.in/SWMWaterSupply.aspx",
+        "quote": "At present, a total of 110 water supply centers, water supply branch, Patna Municipal Corporation is being operated"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Bihar e-Registration portal (eNibandhan): Document Registration",
+          "labelHi": "बिहार ई-रजिस्ट्रेशन पोर्टल (ई-निबंधन): दस्तावेज़ पंजीकरण",
+          "url": "https://enibandhan.bihar.gov.in/",
+          "sourceUrl": "https://enibandhan.bihar.gov.in/",
+          "quote": "SERV ICES Document Registration Certified Copy Encumbrance Certificate"
+        }
+      ],
+      "office": {
+        "text": "Prohibition, Excise and Registration Department; document registered by the District Registrar / Sub-Registrar (141 registry offices)",
+        "textHi": "मद्य निषेध, उत्पाद एवं निबंधन विभाग; दस्तावेज़ का पंजीकरण जिला निबंधक / उप-निबंधक द्वारा (141 निबंधन कार्यालय)",
+        "sourceUrl": "https://enibandhan.bihar.gov.in/",
+        "quote": "In the entire state a total of 141 registry offices are working smoothly."
+      }
+    }
+  }
+}
