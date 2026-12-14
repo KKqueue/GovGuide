@@ -1,0 +1,1364 @@
+{
+  "stateCode": "DL",
+  "name": {
+    "en": "Delhi",
+    "hi": "दिल्ली"
+  },
+  "checkedOn": "2026-12-13",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Police Licensing Unit, online Arms Licence services",
+          "labelHi": "दिल्ली पुलिस लाइसेंसिंग यूनिट, ऑनलाइन शस्त्र लाइसेंस सेवाएँ",
+          "url": "https://licensing.delhipolice.gov.in/Home/forms",
+          "sourceUrl": "https://licensing.delhipolice.gov.in/Home/forms",
+          "quote": "Delhi Police online Arms Licence Services w.e.f. 01-02-2019."
+        }
+      ],
+      "office": {
+        "text": "Licensing Unit, Delhi Police (licensing authority under the Arms Act, 1959)",
+        "textHi": "लाइसेंसिंग यूनिट, दिल्ली पुलिस (शस्त्र अधिनियम, 1959 के तहत लाइसेंस प्राधिकारी)",
+        "sourceUrl": "https://licensing.delhipolice.gov.in/Home/forms",
+        "quote": "Delhi Police online Arms Licence Services w.e.f. 01-02-2019."
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Excise e-Abkari portal (L-17/L-18/L-19 for independent restaurants)",
+          "labelHi": "दिल्ली आबकारी ई-आबकारी पोर्टल (स्वतंत्र रेस्तराँ के लिए L-17/L-18/L-19)",
+          "url": "https://eabkari.delhi.gov.in/",
+          "sourceUrl": "https://excise.delhi.gov.in/excise/l17-l18-and-l19",
+          "quote": "Apply for the grant of L-17/L-18/L-19 licence to an independent restaurant through online"
+        }
+      ],
+      "office": {
+        "text": "Commissioner of Excise, Department of Excise, Entertainment and Luxury Tax, GNCT of Delhi",
+        "textHi": "आबकारी आयुक्त, आबकारी, मनोरंजन एवं विलासिता कर विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://excise.delhi.gov.in/excise/l17-l18-and-l19",
+        "quote": "Such restaurants can apply in the office of the Commissioner of Excise in prescribed form"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MCD Registration of Birth & Death (RBD) portal",
+          "labelHi": "MCD जन्म एवं मृत्यु पंजीकरण (RBD) पोर्टल",
+          "url": "https://rbd.mcdonline.nic.in/rbd/web/citizen/info",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "For home and other delivery events, the parents can apply for the certificate directly on MCD portal online with required documents."
+        }
+      ],
+      "office": {
+        "text": "Municipal Corporation of Delhi (MCD), Public Health Department; hospitals/health units for institutional events",
+        "textHi": "दिल्ली नगर निगम (MCD), जन स्वास्थ्य विभाग; संस्थागत घटनाओं के लिए अस्पताल/स्वास्थ्य इकाइयाँ",
+        "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "In case of institutional event, the processing for issuance of certificate is done by health unit where the child is born."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration within 21 days of the event (no late fee)",
+          "coversHi": "घटना के 21 दिन के भीतर पंजीकरण (कोई विलंब शुल्क नहीं)",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "Within 21 Days | NIL"
+        },
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "late fee, from 22nd day to 1 month after the event",
+          "coversHi": "विलंब शुल्क, घटना के 22वें दिन से 1 माह तक",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "From 22nd day till completion of 1 month from the event | Rs 2/- only"
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "late fee, after 1 month up to 1 year after the event",
+          "coversHi": "विलंब शुल्क, घटना के 1 माह के बाद से 1 वर्ष तक",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "After 1 month to 1 year from the event | Rs 5/- only"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late fee, after 1 year from the event",
+          "coversHi": "विलंब शुल्क, घटना के 1 वर्ष के बाद",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "After 1 year from the event | Rs 10/- only"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi: Registration and certification of new boilers",
+          "labelHi": "e-District दिल्ली: नए बॉयलरों का पंजीकरण और प्रमाणन",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://labour.delhi.gov.in/labour/list-online-services",
+          "quote": "Registration and certification of New Boilers under Boiler Act, 1923"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Boilers and Smoke Nuisances, Labour Department, C-12 Karampura, New Delhi",
+        "textHi": "मुख्य बॉयलर एवं धुआँ उपद्रव निरीक्षक, श्रम विभाग, C-12 करमपुरा, नई दिल्ली",
+        "sourceUrl": "https://labour.delhi.gov.in/labour/time-frame",
+        "quote": "Application in the prescribed format are to be submitted in the O/o Chief Inspectorate of Boiler and Smoke Nuisances C-12, Karampura, New Delhi."
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MCD online building plan system",
+          "labelHi": "MCD ऑनलाइन भवन नक्शा प्रणाली",
+          "url": "https://mcdonline.nic.in/",
+          "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "Department - Building Department Mode - Online"
+        }
+      ],
+      "office": {
+        "text": "Building Department, Municipal Corporation of Delhi (MCD)",
+        "textHi": "भवन विभाग, दिल्ली नगर निगम (MCD)",
+        "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "Department - Building Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "processing fee per square metre of covered area for building permits in MCD areas (other fees in Annexure III of the Unified Building Bye-Laws 2016)",
+          "coversHi": "MCD क्षेत्रों में भवन अनुमति के लिए आच्छादित क्षेत्र के प्रति वर्ग मीटर प्रसंस्करण शुल्क (अन्य शुल्क एकीकृत भवन उपविधि 2016 के अनुलग्नक III में)",
+          "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "Processing fee @ Rs. 20 per sq. mtr. of covered area."
+        }
+      ]
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste certificate (SC/ST in Delhi; OBC separately)",
+      "localNameHi": "जाति प्रमाणपत्र (दिल्ली में SC/ST; OBC अलग से)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+          "quote": "You can also APPLY ONLINE"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office, 10:00 AM to 1:00 PM on working days",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner (District), Department of Revenue, GNCT of Delhi",
+        "textHi": "SDM / उपायुक्त (जिला), राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+          "quote": "NO FEE Required."
+        }
+      ]
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Character Verification Report (Delhi Police)",
+      "localNameHi": "चरित्र सत्यापन रिपोर्ट (दिल्ली पुलिस)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Police Police Clearance / Character Verification Report portal",
+          "labelHi": "दिल्ली पुलिस पुलिस क्लीयरेंस / चरित्र सत्यापन रिपोर्ट पोर्टल",
+          "url": "https://pcccvr.delhipolice.gov.in/",
+          "sourceUrl": "https://delhipolice.gov.in/",
+          "quote": "चरित्र सत्यापन रिपोर्ट"
+        }
+      ],
+      "office": {
+        "text": "Delhi Police",
+        "textHi": "दिल्ली पुलिस",
+        "sourceUrl": "https://delhipolice.gov.in/",
+        "quote": "चरित्र सत्यापन रिपोर्ट"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Office of the Registrar Cooperative Societies, Old Court Road, Parliament Street, New Delhi",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार का कार्यालय, ओल्ड कोर्ट रोड, पार्लियामेंट स्ट्रीट, नई दिल्ली",
+          "sourceUrl": "https://rcs.delhi.gov.in/rcs/minimum-requirements",
+          "quote": "submitting them in the O/o RCS"
+        }
+      ],
+      "office": {
+        "text": "Registrar Cooperative Societies, GNCT of Delhi",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://rcs.delhi.gov.in/rcs/faqs",
+        "quote": "Office of the Registrar Co-operative Societies, Old Court Road, Parliament Street, New Delhi."
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MCD Registration of Birth & Death (RBD) portal",
+          "labelHi": "MCD जन्म एवं मृत्यु पंजीकरण (RBD) पोर्टल",
+          "url": "https://rbd.mcdonline.nic.in/rbd/web/citizen/info",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "For home and other delivery events, the parents can apply for the certificate directly on MCD portal online with required documents."
+        }
+      ],
+      "office": {
+        "text": "Municipal Corporation of Delhi (MCD), Public Health Department; hospitals/health units for institutional events",
+        "textHi": "दिल्ली नगर निगम (MCD), जन स्वास्थ्य विभाग; संस्थागत घटनाओं के लिए अस्पताल/स्वास्थ्य इकाइयाँ",
+        "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "In case of institutional event, the processing for issuance of certificate is done by health unit where the child is born."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration within 21 days of the event (no late fee)",
+          "coversHi": "घटना के 21 दिन के भीतर पंजीकरण (कोई विलंब शुल्क नहीं)",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "Within 21 Days | NIL"
+        },
+        {
+          "amount": 2,
+          "unit": "INR",
+          "covers": "late fee, from 22nd day to 1 month after the event",
+          "coversHi": "विलंब शुल्क, घटना के 22वें दिन से 1 माह तक",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "From 22nd day till completion of 1 month from the event | Rs 2/- only"
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "late fee, after 1 month up to 1 year after the event",
+          "coversHi": "विलंब शुल्क, घटना के 1 माह के बाद से 1 वर्ष तक",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "After 1 month to 1 year from the event | Rs 5/- only"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "late fee, after 1 year from the event",
+          "coversHi": "विलंब शुल्क, घटना के 1 वर्ष के बाद",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "After 1 year from the event | Rs 10/- only"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile certificate (residence proof)",
+      "localNameHi": "अधिवास प्रमाणपत्र (निवास प्रमाण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/domicile-certificate",
+          "quote": "You can also APPLY ONLINE"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office, 10:00 AM to 1:00 PM on working days",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/domicile-certificate",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner (District), Department of Revenue, GNCT of Delhi",
+        "textHi": "SDM / उपायुक्त (जिला), राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/domicile-certificate",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/domicile-certificate",
+          "quote": "NO FEE Required."
+        }
+      ]
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (state selection page), linked from the Delhi Transport Department",
+          "labelHi": "परिवहन सारथी (राज्य चयन पृष्ठ), दिल्ली परिवहन विभाग से जुड़ा हुआ",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/online-services-0",
+          "quote": "Online Services for Driving License"
+        }
+      ],
+      "office": {
+        "text": "Zonal offices of the Transport Department, Government of NCT of Delhi",
+        "textHi": "परिवहन विभाग के क्षेत्रीय कार्यालय, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://transport.delhi.gov.in/transport/learner-licence-0",
+        "quote": "THE INFORMATION REGARDING VARIOUS ZONAL OFFICES FROM WHERE APPLICANT CAN OBTAIN THIS SERVICE IS AVAILABLE ON THE WEBSITE."
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "unit": "INR",
+          "covers": "permanent driving licence: Rs 200 licence fee plus Rs 200 smart card (central fees, same in every state)",
+          "coversHi": "स्थायी ड्राइविंग लाइसेंस: ₹200 लाइसेंस शुल्क और ₹200 स्मार्ट कार्ड (केंद्रीय शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/permanent-driving-licence",
+          "quote": "Permanent Driving Licence | 200+200 (Smart Card) | 400"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or retest (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/learner-licence-0",
+          "quote": "Learner's Licence retest | 50 | 50"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (state selection page), linked from the Delhi Transport Department",
+          "labelHi": "परिवहन सारथी (राज्य चयन पृष्ठ), दिल्ली परिवहन विभाग से जुड़ा हुआ",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/online-services-0",
+          "quote": "Online Services for Driving License"
+        }
+      ],
+      "office": {
+        "text": "Local zonal office of the Transport Department, Government of NCT of Delhi",
+        "textHi": "परिवहन विभाग का स्थानीय क्षेत्रीय कार्यालय, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://transport.delhi.gov.in/transport/renewal-driving-licence",
+        "quote": "The applicant has to approach to the local Zonal office for the same."
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "unit": "INR",
+          "covers": "renewal within the grace period: Rs 200 plus Rs 200 smart card (same in every state)",
+          "coversHi": "छूट अवधि के भीतर नवीनीकरण: ₹200 और ₹200 स्मार्ट कार्ड (हर राज्य में समान)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/renewal-driving-licence",
+          "quote": "(a)Including grace period (b) After grace period | 200+200(Smart Card) 300+1000(each year or part thereof)+ 200 (Smart Card) | 400 1500"
+        },
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "renewal after the grace period, for one year of delay: Rs 300 plus Rs 1,000 late fee plus Rs 200 smart card (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण, एक वर्ष की देरी के लिए: ₹300 और ₹1,000 विलंब शुल्क और ₹200 स्मार्ट कार्ड (हर राज्य में समान)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/renewal-driving-licence",
+          "quote": "(a)Including grace period (b) After grace period | 200+200(Smart Card) 300+1000(each year or part thereof)+ 200 (Smart Card) | 400 1500"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online National Drug Licensing System (ONDLS) for Delhi sale licences",
+          "labelHi": "दिल्ली की बिक्री लाइसेंस के लिए ऑनलाइन राष्ट्रीय औषधि लाइसेंसिंग प्रणाली (ONDLS)",
+          "url": "https://statedrugs.gov.in/SFDA/Homepage",
+          "sourceUrl": "https://drugs.delhi.gov.in/sites/default/files/inline-files/4_sale_licence_on_ondls.pdf",
+          "quote": "Actual URL to be used : https://statedrugs.gov.in/SFDA/Homepage"
+        }
+      ],
+      "office": {
+        "text": "Department of Drugs Control, Government of NCT of Delhi",
+        "textHi": "औषधि नियंत्रण विभाग, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://drugs.delhi.gov.in/",
+        "quote": "Department of Drugs Control"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi: Electrical Contractor's Licence (Labour Department)",
+          "labelHi": "e-District दिल्ली: विद्युत ठेकेदार का लाइसेंस (श्रम विभाग)",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://labour.delhi.gov.in/labour/list-online-services",
+          "quote": "Application Form for Grant of Electrical Contractor’s License"
+        }
+      ],
+      "office": {
+        "text": "Electrical Inspectorate, Labour Department, Government of NCT of Delhi",
+        "textHi": "विद्युत निरीक्षणालय, श्रम विभाग, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://labour.delhi.gov.in/labour/introduction-electrical-inspectorate",
+        "quote": "Electrical Inspectorate, Labour Department, GNCTD"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Your area's distribution company (BSES Rajdhani, BSES Yamuna, Tata Power-DDL, or NDMC); their sites are not .gov.in",
+          "labelHi": "आपके क्षेत्र की वितरण कंपनी (BSES राजधानी, BSES यमुना, टाटा पावर-DDL, या NDMC); इनकी साइटें .gov.in नहीं हैं",
+          "sourceUrl": "https://www.derc.gov.in/sites/default/files/DERC%20(Supply%20Code%20and%20Performance%20Standards)%20(Fifth%20Amendment)%20Regulations,%202024%20-%2016.07.2024.pdf",
+          "quote": "the distribution license shall provide new connection or modify an existing connection."
+        }
+      ],
+      "office": {
+        "text": "Distribution licensee of the area; regulated by Delhi Electricity Regulatory Commission",
+        "textHi": "क्षेत्र का वितरण लाइसेंसधारी; दिल्ली विद्युत नियामक आयोग द्वारा विनियमित",
+        "sourceUrl": "https://www.derc.gov.in/sites/default/files/DERC%20(Supply%20Code%20and%20Performance%20Standards)%20(Fifth%20Amendment)%20Regulations,%202024%20-%2016.07.2024.pdf",
+        "quote": "the distribution license shall provide new connection or modify an existing connection."
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Employment Exchange registration (Directorate of Employment)",
+      "localNameHi": "रोज़गार कार्यालय पंजीकरण (रोज़गार निदेशालय)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Online Employment Portal",
+          "labelHi": "दिल्ली ऑनलाइन रोज़गार पोर्टल",
+          "url": "https://onlineemploymentportal.delhi.gov.in/",
+          "sourceUrl": "https://employment.delhi.gov.in/employment/our-services",
+          "quote": "Online Employment Portal for Jobseekers (for Registration, sponsorship detail checking, profile updation etc)"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Employment, GNCT of Delhi (IARI Complex, Pusa)",
+        "textHi": "रोज़गार निदेशालय, दिल्ली सरकार (GNCT) (IARI कॉम्प्लेक्स, पूसा)",
+        "sourceUrl": "https://employment.delhi.gov.in/sites/default/files/employment/generic_multiple_files/citizen_charter_final.pdf",
+        "quote": "Online registration of jobseekers"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non-Encumbrance certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/non-encumberance",
+          "quote": "You can also APPLY ONLINE."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/non-encumberance",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner, Department of Revenue",
+        "textHi": "SDM / उपायुक्त, राजस्व विभाग",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/non-encumberance",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/non-encumberance",
+          "quote": "NO FEE Required."
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Revenue Department Non-Encumbrance page (undated, read 13 Dec 2026)",
+        "basisHi": "राजस्व विभाग भार-मुक्त पृष्ठ (बिना तारीख, 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/non-encumberance",
+        "quote": "Certificates are issued in 21 days."
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset certificate for EWS",
+      "localNameHi": "EWS के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+          "quote": "आय और संपत्ति प्रमाण पत्र जारी करना | राजस्व विभाग | 21"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (listed under राजस्व विभाग on e-District)",
+        "textHi": "राजस्व विभाग (e-District पर राजस्व विभाग के अंतर्गत सूचीबद्ध)",
+        "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+        "quote": "आय और संपत्ति प्रमाण पत्र जारी करना | राजस्व विभाग"
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "e-District Delhi service list, prescribed timeline (page read 13 Dec 2026)",
+        "basisHi": "e-District दिल्ली सेवा सूची, निर्धारित समय-सीमा (पृष्ठ 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+        "quote": "आय और संपत्ति प्रमाण पत्र जारी करना | राजस्व विभाग | 21"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi: Registration and Grant of Licence under the Factories Act, 1948",
+          "labelHi": "e-District दिल्ली: कारखाना अधिनियम, 1948 के तहत पंजीकरण और लाइसेंस जारी करना",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://labour.delhi.gov.in/labour/faq-grant-licence-under-factories-act-1948",
+          "quote": "The occupier is required to get himself registered through “Citizen Registration Form” available at e-District Delhi Portal."
+        }
+      ],
+      "office": {
+        "text": "Director, Industrial Safety & Health (DISH), Labour Department, 5 Sham Nath Marg, Delhi",
+        "textHi": "निदेशक, औद्योगिक सुरक्षा एवं स्वास्थ्य (DISH), श्रम विभाग, 5 श्याम नाथ मार्ग, दिल्ली",
+        "sourceUrl": "https://labour.delhi.gov.in/labour/time-frame",
+        "quote": "Applications in respect of services related to industrial Safety & Health are to be submitted in the Office of Director Industrial Safety & Health"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Fire Service: renewal of Fire Safety Certificate (online portal)",
+          "labelHi": "दिल्ली अग्निशमन सेवा: अग्नि सुरक्षा प्रमाणपत्र का नवीनीकरण (ऑनलाइन पोर्टल)",
+          "url": "https://dfs.delhi.gov.in/dfs/renewal-fire-safety-certificatefscnoc",
+          "sourceUrl": "https://dfs.delhi.gov.in/dfs/renewal-fire-safety-certificatefscnoc",
+          "quote": "Click here for Renewal of Fire Safety Certificate(FSC/NOC)"
+        }
+      ],
+      "office": {
+        "text": "Delhi Fire Service (Director, Delhi Fire Service), Government of NCT of Delhi",
+        "textHi": "दिल्ली अग्निशमन सेवा (निदेशक, दिल्ली अग्निशमन सेवा), दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://dfs.delhi.gov.in/dfs/fees",
+        "quote": "DOES NOT CHARGE ANY FEES FOR APPROVAL OF BUILDING PLAN / ISSUANCE OF FIRE SAFETY CERTIFICATE"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "approval of building plan, issue and renewal of Fire Safety Certificate (Delhi Fire Service charges nothing)",
+          "coversHi": "भवन नक्शे की मंज़ूरी, अग्नि सुरक्षा प्रमाणपत्र जारी करना और नवीनीकरण (दिल्ली अग्निशमन सेवा कोई शुल्क नहीं लेती)",
+          "sourceUrl": "https://dfs.delhi.gov.in/dfs/fees",
+          "quote": "DOES NOT CHARGE ANY FEES FOR APPROVAL OF BUILDING PLAN / ISSUANCE OF FIRE SAFETY CERTIFICATE"
+        }
+      ]
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income certificate",
+      "localNameHi": "आय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/income-certificate",
+          "quote": "You can also APPLY ONLINE"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office, 10:00 AM to 1:00 PM on working days",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/income-certificate",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner (District), Department of Revenue, GNCT of Delhi",
+        "textHi": "SDM / उपायुक्त (जिला), राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/income-certificate",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/income-certificate",
+          "quote": "NO FEE Required."
+        }
+      ]
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Zonal offices of the Transport Department, Delhi (Form 4A)",
+          "labelHi": "परिवहन विभाग के क्षेत्रीय कार्यालय, दिल्ली (Form 4A)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/international-driving-permit",
+          "quote": "International driving permits are issued from various zonal offices."
+        }
+      ],
+      "office": {
+        "text": "Zonal offices, Transport Department, Government of NCT of Delhi",
+        "textHi": "क्षेत्रीय कार्यालय, परिवहन विभाग, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://transport.delhi.gov.in/transport/international-driving-permit",
+        "quote": "International driving permits are issued from various zonal offices."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of an International Driving Permit (Rule 32 CMVR, same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (CMVR का नियम 32, हर राज्य में समान)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/international-driving-permit",
+          "quote": "Issue of International Driving Permit (IDP) | 1000 | 1000"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office of the concerned district",
+          "labelHi": "संबंधित जिले का उप-रजिस्ट्रार कार्यालय",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "You have to apply to the SR Office of the concerned district."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office of the district, Department of Revenue (Registration), GNCT of Delhi",
+        "textHi": "जिले का उप-रजिस्ट्रार कार्यालय, राजस्व (पंजीकरण) विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+        "quote": "You have to apply to the SR Office of the concerned district."
+      },
+      "fees": [
+        {
+          "amount": 6,
+          "unit": "percent",
+          "covers": "stamp duty and transfer duty on sale deed, if the buyer is a man",
+          "coversHi": "बिक्री विलेख पर स्टाम्प शुल्क और हस्तांतरण शुल्क, यदि खरीदार पुरुष है",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Stamp duty and transfer duty @ 4% if the vendee is a woman and @ 6% if the vendee is a man."
+        },
+        {
+          "amount": 4,
+          "unit": "percent",
+          "covers": "stamp duty and transfer duty on sale deed, if the buyer is a woman",
+          "coversHi": "बिक्री विलेख पर स्टाम्प शुल्क और हस्तांतरण शुल्क, यदि खरीदार महिला है",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Stamp duty and transfer duty @ 4% if the vendee is a woman and @ 6% if the vendee is a man."
+        },
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "registration fee on the value of the sale deed",
+          "coversHi": "बिक्री विलेख के मूल्य पर पंजीकरण शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Registration fee is 1% of the total value of Sale Deed + Rs. 100/- pasting charge."
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "pasting charge on sale deed registration",
+          "coversHi": "बिक्री विलेख पंजीकरण पर पेस्टिंग शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Registration fee is 1% of the total value of Sale Deed + Rs. 100/- pasting charge."
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Surviving Member certificate (legal heir)",
+      "localNameHi": "जीवित सदस्य प्रमाणपत्र (कानूनी वारिस)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/surviving-member",
+          "quote": "You can also APPLY ONLINE"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office, 10:00 AM to 1:00 PM on working days",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/surviving-member",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner (District), Department of Revenue, GNCT of Delhi",
+        "textHi": "SDM / उपायुक्त (जिला), राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/surviving-member",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/surviving-member",
+          "quote": "NO FEE Required."
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Registration of Marriage",
+      "localNameHi": "विवाह का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Office of the ADM / Deputy Commissioner (District), 10:00 AM to 1:00 PM on working days",
+          "labelHi": "ADM / उपायुक्त (जिला) का कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/registration-marriage",
+          "quote": "You can approach to the O/o the ADM of your area or you can also approach to the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner / ADM, Department of Revenue, GNCT of Delhi",
+        "textHi": "उपायुक्त / ADM, राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/registration-marriage",
+        "quote": "The applicants have to apply for registration of marriage to the office of the Deputy Commissioner in whose territorial jurisdiction either of the applicants resides."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "solemnisation of marriage (not registration)",
+          "coversHi": "विवाह संपन्न कराना (पंजीकरण नहीं)",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/registration-marriage",
+          "quote": "Application fee for Registration as applicable and Rs. 150/- is charged for Solemnization."
+        }
+      ]
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UCAMS portal (CPCB) for Delhi Pollution Control Committee consents",
+          "labelHi": "दिल्ली प्रदूषण नियंत्रण समिति की सहमति के लिए UCAMS पोर्टल (CPCB)",
+          "url": "https://ucams.cpcb.gov.in/#/home",
+          "sourceUrl": "https://dpccocmms.nic.in/",
+          "quote": "The UCAMS Portal is now operational for online submission of applications for Consent and Authorization."
+        }
+      ],
+      "office": {
+        "text": "Delhi Pollution Control Committee (DPCC), Government of NCT of Delhi",
+        "textHi": "दिल्ली प्रदूषण नियंत्रण समिति (DPCC), दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://dpccocmms.nic.in/",
+        "quote": "Delhi Pollution Control Committee"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "Non-Creamy Layer (NCL) certificate for OBC",
+      "localNameHi": "OBC के लिए गैर-क्रीमी लेयर (NCL) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+          "quote": "ओबीसी के लिए नॉन-क्रीमी लेयर प्रमाणपत्र (एनसीएल) | राजस्व विभाग | 21"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (listed under राजस्व विभाग on e-District)",
+        "textHi": "राजस्व विभाग (e-District पर राजस्व विभाग के अंतर्गत सूचीबद्ध)",
+        "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+        "quote": "ओबीसी के लिए नॉन-क्रीमी लेयर प्रमाणपत्र (एनसीएल) | राजस्व विभाग"
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "e-District Delhi service list, prescribed timeline (Delhi time-bound delivery of services; page read 13 Dec 2026)",
+        "basisHi": "e-District दिल्ली सेवा सूची, निर्धारित समय-सीमा (दिल्ली में सेवाओं की समयबद्ध डिलीवरी; पृष्ठ 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+        "quote": "ओबीसी के लिए नॉन-क्रीमी लेयर प्रमाणपत्र (एनसीएल) | राजस्व विभाग | 21"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC certificate",
+      "localNameHi": "OBC प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/obc-certificate",
+          "quote": "You can also APPLY ONLINE"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office, 10:00 AM to 1:00 PM on working days",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/obc-certificate",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner (District), Department of Revenue, GNCT of Delhi",
+        "textHi": "SDM / उपायुक्त (जिला), राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/obc-certificate",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/obc-certificate",
+          "quote": "NO FEE Required."
+        }
+      ]
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MCD online building permit system (Completion-cum-Occupancy Certificate)",
+          "labelHi": "MCD ऑनलाइन भवन अनुमति प्रणाली (समापन-सह-अधिभोग प्रमाणपत्र)",
+          "url": "https://mcdonline.nic.in/",
+          "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "Completion-Cum-Occupancy Certificate"
+        }
+      ],
+      "office": {
+        "text": "Building Department, Municipal Corporation of Delhi (MCD)",
+        "textHi": "भवन विभाग, दिल्ली नगर निगम (MCD)",
+        "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "Department - Building Department"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Plant Protection Officer, Development Department, MSO Building, IP Estate (Form VI sale, VI-A pest control operator)",
+          "labelHi": "पौध संरक्षण अधिकारी, विकास विभाग, MSO भवन, IP एस्टेट (बिक्री के लिए Form VI, कीट नियंत्रण संचालक के लिए VI-A)",
+          "sourceUrl": "https://development.delhi.gov.in/development/citizen-charter",
+          "quote": "O/o Plant Protection officer,11 th Floor,M.S.O.Bldg.,I.P.Eastate New Delhi-2"
+        }
+      ],
+      "office": {
+        "text": "Joint Director (Agriculture) / Licensing Officer (Insecticides), Development Department, GNCT of Delhi",
+        "textHi": "संयुक्त निदेशक (कृषि) / लाइसेंसिंग अधिकारी (कीटनाशक), विकास विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://development.delhi.gov.in/development/citizen-charter",
+        "quote": "Joint Director(Agri.) / Licencing Officer (Insectisides)"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "per item, maximum Rs 300, for an insecticide sale licence application (Rs 10 for household insecticides); renewal every 2 years",
+          "coversHi": "कीटनाशक बिक्री लाइसेंस आवेदन के लिए प्रति मद, अधिकतम ₹300 (घरेलू कीटनाशकों के लिए ₹10); हर 2 वर्ष में नवीनीकरण",
+          "sourceUrl": "https://development.delhi.gov.in/development/intensive-activity",
+          "quote": "deposit of fee Rs.20/- per item to maximum Rs. 300/-"
+        }
+      ]
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Police Clearance Certificate (Delhi Police)",
+      "localNameHi": "पुलिस क्लीयरेंस प्रमाणपत्र (दिल्ली पुलिस)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Police Police Clearance Certificate portal",
+          "labelHi": "दिल्ली पुलिस पुलिस क्लीयरेंस प्रमाणपत्र पोर्टल",
+          "url": "https://pcccvr.delhipolice.gov.in/",
+          "sourceUrl": "https://delhipolice.gov.in/",
+          "quote": "पुलिस क्लीयरेंस प्रमाण पत्र"
+        }
+      ],
+      "office": {
+        "text": "Delhi Police",
+        "textHi": "दिल्ली पुलिस",
+        "sourceUrl": "https://delhipolice.gov.in/",
+        "quote": "पुलिस क्लीयरेंस प्रमाण पत्र"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office of the district",
+          "labelHi": "जिले का उप-रजिस्ट्रार कार्यालय",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "You have to apply to the SR Office of the concerned district."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office of the district, Department of Revenue (Registration), GNCT of Delhi",
+        "textHi": "जिले का उप-रजिस्ट्रार कार्यालय, राजस्व (पंजीकरण) विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+        "quote": "You have to apply to the SR Office of the concerned district."
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "e-Change of Name (e-Mutation), MCD",
+      "localNameHi": "ई-नाम परिवर्तन (ई-नामांतरण), MCD",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MCD e-Mutation (property tax portal)",
+          "labelHi": "MCD ई-नामांतरण (संपत्ति कर पोर्टल)",
+          "url": "https://mcdonline.nic.in/ptrmcd/web/citizen/property/mutation/home",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "Department - Property Tax Department Mode - Online"
+        }
+      ],
+      "office": {
+        "text": "Property Tax Department, Municipal Corporation of Delhi",
+        "textHi": "संपत्ति कर विभाग, दिल्ली नगर निगम",
+        "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "Department - Property Tax Department Mode - Online"
+      },
+      "fees": [
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "mutation fee, fixed for all types of mutation",
+          "coversHi": "नामांतरण शुल्क, सभी प्रकार के नामांतरण के लिए निश्चित",
+          "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "The fees for all type of mutation is Rs. 1500/- (Fixed)"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "MCD Citizen Charter service timeline (page read 13 Dec 2026)",
+        "basisHi": "MCD नागरिक चार्टर सेवा समय-सीमा (पृष्ठ 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "http://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "E-Change of Name Certificate | 30 days"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Authorised PUC (pollution checking) centres in Delhi, list on the Transport Department site",
+          "labelHi": "दिल्ली में अधिकृत PUC (प्रदूषण जाँच) केंद्र, परिवहन विभाग की साइट पर सूची",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/vehicular-pollution-delhi",
+          "quote": "Click here to see the list of all the PUC center of Delhi."
+        }
+      ],
+      "office": {
+        "text": "Authorised PUC centres, regulated by the Transport Department, Government of NCT of Delhi",
+        "textHi": "अधिकृत PUC केंद्र, परिवहन विभाग, दिल्ली सरकार (NCT) द्वारा विनियमित",
+        "sourceUrl": "https://transport.delhi.gov.in/transport/vehicular-pollution-delhi",
+        "quote": "Click here to see the list of all the PUC center of Delhi."
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "Ration card (National Food Security Act, Delhi)",
+      "localNameHi": "राशन कार्ड (राष्ट्रीय खाद्य सुरक्षा अधिनियम, दिल्ली)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi (Apply Online)",
+          "labelHi": "e-District दिल्ली (ऑनलाइन आवेदन करें)",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://edistrict.delhigovt.nic.in/Downloads/Abstract/NFS_PublicNotice_20260515.pdf",
+          "quote": "Fresh applications for ration cards and for addition of members will be accepted through the e-"
+        }
+      ],
+      "office": {
+        "text": "Department of Food Supplies and Consumer Affairs, GNCT of Delhi",
+        "textHi": "खाद्य आपूर्ति एवं उपभोक्ता मामले विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://edistrict.delhigovt.nic.in/Downloads/Abstract/NFS_PublicNotice_20260515.pdf",
+        "quote": "DEPARTMENT OF FOOD SUPPLIES AND CONSUMER AFFAIRS"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "e-District Delhi service list, prescribed timeline for issue of AAY / Priority Household card (page read 13 Dec 2026)",
+        "basisHi": "e-District दिल्ली सेवा सूची, AAY / प्राथमिकता परिवार कार्ड जारी करने की निर्धारित समय-सीमा (पृष्ठ 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://edistrict.delhigovt.nic.in/in/en/Public/Services.html",
+        "quote": "प्राथमिकता घरेलू कार्ड जारी करना | खाद्य एवं आपूर्ति विभाग | 30"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Zonal office where the vehicle is registered (Forms 29 and 30)",
+          "labelHi": "वह क्षेत्रीय कार्यालय जहाँ वाहन पंजीकृत है (Form 29 और 30)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/vehicle-registration",
+          "quote": "The transfer of ownership of a vehicle is to be applied in the concerned zonal office where vehicle is already registered"
+        }
+      ],
+      "office": {
+        "text": "Zonal office of the Delhi Transport Department where the vehicle is registered",
+        "textHi": "दिल्ली परिवहन विभाग का वह क्षेत्रीय कार्यालय जहाँ वाहन पंजीकृत है",
+        "sourceUrl": "https://transport.delhi.gov.in/transport/vehicle-registration",
+        "quote": "The transfer of ownership of a vehicle is to be applied in the concerned zonal office where vehicle is already registered"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "late penalty per month if transfer of ownership is not applied for within 14 days of purchase",
+          "coversHi": "खरीद के 14 दिन के भीतर स्वामित्व हस्तांतरण के लिए आवेदन न करने पर प्रति माह विलंब दंड",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/vehicle-registration",
+          "quote": "NOTE: Application should be submitted within 14 days otherwise penalty of Rs 500/- per month will be charged."
+        }
+      ]
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "SC/ST certificate",
+      "localNameHi": "SC/ST प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Delhi",
+          "labelHi": "e-District दिल्ली",
+          "url": "https://edistrict.delhigovt.nic.in/",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+          "quote": "You can also APPLY ONLINE"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDM of your area or Deputy Commissioner's office, 10:00 AM to 1:00 PM on working days",
+          "labelHi": "आपके क्षेत्र का SDM या उपायुक्त कार्यालय, कार्य दिवसों पर सुबह 10:00 बजे से दोपहर 1:00 बजे तक",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+          "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "SDM / Deputy Commissioner (District), Department of Revenue, GNCT of Delhi",
+        "textHi": "SDM / उपायुक्त (जिला), राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+        "quote": "You can approach to the SDM of your area or you can also approach the concerned O/o the Deputy Commissioner"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee",
+          "coversHi": "आवेदन शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/scst-certificates-0",
+          "quote": "NO FEE Required."
+        }
+      ]
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Office of the Project Officer (IADP), Development Department, MSO Building, IP Estate (Form A)",
+          "labelHi": "परियोजना अधिकारी (IADP) का कार्यालय, विकास विभाग, MSO भवन, IP एस्टेट (Form A)",
+          "sourceUrl": "https://development.delhi.gov.in/development/citizen-charter",
+          "quote": "O/o Project officer (IADP)11 th Floor,M.S.O.Bldg.,I.P.Eastate New Delhi-2"
+        }
+      ],
+      "office": {
+        "text": "Joint Director (Agriculture) / Licensing Authority (Seeds), Development Department, GNCT of Delhi",
+        "textHi": "संयुक्त निदेशक (कृषि) / लाइसेंसिंग प्राधिकारी (बीज), विकास विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://development.delhi.gov.in/development/citizen-charter",
+        "quote": "Joint Director(Agri.)/ Licensing Authority (Seeds)"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "grant of seed dealer licence (sale, export or import), Form A; renewal Rs 20 every 3 years per the same page",
+          "coversHi": "बीज विक्रेता लाइसेंस जारी करना (बिक्री, निर्यात या आयात), Form A; उसी पृष्ठ के अनुसार नवीनीकरण हर 3 वर्ष में ₹20",
+          "sourceUrl": "https://development.delhi.gov.in/development/intensive-activity",
+          "quote": "Submission of complete application in duplicate on prescribed Form 'A' and deposit of fee Rs.50/-"
+        }
+      ]
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Registration (Delhi Police)",
+      "localNameHi": "वरिष्ठ नागरिक पंजीकरण (दिल्ली पुलिस)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Delhi Police Senior Citizen portal",
+          "labelHi": "दिल्ली पुलिस वरिष्ठ नागरिक पोर्टल",
+          "url": "https://seniorcitizen.delhipolice.gov.in/",
+          "sourceUrl": "https://seniorcitizen.delhipolice.gov.in/",
+          "quote": "Person aged 60 years or above and residing alone or only with spouse."
+        }
+      ],
+      "office": {
+        "text": "Senior Citizen Security Cell, Delhi Police",
+        "textHi": "वरिष्ठ नागरिक सुरक्षा प्रकोष्ठ, दिल्ली पुलिस",
+        "sourceUrl": "https://seniorcitizen.delhipolice.gov.in/",
+        "quote": "Senior Citizen Cell LOGIN"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Shops and Establishments Inspectorate, Labour Department, GNCT of Delhi",
+        "textHi": "दुकान और प्रतिष्ठान निरीक्षणालय, श्रम विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://labour.delhi.gov.in/labour/time-frame",
+        "quote": "Services related to Labour Registration of Shop and Establishments is available online and is done under Delhi Shop and Establishment Act, 1954"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration certificate under the Delhi Shops and Establishment Act, 1954",
+          "coversHi": "दिल्ली दुकान और प्रतिष्ठान अधिनियम, 1954 के तहत पंजीकरण प्रमाणपत्र",
+          "sourceUrl": "https://labour.delhi.gov.in/sites/default/files/generic_multiple_files/faq_shop_0.pdf",
+          "quote": "No fees is payable for the said Registration certificate under the Shops and Establishment Act"
+        }
+      ]
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar under the Societies Registration Act, 1860 (Delhi office not named on the page)",
+        "textHi": "सोसायटी पंजीकरण अधिनियम, 1860 के तहत रजिस्ट्रार (दिल्ली कार्यालय का नाम पृष्ठ पर नहीं है)",
+        "sourceUrl": "https://industries.delhi.gov.in/industries/registration-act",
+        "quote": "the Registrar shall certify under his hand that the society is registered under this Act"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Collector of Stamps / SDM (for conveyance deeds and share certificates)",
+          "labelHi": "स्टाम्प कलेक्टर / SDM (हस्तांतरण विलेखों और शेयर प्रमाणपत्रों के लिए)",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "has to be paid through Collector of Stamps/SDM."
+        }
+      ],
+      "office": {
+        "text": "Collector of Stamps / SDM, Department of Revenue, GNCT of Delhi",
+        "textHi": "स्टाम्प कलेक्टर / SDM, राजस्व विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+        "quote": "has to be paid through Collector of Stamps/SDM."
+      },
+      "fees": [
+        {
+          "amount": 6,
+          "unit": "percent",
+          "covers": "stamp duty and transfer duty on sale deed, if the buyer is a man",
+          "coversHi": "बिक्री विलेख पर स्टाम्प शुल्क और हस्तांतरण शुल्क, यदि खरीदार पुरुष है",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Stamp duty and transfer duty @ 4% if the vendee is a woman and @ 6% if the vendee is a man."
+        },
+        {
+          "amount": 4,
+          "unit": "percent",
+          "covers": "stamp duty and transfer duty on sale deed, if the buyer is a woman",
+          "coversHi": "बिक्री विलेख पर स्टाम्प शुल्क और हस्तांतरण शुल्क, यदि खरीदार महिला है",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Stamp duty and transfer duty @ 4% if the vendee is a woman and @ 6% if the vendee is a man."
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MCD online portal: General Trade / Storage Licence",
+          "labelHi": "MCD ऑनलाइन पोर्टल: सामान्य व्यापार / भंडारण लाइसेंस",
+          "url": "https://mcdonline.nic.in/",
+          "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+          "quote": "License can be obtained by applying online along with the supporting documents and payment of applicable fees."
+        }
+      ],
+      "office": {
+        "text": "Central Licensing Department, Municipal Corporation of Delhi (MCD)",
+        "textHi": "केंद्रीय लाइसेंसिंग विभाग, दिल्ली नगर निगम (MCD)",
+        "sourceUrl": "https://mcdonline.nic.in/portal/citizenCharter",
+        "quote": "Department - Central Licensing"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Trade Unions, Labour Department, Delhi (Form A)",
+          "labelHi": "ट्रेड यूनियन रजिस्ट्रार, श्रम विभाग, दिल्ली (Form A)",
+          "sourceUrl": "https://labour.delhi.gov.in/labour/trade-union-act-1926",
+          "quote": "registration of a Trade union shall be made in Form A appended to the Trade Unions Act 1926 before the Registrar of Trade Unions"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Trade Unions, Labour Department, Government of NCT of Delhi",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार, श्रम विभाग, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://labour.delhi.gov.in/labour/trade-union-act-1926",
+        "quote": "before the Registrar of Trade Unions"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Labour Department citizen charter, Time Frame page (undated)",
+        "basisHi": "श्रम विभाग नागरिक चार्टर, समय-सीमा पृष्ठ (बिना तारीख)",
+        "sourceUrl": "https://labour.delhi.gov.in/labour/time-frame",
+        "quote": "Registration of trade union under the Trade Unions Act 1926 | 30"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar (SDM) office, Revenue Department: optional registration of a trust deed",
+          "labelHi": "उप-रजिस्ट्रार (SDM) कार्यालय, राजस्व विभाग: ट्रस्ट डीड का वैकल्पिक पंजीकरण",
+          "sourceUrl": "https://revenue.delhi.gov.in/faqs",
+          "quote": "Special Power of Attorney,Trust Deed,Partnership deed,Cancellation of SPA,GPA or will etc"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office (SDM), Revenue Department, Government of NCT of Delhi",
+        "textHi": "उप-रजिस्ट्रार कार्यालय (SDM), राजस्व विभाग, दिल्ली सरकार (NCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/faqs",
+        "quote": "To the office of Sub-Registration Magistrate in whose jurisdiction the property is located"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Delhi Transport Department zonal office (Form 35 with financier's NOC; the page does not name the office)",
+          "labelHi": "दिल्ली परिवहन विभाग का क्षेत्रीय कार्यालय (वित्तदाता के NOC के साथ Form 35; पृष्ठ कार्यालय का नाम नहीं बताता)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/vehicle-registration",
+          "quote": "Two copies Form no. 35 duly filled (for deletion of Hypothecation)"
+        }
+      ]
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Local zonal office of the Delhi Transport Department (dealers with registering powers also register new vehicles)",
+          "labelHi": "दिल्ली परिवहन विभाग का स्थानीय क्षेत्रीय कार्यालय (पंजीकरण अधिकार वाले डीलर भी नए वाहन पंजीकृत करते हैं)",
+          "sourceUrl": "https://transport.delhi.gov.in/transport/vehicle-registration",
+          "quote": "You have to approach your local zonal office of the Transport Department for registration of private/non-commercial vehicles."
+        }
+      ],
+      "office": {
+        "text": "Zonal office (private vehicles); Motor Licensing Officer at Transport Department headquarters, 5/9 Under Hill Road (commercial vehicles)",
+        "textHi": "क्षेत्रीय कार्यालय (निजी वाहन); परिवहन विभाग मुख्यालय में मोटर लाइसेंसिंग अधिकारी, 5/9 अंडर हिल रोड (वाणिज्यिक वाहन)",
+        "sourceUrl": "https://transport.delhi.gov.in/transport/vehicle-registration",
+        "quote": "All commercial / transport vehicles are registered with the M.L.O at the Head Quarter of the transport department"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "localName": "New water connection (Delhi Jal Board)",
+      "localNameHi": "नया जल कनेक्शन (दिल्ली जल बोर्ड)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Zonal Revenue Officer (ZRO), Delhi Jal Board",
+          "labelHi": "क्षेत्रीय राजस्व अधिकारी (ZRO), दिल्ली जल बोर्ड",
+          "sourceUrl": "https://delhijalboard.delhi.gov.in/jalboard/water",
+          "quote": "All applications for new water and sewer connection, additional connection, change of size of connection"
+        }
+      ],
+      "office": {
+        "text": "Zonal Revenue Officer, Delhi Jal Board, GNCT of Delhi",
+        "textHi": "क्षेत्रीय राजस्व अधिकारी, दिल्ली जल बोर्ड, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://delhijalboard.delhi.gov.in/jalboard/water",
+        "quote": "shall be made to the Zonal Revenue Officer"
+      },
+      "timeLimit": {
+        "days": 35,
+        "basis": "Delhi Jal Board water connection page, time limit for sanction (page read 13 Dec 2026)",
+        "basisHi": "दिल्ली जल बोर्ड जल कनेक्शन पृष्ठ, स्वीकृति की समय-सीमा (पृष्ठ 13 दिसंबर 2026 को देखा गया)",
+        "sourceUrl": "https://delhijalboard.delhi.gov.in/jalboard/water",
+        "quote": "Applicable water connection will be sanctioned within 35 days."
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office of the concerned district",
+          "labelHi": "संबंधित जिले का उप-रजिस्ट्रार कार्यालय",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "You have to apply to the SR Office of the concerned district."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar office of the district, Department of Revenue (Registration), GNCT of Delhi",
+        "textHi": "जिले का उप-रजिस्ट्रार कार्यालय, राजस्व (पंजीकरण) विभाग, दिल्ली सरकार (GNCT)",
+        "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+        "quote": "You have to apply to the SR Office of the concerned district."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "stamp duty on registering a will",
+          "coversHi": "वसीयत के पंजीकरण पर स्टाम्प शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "No stamp duty is required for registration of will."
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration fee for a will",
+          "coversHi": "वसीयत के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://revenue.delhi.gov.in/revenue/property-registration",
+          "quote": "Registration Fee is Rs.600/-."
+        }
+      ]
+    }
+  }
+}

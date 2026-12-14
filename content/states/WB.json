@@ -1,0 +1,1198 @@
+{
+  "stateCode": "WB",
+  "name": {
+    "en": "West Bengal",
+    "hi": "पश्चिम बंगाल"
+  },
+  "checkedOn": "2026-12-13",
+  "services": {
+    "ARMS_LICENSE": {
+      "localName": "Firearm Licence",
+      "localNameHi": "आग्नेयास्त्र लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal e-District portal, Licences section, Issuance of Firearm Licence",
+          "labelHi": "पश्चिम बंगाल e-District पोर्टल, लाइसेंस अनुभाग, आग्नेयास्त्र लाइसेंस जारी करना",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Click on the “Licences” section and click on “Issuance of Firearm Licence”"
+        }
+      ],
+      "office": {
+        "text": "Superintendent of Police and District Magistrate's Office in the districts; Police Headquarters in Kolkata",
+        "textHi": "जिलों में पुलिस अधीक्षक और जिला मजिस्ट्रेट का कार्यालय; कोलकाता में पुलिस मुख्यालय",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Superintendent of Police & District Magistrate’s"
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Abgari, Excise Directorate West Bengal: 'Apply for new excise licence'",
+          "labelHi": "ई-आबकारी, आबकारी निदेशालय पश्चिम बंगाल: 'नए आबकारी लाइसेंस के लिए आवेदन करें'",
+          "url": "https://excise.wb.gov.in/Portal_New_Default.aspx",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Click on “Apply for new excise licence” which is present on the home screen"
+        }
+      ],
+      "office": {
+        "text": "Excise Directorate, Government of West Bengal (licences for retail sale of liquor are granted by the Collector)",
+        "textHi": "आबकारी निदेशालय, पश्चिम बंगाल सरकार (शराब की खुदरा बिक्री के लाइसेंस कलेक्टर द्वारा दिए जाते हैं)",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the service provider: Excise Directorate of West Bengal Government"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth Certificate (Janma-Mrityu Tatthya portal)",
+      "localNameHi": "जन्म प्रमाणपत्र (जन्म-मृत्यु तथ्य पोर्टल)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Janma Mrityu Tatthya portal (birth and death registration), Dept of Health & Family Welfare, West Bengal",
+          "labelHi": "जन्म-मृत्यु तथ्य पोर्टल (जन्म और मृत्यु पंजीकरण), स्वास्थ्य एवं परिवार कल्याण विभाग, पश्चिम बंगाल",
+          "url": "https://janma-mrityutathya.wb.gov.in/",
+          "sourceUrl": "https://janma-mrityutathya.wb.gov.in/",
+          "quote": "All the the services like New issue, Delayed issue, Correction, Digitization of Birth and Death Certificates are operational through Janma Mrityu Tatthya portal."
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Assistant Director of Boilers / Deputy Director of Boilers, Directorate of Boilers, Labour Department",
+        "textHi": "सहायक बॉयलर निदेशक / उप बॉयलर निदेशक, बॉयलर निदेशालय, श्रम विभाग",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "12. Issuance of provisional order of Assistant Director of Boilers / 15 days after satisfactory"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Kolkata",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Building Department, Kolkata Municipal Corporation (online process through the KMC portal; only KMC-enlisted Licensed Building Surveyors and architects can apply for owners)",
+          "labelHi": "भवन विभाग, कोलकाता नगर निगम (KMC पोर्टल के माध्यम से ऑनलाइन प्रक्रिया; केवल KMC में नामांकित लाइसेंसधारी भवन सर्वेक्षक और आर्किटेक्ट मालिकों की ओर से आवेदन कर सकते हैं)",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "5, S.N.Banerjee Road (3rd Floor), Kolkata 700 013"
+        }
+      ],
+      "office": {
+        "text": "Building Department, Kolkata Municipal Corporation (Municipal Secretary is the designated officer under the RTPS list)",
+        "textHi": "भवन विभाग, कोलकाता नगर निगम (RTPS सूची के तहत नगर सचिव नामित अधिकारी हैं)",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Only KMC enlisted Licensed"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste Certificate (SC / ST / OBC-A / OBC-B)",
+      "localNameHi": "जाति प्रमाणपत्र (SC / ST / OBC-A / OBC-B)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "OSCAR portal, Backward Classes Welfare Department, West Bengal",
+          "labelHi": "OSCAR पोर्टल, पिछड़ा वर्ग कल्याण विभाग, पश्चिम बंगाल",
+          "url": "https://castcertificatewb.gov.in/",
+          "sourceUrl": "https://castcertificatewb.gov.in/",
+          "quote": "Online Submission of Caste-Certificate Application Request (OSCAR)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDO office of your sub-division",
+          "labelHi": "आपके उप-विभाग का SDO कार्यालय",
+          "sourceUrl": "https://bankura.gov.in/service/caste-certificate/",
+          "quote": "Citizen can apply for caste certificates like SC, ST, OBC-A or OBC-B by applying at SDO office of Bankura or online"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) for sub-divisions; District Welfare Officer in Kolkata. Backward Classes Welfare Department",
+        "textHi": "उप-विभागों के लिए उप-विभागीय अधिकारी (SDO); कोलकाता में जिला कल्याण अधिकारी। पिछड़ा वर्ग कल्याण विभाग",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Sub-Divisional Officer in case of Sub-"
+      },
+      "timeLimit": {
+        "days": 28,
+        "basis": "West Bengal Right to Public Services Act, 2013, consolidated list of notified services (PDF on wbconsumers.gov.in, no date printed); 4 weeks from application with all papers",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013, अधिसूचित सेवाओं की समेकित सूची (wbconsumers.gov.in पर PDF, तारीख अंकित नहीं); सभी कागज़ात के साथ आवेदन से 4 सप्ताह",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "4 (four) weeks"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal Police PCC Portal",
+          "labelHi": "पश्चिम बंगाल पुलिस PCC पोर्टल",
+          "url": "https://pcc.wb.gov.in/",
+          "sourceUrl": "https://pcc.wb.gov.in/",
+          "quote": "Apply for PCC/Check Application Status"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Police Station or Police District Office (applicants without Aadhaar)",
+          "labelHi": "पुलिस थाना या पुलिस जिला कार्यालय (आधार रहित आवेदक)",
+          "sourceUrl": "https://pcc.wb.gov.in/",
+          "quote": "Applicants who do not possess an Aadhaar Card may apply for a Police Clearance Certificate (PCC) through their respective Police Station or Police District Office."
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "CITY:Kolkata",
+      "office": {
+        "text": "Deputy Commissioner of Police, HQ-II (Kolkata), under the West Bengal Cinemas Regulation Act, 1954",
+        "textHi": "पुलिस उपायुक्त, मुख्यालय-II (कोलकाता), पश्चिम बंगाल सिनेमा विनियमन अधिनियम, 1954 के तहत",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "26. Renewal of Cinema Licence (W.B. Deputy Commissioner of Police 30 days from the receipt"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District West Bengal: registration of a proposed Co-operative Society (hard copies of the application and bylaws also submitted offline)",
+          "labelHi": "e-District पश्चिम बंगाल: प्रस्तावित सहकारी समिति का पंजीकरण (आवेदन और उपविधियों की हार्ड कॉपी भी ऑफ़लाइन जमा की जाती है)",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "registration of a proposed Co-operative Society online through e-District"
+        }
+      ],
+      "office": {
+        "text": "Co-operation Directorate: Range office (ARCS/DRCS), Zone office, or Headquarters at New Secretariat Building, 4th Floor, 1 K.S. Roy Road, Kolkata 700 001, depending on the area of membership",
+        "textHi": "सहकारिता निदेशालय: रेंज कार्यालय (ARCS/DRCS), ज़ोन कार्यालय, या मुख्यालय, न्यू सचिवालय भवन, 4th फ्लोर, 1 K.S. रॉय रोड, कोलकाता 700 001, सदस्यता के क्षेत्र के अनुसार",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Co-operation Directorate (Headquarter) at New Secretariat Building, 4th Floor, 1, K"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 5.01, primary society other than a co-operative credit structure entity; 60 days from application with all papers; central societies 30 days)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 5.01, सहकारी ऋण संरचना इकाई के अलावा प्राथमिक समिति; सभी कागज़ात के साथ आवेदन से 60 दिन; केंद्रीय समितियों के लिए 30 दिन)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "01. Registration of Cooperative Society Range ARCS / DRCS, Jt. RCS 60 days from the"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death Certificate (Janma-Mrityu Tatthya portal)",
+      "localNameHi": "मृत्यु प्रमाणपत्र (जन्म-मृत्यु तथ्य पोर्टल)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Janma Mrityu Tatthya portal (birth and death registration), Dept of Health & Family Welfare, West Bengal",
+          "labelHi": "जन्म-मृत्यु तथ्य पोर्टल (जन्म और मृत्यु पंजीकरण), स्वास्थ्य एवं परिवार कल्याण विभाग, पश्चिम बंगाल",
+          "url": "https://janma-mrityutathya.wb.gov.in/",
+          "sourceUrl": "https://janma-mrityutathya.wb.gov.in/",
+          "quote": "All the the services like New issue, Delayed issue, Correction, Digitization of Birth and Death Certificates are operational through Janma Mrityu Tatthya portal."
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Permanent Residence (Domicile) Certificate",
+      "localNameHi": "स्थायी निवास (अधिवास) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal e-District portal (outside Kolkata Police area)",
+          "labelHi": "पश्चिम बंगाल e-District पोर्टल (कोलकाता पुलिस क्षेत्र के बाहर)",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Click on Apply. Fill the “Application for Local Residence (Domicile)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Domicile Section, Kolkata Collectorate (Kolkata Police area)",
+          "labelHi": "अधिवास अनुभाग, कोलकाता कलेक्टोरेट (कोलकाता पुलिस क्षेत्र)",
+          "sourceUrl": "https://kolkatacollectorate.wb.gov.in/domicile-section/",
+          "quote": "applicant have to submit filled up forms offline along with all required documents (Two sets) at Domicile Section"
+        }
+      ],
+      "office": {
+        "text": "District Magistrate's Office in the districts; Collector (Stamp & Revenue) in Kolkata",
+        "textHi": "जिलों में जिला मजिस्ट्रेट का कार्यालय; कोलकाता में कलेक्टर (स्टाम्प एवं राजस्व)",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the service provider: District Magistrate’s Oﬃce in the districts and in"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Parivahan, West Bengal (learner licence, then driving licence)",
+          "labelHi": "सारथी परिवहन, पश्चिम बंगाल (लर्नर लाइसेंस, फिर ड्राइविंग लाइसेंस)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=WB",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=WB",
+          "quote": "Apply for Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Licensing Authority (RTO / Motor Vehicles office) in the place of residence, Transport Department",
+        "textHi": "निवास स्थान पर लाइसेंसिंग प्राधिकारी (RTO / मोटर वाहन कार्यालय), परिवहन विभाग",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "On due application (to the Licensing Authority in the place of residence) in prescribed form with documents and fees"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "issue of learner licence for each class of vehicle (same in every state, Rule 32 CMV Rules 1989)",
+          "coversHi": "प्रत्येक वाहन श्रेणी के लिए लर्नर लाइसेंस जारी करना (हर राज्य में समान, CMV नियम 1989 का नियम 32)",
+          "sourceUrl": "https://transport.wb.gov.in/governance-services/driving-license/permanent-license/",
+          "quote": "Issue of Learner Licence in form 3 for each class of vehicle | One hundred and fifty rupees"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state, Rule 32 CMV Rules 1989)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान, CMV नियम 1989 का नियम 32)",
+          "sourceUrl": "https://transport.wb.gov.in/governance-services/driving-license/permanent-license/",
+          "quote": "Issue of a driving licence | Two hundred rupees"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "test, or repeat test, of competence to drive, per class of vehicle (same in every state)",
+          "coversHi": "वाहन चलाने की दक्षता का टेस्ट या दोबारा टेस्ट, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://transport.wb.gov.in/governance-services/driving-license/permanent-license/",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Three hundred rupees"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Parivahan, West Bengal (Apply for DL Renewal)",
+          "labelHi": "सारथी परिवहन, पश्चिम बंगाल (DL नवीनीकरण के लिए आवेदन)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=WB",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=WB",
+          "quote": "Apply for DL Renewal"
+        }
+      ],
+      "office": {
+        "text": "Licensing Authority (RTO / Motor Vehicles office), Transport Department",
+        "textHi": "लाइसेंसिंग प्राधिकारी (RTO / मोटर वाहन कार्यालय), परिवहन विभाग",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "Application in Form 9 and 1A of C.M.V.Rules 1989."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state, Rule 32 CMV Rules 1989)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान, CMV नियम 1989 का नियम 32)",
+          "sourceUrl": "https://transport.wb.gov.in/governance-services/driving-license/permanent-license/",
+          "quote": "Renewal of driving licence | Two hundred rupees"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "late fee for each year or part of a year of delay, charged after one year from expiry (same in every state)",
+          "coversHi": "देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए विलंब शुल्क, समाप्ति के एक वर्ष बाद लगता है (हर राज्य में समान)",
+          "sourceUrl": "https://transport.wb.gov.in/governance-services/driving-license/permanent-license/",
+          "quote": "Additional fee at the rate of one thousand rupees for delay of each year or part thereof"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Director, Drug Control, Health and Family Welfare Department (Directorate of Drugs Control), Government of West Bengal",
+        "textHi": "उप निदेशक, औषधि नियंत्रण, स्वास्थ्य एवं परिवार कल्याण विभाग (औषधि नियंत्रण निदेशालय), पश्चिम बंगाल सरकार",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "11 Issuance of Drug license Dy. Director, Drug Control"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District West Bengal: New Contractor Licence (after registration); a licensing board then verifies original documents",
+          "labelHi": "e-District पश्चिम बंगाल: नया ठेकेदार लाइसेंस (पंजीकरण के बाद); फिर लाइसेंसिंग बोर्ड मूल दस्तावेज़ों का सत्यापन करता है",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "an applicant can select the Service for New Contractor Licence"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Tathya Sathi (Service Plus): New Contractor License Service, Directorate of Electricity",
+          "labelHi": "तथ्य साथी (सर्विस प्लस): नया ठेकेदार लाइसेंस सेवा, विद्युत निदेशालय",
+          "url": "https://tathyasathi.bangla.gov.in/getServiceDesc.html?serviceId=12780001",
+          "sourceUrl": "https://tathyasathi.bangla.gov.in/getServiceDesc.html?serviceId=12780001",
+          "quote": "New Contractor License Service"
+        }
+      ],
+      "office": {
+        "text": "Electrical Inspector / Deputy Chief Electrical Inspector and Secretary, West Bengal Licensing Board (Electrical), Directorate of Electricity, Power Department",
+        "textHi": "विद्युत निरीक्षक / उप मुख्य विद्युत निरीक्षक और सचिव, पश्चिम बंगाल लाइसेंसिंग बोर्ड (विद्युत), विद्युत निदेशालय, विद्युत विभाग",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Secretary, W.B Licensing Board"
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (Department of Power and Non-Conventional Energy Sources, issue of licence to electrical contractors, 90 days from receipt of complete application)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (विद्युत एवं अपारंपरिक ऊर्जा स्रोत विभाग, विद्युत ठेकेदारों को लाइसेंस जारी करना, पूर्ण आवेदन प्राप्त होने से 90 दिन)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Electrical Inspector (EI) / Deputy Chief 90 days from"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Customer Care Centre of the West Bengal State Electricity Distribution Co. Ltd. (hard copies after applying online)",
+          "labelHi": "पश्चिम बंगाल राज्य विद्युत वितरण कंपनी लिमिटेड का ग्राहक सेवा केंद्र (ऑनलाइन आवेदन के बाद हार्ड कॉपी)",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Station Manager of the respective Customer Care Center"
+        }
+      ],
+      "office": {
+        "text": "West Bengal State Electricity Distribution Co. Ltd. (WBSEDCL), Customer Care Centre",
+        "textHi": "पश्चिम बंगाल राज्य विद्युत वितरण कंपनी लिमिटेड (WBSEDCL), ग्राहक सेवा केंद्र",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the Service Provider: West Bengal State Electricity Distribution Co. Ltd."
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Employment Bank (job-seeker enrolment)",
+      "localNameHi": "रोज़गार बैंक (नौकरी चाहने वालों का नामांकन)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal Employment Bank portal (enrol online, then validate at an Employment Exchange)",
+          "labelHi": "पश्चिम बंगाल रोज़गार बैंक पोर्टल (ऑनलाइन नामांकन करें, फिर रोज़गार कार्यालय में सत्यापित कराएँ)",
+          "url": "https://employmentbankwb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://employmentbankwb.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Employment; any Employment Exchange of the State for validation",
+        "textHi": "रोज़गार निदेशालय; सत्यापन के लिए राज्य का कोई भी रोज़गार कार्यालय",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the Service Provider: -Directorate of Employment"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "West Bengal Right to Public Services Act, 2013, consolidated list of notified services (PDF on wbconsumers.gov.in, no date printed); registration of candidates in the Employment Exchange",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013, अधिसूचित सेवाओं की समेकित सूची (wbconsumers.gov.in पर PDF, तारीख अंकित नहीं); रोज़गार कार्यालय में अभ्यर्थियों का पंजीकरण",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Within 1 (one) day from"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "EWS Certificate (State or Central)",
+      "localNameHi": "EWS प्रमाणपत्र (राज्य या केंद्रीय)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "OSCAR portal, Apply For EWS",
+          "labelHi": "OSCAR पोर्टल, EWS के लिए आवेदन करें",
+          "url": "https://castcertificatewb.gov.in/application_ews",
+          "sourceUrl": "https://castcertificatewb.gov.in/application_ews",
+          "quote": "Application Form For EWS Certificate"
+        }
+      ],
+      "office": {
+        "text": "Block Development Officer (rural areas); Sub-Divisional Magistrate (municipalities); District Welfare Officer, Kolkata (KMC area)",
+        "textHi": "ब्लॉक विकास अधिकारी (ग्रामीण क्षेत्र); उप-विभागीय मजिस्ट्रेट (नगरपालिकाएँ); जिला कल्याण अधिकारी, कोलकाता (KMC क्षेत्र)",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Sub-Divisional Magistrate for municipalities or DWO, Kolkata for KMC areas"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application in Form 2 to the Inspector of Factories, Directorate of Factories (online portal wbfactories.gov.in did not load)",
+          "labelHi": "कारखाना निरीक्षक, कारखाना निदेशालय को Form 2 में आवेदन (ऑनलाइन पोर्टल wbfactories.gov.in नहीं खुला)",
+          "sourceUrl": "https://wb.gov.in/acts/act_factories_factories_act.pdf",
+          "quote": "It is mandatory to apply for registration with Factory Plan for approval to the Inspector of Factory."
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Factories / Inspector of Factories, Directorate of Factories, Government of West Bengal",
+        "textHi": "मुख्य कारखाना निरीक्षक / कारखाना निरीक्षक, कारखाना निदेशालय, पश्चिम बंगाल सरकार",
+        "sourceUrl": "https://wb.gov.in/acts/act_factories_factories_act.pdf",
+        "quote": "License for running a factory to be obtained in form No. ‘3’ from the Directorate of Factories, Govt. of West Bengal."
+      },
+      "timeLimit": {
+        "days": 65,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 13.17, registration and grant of licence under the Factories Act, 1948; approval of factory plan is a separate item with 50 days)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 13.17, कारखाना अधिनियम, 1948 के तहत पंजीकरण और लाइसेंस जारी करना; कारखाना नक्शे की मंज़ूरी अलग मद है, 50 दिन)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "17. Registration and Grant of license Inspector of Factories, W.B. 65 days"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District West Bengal (fire safety recommendation, fire safety certificate, fire licence); procedure at wbfes.gov.in/eodb",
+          "labelHi": "e-District पश्चिम बंगाल (अग्नि सुरक्षा अनुशंसा, अग्नि सुरक्षा प्रमाणपत्र, अग्नि लाइसेंस); प्रक्रिया wbfes.gov.in/eodb पर",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "The whole process is done online through https://edistrict.wb.gov.in."
+        }
+      ],
+      "office": {
+        "text": "Director General, West Bengal Fire and Emergency Services, or the Divisional Fire Officer of the concerned division or district",
+        "textHi": "महानिदेशक, पश्चिम बंगाल अग्निशमन एवं आपातकालीन सेवाएँ, या संबंधित संभाग या जिले का मंडलीय अग्निशमन अधिकारी",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Director General, West Bengal Fire & Emergency Services"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (fire safety certificate including renewal under section 11C of the West Bengal Fire Services Act, 1950, 60 days from receipt of application; a report on a fire occurrence is 15 days)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (पश्चिम बंगाल अग्निशमन सेवा अधिनियम, 1950 की धारा 11C के तहत नवीनीकरण सहित अग्नि सुरक्षा प्रमाणपत्र, आवेदन प्राप्ति से 60 दिन; आग की घटना की रिपोर्ट 15 दिन)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "02. Fire Safety Certificate (including Director General 60 days from the"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal e-District portal",
+          "labelHi": "पश्चिम बंगाल e-District पोर्टल",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Application procedure (details of online/oﬄine processes): Online, via"
+        }
+      ],
+      "office": {
+        "text": "Block Development Officer (rural) or Sub-Divisional Magistrate (towns); Collectorate in Kolkata",
+        "textHi": "ब्लॉक विकास अधिकारी (ग्रामीण) या उप-विभागीय मजिस्ट्रेट (कस्बे); कोलकाता में कलेक्टोरेट",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the Service Provider: Block Development Oﬃcer or Sub-Divisional"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Parivahan, West Bengal (Apply for International Driving Permit)",
+          "labelHi": "सारथी परिवहन, पश्चिम बंगाल (अंतरराष्ट्रीय ड्राइविंग परमिट के लिए आवेदन)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=WB",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=WB",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Licensing Authority (RTO / Motor Vehicles office), Transport Department",
+        "textHi": "लाइसेंसिंग प्राधिकारी (RTO / मोटर वाहन कार्यालय), परिवहन विभाग",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "Application Form in Form IDP-1."
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Conversion of land (change of character) under section 4C of the WBLR Act",
+      "localNameHi": "WBLR अधिनियम की धारा 4C के तहत भूमि का रूपांतरण (प्रकृति में परिवर्तन)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Banglarbhumi portal, Land and Land Reforms Department",
+          "labelHi": "बांग्लार भूमि पोर्टल, भूमि एवं भूमि सुधार विभाग",
+          "url": "https://banglarbhumi.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://banglarbhumi.gov.in/BanglarBhumi/Home.action"
+        }
+      ],
+      "office": {
+        "text": "Block Land & Land Reforms Officer; Sub-Divisional Land & Land Reforms Officer; District Land & Land Reforms Officer (by plot size); District officer for water-body conversion",
+        "textHi": "ब्लॉक भूमि एवं भूमि सुधार अधिकारी; उप-विभागीय भूमि एवं भूमि सुधार अधिकारी; जिला भूमि एवं भूमि सुधार अधिकारी (प्लॉट के आकार के अनुसार); जलाशय रूपांतरण के लिए जिला अधिकारी",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "for land above one acre, the DL & LRO(ADM-LR) of the concerned district."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Registration of deed (e-Nathikaran)",
+      "localNameHi": "दस्तावेज़ का पंजीकरण (ई-नथीकरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Nathikaran (e-Registration of deeds), Directorate of Registration and Stamp Revenue",
+          "labelHi": "ई-नथीकरण (दस्तावेज़ों का ई-पंजीकरण), पंजीकरण और स्टाम्प राजस्व निदेशालय",
+          "url": "https://wbregistration.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://wbregistration.gov.in/"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar / Additional District Sub-Registrar office where the property is situated",
+          "labelHi": "उप-रजिस्ट्रार / अतिरिक्त जिला उप-रजिस्ट्रार कार्यालय जहाँ संपत्ति स्थित है",
+          "sourceUrl": "https://finance.wb.gov.in/writereaddata/aareport.pdf",
+          "quote": "Every document relating to immovable property can be presented for registration in the office of an Addl."
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Kolkata Collectorate (Kolkata Municipal Corporation area)",
+          "labelHi": "कोलकाता कलेक्टोरेट (कोलकाता नगर निगम क्षेत्र)",
+          "sourceUrl": "https://kolkatacollectorate.wb.gov.in/citizen-services/",
+          "quote": "This office provides Domicile Certificate, Legal Heir Certificate, Income Certificate for the Area of Kolkata Municipal Corporation."
+        }
+      ],
+      "office": {
+        "text": "Kolkata Collectorate for the Kolkata Municipal Corporation area",
+        "textHi": "कोलकाता नगर निगम क्षेत्र के लिए कोलकाता कलेक्टोरेट",
+        "sourceUrl": "https://kolkatacollectorate.wb.gov.in/citizen-services/",
+        "quote": "Kolkata Collectorate Office provides different citizen services."
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "MARREG portal, Registrar General of Marriages, Law Department",
+          "labelHi": "MARREG पोर्टल, विवाह महा-रजिस्ट्रार, विधि विभाग",
+          "url": "https://rgmwb.gov.in/MARREG_Portal/MARREG_Home.aspx",
+          "sourceUrl": "https://rgmwb.gov.in/",
+          "quote": "Registrar General of Marriages"
+        }
+      ],
+      "office": {
+        "text": "Marriage Officer / Marriage Registrar under the Registrar General of Marriages, Law Department",
+        "textHi": "विवाह अधिकारी / विवाह रजिस्ट्रार, विवाह महा-रजिस्ट्रार के अधीन, विधि विभाग",
+        "sourceUrl": "https://rgmwb.gov.in/",
+        "quote": "application can be submitted to marriage officer after social marriage."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "SilpaSathi portal (applications for WBPCB consent to establish / operate are filed there; status and fee calculator on WBOCMMS)",
+          "labelHi": "शिल्प साथी पोर्टल (WBPCB की स्थापना / संचालन की सहमति के आवेदन वहीं दाखिल होते हैं; स्थिति और शुल्क कैलकुलेटर WBOCMMS पर)",
+          "url": "https://silpasathi.wb.gov.in/",
+          "sourceUrl": "https://wbocmms.nic.in/",
+          "quote": "through Silpa Sathi Portal"
+        }
+      ],
+      "office": {
+        "text": "West Bengal Pollution Control Board (regional offices and District Industries Centres, by category and scale of the unit)",
+        "textHi": "पश्चिम बंगाल प्रदूषण नियंत्रण बोर्ड (क्षेत्रीय कार्यालय और जिला उद्योग केंद्र, इकाई की श्रेणी और पैमाने के अनुसार)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "orange (medium scale) and red pollution control board (WBPCB) Orange 30 days"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "OBC Non-Creamy Layer (State or Central)",
+      "localNameHi": "OBC गैर-क्रीमी लेयर (राज्य या केंद्रीय)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "OSCAR portal, Apply For Central OBC NCL / State OBC NCL",
+          "labelHi": "OSCAR पोर्टल, केंद्रीय OBC NCL / राज्य OBC NCL के लिए आवेदन करें",
+          "url": "https://castcertificatewb.gov.in/application_ncl",
+          "sourceUrl": "https://castcertificatewb.gov.in/application_ncl",
+          "quote": "Application form for Central OBC NCL Certificate"
+        }
+      ]
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC Certificate (OBC-A / OBC-B)",
+      "localNameHi": "OBC प्रमाणपत्र (OBC-A / OBC-B)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "OSCAR portal, Apply For Fresh OBC/State OBC NCL",
+          "labelHi": "OSCAR पोर्टल, नए OBC/राज्य OBC NCL के लिए आवेदन करें",
+          "url": "https://castcertificatewb.gov.in/",
+          "sourceUrl": "https://castcertificatewb.gov.in/",
+          "quote": "Apply For Fresh OBC/State OBC NCL"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDO office of your sub-division",
+          "labelHi": "आपके उप-विभाग का SDO कार्यालय",
+          "sourceUrl": "https://bankura.gov.in/service/caste-certificate/",
+          "quote": "Citizen can apply for caste certificates like SC, ST, OBC-A or OBC-B by applying at SDO office of Bankura or online"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) for sub-divisions; District Welfare Officer in Kolkata. Backward Classes Welfare Department",
+        "textHi": "उप-विभागों के लिए उप-विभागीय अधिकारी (SDO); कोलकाता में जिला कल्याण अधिकारी। पिछड़ा वर्ग कल्याण विभाग",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Sub-Divisional Officer in case of Sub-"
+      },
+      "timeLimit": {
+        "days": 28,
+        "basis": "West Bengal Right to Public Services Act, 2013, consolidated list of notified services (PDF on wbconsumers.gov.in, no date printed); 4 weeks from application with all papers",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013, अधिसूचित सेवाओं की समेकित सूची (wbconsumers.gov.in पर PDF, तारीख अंकित नहीं); सभी कागज़ात के साथ आवेदन से 4 सप्ताह",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "4 (four) weeks"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "CITY:Kolkata",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Building Department, Kolkata Municipal Corporation, after the house drainage completion certificate from the Engineering Department",
+          "labelHi": "भवन विभाग, कोलकाता नगर निगम, इंजीनियरिंग विभाग से गृह जल-निकासी समापन प्रमाणपत्र के बाद",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Building Department will issue occupancy certificate in"
+        }
+      ],
+      "office": {
+        "text": "Building Department, Kolkata Municipal Corporation",
+        "textHi": "भवन विभाग, कोलकाता नगर निगम",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Building Department will issue occupancy certificate in"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agri Input Online Licensing, Agriculture Department, West Bengal (insecticide / pesticide licence)",
+          "labelHi": "कृषि इनपुट ऑनलाइन लाइसेंसिंग, कृषि विभाग, पश्चिम बंगाल (कीटनाशक / पेस्टिसाइड लाइसेंस)",
+          "url": "https://agriinputlicensing.wb.gov.in/",
+          "sourceUrl": "https://agriinputlicensing.wb.gov.in/",
+          "quote": "Online submission of applications"
+        }
+      ],
+      "office": {
+        "text": "Deputy Director of Agriculture (Admin.) of the district and Joint Director of Agriculture (Plant Protection and Quality Control), West Bengal",
+        "textHi": "जिले के उप कृषि निदेशक (प्रशासन) और संयुक्त कृषि निदेशक (पौध संरक्षण एवं गुणवत्ता नियंत्रण), पश्चिम बंगाल",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "02. License for carrying on insecticide D.D.A. (Admin.) of the District and Jt. 60 days after"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 2.02, licence for carrying on insecticide business; 60 days after receipt of application as per the Insecticides Act, 1968)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 2.02, कीटनाशक व्यवसाय करने का लाइसेंस; कीटनाशी अधिनियम, 1968 के अनुसार आवेदन प्राप्ति के 60 दिन बाद)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "02. License for carrying on insecticide D.D.A. (Admin.) of the District and Jt. 60 days after"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal Police PCC Portal",
+          "labelHi": "पश्चिम बंगाल पुलिस PCC पोर्टल",
+          "url": "https://pcc.wb.gov.in/",
+          "sourceUrl": "https://pcc.wb.gov.in/",
+          "quote": "Apply for PCC/Check Application Status"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Police Station or Police District Office (applicants without Aadhaar)",
+          "labelHi": "पुलिस थाना या पुलिस जिला कार्यालय (आधार रहित आवेदक)",
+          "sourceUrl": "https://pcc.wb.gov.in/",
+          "quote": "Applicants who do not possess an Aadhaar Card may apply for a Police Clearance Certificate (PCC) through their respective Police Station or Police District Office."
+        }
+      ],
+      "office": {
+        "text": "West Bengal Police (Police Station or Police District Office)",
+        "textHi": "पश्चिम बंगाल पुलिस (पुलिस थाना या पुलिस जिला कार्यालय)",
+        "sourceUrl": "https://pcc.wb.gov.in/",
+        "quote": "Designed by WEST BENGAL POLICE"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar / Additional District Sub-Registrar office where the property is situated",
+          "labelHi": "उप-रजिस्ट्रार / अतिरिक्त जिला उप-रजिस्ट्रार कार्यालय जहाँ संपत्ति स्थित है",
+          "sourceUrl": "https://finance.wb.gov.in/writereaddata/aareport.pdf",
+          "quote": "Every document relating to immovable property can be presented for registration in the office of an Addl."
+        }
+      ]
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Commercial Taxes, West Bengal: Profession Tax (application for new enrolment through the website; employers apply for registration in Form I, self-employed in Form II)",
+          "labelHi": "वाणिज्यिक कर निदेशालय, पश्चिम बंगाल: व्यवसाय कर (वेबसाइट के माध्यम से नए नामांकन का आवेदन; नियोक्ता Form I में पंजीकरण के लिए आवेदन करते हैं, स्वरोज़गार वाले Form II में)",
+          "url": "https://comtax.wb.gov.in/ptax.htm",
+          "sourceUrl": "https://comtax.wb.gov.in/ptax.htm",
+          "quote": "Application for new enrolment may also be filed through the current website."
+        }
+      ],
+      "office": {
+        "text": "Profession Tax Officer having jurisdiction, Directorate of Commercial Taxes (Finance Department)",
+        "textHi": "क्षेत्राधिकार वाले व्यवसाय कर अधिकारी, वाणिज्यिक कर निदेशालय (वित्त विभाग)",
+        "sourceUrl": "https://comtax.wb.gov.in/ptax.htm",
+        "quote": "shall apply for enrolment in Form-II before the appropriate Profession Tax Officer."
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "West Bengal State Tax on Professions, Trades, Callings and Employments Rules, 1979, rule 4(3)(a), copy on comtax.wb.gov.in (undated)",
+        "basisHi": "पश्चिम बंगाल राज्य वृत्ति, व्यापार, पेशा एवं नियोजन कर नियम, 1979, नियम 4(3)(a), comtax.wb.gov.in पर प्रति (बिना तारीख)",
+        "sourceUrl": "https://comtax.wb.gov.in/Act_Rule_Schedule_Form/PT_Rule.pdf",
+        "quote": "the prescribed authority shall, within thirty days of the receipt of such application, grant the person making such application a certificate"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Mutation (Namjari) of land; mutation of holding in a municipality",
+      "localNameHi": "भूमि का नामांतरण (नामजारी); नगरपालिका में होल्डिंग का नामांतरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Banglarbhumi portal, Land and Land Reforms Department (agricultural land)",
+          "labelHi": "बांग्लार भूमि पोर्टल, भूमि एवं भूमि सुधार विभाग (कृषि भूमि)",
+          "url": "https://banglarbhumi.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://banglarbhumi.gov.in/BanglarBhumi/Home.action"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Municipality or Municipal Corporation office (mutation of holding in a municipal area)",
+          "labelHi": "नगरपालिका या नगर निगम कार्यालय (नगरपालिका क्षेत्र में होल्डिंग का नामांतरण)",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Not applicable as the process is still done in oﬄine mode."
+        }
+      ],
+      "office": {
+        "text": "Block Land & Land Reforms Officer (land up to 10 decimal); Sub-Divisional Land & Land Reforms Officer (up to one acre); District Land & Land Reforms Officer (above one acre)",
+        "textHi": "ब्लॉक भूमि एवं भूमि सुधार अधिकारी (10 डेसीमल तक की भूमि); उप-विभागीय भूमि एवं भूमि सुधार अधिकारी (एक एकड़ तक); जिला भूमि एवं भूमि सुधार अधिकारी (एक एकड़ से अधिक)",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "for land more than 10 decimal but up to one acre, the SDL & LRO of the concerned Sub Division"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Auto Emission Testing Centre (AETC)",
+          "labelHi": "ऑटो उत्सर्जन जाँच केंद्र (AETC)",
+          "sourceUrl": "https://transport.wb.gov.in/governance-services/pollution-aetc/",
+          "quote": "The vehicle can be checked and a PUC obtained from an Auto Emission Testing Centre (AETC)."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan PUC portal (PUC centre list, certificate)",
+          "labelHi": "परिवहन PUC पोर्टल (PUC केंद्र सूची, प्रमाणपत्र)",
+          "url": "https://puc.parivahan.gov.in/",
+          "sourceUrl": "https://puc.parivahan.gov.in/",
+          "quote": "PUC Centre List"
+        }
+      ],
+      "office": {
+        "text": "Auto Emission Testing Centre (AETC), under the Transport Department",
+        "textHi": "ऑटो उत्सर्जन जाँच केंद्र (AETC), परिवहन विभाग के अधीन",
+        "sourceUrl": "https://transport.wb.gov.in/governance-services/pollution-aetc/",
+        "quote": "It is mandatory for every vehicle owner to carry a valid Pollution Under Control Certificate (PUCC)"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "Digital Ration Card (DRC)",
+      "localNameHi": "डिजिटल राशन कार्ड (DRC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "West Bengal Public Distribution System portal (Food and Supplies Department)",
+          "labelHi": "पश्चिम बंगाल सार्वजनिक वितरण प्रणाली पोर्टल (खाद्य एवं आपूर्ति विभाग)",
+          "url": "https://wbpds.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://wbpds.gov.in"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Office of the concerned Inspector, Food and Supplies (Form 3 for new subsidised DRC)",
+          "labelHi": "संबंधित निरीक्षक, खाद्य एवं आपूर्ति का कार्यालय (नए रियायती DRC के लिए Form 3)",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "New DRC (subsidised) – Form 3;add member to family – Form 4;corrections – Form"
+        }
+      ],
+      "office": {
+        "text": "Food and Supplies Department; Inspector / Rationing Officer with jurisdiction",
+        "textHi": "खाद्य एवं आपूर्ति विभाग; क्षेत्राधिकार वाले निरीक्षक / राशनिंग अधिकारी",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Issue of new Ration Cards (R.O.-1)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "West Bengal Right to Public Services Act, 2013, consolidated list of notified services (PDF on wbconsumers.gov.in, no date printed); 30 days for rural and for urban areas",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013, अधिसूचित सेवाओं की समेकित सूची (wbconsumers.gov.in पर PDF, तारीख अंकित नहीं); ग्रामीण और शहरी क्षेत्रों के लिए 30 दिन",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "30 days for MR"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan 4.0 citizen services (select West Bengal)",
+          "labelHi": "वाहन 4.0 नागरिक सेवाएँ (पश्चिम बंगाल चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "quote": "Choose option to avail Services"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Motor vehicle office where the vehicle is registered (Forms 29 and 30)",
+          "labelHi": "मोटर वाहन कार्यालय जहाँ वाहन पंजीकृत है (Form 29 और 30)",
+          "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+          "quote": "The transfer of ownership of a vehicle is to be applied in the concerned motor vehicle office where the vehicle is registered with"
+        }
+      ],
+      "office": {
+        "text": "Motor vehicle office (Registering Authority) where the vehicle is registered",
+        "textHi": "मोटर वाहन कार्यालय (पंजीकरण प्राधिकारी) जहाँ वाहन पंजीकृत है",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "The transfer of ownership of a vehicle is to be applied in the concerned motor vehicle office where the vehicle is registered with"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "SC/ST Certificate",
+      "localNameHi": "SC/ST प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "OSCAR portal, Apply For SC/ST",
+          "labelHi": "OSCAR पोर्टल, SC/ST के लिए आवेदन करें",
+          "url": "https://castcertificatewb.gov.in/",
+          "sourceUrl": "https://castcertificatewb.gov.in/",
+          "quote": "Apply For SC/ST"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "SDO office of your sub-division",
+          "labelHi": "आपके उप-विभाग का SDO कार्यालय",
+          "sourceUrl": "https://bankura.gov.in/service/caste-certificate/",
+          "quote": "Citizen can apply for caste certificates like SC, ST, OBC-A or OBC-B by applying at SDO office of Bankura or online"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) for sub-divisions; District Welfare Officer in Kolkata. Backward Classes Welfare Department",
+        "textHi": "उप-विभागों के लिए उप-विभागीय अधिकारी (SDO); कोलकाता में जिला कल्याण अधिकारी। पिछड़ा वर्ग कल्याण विभाग",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Sub-Divisional Officer in case of Sub-"
+      },
+      "timeLimit": {
+        "days": 28,
+        "basis": "West Bengal Right to Public Services Act, 2013, consolidated list of notified services (PDF on wbconsumers.gov.in, no date printed); 4 weeks from application with all papers",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013, अधिसूचित सेवाओं की समेकित सूची (wbconsumers.gov.in पर PDF, तारीख अंकित नहीं); सभी कागज़ात के साथ आवेदन से 4 सप्ताह",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "4 (four) weeks"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agri Input Online Licensing, Agriculture Department, West Bengal (seed licence)",
+          "labelHi": "कृषि इनपुट ऑनलाइन लाइसेंसिंग, कृषि विभाग, पश्चिम बंगाल (बीज लाइसेंस)",
+          "url": "https://agriinputlicensing.wb.gov.in/",
+          "sourceUrl": "https://agriinputlicensing.wb.gov.in/",
+          "quote": "Online submission of applications"
+        }
+      ],
+      "office": {
+        "text": "Assistant Director of Agriculture (Admin.) of the sub-division, Deputy Director of Agriculture (Admin.) of the district, or Joint Director of Agriculture (Extension), West Bengal",
+        "textHi": "उप-विभाग के सहायक कृषि निदेशक (प्रशासन), जिले के उप कृषि निदेशक (प्रशासन), या संयुक्त कृषि निदेशक (विस्तार), पश्चिम बंगाल",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "03. Licence for carrying on seed Asstt. D.A. (Admin.) of the respective 30 days after"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "new seed dealer licence, paid by challan (TR Form-7) before applying online",
+          "coversHi": "नया बीज विक्रेता लाइसेंस, ऑनलाइन आवेदन से पहले चालान (TR Form-7) से भुगतान",
+          "sourceUrl": "https://agriinputlicensing.wb.gov.in/Seed_New_English_V2.0.pdf",
+          "quote": "New License: 1,000 INR"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "renewal of seed dealer licence, by challan",
+          "coversHi": "बीज विक्रेता लाइसेंस का नवीनीकरण, चालान से",
+          "sourceUrl": "https://agriinputlicensing.wb.gov.in/Seed_New_English_V2.0.pdf",
+          "quote": "Renewal : 500 INR"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "amendment of seed dealer licence, by challan",
+          "coversHi": "बीज विक्रेता लाइसेंस में संशोधन, चालान से",
+          "sourceUrl": "https://agriinputlicensing.wb.gov.in/Seed_New_English_V2.0.pdf",
+          "quote": "Amendment : 500 INR"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 2.03, licence for carrying on seed business; 30 days after receipt of application as per the Seeds Act, 1966 and Seeds Rules, 1968)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 2.03, बीज व्यवसाय करने का लाइसेंस; बीज अधिनियम, 1966 और बीज नियम, 1968 के अनुसार आवेदन प्राप्ति के 30 दिन बाद)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "03. Licence for carrying on seed Asstt. D.A. (Admin.) of the respective 30 days after"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application to the Chief Inspector of Labour Directorate with TR-7 challan for the fee",
+          "labelHi": "शुल्क के लिए TR-7 चालान के साथ मुख्य श्रम निरीक्षक निदेशालय को आवेदन",
+          "sourceUrl": "https://wb.gov.in/acts/act_labour_shops_and_establishments.pdf",
+          "quote": "registration to be done with the Chief Inspector of Labour Directorate."
+        }
+      ],
+      "office": {
+        "text": "Assistant Labour Commissioner, Labour Directorate (Labour Commissionerate), Government of West Bengal",
+        "textHi": "सहायक श्रम आयुक्त, श्रम निदेशालय (श्रम आयुक्तालय), पश्चिम बंगाल सरकार",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "05. Registration and renewal Changes Assistant Labour Commissioner 30 days"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 13.05, registration and renewal of certificates of registration of shops and establishments under the West Bengal Shops and Establishment Act, 1963)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 13.05, पश्चिम बंगाल दुकान एवं प्रतिष्ठान अधिनियम, 1963 के तहत दुकानों और प्रतिष्ठानों के पंजीकरण प्रमाणपत्रों का पंजीकरण और नवीनीकरण)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "05. Registration and renewal Changes Assistant Labour Commissioner 30 days"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Firms, Societies and Non-Trading Corporations, West Bengal (Industry, Commerce and Enterprises Department)",
+        "textHi": "फर्मों, सोसायटियों और गैर-व्यापारिक निगमों के रजिस्ट्रार, पश्चिम बंगाल (उद्योग, वाणिज्य एवं उद्यम विभाग)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "2. Registration of Societies under Registrar of firms Societies and Non- 30 days"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 27.2, registration of societies under the West Bengal Societies Registration Act, 1961)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 27.2, पश्चिम बंगाल सोसायटी पंजीकरण अधिनियम, 1961 के तहत सोसायटियों का पंजीकरण)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "2. Registration of Societies under Registrar of firms Societies and Non- 30 days"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "localName": "e-Payment of Stamp Duty and Registration Fees",
+      "localNameHi": "स्टाम्प शुल्क और पंजीकरण शुल्क का ई-भुगतान",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Payment of Stamp duty and Registration fees, wbregistration.gov.in",
+          "labelHi": "स्टाम्प शुल्क और पंजीकरण शुल्क का ई-भुगतान, wbregistration.gov.in",
+          "url": "https://wbregistration.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "e-Payment can be made using the link"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "localName": "Certificate of Enlistment (trade licence)",
+      "localNameHi": "नामांकन प्रमाणपत्र (व्यापार लाइसेंस)",
+      "scope": "CITY:Kolkata",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Licence Department of the Kolkata Municipal Corporation: Licence Officer (HQ), 5 S.N. Banerjee Road, Ground Floor (ward units have their own Deputy Licence Officers)",
+          "labelHi": "कोलकाता नगर निगम का लाइसेंस विभाग: लाइसेंस अधिकारी (मुख्यालय), 5 S.N. बनर्जी रोड, भूतल (वार्ड इकाइयों के अपने उप लाइसेंस अधिकारी हैं)",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Licence O cer (HQ) 5, S.N.Banerjee Road, Ground Floor"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "e-District West Bengal, for municipalities and municipal corporations other than KMC and HMC",
+          "labelHi": "e-District पश्चिम बंगाल, KMC और HMC के अलावा नगरपालिकाओं और नगर निगमों के लिए",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://edistrict.wb.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Licence Department, Kolkata Municipal Corporation (in other municipalities, the Executive Officer)",
+        "textHi": "लाइसेंस विभाग, कोलकाता नगर निगम (अन्य नगरपालिकाओं में, कार्यकारी अधिकारी)",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the Service Provider: Licence Department, the Kolkata Municipal"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (urban local bodies, item 4(a) new enlistment certificate; the same list names the Municipal Secretary for Kolkata Municipal Corporation)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (शहरी स्थानीय निकाय, मद 4(a) नया नामांकन प्रमाणपत्र; उसी सूची में कोलकाता नगर निगम के लिए नगर सचिव का नाम है)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "(a) New Enlistment Certificate Executive Officer for 30 days"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Registrar of Trade Unions, Labour Department, Government of West Bengal",
+        "textHi": "उप ट्रेड यूनियन रजिस्ट्रार, श्रम विभाग, पश्चिम बंगाल सरकार",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "11. Issuance of Registration Certificate Deputy Registrar of Trade 42 days"
+      },
+      "timeLimit": {
+        "days": 42,
+        "basis": "West Bengal Right to Public Services Act, 2013: consolidated list of departments with notified services, name of designated officer and time limit, on the WBRTPS portal of the Consumer Affairs Department (list undated) (item 13.11, registration certificate under the Trade Unions Act, 1926)",
+        "basisHi": "पश्चिम बंगाल लोक सेवाओं का अधिकार अधिनियम, 2013: अधिसूचित सेवाओं वाले विभागों की समेकित सूची, नामित अधिकारी का नाम और समय-सीमा, उपभोक्ता मामले विभाग के WBRTPS पोर्टल पर (सूची बिना तारीख) (मद 13.11, ट्रेड यूनियन अधिनियम, 1926 के तहत पंजीकरण प्रमाणपत्र)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "11. Issuance of Registration Certificate Deputy Registrar of Trade 42 days"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Registration and Stamp Revenue: e-registration of deeds (general deed registration; no trust-specific page found)",
+          "labelHi": "पंजीकरण और स्टाम्प राजस्व निदेशालय: दस्तावेज़ों का ई-पंजीकरण (सामान्य दस्तावेज़ पंजीकरण; ट्रस्ट के लिए कोई अलग पृष्ठ नहीं मिला)",
+          "url": "https://wbregistration.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "URL Address: https://wbregistration.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Registration and Stamp Revenue (Finance Department) and its registration offices",
+        "textHi": "पंजीकरण और स्टाम्प राजस्व निदेशालय (वित्त विभाग) और इसके पंजीकरण कार्यालय",
+        "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+        "quote": "Name of the service provider: Finance Department (Directorate of Registration"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor vehicle office where the vehicle is registered",
+          "labelHi": "मोटर वाहन कार्यालय जहाँ वाहन पंजीकृत है",
+          "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+          "quote": "The motor vehicle office where it is registered or is going to be registered is to be approached."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspector (Technical) at the motor vehicle office, Transport Department",
+        "textHi": "मोटर वाहन निरीक्षक (तकनीकी), मोटर वाहन कार्यालय, परिवहन विभाग",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "The vehicle will be inspected by Motor Vehicle Inspector (Technical) at the time of first registration and subsequent fitness for its road worthiness."
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor vehicle office where the vehicle is registered (Form 35)",
+          "labelHi": "मोटर वाहन कार्यालय जहाँ वाहन पंजीकृत है (Form 35)",
+          "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+          "quote": "Form no. 35 duly filled (for deletion of Hypothecation) in duplicate."
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (RTO / Motor Vehicles office) where the vehicle is registered",
+        "textHi": "पंजीकरण प्राधिकारी (RTO / मोटर वाहन कार्यालय) जहाँ वाहन पंजीकृत है",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "The Registering Authority shall be (1) for Kolkata, the Director, Public Vehicles Department, Kolkata (2) elsewhere in the State, the District Magistrates"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Through the authorised dealer, who submits Forms 20, 21 and 22 on Vahan (new vehicles)",
+          "labelHi": "अधिकृत डीलर के माध्यम से, जो वाहन पोर्टल पर Form 20, 21 और 22 जमा करता है (नए वाहन)",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "registration of new motor vehicles shall be made only through"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Vahan 4.0 citizen services (select West Bengal)",
+          "labelHi": "वाहन 4.0 नागरिक सेवाएँ (पश्चिम बंगाल चुनें)",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+          "quote": "Apply For New Registration"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering Authority (RTO / Motor Vehicles office) of the area where the owner lives",
+          "labelHi": "पंजीकरण प्राधिकारी (RTO / मोटर वाहन कार्यालय), उस क्षेत्र का जहाँ मालिक रहता है",
+          "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+          "quote": "The vehicle is to be registered at the Registering Authority (RTO) in whose jurisdiction( District / SubDivision) the owner resides"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority: in Kolkata the Director, Public Vehicles Department; elsewhere the District Magistrate (may delegate to Motor Vehicles Inspectors)",
+        "textHi": "पंजीकरण प्राधिकारी: कोलकाता में निदेशक, सार्वजनिक वाहन विभाग; अन्यत्र जिला मजिस्ट्रेट (मोटर वाहन निरीक्षकों को अधिकार सौंप सकते हैं)",
+        "sourceUrl": "https://transport.wb.gov.in/references/faq/",
+        "quote": "The Registering Authority shall be (1) for Kolkata, the Director, Public Vehicles Department, Kolkata (2) elsewhere in the State, the District Magistrates"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District portal, water connection under Kolkata Metropolitan Development Authority (KMDA areas)",
+          "labelHi": "e-District पोर्टल, कोलकाता महानगर विकास प्राधिकरण (KMDA क्षेत्र) के तहत जल कनेक्शन",
+          "url": "https://edistrict.wb.gov.in/",
+          "sourceUrl": "https://bsk.wb.gov.in/download/BSK%20Manual_English.pdf",
+          "quote": "Application is allowed through e-District Portal under Kolkata Metropolitan"
+        }
+      ],
+      "office": {
+        "text": "Executive Officer of the municipality; Secretary of the municipal corporation (Kolkata Municipal Corporation for Kolkata)",
+        "textHi": "नगरपालिका का कार्यकारी अधिकारी; नगर निगम का सचिव (कोलकाता के लिए कोलकाता नगर निगम)",
+        "sourceUrl": "https://wbconsumers.gov.in/writereaddata/contents/notifications_of_all_services_English.pdf",
+        "quote": "Sanction of new house connection"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar / Additional District Sub-Registrar office",
+          "labelHi": "उप-रजिस्ट्रार / अतिरिक्त जिला उप-रजिस्ट्रार कार्यालय",
+          "sourceUrl": "https://finance.wb.gov.in/writereaddata/aareport.pdf",
+          "quote": "Section 27 Wills may be presented at any time."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar / Additional District Sub-Registrar office where the property is situated",
+          "labelHi": "उप-रजिस्ट्रार / अतिरिक्त जिला उप-रजिस्ट्रार कार्यालय जहाँ संपत्ति स्थित है",
+          "sourceUrl": "https://finance.wb.gov.in/writereaddata/aareport.pdf",
+          "quote": "Every document relating to immovable property can be presented for registration in the office of an Addl."
+        }
+      ]
+    }
+  }
+}
