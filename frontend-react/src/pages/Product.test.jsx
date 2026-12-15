@@ -86,8 +86,8 @@ describe("Product page", { timeout: 15000 }, () => {
     fetchServices.mockResolvedValue(SERVICES);
     renderPage();
     const states = screen.getByRole("heading", { name: /your state does it its own way/i }).closest("section");
-    expect(within(states).getByText(String(facts.states.facts))).toBeInTheDocument();
-    expect(within(states).getByText(String(facts.states.versions))).toBeInTheDocument();
+    expect(within(states).getByText(facts.states.facts.toLocaleString("en-IN"))).toBeInTheDocument();
+    expect(within(states).getByText(facts.states.versions.toLocaleString("en-IN"))).toBeInTheDocument();
     expect(within(states).getByText(`${facts.states.checked.length}`)).toBeInTheDocument();
     expect(screen.getAllByText(`₹${facts.hero.fee.amount.toLocaleString("en-IN")}`).length).toBeGreaterThan(0);
     expect(screen.getAllByText(facts.hero.fee.host).length).toBeGreaterThan(0);
