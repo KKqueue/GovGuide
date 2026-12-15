@@ -1,0 +1,903 @@
+{
+  "stateCode": "UK",
+  "name": {
+    "en": "Uttarakhand",
+    "hi": "उत्तराखंड"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Excise Department: Apply for Excise License (Restaurant Bar / Hotel Bar)",
+          "labelHi": "उत्तराखंड आबकारी विभाग: आबकारी लाइसेंस के लिए आवेदन (रेस्तराँ बार / होटल बार)",
+          "url": "https://excise.uk.gov.in/service/license/",
+          "sourceUrl": "https://excise.uk.gov.in/service/license/",
+          "quote": "Resturent Bar/Hotel Bar"
+        }
+      ],
+      "office": {
+        "text": "Office of the Excise Commissioner, Dehradun",
+        "textHi": "आबकारी आयुक्त कार्यालय, देहरादून",
+        "sourceUrl": "https://excise.uk.gov.in/service/license/",
+        "quote": "Office Excise Commissioner , 15/1 Gandhi Road, Dehradun, Uttarakhand."
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (Uttarakhand)",
+          "labelHi": "Apuni Sarkar e-Services (उत्तराखंड)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://haridwar.nic.in/service/birth-certificate/",
+          "quote": "Visit : https://eservices.uk.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Registrar at Nagar Nigam, Nagar Panchayat, Gram Panchayat or Government Hospital",
+        "textHi": "नगर निगम, नगर पंचायत, ग्राम पंचायत या सरकारी अस्पताल में रजिस्ट्रार",
+        "sourceUrl": "https://health.uk.gov.in/scheme/birth-death-registration/",
+        "quote": "Visit office of Nagar Nigam, Nagar Panchayat, Gram Panchayat and Government Hospitals (in case of birth/death in Government Hospital)"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: service listing (Boilers Act registration)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: सेवा सूची (बॉयलर अधिनियम पंजीकरण)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "quote": "Registration of establishment under The Indian Boilers Act, 1923 (Boiler & Economiser)"
+        }
+      ],
+      "office": {
+        "text": "Factories and Boilers wing, Labour Department, Uttarakhand",
+        "textHi": "कारखाना एवं बॉयलर शाखा, श्रम विभाग, उत्तराखंड",
+        "sourceUrl": "https://labour.uk.gov.in/",
+        "quote": "Factories and Boilers"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (Uttarakhand)",
+          "labelHi": "Apuni Sarkar e-Services (उत्तराखंड)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "Visit : https://eservices.uk.gov.in/"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Concerned Tehsildar (collect the form on any working day)",
+          "labelHi": "संबंधित तहसीलदार (किसी भी कार्य दिवस पर फ़ॉर्म लें)",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "To apply for Income/Caste certificate, the applicant will have to visit the concerned Tehsildar on any working days and collect the prescribed application form."
+        }
+      ],
+      "office": {
+        "text": "District Magistrate / Tehsildar of the area",
+        "textHi": "क्षेत्र के जिला मजिस्ट्रेट / तहसीलदार",
+        "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+        "quote": "Both the certificate will be issued by the District Magistrate/Tehsildar of the area."
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Police citizen services",
+          "labelHi": "उत्तराखंड पुलिस नागरिक सेवाएँ",
+          "url": "https://uttarakhandpolice.uk.gov.in/",
+          "sourceUrl": "https://uttarakhandpolice.uk.gov.in/",
+          "quote": "Character Certificate Request"
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: service listing (cinematograph licence)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: सेवा सूची (सिनेमैटोग्राफ़ लाइसेंस)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "quote": "License for Screening of Films (GRANT OF CINEMATOGRAPH LICENSE)"
+        }
+      ],
+      "office": {
+        "text": "District Administration (District Magistrate)",
+        "textHi": "ज़िला प्रशासन (जिला मजिस्ट्रेट)",
+        "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+        "quote": "District Administration"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Cooperative Department, Uttarakhand",
+        "textHi": "सहकारिता विभाग, उत्तराखंड",
+        "sourceUrl": "https://cooperative.uk.gov.in/",
+        "quote": "Cooperative Department"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (Uttarakhand)",
+          "labelHi": "Apuni Sarkar e-Services (उत्तराखंड)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://haridwar.nic.in/service/death-certificate/",
+          "quote": "Visit : https://eservices.uk.gov.in/"
+        }
+      ],
+      "office": {
+        "text": "Registrar at Nagar Nigam, Nagar Panchayat, Gram Panchayat or Government Hospital",
+        "textHi": "नगर निगम, नगर पंचायत, ग्राम पंचायत या सरकारी अस्पताल में रजिस्ट्रार",
+        "sourceUrl": "https://health.uk.gov.in/scheme/birth-death-registration/",
+        "quote": "Visit office of Nagar Nigam, Nagar Panchayat, Gram Panchayat and Government Hospitals (in case of birth/death in Government Hospital)"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: licence services on Sarathi (select Uttarakhand)",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Sarathi पर लाइसेंस सेवाएँ (उत्तराखंड चुनें)",
+          "url": "https://transport.uk.gov.in/service/license-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/license-related-services/",
+          "quote": "can be availed online on the Sarathi Portal. Applicant can apply online (24X7)"
+        }
+      ],
+      "office": {
+        "text": "Regional / Sub-Regional Transport Office chosen on Sarathi at the time of application",
+        "textHi": "आवेदन के समय Sarathi पर चुना गया क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय",
+        "sourceUrl": "https://transport.uk.gov.in/license/",
+        "quote": "carefully select the office as the applicant may have to visit it in the future for DL & related matters"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of driving licence (same in every state; central Motor Vehicles Rules fee shown on the state fee page)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान; केंद्रीय मोटर वाहन नियमों का शुल्क, जो राज्य शुल्क पृष्ठ पर दिखाया गया है)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Issue of Driving License | 200.00 |"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | 300.00 |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee when the licence is a smart card in Form 7 (same in every state)",
+          "coversHi": "लाइसेंस Form 7 में स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Where a Smart card Type driving licence is issued in Form 7, an additional fee of two hundred rupees shall be levied."
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: licence services on Sarathi (Services on DL)",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Sarathi पर लाइसेंस सेवाएँ (DL पर सेवाएँ)",
+          "url": "https://transport.uk.gov.in/service/license-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/license-related-services/",
+          "quote": "Renewal of Driving / Conductor License, Change of Address"
+        }
+      ],
+      "office": {
+        "text": "Regional / Sub-Regional Transport Office chosen on Sarathi",
+        "textHi": "Sarathi पर चुना गया क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय",
+        "sourceUrl": "https://transport.uk.gov.in/license/",
+        "quote": "carefully select the office as the applicant may have to visit it in the future for DL & related matters"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Renewal of Driving License | 200.00 |"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Drugs Control, Uttarakhand: XLN licensing node (retail and wholesale sale licences)",
+          "labelHi": "औषधि नियंत्रण विभाग, उत्तराखंड: XLN लाइसेंसिंग नोड (खुदरा और थोक बिक्री लाइसेंस)",
+          "url": "https://xln.uk.gov.in/",
+          "sourceUrl": "https://xln.uk.gov.in/",
+          "quote": "XLN - Xtended Licensing, Laboratory & Legal Node"
+        }
+      ],
+      "office": {
+        "text": "Department of Drugs Control, Uttarakhand",
+        "textHi": "औषधि नियंत्रण विभाग, उत्तराखंड",
+        "sourceUrl": "https://xln.uk.gov.in/",
+        "quote": "Department of Drugs Control, Uttarakhand"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Electrical Inspectorate, Uttarakhand (licence for electrical contractor, class A, B or C; listed as an offline service)",
+          "labelHi": "विद्युत निरीक्षणालय, उत्तराखंड (विद्युत ठेकेदार का लाइसेंस, श्रेणी A, B या C; ऑफ़लाइन सेवा के रूप में सूचीबद्ध)",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/id/82",
+          "quote": "Licence for electrical contractor class A"
+        }
+      ],
+      "office": {
+        "text": "Electrical Inspectorate, Uttarakhand",
+        "textHi": "विद्युत निरीक्षणालय, उत्तराखंड",
+        "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/id/82",
+        "quote": "Electrical Inspectorate"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UPCL new connection services (form on upcl.org)",
+          "labelHi": "UPCL नए कनेक्शन की सेवाएँ (फ़ॉर्म upcl.org पर)",
+          "url": "https://upcl.uk.gov.in/",
+          "sourceUrl": "https://upcl.uk.gov.in/",
+          "quote": "New Electricity Connection Registration"
+        }
+      ],
+      "office": {
+        "text": "Uttarakhand Power Corporation Limited",
+        "textHi": "उत्तराखंड पावर कॉर्पोरेशन लिमिटेड",
+        "sourceUrl": "https://upcl.uk.gov.in/",
+        "quote": "Uttarakhand Power Corporation Limited"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (self registration, CSC)",
+          "labelHi": "Apuni Sarkar e-Services (स्वयं पंजीकरण, CSC)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://dsde.uk.gov.in/candidate-corner/",
+          "quote": "can do so online by visiting the e-Services portal:"
+        }
+      ],
+      "office": {
+        "text": "Nearest Employment Exchange (Department of Skill Development & Employment)",
+        "textHi": "निकटतम रोज़गार कार्यालय (कौशल विकास एवं रोज़गार विभाग)",
+        "sourceUrl": "https://dsde.uk.gov.in/candidate-corner/",
+        "quote": "via self-registration, Common Service Centres (CSC), or the nearest Employment Exchange."
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non-encumbrance Certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "application fee for a non-encumbrance certificate",
+          "coversHi": "भार-मुक्त प्रमाणपत्र के लिए आवेदन शुल्क",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "and application fee Rs 05/-"
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "search fee per year searched (maximum Rs 100)",
+          "coversHi": "खोज शुल्क प्रति खोजे गए वर्ष (अधिकतम ₹100)",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "search fee for Rs 05/- per"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: service listing (Factories Act licence and renewal)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: सेवा सूची (कारखाना अधिनियम लाइसेंस और नवीनीकरण)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "quote": "Registration & grant of license under The Factories Act, 1948"
+        }
+      ],
+      "office": {
+        "text": "Factories and Boilers wing, Labour Department, Uttarakhand (under the Labour Commissioner)",
+        "textHi": "कारखाना एवं बॉयलर शाखा, श्रम विभाग, उत्तराखंड (श्रम आयुक्त के अधीन)",
+        "sourceUrl": "https://labour.uk.gov.in/",
+        "quote": "Factories and Boilers"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: service listing (pre-establishment fire NOC)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: सेवा सूची (स्थापना से पहले अग्निशमन NOC)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "quote": "Application for pre-establishment fire NOC"
+        }
+      ],
+      "office": {
+        "text": "Uttarakhand Fire and Emergency Services",
+        "textHi": "उत्तराखंड अग्निशमन एवं आपातकालीन सेवाएँ",
+        "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+        "quote": "Uttarakhand Fire and Emergency Services"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (Uttarakhand)",
+          "labelHi": "Apuni Sarkar e-Services (उत्तराखंड)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "Visit : https://eservices.uk.gov.in/"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Concerned Tehsildar (collect the form on any working day)",
+          "labelHi": "संबंधित तहसीलदार (किसी भी कार्य दिवस पर फ़ॉर्म लें)",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "To apply for Income/Caste certificate, the applicant will have to visit the concerned Tehsildar on any working days and collect the prescribed application form."
+        }
+      ],
+      "office": {
+        "text": "District Magistrate / Tehsildar of the area",
+        "textHi": "क्षेत्र के जिला मजिस्ट्रेट / तहसीलदार",
+        "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+        "quote": "Both the certificate will be issued by the District Magistrate/Tehsildar of the area."
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: licence services on Sarathi (International Driving Permit)",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Sarathi पर लाइसेंस सेवाएँ (अंतरराष्ट्रीय ड्राइविंग परमिट)",
+          "url": "https://transport.uk.gov.in/service/license-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/license-related-services/",
+          "quote": "International Driving Permit etc. can be availed online on the Sarathi Portal."
+        }
+      ],
+      "office": {
+        "text": "Regional / Sub-Regional Transport Office chosen on Sarathi",
+        "textHi": "Sarathi पर चुना गया क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय",
+        "sourceUrl": "https://transport.uk.gov.in/license/",
+        "quote": "carefully select the office as the applicant may have to visit it in the future for DL & related matters"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Issue of International Driving Permit | 1000.00 |"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed of immovable property in general (3.75% for a female buyer up to 25 lakh, then 5%)",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर सामान्यतः स्टाम्प शुल्क (25 लाख तक महिला खरीदार के लिए 3.75%, फिर 5%)",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "Immovable property In General 5%, but in Female Buyer 3.75% (upto"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Registration of Marriage (Uniform Civil Code, Uttarakhand)",
+      "localNameHi": "विवाह पंजीकरण (समान नागरिक संहिता, उत्तराखंड)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UCC Uttarakhand portal",
+          "labelHi": "UCC उत्तराखंड पोर्टल",
+          "url": "https://ucc.uk.gov.in/service-details/6628e978cb0f60d283c33511",
+          "sourceUrl": "https://ucc.uk.gov.in/service-details/6628e978cb0f60d283c33511",
+          "quote": "Registration of Marriage"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar",
+        "textHi": "उप-रजिस्ट्रार",
+        "sourceUrl": "https://ucc.uk.gov.in/service-details/6628e978cb0f60d283c33511",
+        "quote": "Sub-Registrar"
+      },
+      "fees": [
+        {
+          "amount": 250,
+          "unit": "INR",
+          "covers": "standard service registration fee",
+          "coversHi": "मानक सेवा पंजीकरण शुल्क",
+          "sourceUrl": "https://ucc.uk.gov.in/service-details/6628e978cb0f60d283c33511",
+          "quote": "₹250"
+        },
+        {
+          "amount": 2500,
+          "unit": "INR",
+          "covers": "Tatkal (fast) service registration fee",
+          "coversHi": "तत्काल (Tatkal) सेवा पंजीकरण शुल्क",
+          "sourceUrl": "https://ucc.uk.gov.in/service-details/6628e978cb0f60d283c33511",
+          "quote": "₹2500"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "UCC portal service page, standard service timeline (Tatkal is 3 days)",
+        "basisHi": "UCC पोर्टल सेवा पृष्ठ, मानक सेवा की समय-सीमा (तत्काल सेवा 3 दिन)",
+        "sourceUrl": "https://ucc.uk.gov.in/service-details/6628e978cb0f60d283c33511",
+        "quote": "15 Days"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Geology and Mining, Uttarakhand: Mining e-services",
+          "labelHi": "भूविज्ञान एवं खनन निदेशालय, उत्तराखंड: खनन ई-सेवाएँ",
+          "url": "https://dgm.uk.gov.in/",
+          "sourceUrl": "https://dgm.uk.gov.in/",
+          "quote": "Mining e-services"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Geology and Mining, Uttarakhand",
+        "textHi": "भूविज्ञान एवं खनन निदेशालय, उत्तराखंड",
+        "sourceUrl": "https://dgm.uk.gov.in/",
+        "quote": "Homepage | Directorate of Geology and Mining | India"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: service listing (Pollution Control Board consent to establish)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: सेवा सूची (प्रदूषण नियंत्रण बोर्ड की स्थापना की सहमति)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "quote": "Consent to Establish under Air (Prevention and Control of Pollution) Act, 1981 & Water (Prevention and Control of Pollution) Act, 1974 - Fresh"
+        }
+      ],
+      "office": {
+        "text": "Uttarakhand Pollution Control Board",
+        "textHi": "उत्तराखंड प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+        "quote": "Uttarakhand Pollution Control Board"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (Uttarakhand)",
+          "labelHi": "Apuni Sarkar e-Services (उत्तराखंड)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "Visit : https://eservices.uk.gov.in/"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Concerned Tehsildar (collect the form on any working day)",
+          "labelHi": "संबंधित तहसीलदार (किसी भी कार्य दिवस पर फ़ॉर्म लें)",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "To apply for Income/Caste certificate, the applicant will have to visit the concerned Tehsildar on any working days and collect the prescribed application form."
+        }
+      ],
+      "office": {
+        "text": "District Magistrate / Tehsildar of the area",
+        "textHi": "क्षेत्र के जिला मजिस्ट्रेट / तहसीलदार",
+        "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+        "quote": "Both the certificate will be issued by the District Magistrate/Tehsildar of the area."
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: Agriculture Department listing (insecticide sale licence)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: कृषि विभाग की सूची (कीटनाशक बिक्री लाइसेंस)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/id/2",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/id/2",
+          "quote": "Application for Grant of License to Sell,Stock or Exhibit for Sale or Distribute Insecticides"
+        }
+      ]
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "stamp duty on a power of attorney executed only to register documents in one transaction",
+          "coversHi": "केवल एक लेन-देन में दस्तावेज़ पंजीकृत कराने के लिए बनी पावर ऑफ अटॉर्नी पर स्टाम्प शुल्क",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "stamp duty payable Rs.10 only."
+        },
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty on a power of attorney given for consideration to sell immovable property (on the consideration)",
+          "coversHi": "अचल संपत्ति बेचने के लिए प्रतिफल लेकर दी गई पावर ऑफ अटॉर्नी पर स्टाम्प शुल्क (प्रतिफल पर)",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "sell any immovable property, stamp duty payable 5% on the"
+        }
+      ]
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Approved pollution checking centre (list on the Transport Department site)",
+          "labelHi": "अनुमोदित प्रदूषण जाँच केंद्र (सूची परिवहन विभाग की साइट पर)",
+          "sourceUrl": "https://transport.uk.gov.in/pollution-checking-center/",
+          "quote": "A Maximum of Rs. 100 shall be charged from the vehicle owner by the concerned specialized agency"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "maximum charge to the vehicle owner for a Pollution Under Control certificate, charged by the testing centre",
+          "coversHi": "प्रदूषण नियंत्रण (PUC) प्रमाणपत्र के लिए वाहन मालिक से अधिकतम शुल्क, जाँच केंद्र द्वारा लिया जाता है",
+          "sourceUrl": "https://transport.uk.gov.in/pollution-checking-center/",
+          "quote": "A Maximum of Rs. 100 shall be charged from the vehicle owner by the concerned specialized agency"
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Supply Office (urban) or Block Development Office (rural)",
+          "labelHi": "ज़िला आपूर्ति कार्यालय (शहरी) या खंड विकास कार्यालय (ग्रामीण)",
+          "sourceUrl": "https://fcs.uk.gov.in/issuance-of-new-ration-card/",
+          "quote": "To get a new Ration Card, fill a form available at no cost at counter of District supply Office."
+        }
+      ],
+      "office": {
+        "text": "District Supply Office (urban); Gram Panchayat Officer at the Block Development Office (rural)",
+        "textHi": "ज़िला आपूर्ति कार्यालय (शहरी); खंड विकास कार्यालय में ग्राम पंचायत अधिकारी (ग्रामीण)",
+        "sourceUrl": "https://fcs.uk.gov.in/issuance-of-new-ration-card/",
+        "quote": "submit the form along with attached documents to the Clerk at DSO Office."
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "new ration card fee, as stated by the Food and Civil Supplies department",
+          "coversHi": "नए राशन कार्ड का शुल्क, जैसा खाद्य एवं नागरिक आपूर्ति विभाग ने बताया है",
+          "sourceUrl": "https://fcs.uk.gov.in/issuance-of-new-ration-card/",
+          "quote": "Fees: 5 Rs."
+        }
+      ]
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: vehicle services on Vahan (transfer of ownership)",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Vahan पर वाहन सेवाएँ (स्वामित्व हस्तांतरण)",
+          "url": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "quote": "Vehicle related various services like Transfer of ownership, Change of Address, Renewal of Registration"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (Regional / Sub-Regional Transport Office)",
+        "textHi": "पंजीकरण प्राधिकारी (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.uk.gov.in/registration/",
+        "quote": "one has to apply to the Registering Authority within seven days of purchase"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Real Estate Regulatory Authority portal (Registration, Real Estate Project)",
+          "labelHi": "उत्तराखंड रियल एस्टेट नियामक प्राधिकरण पोर्टल (पंजीकरण, रियल एस्टेट परियोजना)",
+          "url": "https://ukrera.uk.gov.in/",
+          "sourceUrl": "https://ukrera.uk.gov.in/",
+          "quote": "Uttarakhand Real Estate Regulatory Authority"
+        }
+      ],
+      "office": {
+        "text": "Uttarakhand Real Estate Regulatory Authority, Dehradun",
+        "textHi": "उत्तराखंड रियल एस्टेट नियामक प्राधिकरण, देहरादून",
+        "sourceUrl": "https://ukrera.uk.gov.in/",
+        "quote": "5th Floor, Rajiv Gandhi Multipurpose Complex, Dispensary Road, Dehradun - 248001"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Apuni Sarkar e-Services (Uttarakhand)",
+          "labelHi": "Apuni Sarkar e-Services (उत्तराखंड)",
+          "url": "https://eservices.uk.gov.in/",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "Visit : https://eservices.uk.gov.in/"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Concerned Tehsildar (collect the form on any working day)",
+          "labelHi": "संबंधित तहसीलदार (किसी भी कार्य दिवस पर फ़ॉर्म लें)",
+          "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+          "quote": "To apply for Income/Caste certificate, the applicant will have to visit the concerned Tehsildar on any working days and collect the prescribed application form."
+        }
+      ],
+      "office": {
+        "text": "District Magistrate / Tehsildar of the area",
+        "textHi": "क्षेत्र के जिला मजिस्ट्रेट / तहसीलदार",
+        "sourceUrl": "https://haridwar.nic.in/service/caste-certificate/",
+        "quote": "Both the certificate will be issued by the District Magistrate/Tehsildar of the area."
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: Agriculture Department listing (seed sale and storage licence)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: कृषि विभाग की सूची (बीज बिक्री और भंडारण लाइसेंस)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/id/2",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/id/2",
+          "quote": "Application for grant of license for sell and storage of seeds"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Uttarakhand single window: service listing (Shops and Establishment registration)",
+          "labelHi": "Invest Uttarakhand सिंगल विंडो: सेवा सूची (दुकान एवं प्रतिष्ठान पंजीकरण)",
+          "url": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+          "quote": "Registration under Shops and Establishment Act AND/OR Issuance of Trade License"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Uttarakhand",
+        "textHi": "श्रम विभाग, उत्तराखंड",
+        "sourceUrl": "https://labour.uk.gov.in/",
+        "quote": "Labour Department Uttarakhand is the regulatory organization to regulate the working conditions of workers"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registrar of Firms, Societies and Chits, Uttarakhand (Society Registration)",
+          "labelHi": "फर्म, सोसायटी एवं चिट्स रजिस्ट्रार, उत्तराखंड (सोसायटी पंजीकरण)",
+          "url": "https://society.uk.gov.in/",
+          "sourceUrl": "https://society.uk.gov.in/",
+          "quote": "Registration Society Society Registration Society Renewal"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Firms, Societies and Chits, Dehradun; Assistant Registrars at Dehradun and Haldwani",
+        "textHi": "फर्म, सोसायटी एवं चिट्स रजिस्ट्रार, देहरादून; देहरादून और हल्द्वानी में सहायक रजिस्ट्रार",
+        "sourceUrl": "https://society.uk.gov.in/",
+        "quote": "Assistant Registrar Dehradun has teritorial juridiction of Garhwal region"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed of immovable property in general (3.75% for a female buyer up to 25 lakh, then 5%)",
+          "coversHi": "अचल संपत्ति के बिक्री विलेख पर सामान्यतः स्टाम्प शुल्क (25 लाख तक महिला खरीदार के लिए 3.75%, फिर 5%)",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "Immovable property In General 5%, but in Female Buyer 3.75% (upto"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Dehradun",
+      "office": {
+        "text": "Nagar Nigam Dehradun (Dehradun Municipal Corporation)",
+        "textHi": "नगर निगम देहरादून (देहरादून नगर निगम)",
+        "sourceUrl": "https://nndehradun.uk.gov.in/service/trade-license/",
+        "quote": "Trade License | Nagar Nigam Dehradun"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Stamps and Registration, Uttarakhand",
+        "textHi": "स्टाम्प एवं पंजीकरण विभाग, उत्तराखंड",
+        "sourceUrl": "https://investuttarakhand.uk.gov.in/site/ServiceListing/iw/Y/id/ALL/",
+        "quote": "Department of Stamps & Registration"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: vehicle services on Vahan (renewal of fitness where no ATS)",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Vahan पर वाहन सेवाएँ (जहाँ ATS नहीं है वहाँ फिटनेस का नवीनीकरण)",
+          "url": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "quote": "renewal of fitness of vehicle (where ATS is not available) etc. can be availed online on the Vahan Service Portal."
+        }
+      ],
+      "office": {
+        "text": "Regional / Sub-Regional Transport Office (or an Automated Testing Station)",
+        "textHi": "क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय (या स्वचालित परीक्षण केंद्र)",
+        "sourceUrl": "https://transport.uk.gov.in/registration/",
+        "quote": "For Renewal of Fitness Certificate of Vehicle:"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state); the test fee is extra and depends on vehicle type and manual or automated test",
+          "coversHi": "फिटनेस प्रमाणपत्र की स्वीकृति या नवीनीकरण (हर राज्य में समान); टेस्ट शुल्क अतिरिक्त है और वाहन के प्रकार तथा मैनुअल या स्वचालित टेस्ट पर निर्भर करता है",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Grant / Renewal of Certificate of Fitness for Motor Vehicle | 200.00 |"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: vehicle services on Vahan (Hypothecation > Termination in the online services menu)",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Vahan पर वाहन सेवाएँ (ऑनलाइन सेवा मेनू में हाइपोथेकेशन > समाप्ति)",
+          "url": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "quote": "Hypothecation Addition Termination"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (Regional / Sub-Regional Transport Office)",
+        "textHi": "पंजीकरण प्राधिकारी (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.uk.gov.in/registration/",
+        "quote": "one has to apply to the Registering Authority within seven days of purchase"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Transport Department: vehicle services on Vahan",
+          "labelHi": "उत्तराखंड परिवहन विभाग: Vahan पर वाहन सेवाएँ",
+          "url": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "sourceUrl": "https://transport.uk.gov.in/service/vehicle-related-services/",
+          "quote": "can be availed online on the Vahan Service Portal. Applicant can apply online (24X7)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registering Authority (transport office)",
+          "labelHi": "पंजीकरण प्राधिकारी (परिवहन कार्यालय)",
+          "sourceUrl": "https://transport.uk.gov.in/registration/",
+          "quote": "one has to apply to the Registering Authority within seven days of purchase"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (Regional / Sub-Regional Transport Office)",
+        "textHi": "पंजीकरण प्राधिकारी (क्षेत्रीय / उप-क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.uk.gov.in/registration/",
+        "quote": "one has to apply to the Registering Authority within seven days of purchase"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, motorcycle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, मोटर साइकिल (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Motorcycle | 300.00 |"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, light motor vehicle / three wheeler, non transport (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, हल्का मोटर वाहन / तिपहिया, गैर-परिवहन (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Non Transport | 600.00 |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee if the certificate is a smart card in Form 23A (same in every state)",
+          "coversHi": "प्रमाणपत्र Form 23A में स्मार्ट कार्ड हो तो अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://transport.uk.gov.in/fees-structrure/",
+          "quote": "Additional fee of two hundred rupees shall be levied if the certificate of registration is a smart card type issued or renewed in Form 23A."
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Uttarakhand Jal Sansthan online water and sewer portal",
+          "labelHi": "उत्तराखंड जल संस्थान ऑनलाइन जल और सीवर पोर्टल",
+          "url": "https://uttarajal.uk.gov.in/",
+          "sourceUrl": "https://ujsbill.uk.gov.in/",
+          "quote": "पेयजल एवं सीवर संयोजन के ऑनलाईन आवेदन हेतु https://uttarajal.uk.gov.in जाएं।"
+        }
+      ],
+      "office": {
+        "text": "Uttarakhand Jal Sansthan",
+        "textHi": "उत्तराखंड जल संस्थान",
+        "sourceUrl": "https://ujsbill.uk.gov.in/",
+        "quote": "owned by the Uttarakhand Jal Sansthan"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "stamp duty on registration of a will",
+          "coversHi": "वसीयत के पंजीकरण पर स्टाम्प शुल्क",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/03/202503221356169495.pdf",
+          "quote": "No stamp fee required."
+        }
+      ]
+    }
+  }
+}

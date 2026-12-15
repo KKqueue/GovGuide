@@ -1,0 +1,1212 @@
+{
+  "stateCode": "PB",
+  "name": {
+    "en": "Punjab",
+    "hi": "पंजाब"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Home Affairs and Justice, Government of Punjab",
+        "textHi": "गृह एवं न्याय विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/01/Issuance-of-new-Arms-License-Individuals-1-1.pdf",
+        "quote": "Department of Home Affairs and Justice"
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Excise and Taxation Commissioner of the Division-cum-Collector, Excise and Taxation Department",
+        "textHi": "संभाग के उप आबकारी एवं कराधान आयुक्त-सह-कलेक्टर, आबकारी एवं कराधान विभाग",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Deputy Excise & Taxation Commissioner of the Division-cum-Collector Concerned"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 152 dated 05.02.2019), working days; Excise and Taxation list, items 'Bar License to Clubs', 'Beer Bar License', 'Hard Bar License'; first officer is the Deputy Excise and Taxation Commissioner of the Division-cum-Collector",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 152 दिनांक 05.02.2019), कार्य दिवस; आबकारी एवं कराधान सूची, मद 'Bar License to Clubs', 'Beer Bar License', 'Hard Bar License'; पहले अधिकारी संभाग के उप आबकारी एवं कराधान आयुक्त-सह-कलेक्टर हैं",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Hard Bar License 60 days"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Health and Family Welfare, Government of Punjab",
+        "textHi": "स्वास्थ्य एवं परिवार कल्याण विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-registration-of-Birth-Late-Entry-v-3.0.pdf",
+        "quote": "Department of Health and Family Welfare"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for delayed birth registration made 21 to 30 days after the event",
+          "coversHi": "घटना के 21 से 30 दिन बाद किए गए विलंबित जन्म पंजीकरण के लिए सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-registration-of-Birth-Late-Entry-v-3.0.pdf",
+          "quote": "Registration is between – 21 to 30 days (Rs 20)"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "government fee for delayed birth registration made 30 days to 1 year after the event",
+          "coversHi": "घटना के 30 दिन से 1 वर्ष बाद किए गए विलंबित जन्म पंजीकरण के लिए सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-registration-of-Birth-Late-Entry-v-3.0.pdf",
+          "quote": "30 days to 1 year (Rs 50)"
+        },
+        {
+          "amount": 125,
+          "unit": "INR",
+          "covers": "facilitation charge (service centre) for delayed registration",
+          "coversHi": "विलंबित पंजीकरण के लिए सुविधा शुल्क (सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-registration-of-Birth-Late-Entry-v-3.0.pdf",
+          "quote": "Facilitation Charges: Rs 125"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Director of Boilers, Punjab (Jalandhar), Department of Industries and Commerce",
+        "textHi": "बॉयलर निदेशक, पंजाब (जालंधर), उद्योग एवं वाणिज्य विभाग",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Director Boiler, Punjab, Jalandhar"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Commissioner of the Municipal Corporation (corporation cities) or Executive Officer of the Municipal Council (municipal towns); Sub Divisional Officer (Building) in PUDA / development authority areas",
+        "textHi": "नगर निगम के आयुक्त (निगम वाले शहर) या नगर परिषद के कार्यकारी अधिकारी (नगरपालिका कस्बे); PUDA / विकास प्राधिकरण क्षेत्रों में उप-मंडल अधिकारी (भवन)",
+        "sourceUrl": "https://rts.punjab.gov.in/en/table-new/",
+        "quote": "Commissioners of Municipal Corporations concerned in Corporation Cities and Executive Officer of the Municipal Council Concerned in Municipal Towns."
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste Certificate (General)",
+      "localNameHi": "जाति प्रमाणपत्र (सामान्य)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Social Justice, Empowerment and Minorities, Government of Punjab",
+        "textHi": "सामाजिक न्याय, अधिकारिता एवं अल्पसंख्यक विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf",
+        "quote": "Department of Social Justice & Empowerment and Minorities"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government fee",
+          "coversHi": "सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf",
+          "quote": "Govt. Fee NIL"
+        },
+        {
+          "amount": 65,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf",
+          "quote": "₹ 65"
+        }
+      ],
+      "timeLimit": {
+        "days": 17,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (19 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 19 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf",
+        "quote": "Connect Portal: Within 17 days"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Character Verification (Saanjh service)",
+      "localNameHi": "चरित्र सत्यापन (Saanjh सेवा)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Saanjh Kendra (Punjab Police)",
+          "labelHi": "Saanjh केंद्र (पंजाब पुलिस)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2023/10/Character-Verification.pdf",
+          "quote": "Details of 'Saanjh' Kendra :- Name of Centre"
+        }
+      ],
+      "office": {
+        "text": "Punjab Police, through the Saanjh Kendra of the district",
+        "textHi": "पंजाब पुलिस, ज़िले के Saanjh केंद्र के माध्यम से",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2023/10/Character-Verification.pdf",
+        "quote": "Details of 'Saanjh' Kendra :- Name of Centre"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "stipulated time printed on the Punjab Transparency and Accountability Act 2018 application form for Character Verification (Saanjh Kendra)",
+        "basisHi": "चरित्र सत्यापन (Saanjh केंद्र) के लिए पंजाब पारदर्शिता एवं जवाबदेही अधिनियम 2018 के आवेदन पत्र पर छपा निर्धारित समय",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2023/10/Character-Verification.pdf",
+        "quote": "Stipulated Time = 10 Days"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar Cooperative Societies (RCS), Department of Cooperation, Punjab",
+        "textHi": "रजिस्ट्रार सहकारी समितियाँ (RCS), सहकारिता विभाग, पंजाब",
+        "sourceUrl": "https://punjabcooperation.punjab.gov.in/en/downloads",
+        "quote": "Govt notification conferring the powers of the RCS to ARCS/DRCS/JRCS/Addl.RCS"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Health and Family Welfare, Government of Punjab",
+        "textHi": "स्वास्थ्य एवं परिवार कल्याण विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-Registration-of-Death-Late-Entry-v-3.0.pdf",
+        "quote": "Department of Health and Family Welfare"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for delayed death registration made 21 to 30 days after the event",
+          "coversHi": "घटना के 21 से 30 दिन बाद किए गए विलंबित मृत्यु पंजीकरण के लिए सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-Registration-of-Death-Late-Entry-v-3.0.pdf",
+          "quote": "Registration is between – 21 to 30 days (Rs 20)"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "government fee for delayed death registration made 30 days to 1 year after the event",
+          "coversHi": "घटना के 30 दिन से 1 वर्ष बाद किए गए विलंबित मृत्यु पंजीकरण के लिए सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-Registration-of-Death-Late-Entry-v-3.0.pdf",
+          "quote": "30 days to 1 year (Rs 50)"
+        },
+        {
+          "amount": 125,
+          "unit": "INR",
+          "covers": "facilitation charge (service centre) for delayed registration",
+          "coversHi": "विलंबित पंजीकरण के लिए सुविधा शुल्क (सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/05/Delayed-Registration-of-Death-Late-Entry-v-3.0.pdf",
+          "quote": "Facilitation Charges: Rs 125"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Punjab Residence Certificate",
+      "localNameHi": "पंजाब निवास प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Personnel, Government of Punjab",
+        "textHi": "कार्मिक विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf",
+        "quote": "Department of Personnel, Government of Punjab"
+      },
+      "fees": [
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "government fee",
+          "coversHi": "सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf",
+          "quote": "Govt. Fee ₹ 10"
+        },
+        {
+          "amount": 75,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf",
+          "quote": "₹ 75"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (17 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 17 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf",
+        "quote": "Connect Portal: Within 15 days"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Punjab page: New Driving Licence",
+          "labelHi": "Sarathi (Parivahan), पंजाब पृष्ठ: नया ड्राइविंग लाइसेंस",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=PB",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=PB",
+          "quote": "New Driving Licence"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Suwidha Centre or Licensing Authority (RTO or Sub Divisional Magistrate)",
+          "labelHi": "Suwidha केंद्र या लाइसेंसिंग प्राधिकारी (RTO या उप-मंडल मजिस्ट्रेट)",
+          "sourceUrl": "https://transport.punjab.gov.in/en/new-driving-licence/",
+          "quote": "Apply online from Sarathi or you can approach your nearest Suwidha Centre or Licensing Authority (RTO or Sub Divisional Magistrate)."
+        }
+      ],
+      "office": {
+        "text": "Licensing Authority (RTO or Sub Divisional Magistrate), Transport Department, Punjab",
+        "textHi": "लाइसेंसिंग प्राधिकारी (RTO या उप-मंडल मजिस्ट्रेट), परिवहन विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/en/new-driving-licence/",
+        "quote": "approach your nearest Suwidha Centre or Licensing Authority (RTO or Sub Divisional Magistrate)"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 5/7/2018-2GR/152 dated 05.02.2019), working days; item 'Issue of Driving License - Motor Car / Motor Cycle'; first officer is the Registering/Licensing Authority (RTA at district headquarters, SDM in a sub-division)",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 5/7/2018-2GR/152 दिनांक 05.02.2019), कार्य दिवस; मद 'Issue of Driving License - Motor Car / Motor Cycle'; पहले अधिकारी पंजीकरण/लाइसेंसिंग प्राधिकारी हैं (ज़िला मुख्यालय पर RTA, उप-मंडल में SDM)",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Issue of Driving License - 7 days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Punjab page: Services on DL (Renewal/Duplicate/AEDL/IDP/Others)",
+          "labelHi": "Sarathi (Parivahan), पंजाब पृष्ठ: DL पर सेवाएँ (नवीनीकरण / डुप्लिकेट / AEDL / IDP / अन्य)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=PB",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=PB",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Licensing Authority (RTO or Sub Divisional Magistrate), Transport Department, Punjab",
+        "textHi": "लाइसेंसिंग प्राधिकारी (RTO या उप-मंडल मजिस्ट्रेट), परिवहन विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/en/new-driving-licence/",
+        "quote": "approach your nearest Suwidha Centre or Licensing Authority (RTO or Sub Divisional Magistrate)"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 5/7/2018-2GR/152 dated 05.02.2019), working days; item 'Renewal of Driving License'; first officer is the Registering/Licensing Authority (RTA at district headquarters, SDM in a sub-division)",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 5/7/2018-2GR/152 दिनांक 05.02.2019), कार्य दिवस; मद 'Renewal of Driving License'; पहले अधिकारी पंजीकरण/लाइसेंसिंग प्राधिकारी हैं (ज़िला मुख्यालय पर RTA, उप-मंडल में SDM)",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Renewal of Driving License 7 days"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Licensing authority (Assistant Drug Controller) / Joint Commissioner Drug Administration, Food and Drug Administration, Department of Health and Family Welfare, Punjab",
+        "textHi": "लाइसेंसिंग प्राधिकारी (सहायक औषधि नियंत्रक) / संयुक्त आयुक्त औषधि प्रशासन, खाद्य एवं औषधि प्रशासन, स्वास्थ्य एवं परिवार कल्याण विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Licensing authority (Assistant Drug Controller)"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chief Electrical Inspector, Punjab: online licensing (contractor licence, supervisor certificate, wireman permit)",
+          "labelHi": "मुख्य विद्युत निरीक्षक, पंजाब: ऑनलाइन लाइसेंसिंग (ठेकेदार लाइसेंस, पर्यवेक्षक प्रमाणपत्र, वायरमैन परमिट)",
+          "url": "https://cei.punjab.gov.in/",
+          "sourceUrl": "https://cei.punjab.gov.in/",
+          "quote": "Apply for new/renewal of contractor license, supervisor certificate and wireman permit from the CEI online service portal."
+        }
+      ],
+      "office": {
+        "text": "Chief Electrical Inspector (Punjab Electrical Inspectorate), Patiala, Power Department",
+        "textHi": "मुख्य विद्युत निरीक्षक (पंजाब विद्युत निरीक्षणालय), पटियाला, विद्युत विभाग",
+        "sourceUrl": "https://cei.punjab.gov.in/",
+        "quote": "The office of Chief Electrical Inspector (Punjab Electrical Inspectorate) is under the administrative control of Principal Secretary to Govt. of Punjab (Power Department)"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non-Encumbrance Certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Revenue Department online services (Non-Encumbrance Certificate)",
+          "labelHi": "पंजाब राजस्व विभाग की ऑनलाइन सेवाएँ (भार-मुक्त प्रमाणपत्र)",
+          "url": "https://revenue.punjab.gov.in/?q=online-services-0",
+          "sourceUrl": "https://revenue.punjab.gov.in/?q=online-services-0",
+          "quote": "Non- Encumbrance Certificate"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (Sub Registrar office)",
+        "textHi": "राजस्व विभाग (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2020/05/Issuance-of-Non-%E2%80%93-Encumbrance-Certificate.pdf",
+        "quote": "Department of Revenue"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate",
+      "localNameHi": "आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-and-Asset-Certificate.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-and-Asset-Certificate.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Social Justice, Empowerment and Minorities, Government of Punjab",
+        "textHi": "सामाजिक न्याय, अधिकारिता एवं अल्पसंख्यक विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-and-Asset-Certificate.pdf",
+        "quote": "Department of Social Justice, Empowerment and Minorities,"
+      },
+      "fees": [
+        {
+          "amount": 55,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-and-Asset-Certificate.pdf",
+          "quote": "₹ 55"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (17 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 17 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-and-Asset-Certificate.pdf",
+        "quote": "Connect Portal: Within 15 days"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "eLabour Punjab: Registration of Factory Licence (Punjab Factories Rules, 1952)",
+          "labelHi": "eLabour Punjab: कारखाना लाइसेंस का पंजीकरण (पंजाब कारखाना नियम, 1952)",
+          "url": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/2",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/2",
+          "quote": "Registration of Factory Licence under The Punjab Factories Rules, 1952"
+        }
+      ],
+      "office": {
+        "text": "Department of Labour, Punjab (Factory Wing)",
+        "textHi": "श्रम विभाग, पंजाब (कारखाना शाखा)",
+        "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/2",
+        "quote": "DEPARTMENT OF LABOUR PUNJAB"
+      },
+      "fees": [
+        {
+          "amount": 450,
+          "unit": "INR",
+          "covers": "factory licence for one year, lowest slab (installed power up to 20 kW, up to 20 workers)",
+          "coversHi": "एक वर्ष के लिए कारखाना लाइसेंस, सबसे निचला स्लैब (स्थापित शक्ति 20 kW तक, 20 श्रमिक तक)",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/2",
+          "quote": "Upto 20 | 450 | 750 | 1500 | 3000 | 4500 | 7500 | 10,500"
+        },
+        {
+          "amount": 45000,
+          "unit": "INR",
+          "covers": "factory licence for one year, highest slab (installed power above 1000 kW, above 1000 workers)",
+          "coversHi": "एक वर्ष के लिए कारखाना लाइसेंस, सबसे ऊँचा स्लैब (स्थापित शक्ति 1000 kW से अधिक, 1000 श्रमिकों से अधिक)",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/2",
+          "quote": "Above 1000 | 6000 | 10,500 | 15,000 | 22,500 | 30,000 | 37,500 | 45,000"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "eLabour Punjab service page for factory registration and licence (Time Line 15 days); working days not stated",
+        "basisHi": "कारखाना पंजीकरण और लाइसेंस के लिए eLabour Punjab सेवा पृष्ठ (Time Line 15 दिन); कार्य दिवस नहीं बताए गए",
+        "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/2",
+        "quote": "Registration and Licence is granted within 15 days of time after receipt of complete application / documents."
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "office": {
+        "text": "Additional / Joint Commissioner (Municipal Corporations) or Executive Officer (Municipal Committees / Improvement Trusts), Department of Local Government",
+        "textHi": "अतिरिक्त / संयुक्त आयुक्त (नगर निगम) या कार्यकारी अधिकारी (नगर समितियाँ / सुधार न्यास), स्थानीय शासन विभाग",
+        "sourceUrl": "https://rts.punjab.gov.in/en/table-new/",
+        "quote": "Additional/ Joint Commissioner in case of Municipal Corporations & EO in case of Municipal Committees/ Improvement Trusts"
+      },
+      "timeLimit": {
+        "days": 32,
+        "basis": "Punjab Transparency and Accountability Commission (PBTRAC) notified services list, Local Government, 'Issue of NOC for Fire Safety', Notification No. 152 dated 05.02.2019, working days; first officer named in the list (appeal: Deputy Commissioner / SDM)",
+        "basisHi": "पंजाब पारदर्शिता एवं जवाबदेही आयोग (PBTRAC) की अधिसूचित सेवा सूची, स्थानीय शासन, 'Issue of NOC for Fire Safety', अधिसूचना सं. 152 दिनांक 05.02.2019, कार्य दिवस; सूची में नामित पहले अधिकारी (अपील: उपायुक्त / SDM)",
+        "sourceUrl": "https://rts.punjab.gov.in/en/table-new/",
+        "quote": "Issue of NOC for Fire Safety | 32"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "localNameHi": "आय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue, Rehabilitation and Disaster Management, Government of Punjab",
+        "textHi": "राजस्व, पुनर्वास एवं आपदा प्रबंधन विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf",
+        "quote": "Department of Revenue, Rehabilitation & Disaster Management"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government fee",
+          "coversHi": "सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf",
+          "quote": "Govt. Fee NIL"
+        },
+        {
+          "amount": 75,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf",
+          "quote": "₹ 75"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (17 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 17 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf",
+        "quote": "Connect Portal: Within 15 days"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi (Parivahan), Punjab page: Services on DL (Renewal/Duplicate/AEDL/IDP/Others)",
+          "labelHi": "Sarathi (Parivahan), पंजाब पृष्ठ: DL पर सेवाएँ (नवीनीकरण / डुप्लिकेट / AEDL / IDP / अन्य)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=PB",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=PB",
+          "quote": "Services on DL (Renewal/Duplicate/AEDL/IDP/Others)"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Office (RTO), Transport Department, Punjab; applicant must appear in person",
+        "textHi": "क्षेत्रीय परिवहन कार्यालय (RTO), परिवहन विभाग, पंजाब; आवेदक को स्वयं उपस्थित होना होगा",
+        "sourceUrl": "https://transport.punjab.gov.in/en/driving-licence-services/",
+        "quote": "such licence is issued only for Indian citizen and they are required to be presented in R.T.O. in person"
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Change of Land Use (CLU)",
+      "localNameHi": "भूमि उपयोग परिवर्तन (CLU)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "PUDA: Apply for Change of land use (Housing and Urban Development)",
+          "labelHi": "PUDA: भूमि उपयोग परिवर्तन के लिए आवेदन (आवास एवं शहरी विकास)",
+          "url": "https://puda.punjab.gov.in/?q=apply-change-land-use",
+          "sourceUrl": "https://puda.punjab.gov.in/?q=apply-change-land-use",
+          "quote": "Apply for Change of land use"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Registration of Documents (Easy Registry, NGDRS)",
+      "localNameHi": "दस्तावेज़ों का पंजीकरण (Easy Registry, NGDRS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Easy Registry (NGDRS 3.0), Department of Revenue Punjab",
+          "labelHi": "Easy Registry (NGDRS 3.0), राजस्व विभाग पंजाब",
+          "url": "https://easyregistry.punjab.gov.in/",
+          "sourceUrl": "https://easyregistry.punjab.gov.in/",
+          "quote": "Property Registration is now easy for Everyone"
+        }
+      ],
+      "office": {
+        "text": "Office of the Sub Registrar, Department of Revenue",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, राजस्व विभाग",
+        "sourceUrl": "https://revenue.punjab.gov.in/sites/default/files/faqngdrs.pdf",
+        "quote": "The following work is carried out at the office of the Sub Registrar as per the Registration"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Mineral Sale Management and Monitoring System (Water Resources Department, Mining and Geology): mining site application forms",
+          "labelHi": "Punjab Mineral Sale Management and Monitoring System (जल संसाधन विभाग, खनन एवं भूविज्ञान): खनन स्थल के आवेदन पत्र",
+          "url": "https://minesandgeology.punjab.gov.in/",
+          "sourceUrl": "https://minesandgeology.punjab.gov.in/",
+          "quote": "Application Form for Crusher Mining Sites"
+        }
+      ],
+      "office": {
+        "text": "Water Resources Department (Mining and Geology), Punjab",
+        "textHi": "जल संसाधन विभाग (खनन एवं भूविज्ञान), पंजाब",
+        "sourceUrl": "https://minesandgeology.punjab.gov.in/",
+        "quote": "Water Resources Department (Mining & Geology), Punjab."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Pollution Control Board: NOC / consent applications through the Invest Punjab portal",
+          "labelHi": "पंजाब प्रदूषण नियंत्रण बोर्ड: Invest Punjab पोर्टल के माध्यम से NOC / सहमति के आवेदन",
+          "url": "https://ppcb.punjab.gov.in/en/",
+          "sourceUrl": "https://ppcb.punjab.gov.in/en/",
+          "quote": "Before setting up of industry, NOC is required from PPCB"
+        }
+      ],
+      "office": {
+        "text": "Punjab Pollution Control Board, Vatavaran Bhawan, Nabha Road, Patiala",
+        "textHi": "पंजाब प्रदूषण नियंत्रण बोर्ड, वातावरण भवन, नाभा रोड, पटियाला",
+        "sourceUrl": "https://ppcb.punjab.gov.in/en/",
+        "quote": "Vatavaran Bhawan, Nabha Road, Patiala"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Caste Certificate BC/OBC",
+      "localNameHi": "जाति प्रमाणपत्र BC/OBC",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-OBCBC.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-OBCBC.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Social Justice, Empowerment and Minorities, Government of Punjab",
+        "textHi": "सामाजिक न्याय, अधिकारिता एवं अल्पसंख्यक विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-OBCBC.pdf",
+        "quote": "Department of Social Justice & Empowerment and Minorities"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government fee",
+          "coversHi": "सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-OBCBC.pdf",
+          "quote": "Govt. Fee (ਸਰਕਾਰੀ NIL"
+        },
+        {
+          "amount": 65,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-OBCBC.pdf",
+          "quote": "₹ 65"
+        }
+      ],
+      "timeLimit": {
+        "days": 17,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (19 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 19 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-OBCBC.pdf",
+        "quote": "Connect Portal: Within 17 days"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Commissioner of the Municipal Corporation (corporation cities) or Executive Officer of the Municipal Council (municipal towns)",
+        "textHi": "नगर निगम के आयुक्त (निगम वाले शहर) या नगर परिषद के कार्यकारी अधिकारी (नगरपालिका कस्बे)",
+        "sourceUrl": "https://rts.punjab.gov.in/en/table-new/",
+        "quote": "Commissioners of Municipal Corporations concerned in Corporation Cities and Executive Officer of the Municipal Council Concerned in Municipal Towns."
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Department of Agriculture: Online Services, Pesticide licences (district level and state HQ level)",
+          "labelHi": "पंजाब कृषि विभाग: ऑनलाइन सेवाएँ, कीटनाशक लाइसेंस (ज़िला स्तर और राज्य मुख्यालय स्तर)",
+          "url": "https://agri.punjab.gov.in/online_services/",
+          "sourceUrl": "https://agri.punjab.gov.in/online_services/",
+          "quote": "Pesticide Sales/Stocks/Distribution And Commercial Pest Control License At District Level"
+        }
+      ]
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Police Clearance Certificate (for Visa)",
+      "localNameHi": "पुलिस क्लीयरेंस प्रमाणपत्र (वीज़ा के लिए)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Saanjh Kendra (Punjab Police)",
+          "labelHi": "Saanjh केंद्र (पंजाब पुलिस)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2023/10/Police-Clearance-Certificate-For-Visa.pdf",
+          "quote": "Details of 'Saanjh' Kendra :- Name of Centre"
+        }
+      ],
+      "office": {
+        "text": "Punjab Police, through the Saanjh Kendra of the district",
+        "textHi": "पंजाब पुलिस, ज़िले के Saanjh केंद्र के माध्यम से",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2023/10/Police-Clearance-Certificate-For-Visa.pdf",
+        "quote": "Details of 'Saanjh' Kendra :- Name of Centre"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "stipulated time printed on the Punjab Transparency and Accountability Act 2018 application form for Police Clearance Certificate (for Visa)",
+        "basisHi": "पुलिस क्लीयरेंस प्रमाणपत्र (वीज़ा के लिए) के लिए पंजाब पारदर्शिता एवं जवाबदेही अधिनियम 2018 के आवेदन पत्र पर छपा निर्धारित समय",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2023/10/Police-Clearance-Certificate-For-Visa.pdf",
+        "quote": "Stipulated Time = 10 Days"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Easy Registry (NGDRS 3.0), Department of Revenue Punjab",
+          "labelHi": "Easy Registry (NGDRS 3.0), राजस्व विभाग पंजाब",
+          "url": "https://easyregistry.punjab.gov.in/",
+          "sourceUrl": "https://easyregistry.punjab.gov.in/",
+          "quote": "Property Registration is now easy for Everyone"
+        }
+      ],
+      "office": {
+        "text": "Office of the Sub Registrar, Department of Revenue",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, राजस्व विभाग",
+        "sourceUrl": "https://revenue.punjab.gov.in/sites/default/files/faqngdrs.pdf",
+        "quote": "The following work is carried out at the office of the Sub Registrar as per the Registration"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab State Development Tax (professional tax) portal: Registration",
+          "labelHi": "पंजाब राज्य विकास कर (व्यवसाय कर) पोर्टल: पंजीकरण",
+          "url": "https://psdt.punjab.gov.in/",
+          "sourceUrl": "https://psdt.punjab.gov.in/",
+          "quote": "Punjab State Development Tax Portal"
+        }
+      ],
+      "office": {
+        "text": "Excise and Taxation Department, Government of Punjab",
+        "textHi": "आबकारी एवं कराधान विभाग, पंजाब सरकार",
+        "sourceUrl": "https://excise.punjab.gov.in/Portal_New_Default.aspx",
+        "quote": "Excise & Taxation Department, Government of Punjab"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 152 dated 05.02.2019), Excise and Taxation, 'Registration and renewal for professional Tax', working days; the PSDT portal dashboard also shows 'One day'",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 152 दिनांक 05.02.2019), आबकारी एवं कराधान, 'Registration and renewal for professional Tax', कार्य दिवस; PSDT पोर्टल डैशबोर्ड पर भी 'One day' दिखाया गया है",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Registration and renewal for professional Tax 1 Day"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Mutation (Intkal) of land",
+      "localNameHi": "भूमि का नामांतरण (इंतकाल)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Easy Jamabandi (Department of Revenue, Punjab)",
+          "labelHi": "Easy Jamabandi (राजस्व विभाग, पंजाब)",
+          "url": "https://easyjamabandi.punjab.gov.in/",
+          "sourceUrl": "https://easyjamabandi.punjab.gov.in/",
+          "quote": "KEY REVENUE SERVICES GO FULLY ONLINE!"
+        }
+      ]
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Transport, Punjab (authorises pollution checking centres)",
+        "textHi": "परिवहन विभाग, पंजाब (प्रदूषण जाँच केंद्रों को अधिकृत करता है)",
+        "sourceUrl": "https://transport.punjab.gov.in/en/puc/",
+        "quote": "Requirements to Apply for New Pollution Checking Center"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "National Food Security Portal page for Punjab (links to Punjab Ration Card Management System)",
+          "labelHi": "पंजाब के लिए राष्ट्रीय खाद्य सुरक्षा पोर्टल पृष्ठ (पंजाब राशन कार्ड प्रबंधन प्रणाली से जोड़ता है)",
+          "url": "https://nfsa.gov.in/State/PB",
+          "sourceUrl": "https://nfsa.gov.in/State/PB",
+          "quote": "Don't have Ration Card in Punjab? Apply here online."
+        }
+      ],
+      "office": {
+        "text": "Department of Food, Civil Supplies and Consumer Affairs, Punjab",
+        "textHi": "खाद्य, नागरिक आपूर्ति एवं उपभोक्ता मामले विभाग, पंजाब",
+        "sourceUrl": "https://nfsa.gov.in/State/PB",
+        "quote": "Department of Food, Civil Supplies and Consumer Affairs Punjab"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Transport Department: Transfer of Ownership (Sale, Auction, Succession, Theft), on Vahan",
+          "labelHi": "पंजाब परिवहन विभाग: स्वामित्व हस्तांतरण (बिक्री, नीलामी, उत्तराधिकार, चोरी), Vahan पर",
+          "url": "https://transport.punjab.gov.in/en/",
+          "sourceUrl": "https://transport.punjab.gov.in/en/",
+          "quote": "Transfer of Ownership (Sale, Auction, Succession, Theft)"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (RTA at district headquarters, SDM in a sub-division), Transport Department, Punjab",
+        "textHi": "पंजीकरण प्राधिकारी (ज़िला मुख्यालय पर RTA, उप-मंडल में SDM), परिवहन विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Registering Authority(RTA in case of District HQ and SDM in case of Sub-Division)"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 5/7/2018-2GR/152 dated 05.02.2019), working days; item 'Transfer of Vehicle (if the place of registration is the same place)'; first officer is the Registering Authority",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 5/7/2018-2GR/152 दिनांक 05.02.2019), कार्य दिवस; मद 'Transfer of Vehicle (if the place of registration is the same place)'; पहले अधिकारी पंजीकरण प्राधिकारी हैं",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Transfer of Vehicle (if the place of registration is the same place) 7 days"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Real Estate Regulatory Authority (RERA) Punjab: Project Registration",
+          "labelHi": "रियल एस्टेट नियामक प्राधिकरण (RERA) पंजाब: परियोजना पंजीकरण",
+          "url": "https://rera.punjab.gov.in/",
+          "sourceUrl": "https://rera.punjab.gov.in/",
+          "quote": "Project Registration"
+        }
+      ],
+      "office": {
+        "text": "Real Estate Regulatory Authority (RERA), Punjab",
+        "textHi": "रियल एस्टेट नियामक प्राधिकरण (RERA), पंजाब",
+        "sourceUrl": "https://rera.punjab.gov.in/",
+        "quote": "REAL ESTATE REGULATORY AUTHORITY PUNJAB"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Caste Certificate SC",
+      "localNameHi": "जाति प्रमाणपत्र SC",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Social Justice, Empowerment and Minorities, Government of Punjab",
+        "textHi": "सामाजिक न्याय, अधिकारिता एवं अल्पसंख्यक विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf",
+        "quote": "Department of Social Justice & Empowerment and Minorities"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government fee",
+          "coversHi": "सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf",
+          "quote": "Govt. Fee (ਸਰਕਾਰੀ NIL"
+        },
+        {
+          "amount": 65,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf",
+          "quote": "₹ 65"
+        }
+      ],
+      "timeLimit": {
+        "days": 17,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (19 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 19 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf",
+        "quote": "Connect Portal: Within 17 days"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Department of Agriculture: Online Services, Seeds licence (district level and state HQ level)",
+          "labelHi": "पंजाब कृषि विभाग: ऑनलाइन सेवाएँ, बीज लाइसेंस (ज़िला स्तर और राज्य मुख्यालय स्तर)",
+          "url": "https://agri.punjab.gov.in/online_services/",
+          "sourceUrl": "https://agri.punjab.gov.in/online_services/",
+          "quote": "Seeds License At District Level"
+        }
+      ]
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Identity Card",
+      "localNameHi": "वरिष्ठ नागरिक पहचान पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Connect Punjab portal (Government of Punjab)",
+          "labelHi": "Connect Punjab पोर्टल (पंजाब सरकार)",
+          "url": "https://connect.punjab.gov.in/",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Senior-Citizen-ID-Card.pdf",
+          "quote": "Apply via Connect Portal ( connect.punjab.gov.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Kendra (Government of Punjab citizen service centre)",
+          "labelHi": "Sewa Kendra (पंजाब सरकार का नागरिक सेवा केंद्र)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Senior-Citizen-ID-Card.pdf",
+          "quote": "Visit Sewa Kendra"
+        }
+      ],
+      "office": {
+        "text": "Department of Social Security and Women & Child Development, Government of Punjab",
+        "textHi": "सामाजिक सुरक्षा एवं महिला और बाल विकास विभाग, पंजाब सरकार",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Senior-Citizen-ID-Card.pdf",
+        "quote": "Department of Social Security and Women & Child Development"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "government fee",
+          "coversHi": "सरकारी शुल्क",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Senior-Citizen-ID-Card.pdf",
+          "quote": "Govt. Fee NIL"
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "facilitation fee (service charge, Sewa Kendra)",
+          "coversHi": "सुविधा शुल्क (सेवा शुल्क, Sewa Kendra)",
+          "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Senior-Citizen-ID-Card.pdf",
+          "quote": "₹ 20"
+        }
+      ],
+      "timeLimit": {
+        "days": 9,
+        "basis": "Connect Portal limit on the department's Sewa Kendra service sheet (11 days if applied at a Sewa Kendra)",
+        "basisHi": "विभाग की Sewa Kendra सेवा शीट पर Connect Portal की सीमा (Sewa Kendra पर आवेदन करने पर 11 दिन)",
+        "sourceUrl": "https://punjab.gov.in/wp-content/uploads/2025/09/Senior-Citizen-ID-Card.pdf",
+        "quote": "Connect Portal: Within 9 days"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "eLabour Punjab: Registration of Shop and Commercial Establishments (Punjab Shops and Commercial Establishments Act, 1958)",
+          "labelHi": "eLabour Punjab: दुकान और वाणिज्यिक प्रतिष्ठान का पंजीकरण (पंजाब दुकान एवं वाणिज्यिक प्रतिष्ठान अधिनियम, 1958)",
+          "url": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/5",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/5",
+          "quote": "Registration of Shop and Commercial Establishments under The Punjab Shops and Comm. Estab. Act, 1958"
+        }
+      ],
+      "office": {
+        "text": "Department of Labour, Punjab (Labour Inspector level registration under the 1958 Act)",
+        "textHi": "श्रम विभाग, पंजाब (1958 अधिनियम के तहत श्रम निरीक्षक स्तर पर पंजीकरण)",
+        "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/5",
+        "quote": "DEPARTMENT OF LABOUR PUNJAB"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration of shop or commercial establishment (no fee)",
+          "coversHi": "दुकान या वाणिज्यिक प्रतिष्ठान का पंजीकरण (कोई शुल्क नहीं)",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/5",
+          "quote": "No fee is chargeable to get the shops/commercial establishments registered."
+        }
+      ]
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Firms and Societies, Punjab, Chandigarh (headquarters level); General Manager, District Industries Centre (district level)",
+        "textHi": "फर्म एवं सोसायटी रजिस्ट्रार, पंजाब, चंडीगढ़ (मुख्यालय स्तर); महाप्रबंधक, ज़िला उद्योग केंद्र (ज़िला स्तर)",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Registrar Firms & Societies , Punjab, Chandigarh"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "localName": "e-Stamping / Stamp Duty",
+      "localNameHi": "ई-स्टाम्पिंग / स्टाम्प शुल्क",
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Revenue, Rehabilitation and Disaster Management, Government of Punjab",
+        "textHi": "राजस्व, पुनर्वास एवं आपदा प्रबंधन विभाग, पंजाब सरकार",
+        "sourceUrl": "https://revenue.punjab.gov.in/",
+        "quote": "Department of Revenue,Rehabilitation and Disaster Management"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Superintendent of the Municipal Committee or Municipal Corporation concerned",
+        "textHi": "संबंधित नगर समिति या नगर निगम के अधीक्षक",
+        "sourceUrl": "https://rts.punjab.gov.in/en/table-new/",
+        "quote": "Superintendent of the Municipal Committees or Municipal Corporations concerned."
+      },
+      "timeLimit": {
+        "days": 14,
+        "basis": "Punjab Transparency and Accountability Commission (PBTRAC) notified services list, Local Government, 'Issuance/ Renewal of Trade License by Municipal Committees and Municipal Corporations', Notification No. 152 dated 05.02.2019, working days; designated officer is the Superintendent of the Municipal Committee or Corporation (appeal: Deputy Commissioner / SDM)",
+        "basisHi": "पंजाब पारदर्शिता एवं जवाबदेही आयोग (PBTRAC) की अधिसूचित सेवा सूची, स्थानीय शासन, 'Issuance/ Renewal of Trade License by Municipal Committees and Municipal Corporations', अधिसूचना सं. 152 दिनांक 05.02.2019, कार्य दिवस; निर्दिष्ट अधिकारी नगर समिति या निगम के अधीक्षक हैं (अपील: उपायुक्त / SDM)",
+        "sourceUrl": "https://rts.punjab.gov.in/en/table-new/",
+        "quote": "Issuance/ Renewal of Trade License by Municipal Committees and Municipal Corporations | 14"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "eLabour Punjab: Registration of Trade Union (Trade Unions Act, 1926)",
+          "labelHi": "eLabour Punjab: ट्रेड यूनियन का पंजीकरण (ट्रेड यूनियन अधिनियम, 1926)",
+          "url": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/7",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/7",
+          "quote": "Registration of Trade Union under The Trade Union Act, 1926"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Trade Unions, Department of Labour, Punjab",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार, श्रम विभाग, पंजाब",
+        "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/7",
+        "quote": "before the Registrar of Trade Unions and shall be accompanied by a copy of Rules of the trade union"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "one-time registration fee for a trade union",
+          "coversHi": "ट्रेड यूनियन के लिए एकमुश्त पंजीकरण शुल्क",
+          "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/7",
+          "quote": "One Time Registration Fees | 100/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 90,
+        "basis": "eLabour Punjab service page for trade union registration (RTS Time Line 90 days); working days not stated",
+        "basisHi": "ट्रेड यूनियन पंजीकरण के लिए eLabour Punjab सेवा पृष्ठ (RTS Time Line 90 दिन); कार्य दिवस नहीं बताए गए",
+        "sourceUrl": "https://pblabour.gov.in/eLabour/LicenceDescriptions/Details/7",
+        "quote": "Time Line (RTS Time Line) 90 days"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Transport Department: Apply For Fitness Renewal (Vahan)",
+          "labelHi": "पंजाब परिवहन विभाग: फिटनेस नवीनीकरण के लिए आवेदन (Vahan)",
+          "url": "https://transport.punjab.gov.in/en/",
+          "sourceUrl": "https://transport.punjab.gov.in/en/",
+          "quote": "Apply For Fitness Renewal"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspector (testing), Transport Department, Punjab",
+        "textHi": "मोटर वाहन निरीक्षक (परीक्षण), परिवहन विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Motor Vehicle Inspector"
+      },
+      "fees": [
+        {
+          "amount": 820,
+          "unit": "INR",
+          "covers": "inspection and fitness certificate, light commercial (transport) vehicle",
+          "coversHi": "निरीक्षण और फिटनेस प्रमाणपत्र, हल्का वाणिज्यिक (परिवहन) वाहन",
+          "sourceUrl": "https://transport.punjab.gov.in/en/fees-taxes/",
+          "quote": "Inspection and Fitness Certificate of Transport Vehicle i) Light commercial Vehicle Rs.820/-"
+        },
+        {
+          "amount": 1020,
+          "unit": "INR",
+          "covers": "inspection and fitness certificate, heavy commercial (transport) vehicle",
+          "coversHi": "निरीक्षण और फिटनेस प्रमाणपत्र, भारी वाणिज्यिक (परिवहन) वाहन",
+          "sourceUrl": "https://transport.punjab.gov.in/en/fees-taxes/",
+          "quote": "ii) Heavy commercial Vehicle Rs.1020/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 9,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 5/7/2018-2GR/152 dated 05.02.2019), working days; items 'Issuance of Fitness Certificate for Commercial Vehicle' (heavy, medium, three-wheeler/LMV); first officer is the Motor Vehicle Inspector or Licensing Authority",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 5/7/2018-2GR/152 दिनांक 05.02.2019), कार्य दिवस; मद 'Issuance of Fitness Certificate for Commercial Vehicle' (भारी, मध्यम, तिपहिया/LMV); पहले अधिकारी मोटर वाहन निरीक्षक या लाइसेंसिंग प्राधिकारी हैं",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Issuance of Fitness 9 days"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Transport Department: Hypothecation (Addition, Continuation, Termination), on Vahan",
+          "labelHi": "पंजाब परिवहन विभाग: हाइपोथेकेशन (जोड़ना, जारी रखना, समाप्त करना), Vahan पर",
+          "url": "https://transport.punjab.gov.in/en/",
+          "sourceUrl": "https://transport.punjab.gov.in/en/",
+          "quote": "Hypothecation (Addition, Continuation, Termination)"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (RTA at district headquarters, SDM in a sub-division), Transport Department, Punjab",
+        "textHi": "पंजीकरण प्राधिकारी (ज़िला मुख्यालय पर RTA, उप-मंडल में SDM), परिवहन विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Registering Authority(RTA in case of District HQ and SDM in case of Sub-Division)"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 5/7/2018-2GR/152 dated 05.02.2019), working days; item 'Addition / Deletion of Hire Purchase Entry'; first officer is the Registering Authority",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 5/7/2018-2GR/152 दिनांक 05.02.2019), कार्य दिवस; मद 'Addition / Deletion of Hire Purchase Entry'; पहले अधिकारी पंजीकरण प्राधिकारी हैं",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Addition / Deletion of Hire Purchase Entry 3 days"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Punjab Transport Department: New Registration at Dealer Point (Vahan)",
+          "labelHi": "पंजाब परिवहन विभाग: डीलर पॉइंट पर नया पंजीकरण (Vahan)",
+          "url": "https://transport.punjab.gov.in/en/registration-certificate/",
+          "sourceUrl": "https://transport.punjab.gov.in/en/registration-certificate/",
+          "quote": "Most new vehicles are registered directly at the dealership via the VAHAN system."
+        }
+      ],
+      "office": {
+        "text": "Local RTO / registering authority, Transport Department, Punjab",
+        "textHi": "स्थानीय RTO / पंजीकरण प्राधिकारी, परिवहन विभाग, पंजाब",
+        "sourceUrl": "https://transport.punjab.gov.in/en/registration-certificate/",
+        "quote": "approved by local RTO/Authority for assigning Number for vehicle"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate, non-transport two-wheeler (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, गैर-परिवहन दोपहिया (हर राज्य में समान)",
+          "sourceUrl": "https://transport.punjab.gov.in/en/fees-taxes/",
+          "quote": "Non-Transport Vehicle i) Two Wheeler Rs.300/-"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate, non-transport four-wheeler (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, गैर-परिवहन चौपहिया (हर राज्य में समान)",
+          "sourceUrl": "https://transport.punjab.gov.in/en/fees-taxes/",
+          "quote": "ii) Four Wheeler Rs.600/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Punjab Transparency and Accountability in Delivery of Public Service Act, 2018, notified services list (Notification No. 5/7/2018-2GR/152 dated 05.02.2019), working days; item 'Registration Certificate of Vehicles (Non Transport)'; first officer is the Registering Authority (RTA of the district)",
+        "basisHi": "पंजाब लोक सेवा प्रदान करने में पारदर्शिता एवं जवाबदेही अधिनियम, 2018, अधिसूचित सेवा सूची (अधिसूचना सं. 5/7/2018-2GR/152 दिनांक 05.02.2019), कार्य दिवस; मद 'Registration Certificate of Vehicles (Non Transport)'; पहले अधिकारी पंजीकरण प्राधिकारी हैं (ज़िले के RTA)",
+        "sourceUrl": "https://transport.punjab.gov.in/documents/10/ThePunjabTransparencyandAccountabilityinDeliveryofPublicServiceNotification.pdf",
+        "quote": "Registration Certificate of Vehicles (Non Transport) 21 days"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Easy Registry (NGDRS 3.0), Department of Revenue Punjab",
+          "labelHi": "Easy Registry (NGDRS 3.0), राजस्व विभाग पंजाब",
+          "url": "https://easyregistry.punjab.gov.in/",
+          "sourceUrl": "https://easyregistry.punjab.gov.in/",
+          "quote": "Property Registration is now easy for Everyone"
+        }
+      ],
+      "office": {
+        "text": "Office of the Sub Registrar, Department of Revenue",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, राजस्व विभाग",
+        "sourceUrl": "https://revenue.punjab.gov.in/sites/default/files/faqngdrs.pdf",
+        "quote": "The following work is carried out at the office of the Sub Registrar as per the Registration"
+      }
+    }
+  }
+}

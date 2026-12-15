@@ -1,0 +1,1504 @@
+{
+  "stateCode": "CG",
+  "name": {
+    "en": "Chhattisgarh",
+    "hi": "छत्तीसगढ़"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arms Licence Online (Ministry of Home Affairs, national portal)",
+          "labelHi": "Arms Licence Online (गृह मंत्रालय, राष्ट्रीय पोर्टल)",
+          "url": "https://ndal-alis.gov.in/armslicence/contactUs",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/contactUs",
+          "quote": "ARMS LICENCE ONLINE"
+        }
+      ],
+      "office": {
+        "text": "Home Department, Mantralaya, Nava Raipur (state nodal office for arms licences); licences are issued by the district authority",
+        "textHi": "गृह विभाग, मंत्रालय, नवा रायपुर (शस्त्र लाइसेंस के लिए राज्य का नोडल कार्यालय); लाइसेंस ज़िला प्राधिकारी जारी करते हैं",
+        "sourceUrl": "https://ndal-alis.gov.in/armslicence/contactUs",
+        "quote": "Home Department, Mantralaya, Mahanadi Bhawan Room No. AD-3/23, Nava Raipur, Atal Nagar, Chhattisgarh- 492002"
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Excise services (listed under 'Commercial Tax Department')",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - आबकारी सेवाएँ ('वाणिज्यिक कर विभाग' के अंतर्गत सूचीबद्ध)",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-5",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-5",
+          "quote": "New/Renewal of Hotel Bar License | Commercial Tax Department | LICENSES, PERMITS AND REGULATORY SERVICES | 20 Day"
+        }
+      ],
+      "office": {
+        "text": "State Excise (listed on Sewa Setu under 'Commercial Tax Department'), Excise Commissioner",
+        "textHi": "राज्य आबकारी (Sewa Setu पर 'वाणिज्यिक कर विभाग' के अंतर्गत सूचीबद्ध), आबकारी आयुक्त",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-5",
+        "quote": "New/Renewal of Hotel Bar License | Commercial Tax Department | LICENSES, PERMITS AND REGULATORY SERVICES | 20 Day"
+      },
+      "timeLimit": {
+        "days": 20,
+        "basis": "hotel bar or restaurant bar licence, new or renewal (a commercial club licence has 35 days); Sewa Setu list of Chhattisgarh Lok Seva Guarantee services, undated",
+        "basisHi": "होटल बार या रेस्तराँ बार लाइसेंस, नया या नवीनीकरण (वाणिज्यिक क्लब लाइसेंस के लिए 35 दिन); Sewa Setu की छत्तीसगढ़ लोक सेवा गारंटी सेवाओं की सूची, बिना तारीख",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-5",
+        "quote": "New/Renewal of Hotel Bar License | Commercial Tax Department | LICENSES, PERMITS AND REGULATORY SERVICES | 20 Day"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Birth Registration & Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - जन्म पंजीकरण और प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=1&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=1&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=1&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Planning, Economics and Statistics Department",
+        "textHi": "योजना, अर्थ एवं सांख्यिकी विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=1&lang=en",
+        "quote": "Birth Registration & Certificate Planning, Economics and Statistics Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=1&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Boiler Inspectorate, Department of Commerce & Industries, Government of Chhattisgarh",
+        "textHi": "बॉयलर निरीक्षणालय, वाणिज्य एवं उद्योग विभाग, छत्तीसगढ़ सरकार",
+        "sourceUrl": "https://invest.cg.gov.in/boiler-knowledge-management",
+        "quote": "Boiler Inspectorate Dept of C&I, Govt. of CG"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Urban Administration and Development Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - नगरीय प्रशासन एवं विकास विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+          "quote": "Building Permission | Urban Administration and Development Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 30 Day"
+        }
+      ],
+      "office": {
+        "text": "Urban Administration and Development Department (urban local bodies)",
+        "textHi": "नगरीय प्रशासन एवं विकास विभाग (शहरी स्थानीय निकाय)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+        "quote": "Building Permission | Urban Administration and Development Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 30 Day"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Urban Administration and Development Department); the Housing and Environment Department list also shows 30 for 'Building Permission'",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (नगरीय प्रशासन एवं विकास विभाग); आवास एवं पर्यावरण विभाग की सूची में भी 'Building Permission' के लिए 30 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+        "quote": "Building Permission | Urban Administration and Development Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 30 Day"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - SC/ST Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - SC/ST प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu - OBC Certificate",
+          "labelHi": "Sewa Setu - OBC प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+        "quote": "SC/ST Certificate Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 22,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+        "quote": "Time Limit 22 Days"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu service list - Police Verification Certificate (character certificate request)",
+          "labelHi": "Sewa Setu सेवा सूची - पुलिस सत्यापन प्रमाणपत्र (चरित्र प्रमाणपत्र का अनुरोध)",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "quote": "Police Verification Certificate (PVC) - (Character Certificate Request & Employee verification ) | Home Department | PERSONAL IDENTITY AND CERTIFICATES"
+        }
+      ],
+      "office": {
+        "text": "Home Department (Police)",
+        "textHi": "गृह विभाग (पुलिस)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Police Verification Certificate (PVC) - (Character Certificate Request & Employee verification ) | Home Department | PERSONAL IDENTITY AND CERTIFICATES"
+      }
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Home Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - गृह विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-2",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-2",
+          "quote": "Cinema license under the Cinematography Act | Home Department | LICENSES, PERMITS AND REGULATORY SERVICES | 75 Day"
+        }
+      ],
+      "office": {
+        "text": "Home Department, Government of Chhattisgarh (District Collector)",
+        "textHi": "गृह विभाग, छत्तीसगढ़ सरकार (ज़िला कलेक्टर)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-2",
+        "quote": "Cinema license under the Cinematography Act | Home Department | LICENSES, PERMITS AND REGULATORY SERVICES | 75 Day"
+      },
+      "timeLimit": {
+        "days": 75,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Home Department)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (गृह विभाग)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-2",
+        "quote": "Cinema license under the Cinematography Act | Home Department | LICENSES, PERMITS AND REGULATORY SERVICES | 75 Day"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Co-operation services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - सहकारिता सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-15",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-15",
+          "quote": "Registration of Cooperative Societies | Co-operation | BUSINESS, INDUSTRY AND COMMERCIAL SERVICES | 45 Day"
+        }
+      ],
+      "office": {
+        "text": "Registrar, Co-operative Societies, Cooperation Department, Chhattisgarh",
+        "textHi": "रजिस्ट्रार, सहकारी समितियाँ, सहकारिता विभाग, छत्तीसगढ़",
+        "sourceUrl": "https://coop.cg.gov.in/en/introduction",
+        "quote": "Under the Chhattisgarh Cooperative Societies Act, 1960, the Cooperation Department, as the regulatory authority, is responsible for the registration of cooperative societies"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Co-operation)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (सहकारिता)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-15",
+        "quote": "Registration of Cooperative Societies | Co-operation | BUSINESS, INDUSTRY AND COMMERCIAL SERVICES | 45 Day"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Death Registration & Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - मृत्यु पंजीकरण और प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=2&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=2&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=2&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Planning, Economics and Statistics Department",
+        "textHi": "योजना, अर्थ एवं सांख्यिकी विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=2&lang=en",
+        "quote": "Death Registration & Certificate Planning, Economics and Statistics Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=2&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Domicile Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - अधिवास प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=7&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=7&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=7&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=7&lang=en",
+        "quote": "Domicile Certificate Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=7&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=7&lang=en",
+        "quote": "Time Limit 7 Days"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Apply for Driving Licence | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 21 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Apply for Driving Licence | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 21 Day"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state; set by central rules)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान; केंद्रीय नियमों से तय)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test, for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग योग्यता परीक्षा, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence issue, per class of vehicle, needed before a permanent licence (same in every state)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रति वाहन श्रेणी, स्थायी लाइसेंस से पहले ज़रूरी (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test fee (same in every state)",
+          "coversHi": "लर्नर लाइसेंस परीक्षा शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Apply for DL Renewal | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 21 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Apply for DL Renewal | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 21 Day"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of a driving licence (same in every state; set by central rules)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान; केंद्रीय नियमों से तय)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period, plus Rs 1,000 for each year or part of a year of delay (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण के लिए आवेदन, साथ में देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1,000 (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Transport Department)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (परिवहन विभाग)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Apply for DL Renewal | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 21 Day"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Health Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - स्वास्थ्य विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-17",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-17",
+          "quote": "Licence for Sale and Storage of Medicines | Health and Family Welfare and Medical Education Department | LICENSES, PERMITS AND REGULATORY SERVICES | 60 Day"
+        }
+      ],
+      "office": {
+        "text": "Food and Drug Administration, Health and Family Welfare Department, Chhattisgarh",
+        "textHi": "खाद्य एवं औषधि प्रशासन, स्वास्थ्य एवं परिवार कल्याण विभाग, छत्तीसगढ़",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-17",
+        "quote": "Licence for Sale and Storage of Medicines | Health and Family Welfare and Medical Education Department | LICENSES, PERMITS AND REGULATORY SERVICES | 60 Day"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Health and Family Welfare); sale and storage of medicines. Licence to manufacture medicines also shows 60",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (स्वास्थ्य एवं परिवार कल्याण); दवाओं की बिक्री और भंडारण। दवा निर्माण के लाइसेंस में भी 60 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-17",
+        "quote": "Licence for Sale and Storage of Medicines | Health and Family Welfare and Medical Education Department | LICENSES, PERMITS AND REGULATORY SERVICES | 60 Day"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Energy Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - ऊर्जा विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-13",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-13",
+          "quote": "Issuance of New \"A\" Class Electrical Contractor License | Energy Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+        }
+      ],
+      "office": {
+        "text": "Energy Department - Chief Electrical Inspectorate / Electrical Safety (Chhattisgarh)",
+        "textHi": "ऊर्जा विभाग - मुख्य विद्युत निरीक्षणालय / विद्युत सुरक्षा (छत्तीसगढ़)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-13",
+        "quote": "Issuance of New \"A\" Class Electrical Contractor License | Energy Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Energy Department); new 'A' class and new 'B' class contractor licences both show 30",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (ऊर्जा विभाग); नए 'A' श्रेणी और नए 'B' श्रेणी ठेकेदार लाइसेंस दोनों में 30 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-13",
+        "quote": "Issuance of New \"A\" Class Electrical Contractor License | Energy Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu service list - new LT connection",
+          "labelHi": "Sewa Setu सेवा सूची - नया LT कनेक्शन",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "quote": "urban areas (up to 10 kW load) where line extension is not required | Energy Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 7 Day"
+        }
+      ],
+      "office": {
+        "text": "Energy Department, Chhattisgarh (connections are given by the state power company, CSPDCL)",
+        "textHi": "ऊर्जा विभाग, छत्तीसगढ़ (कनेक्शन राज्य बिजली कंपनी CSPDCL देती है)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "urban areas (up to 10 kW load) where line extension is not required | Energy Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 7 Day"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu service list - Registration for Job-Seekers",
+          "labelHi": "Sewa Setu सेवा सूची - नौकरी चाहने वालों का पंजीकरण",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "quote": "Registration for Job-Seekers | Technical Education, Skill Development and Employment Department | EMPLOYMENT, SKILL AND LABOUR SERVICES | 1 Day"
+        }
+      ],
+      "office": {
+        "text": "Technical Education, Skill Development and Employment Department",
+        "textHi": "तकनीकी शिक्षा, कौशल विकास एवं रोज़गार विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Registration for Job-Seekers | Technical Education, Skill Development and Employment Department | EMPLOYMENT, SKILL AND LABOUR SERVICES | 1 Day"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Sewa Setu (Chhattisgarh) service list, 'Service SLA Details' column",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा सूची, 'Service SLA Details' कॉलम",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Registration for Job-Seekers | Technical Education, Skill Development and Employment Department | EMPLOYMENT, SKILL AND LABOUR SERVICES | 1 Day"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu service list - Encumbrances certificate",
+          "labelHi": "Sewa Setu सेवा सूची - ऋणभार प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "quote": "Encumbrances certificate | Commercial Tax Department | PERSONAL IDENTITY AND CERTIFICATES | 7 Day"
+        }
+      ],
+      "office": {
+        "text": "Commercial Tax Department (houses the Registration department)",
+        "textHi": "वाणिज्यिक कर विभाग (पंजीयन विभाग इसी के अंतर्गत है)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Encumbrances certificate | Commercial Tax Department | PERSONAL IDENTITY AND CERTIFICATES | 7 Day"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Sewa Setu (Chhattisgarh) service list, 'Service SLA Details' column",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा सूची, 'Service SLA Details' कॉलम",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Encumbrances certificate | Commercial Tax Department | PERSONAL IDENTITY AND CERTIFICATES | 7 Day"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Economically Weaker Section (EWS) Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - आर्थिक रूप से कमज़ोर वर्ग (EWS) प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=405&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=405&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=405&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=405&lang=en",
+        "quote": "Economically Weaker Section (EWS) Certificate Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=405&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=405&lang=en",
+        "quote": "Time Limit 15 Days"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour Department, Government of Chhattisgarh (Factories Act services)",
+        "textHi": "श्रम विभाग, छत्तीसगढ़ सरकार (कारखाना अधिनियम की सेवाएँ)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-16",
+        "quote": "Renewal of Factory Licence under the Factories Act, 1948 | Labour Department | LICENSES, PERMITS AND REGULATORY SERVICES | 1 Day"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Fire NOC / Fire Safety Certificate",
+      "localNameHi": "अग्निशमन NOC / अग्नि सुरक्षा प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chhattisgarh Fire and Emergency Services - Fire NOC portal",
+          "labelHi": "छत्तीसगढ़ अग्निशमन एवं आपातकालीन सेवाएँ - अग्निशमन NOC पोर्टल",
+          "url": "https://firenoc.cg.gov.in/",
+          "sourceUrl": "https://firenoc.cg.gov.in/",
+          "quote": "Apply for New Fire NOC Apply for Renewal"
+        }
+      ],
+      "office": {
+        "text": "Nagar Sena, Agnishaman evam Aapatkaleen Sewayen (Chhattisgarh Fire and Emergency Services), Home Department",
+        "textHi": "नगर सेना, अग्निशमन एवं आपातकालीन सेवाएँ (छत्तीसगढ़ अग्निशमन एवं आपातकालीन सेवाएँ), गृह विभाग",
+        "sourceUrl": "https://firenoc.cg.gov.in/",
+        "quote": "Fire NOC | Chhattisgarh Fire and Emergency Services"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Fire and Emergency Services Department's own stated limit, in working days, for a valid application; Sewa Setu Home Department list also shows 30",
+        "basisHi": "अग्निशमन एवं आपातकालीन सेवा विभाग की अपनी बताई हुई सीमा, वैध आवेदन के लिए कार्य दिवसों में; Sewa Setu की गृह विभाग सूची में भी 30 दिखाया गया है",
+        "sourceUrl": "https://firenoc.cg.gov.in/",
+        "quote": "NOC will be issued for any valid application within 30 working days unless given for re-inspection."
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Income Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - आय प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=6&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=6&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=6&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=6&lang=en",
+        "quote": "Income Certificate Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=6&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=6&lang=en",
+        "quote": "Time Limit 7 Days"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Apply for International Driving Permit (IDP) | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Apply for International Driving Permit (IDP) | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state; set by central rules)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान; केंद्रीय नियमों से तय)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Transport Department); two rows ('Apply for International Driving Permit (IDP)' and 'Issue international driving permit') both show 30",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (परिवहन विभाग); दोनों पंक्तियाँ ('Apply for International Driving Permit (IDP)' और 'Issue international driving permit') में 30 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Apply for International Driving Permit (IDP) | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu service list - Change of Land Use",
+          "labelHi": "Sewa Setu सेवा सूची - भूमि उपयोग परिवर्तन",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "quote": "Change of Land Use | Revenue and Disaster Management Department | LAND, PROPERTY AND REVENUE SERVICES | 90 Day"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Change of Land Use | Revenue and Disaster Management Department | LAND, PROPERTY AND REVENUE SERVICES | 90 Day"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "NGDRS Chhattisgarh (document registration, Department of Vanijyik Kar (Registration))",
+          "labelHi": "NGDRS छत्तीसगढ़ (दस्तावेज़ पंजीकरण, वाणिज्यिक कर (पंजीयन) विभाग)",
+          "url": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "quote": "NGDRS : National Generic Document Registration System"
+        }
+      ],
+      "office": {
+        "text": "Department of Vanijyik Kar (Registration), Chhattisgarh (Sub-Registrar offices)",
+        "textHi": "वाणिज्यिक कर (पंजीयन) विभाग, छत्तीसगढ़ (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+        "quote": "Department of Vanijyik Kar (Registration), Chhattisgarh"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Sewa Setu (Chhattisgarh) service list, 'Service SLA Details'",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा सूची, 'Service SLA Details'",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Online Land/Property Registration | Commercial Tax Department | LAND, PROPERTY AND REVENUE SERVICES | 7 Day"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Marriage Registration & Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - विवाह पंजीकरण और प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=3&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=3&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=3&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Urban Administration and Development Department",
+        "textHi": "नगरीय प्रशासन एवं विकास विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=3&lang=en",
+        "quote": "Marriage Registration & Certificate Urban Administration and Development Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=3&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=3&lang=en",
+        "quote": "Time Limit 15 Days"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Mineral Resources Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - खनिज संसाधन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-12",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-12",
+          "quote": "Grant of Mining Lease for Minor Minerals | Mineral Resources Department | LICENSES, PERMITS AND REGULATORY SERVICES | 45 Day"
+        }
+      ],
+      "office": {
+        "text": "Mineral Resources Department, Government of Chhattisgarh (minor minerals)",
+        "textHi": "खनिज संसाधन विभाग, छत्तीसगढ़ सरकार (गौण खनिज)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-12",
+        "quote": "Grant of Mining Lease for Minor Minerals | Mineral Resources Department | LICENSES, PERMITS AND REGULATORY SERVICES | 45 Day"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Mineral Resources Department); applies to minor minerals only; 'Issuance of Composite Licence for Minor Minerals' also shows 45",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (खनिज संसाधन विभाग); केवल गौण खनिजों पर लागू; 'Issuance of Composite Licence for Minor Minerals' में भी 45 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-12",
+        "quote": "Grant of Mining Lease for Minor Minerals | Mineral Resources Department | LICENSES, PERMITS AND REGULATORY SERVICES | 45 Day"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Ordinary Gazette Notification for Name Change",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - नाम परिवर्तन के लिए साधारण राजपत्र अधिसूचना",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=201&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=201&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=201&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=201&lang=en",
+        "quote": "Ordinary Gazette Notification for Name Change Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "Sewa Setu application fee only; you also pay a Rs 430 gazette publication challan at the State Bank of India, a Rs 50 stamp paper for the affidavit, and the cost of the newspaper notice",
+          "coversHi": "केवल Sewa Setu आवेदन शुल्क; इसके अलावा आप भारतीय स्टेट बैंक में ₹430 का राजपत्र प्रकाशन चालान, शपथपत्र के लिए ₹50 का स्टाम्प पेपर और अख़बार में सूचना का खर्च भी देते हैं",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=201&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 29,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=201&lang=en",
+        "quote": "Time Limit 29 Days"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Housing and Environment Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - आवास एवं पर्यावरण विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-32",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-32",
+          "quote": "Consent to Establish | Housing and Environment Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 60 Day"
+        }
+      ],
+      "office": {
+        "text": "Housing and Environment Department (Chhattisgarh Environment Conservation Board)",
+        "textHi": "आवास एवं पर्यावरण विभाग (छत्तीसगढ़ पर्यावरण संरक्षण मंडल)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-32",
+        "quote": "Consent to Establish | Housing and Environment Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 60 Day"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Housing and Environment Department); 'Consent to Establish', 'Consent to Operate' and 'Renewal of Consent to Operate' all show 60",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (आवास एवं पर्यावरण विभाग); 'Consent to Establish', 'Consent to Operate' और 'Renewal of Consent to Operate' तीनों में 60 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-32",
+        "quote": "Consent to Establish | Housing and Environment Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 60 Day"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - OBC Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - OBC प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+        "quote": "OBC Certificate Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 22,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=5&lang=en",
+        "quote": "Time Limit 22 Days"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Urban Administration and Development Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - नगरीय प्रशासन एवं विकास विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+          "quote": "Issuance of Building Completion cum Occupancy Certificate (Urban Area) | Urban Administration and Development Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 8 Day"
+        }
+      ],
+      "office": {
+        "text": "Urban Administration and Development Department (urban local bodies)",
+        "textHi": "नगरीय प्रशासन एवं विकास विभाग (शहरी स्थानीय निकाय)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+        "quote": "Issuance of Building Completion cum Occupancy Certificate (Urban Area) | Urban Administration and Development Department | GOVERNMENT APPROVALS, NOC AND CLEARANCES | 8 Day"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Agriculture department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - कृषि विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+          "quote": "Distribution of Pesticides / Commercial Pest Control Operations | Agriculture Development and Farmer Welfare and Bio-Technology Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+        }
+      ],
+      "office": {
+        "text": "Agriculture Development and Farmer Welfare and Bio-Technology Department",
+        "textHi": "कृषि विकास एवं किसान कल्याण तथा जैव-प्रौद्योगिकी विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+        "quote": "Distribution of Pesticides / Commercial Pest Control Operations | Agriculture Development and Farmer Welfare and Bio-Technology Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Agriculture)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (कृषि)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+        "quote": "Distribution of Pesticides / Commercial Pest Control Operations | Agriculture Development and Farmer Welfare and Bio-Technology Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "NGDRS Chhattisgarh (document registration, Department of Vanijyik Kar (Registration))",
+          "labelHi": "NGDRS छत्तीसगढ़ (दस्तावेज़ पंजीकरण, वाणिज्यिक कर (पंजीयन) विभाग)",
+          "url": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "quote": "NGDRS : National Generic Document Registration System"
+        }
+      ],
+      "office": {
+        "text": "Department of Vanijyik Kar (Registration), Chhattisgarh (Sub-Registrar offices)",
+        "textHi": "वाणिज्यिक कर (पंजीयन) विभाग, छत्तीसगढ़ (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+        "quote": "Department of Vanijyik Kar (Registration), Chhattisgarh"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu service list - Application for Mutation (Land Rights)",
+          "labelHi": "Sewa Setu सेवा सूची - नामांतरण के लिए आवेदन (भूमि अधिकार)",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+          "quote": "Application for Mutation (Land Rights) | Revenue and Disaster Management Department | LAND, PROPERTY AND REVENUE SERVICES | 90 Day"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu - Name Transfer (Mutation) of Property in Municipal Area",
+          "labelHi": "Sewa Setu - नगरीय क्षेत्र में संपत्ति का नाम हस्तांतरण (नामांतरण)",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=26&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=26&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department (land); Urban Administration and Development Department (municipal property)",
+        "textHi": "राजस्व एवं आपदा प्रबंधन विभाग (भूमि); नगरीय प्रशासन एवं विकास विभाग (नगरपालिका संपत्ति)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "Application for Mutation (Land Rights) | Revenue and Disaster Management Department | LAND, PROPERTY AND REVENUE SERVICES | 90 Day"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "PUCC | Transport Department | BUSINESS, INDUSTRY AND COMMERCIAL SERVICES | | Apply Now"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Application for Issuance of New Antyodaya/ Priority/ Destitute (Single)/ Disabled Category Ration Card",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - नया अंत्योदय / प्राथमिकता / निराश्रित (एकल) / दिव्यांग श्रेणी राशन कार्ड जारी करने के लिए आवेदन",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=366&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=366&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=366&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Food, Civil Supplies and Consumer Protection Department",
+        "textHi": "खाद्य, नागरिक आपूर्ति एवं उपभोक्ता संरक्षण विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=366&lang=en",
+        "quote": "Application for Issuance of New Antyodaya/ Priority/ Destitute (Single)/ Disabled Category Ration Card Food, Civil Supplies and Consumer Protection Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown for the new Antyodaya/Priority/Destitute/Disabled category card page, for both online and at a Sewa Setu Kendra",
+          "coversHi": "नए अंत्योदय / प्राथमिकता / निराश्रित / दिव्यांग श्रेणी कार्ड पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=366&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu (Chhattisgarh) service list, 'Service SLA Details'; the service page for the new category card also shows 30 days",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा सूची, 'Service SLA Details'; नई श्रेणी कार्ड के सेवा पृष्ठ पर भी 30 दिन दिखाए गए हैं",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=100",
+        "quote": "General APL Ration Cards | Food, Civil Supplies and Consumer Protection Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Application for Transfer of Ownership of motor vehicle | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 15 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Application for Transfer of Ownership of motor vehicle | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 15 Day"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Transport Department)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (परिवहन विभाग)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Application for Transfer of Ownership of motor vehicle | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 15 Day"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chhattisgarh Real Estate Regulatory Authority (CG-RERA)",
+          "labelHi": "छत्तीसगढ़ रियल एस्टेट नियामक प्राधिकरण (CG-RERA)",
+          "url": "https://rera.cgstate.gov.in/",
+          "sourceUrl": "https://rera.cgstate.gov.in/",
+          "quote": "Registration Registration Fees Promoter/Project Registration Checklist User Manual List Of Planning Areas Online Application"
+        }
+      ],
+      "office": {
+        "text": "Real Estate Regulatory Authority, Chhattisgarh (CG-RERA)",
+        "textHi": "रियल एस्टेट नियामक प्राधिकरण, छत्तीसगढ़ (CG-RERA)",
+        "sourceUrl": "https://rera.cgstate.gov.in/",
+        "quote": "Real Estate Regulatory Authority CG-RERA"
+      },
+      "fees": [
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "project registration, residential development, per sq metre for projects under 1,000 sq m (Rs 10 per sq metre above 1,000 sq m); maximum Rs 5 lakh",
+          "coversHi": "परियोजना पंजीकरण, आवासीय विकास, 1,000 वर्ग मीटर से कम की परियोजनाओं के लिए प्रति वर्ग मीटर (1,000 वर्ग मीटर से ऊपर ₹10 प्रति वर्ग मीटर); अधिकतम ₹5 लाख",
+          "sourceUrl": "https://rera.cgstate.gov.in/",
+          "quote": "Residential Development | 5 Rs/Sq.Metre | 10 Rs/Sq.Metre | 5 Lakh"
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "project registration, commercial development, per sq metre for projects under 1,000 sq m (Rs 25 per sq metre above 1,000 sq m); maximum Rs 10 lakh",
+          "coversHi": "परियोजना पंजीकरण, वाणिज्यिक विकास, 1,000 वर्ग मीटर से कम की परियोजनाओं के लिए प्रति वर्ग मीटर (1,000 वर्ग मीटर से ऊपर ₹25 प्रति वर्ग मीटर); अधिकतम ₹10 लाख",
+          "sourceUrl": "https://rera.cgstate.gov.in/",
+          "quote": "Commercial Development | 20 Rs/Sq.Metre | 25 Rs/Sq.Metre | 10 Lakh"
+        },
+        {
+          "amount": 10000,
+          "unit": "INR",
+          "covers": "real estate agent registration, individual (renewal Rs 5,000)",
+          "coversHi": "रियल एस्टेट एजेंट पंजीकरण, व्यक्ति (नवीनीकरण ₹5,000)",
+          "sourceUrl": "https://rera.cgstate.gov.in/",
+          "quote": "Individual | Rs. 10,000 | Rs. 5,000"
+        },
+        {
+          "amount": 50000,
+          "unit": "INR",
+          "covers": "real estate agent registration, other than individual (renewal Rs 25,000)",
+          "coversHi": "रियल एस्टेट एजेंट पंजीकरण, व्यक्ति के अलावा अन्य (नवीनीकरण ₹25,000)",
+          "sourceUrl": "https://rera.cgstate.gov.in/",
+          "quote": "Other Than Individual | Rs. 50,000 | Rs. 25,000"
+        }
+      ]
+    },
+    "SC_ST_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - SC/ST Certificate",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - SC/ST प्रमाणपत्र",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+        "quote": "SC/ST Certificate Revenue and Disaster Management Department"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "fee shown on the Sewa Setu service page for both applying online and at a Sewa Setu Kendra",
+          "coversHi": "Sewa Setu सेवा पृष्ठ पर दिखाया गया शुल्क, ऑनलाइन आवेदन और Sewa Setu केंद्र दोनों के लिए",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        }
+      ],
+      "timeLimit": {
+        "days": 22,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=4&lang=en",
+        "quote": "Time Limit 22 Days"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Agriculture department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - कृषि विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+          "quote": "व्यवसाय हेतु अनुज्ञप्ति प्राप्त करने के लिए आवेदन | Agriculture Development and Farmer Welfare and Bio-Technology Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+        }
+      ],
+      "office": {
+        "text": "Agriculture Development and Farmer Welfare and Bio-Technology Department",
+        "textHi": "कृषि विकास एवं किसान कल्याण तथा जैव-प्रौद्योगिकी विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+        "quote": "व्यवसाय हेतु अनुज्ञप्ति प्राप्त करने के लिए आवेदन | Agriculture Development and Farmer Welfare and Bio-Technology Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Agriculture); the combined fertilizer/seed/pesticide licence row also shows 30",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (कृषि); उर्वरक/बीज/कीटनाशक के संयुक्त लाइसेंस वाली पंक्ति में भी 30 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-14",
+        "quote": "व्यवसाय हेतु अनुज्ञप्ति प्राप्त करने के लिए आवेदन | Agriculture Development and Farmer Welfare and Bio-Technology Department | PERSONAL IDENTITY AND CERTIFICATES | 30 Day"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Shop and Establishment Registration",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - दुकान और प्रतिष्ठान पंजीकरण",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=22&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=22&lang=en",
+          "quote": "Shop and Establishment Registration Labour Department"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Government of Chhattisgarh",
+        "textHi": "श्रम विभाग, छत्तीसगढ़ सरकार",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-16",
+        "quote": "Application for Registration/Amendment of Establishments under the Chhattisgarh Shops and Establishments Act, 2017 | Labour Department | BUSINESS, INDUSTRY AND COMMERCIAL SERVICES | 1 Day"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Labour Department); the row covers registration and amendment together",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (श्रम विभाग); यह पंक्ति पंजीकरण और संशोधन दोनों को साथ में शामिल करती है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-16",
+        "quote": "Application for Registration/Amendment of Establishments under the Chhattisgarh Shops and Establishments Act, 2017 | Labour Department | BUSINESS, INDUSTRY AND COMMERCIAL SERVICES | 1 Day"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Society registration under the Chhattisgarh Societies Registration Act, 1973",
+      "localNameHi": "छत्तीसगढ़ सोसायटी पंजीकरण अधिनियम, 1973 के तहत सोसायटी पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registrar, Firms and Societies Chhattisgarh - society registration guidelines and online application",
+          "labelHi": "रजिस्ट्रार, फर्म एवं सोसायटी छत्तीसगढ़ - सोसायटी पंजीकरण के दिशानिर्देश और ऑनलाइन आवेदन",
+          "url": "https://rfas.cg.nic.in/Reports/society_guidlines.aspx",
+          "sourceUrl": "https://rfas.cg.nic.in/Reports/society_guidlines.aspx",
+          "quote": "Step 3 - After login, click the society module from the dashboard. Click on new society registration."
+        }
+      ],
+      "office": {
+        "text": "Registrar, Firms and Societies, Chhattisgarh (Department of Commerce & Industries)",
+        "textHi": "रजिस्ट्रार, फर्म एवं सोसायटी, छत्तीसगढ़ (वाणिज्य एवं उद्योग विभाग)",
+        "sourceUrl": "https://rfas.cg.nic.in/Reports/society_guidlines.aspx",
+        "quote": "You need to pay Registration fees through e-Challan (Head no: 1475-00-200-0000 under Department of Commerce & Industries)"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Registrar Firms and Societies site, resolution time for online society registration once a complete application is received, stated in working days (page undated); Sewa Setu lists the same 15 days",
+        "basisHi": "रजिस्ट्रार फर्म एवं सोसायटी साइट, पूरा आवेदन मिलने के बाद ऑनलाइन सोसायटी पंजीकरण के निपटारे की समय-सीमा, कार्य दिवसों में बताई गई (पृष्ठ बिना तारीख); Sewa Setu पर भी यही 15 दिन दिए हैं",
+        "sourceUrl": "https://rfas.cg.nic.in/",
+        "quote": "सोसायटी पंजीयन (ऑनलाइन) निराकरण समय सीमा (पूर्ण आवेदन प्राप्त होने पर ) - 15 कार्य दिवस"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "NGDRS Chhattisgarh (document registration, Department of Vanijyik Kar (Registration))",
+          "labelHi": "NGDRS छत्तीसगढ़ (दस्तावेज़ पंजीकरण, वाणिज्यिक कर (पंजीयन) विभाग)",
+          "url": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "quote": "NGDRS : National Generic Document Registration System"
+        }
+      ],
+      "office": {
+        "text": "Department of Vanijyik Kar (Registration), Chhattisgarh (Sub-Registrar offices)",
+        "textHi": "वाणिज्यिक कर (पंजीयन) विभाग, छत्तीसगढ़ (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+        "quote": "Department of Vanijyik Kar (Registration), Chhattisgarh"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Issuance of Trade License",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - व्यापार लाइसेंस जारी करना",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=21&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=21&lang=en",
+          "quote": "Issuance of Trade License Urban Administration and Development Department"
+        }
+      ],
+      "office": {
+        "text": "Urban Administration and Development Department (urban local bodies)",
+        "textHi": "नगरीय प्रशासन एवं विकास विभाग (शहरी स्थानीय निकाय)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+        "quote": "New Issuance of Trade License | Urban Administration and Development Department | LICENSES, PERMITS AND REGULATORY SERVICES | 15 Day"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Urban Administration and Development Department); 'New Issuance of Trade License' and 'Issuance of Trade License' both show 15",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (नगरीय प्रशासन एवं विकास विभाग); 'New Issuance of Trade License' और 'Issuance of Trade License' दोनों में 15 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-18",
+        "quote": "New Issuance of Trade License | Urban Administration and Development Department | LICENSES, PERMITS AND REGULATORY SERVICES | 15 Day"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Fitness Certificate | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 10 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Fitness Certificate | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 10 Day"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness for a motor vehicle (same in every state; set by central rules; test fee is separate)",
+          "coversHi": "मोटर वाहन के फिटनेस प्रमाणपत्र की स्वीकृति या नवीनीकरण (हर राज्य में समान; केंद्रीय नियमों से तय; टेस्ट शुल्क अलग है)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the fitness certificate expires (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन का विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Rupees Fifty Only for each day of delay after expiry of certificate of fitness"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Transport Department); 'Fitness Certificate' and 'Vehicle Fitness Testing' both show 10",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (परिवहन विभाग); 'Fitness Certificate' और 'Vehicle Fitness Testing' दोनों में 10 दिखाया गया है",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Fitness Certificate | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 10 Day"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Hypothecation Termination | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Hypothecation Termination | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Transport Department)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (परिवहन विभाग)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Hypothecation Termination | Transport Department | LICENSES, PERMITS AND REGULATORY SERVICES | 30 Day"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh) - Transport Department services",
+          "labelHi": "Sewa Setu (छत्तीसगढ़) - परिवहन विभाग की सेवाएँ",
+          "url": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+          "quote": "Registration of Non-Transport and Transport Vehicles | Transport Department | TRANSPORT SERVICES | 10 Day"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Chhattisgarh (RTO)",
+        "textHi": "परिवहन विभाग, छत्तीसगढ़ सरकार (RTO)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Registration of Non-Transport and Transport Vehicles | Transport Department | TRANSPORT SERVICES | 10 Day"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate fee, motor cycle (same in every state; set by central rules; plus Rs 200 if smart card)",
+          "coversHi": "पंजीकरण प्रमाणपत्र शुल्क, मोटर साइकिल (हर राज्य में समान; केंद्रीय नियमों से तय; स्मार्ट कार्ड हो तो ₹200 अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate fee, non-transport three wheeler / quadricycle / light motor vehicle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र शुल्क, गैर-परिवहन तिपहिया / चौपहिया (क्वाड्रिसाइकिल) / हल्का मोटर वाहन (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration certificate fee, transport three wheeler / quadricycle / light motor vehicle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र शुल्क, परिवहन तिपहिया / चौपहिया (क्वाड्रिसाइकिल) / हल्का मोटर वाहन (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "ii) Transport | Rupees One Thousand Only"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee if the registration certificate is a smart card (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड होने पर अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Sewa Setu service list (Chhattisgarh Lok Seva Guarantee Act services), SLA column shown in days; list undated (Transport Department)",
+        "basisHi": "Sewa Setu सेवा सूची (छत्तीसगढ़ लोक सेवा गारंटी अधिनियम की सेवाएँ), SLA कॉलम दिनों में दिखाया गया; सूची बिना तारीख (परिवहन विभाग)",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/ServiceListHomeNew.do?lang=en&flag=1&dataId=D-8",
+        "quote": "Registration of Non-Transport and Transport Vehicles | Transport Department | TRANSPORT SERVICES | 10 Day"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Chhattisgarh e-District) - Application for Water Tap Connection",
+          "labelHi": "Sewa Setu (छत्तीसगढ़ e-District) - नल कनेक्शन के लिए आवेदन",
+          "url": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=24&lang=en",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=24&lang=en",
+          "quote": "Sewa Setu Kendra : ₹30.0 Online : ₹30.0"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sewa Setu Kendra / Lok Seva Kendra (as named on the same page)",
+          "labelHi": "Sewa Setu केंद्र / लोक सेवा केंद्र (उसी पृष्ठ पर दिए नाम के अनुसार)",
+          "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=24&lang=en",
+          "quote": "Where to Apply? Sewa Setu Kendra"
+        }
+      ],
+      "office": {
+        "text": "Urban Administration and Development Department",
+        "textHi": "नगरीय प्रशासन एवं विकास विभाग",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=24&lang=en",
+        "quote": "Application for Water Tap Connection Urban Administration and Development Department"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Sewa Setu (Chhattisgarh) service page, 'Time Limit' field",
+        "basisHi": "Sewa Setu (छत्तीसगढ़) सेवा पृष्ठ, 'समय-सीमा' फ़ील्ड",
+        "sourceUrl": "https://sewasetu.cgstate.gov.in/instractionPageNew.do?serviceId=24&lang=en",
+        "quote": "Time Limit 30 Days"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "NGDRS Chhattisgarh (document registration, Department of Vanijyik Kar (Registration))",
+          "labelHi": "NGDRS छत्तीसगढ़ (दस्तावेज़ पंजीकरण, वाणिज्यिक कर (पंजीयन) विभाग)",
+          "url": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+          "quote": "NGDRS : National Generic Document Registration System"
+        }
+      ],
+      "office": {
+        "text": "Department of Vanijyik Kar (Registration), Chhattisgarh (Sub-Registrar offices)",
+        "textHi": "वाणिज्यिक कर (पंजीयन) विभाग, छत्तीसगढ़ (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://ngdrs.cg.gov.in/NGDRS_CG/",
+        "quote": "Department of Vanijyik Kar (Registration), Chhattisgarh"
+      }
+    }
+  }
+}

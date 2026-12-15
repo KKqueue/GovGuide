@@ -1,0 +1,1006 @@
+{
+  "stateCode": "JH",
+  "name": {
+    "en": "Jharkhand",
+    "hi": "झारखंड"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Apply to the District Magistrate of your district",
+          "labelHi": "अपने ज़िले के जिला मजिस्ट्रेट को आवेदन करें",
+          "sourceUrl": "https://www.jhpolice.gov.in/citizen-charter",
+          "quote": "Every Citizen who wishes to possess a fire arm may apply to the District Magistrate giving the reasons for the possession of weapon."
+        }
+      ],
+      "office": {
+        "text": "District Magistrate of the concerned district",
+        "textHi": "संबंधित ज़िले के जिला मजिस्ट्रेट",
+        "sourceUrl": "https://www.jhpolice.gov.in/citizen-charter",
+        "quote": "The licensing authority for the grant of Fire Arm license is the District Magistrate of the concerned districts."
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Excise and Prohibition, Government of Jharkhand (Excise Commissioner, Ranchi)",
+        "textHi": "उत्पाद एवं मद्य निषेध विभाग, झारखंड सरकार (उत्पाद आयुक्त, रांची)",
+        "sourceUrl": "https://excise.jharkhand.gov.in/excise/DynamicMenuPage.aspx?MenuId=17",
+        "quote": "Excise and Prohibition"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Kiosk (Pragya Kendra / Jan Suvidha Kendra) via JharSewa Jharkhand e-District",
+          "labelHi": "JharSewa झारखंड e-District के माध्यम से कियोस्क (प्रज्ञा केंद्र / जन सुविधा केंद्र)",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2270001",
+          "quote": "The Application can be submitted by the following: Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (line department for Issue of Birth Certificate on JharSewa)",
+        "textHi": "राजस्व विभाग (JharSewa पर जन्म प्रमाणपत्र जारी करने के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2270001",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF REVENUE"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Issue of Birth Certificate' (Department of Revenue), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Issue of Birth Certificate' (राजस्व विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2270001",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Shramadhan, Jharkhand Comprehensive Labour Management System (Boiler Inspection)",
+          "labelHi": "Shramadhan, झारखंड व्यापक श्रम प्रबंधन प्रणाली (बॉयलर निरीक्षण)",
+          "url": "https://shramadhan.jharkhand.gov.in/",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/boilerInspectionFeeStructure.action",
+          "quote": "Boiler Inspection"
+        }
+      ],
+      "office": {
+        "text": "Department of Labour, Employment, Training and Skill Development, Government of Jharkhand (boiler inspection)",
+        "textHi": "श्रम, नियोजन, प्रशिक्षण एवं कौशल विकास विभाग, झारखंड सरकार (बॉयलर निरीक्षण)",
+        "sourceUrl": "https://shramadhan.jharkhand.gov.in/boilerInspectionFeeStructure.action",
+        "quote": "Department of Labour, Employment, Training & Skill Development Govt of Jharkhand"
+      },
+      "fees": [
+        {
+          "amount": 1200,
+          "unit": "INR",
+          "covers": "new registration and inspection, small industrial boiler (Chapter XIV)",
+          "coversHi": "नया पंजीकरण और निरीक्षण, छोटा औद्योगिक बॉयलर (अध्याय XIV)",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/boilerInspectionFeeStructure.action",
+          "quote": "Small Industrial Boiler as per Chapter XIV | - | Rs.1200/-"
+        },
+        {
+          "amount": 1800,
+          "unit": "INR",
+          "covers": "new registration and inspection, boiler not exceeding 10 sq. metres",
+          "coversHi": "नया पंजीकरण और निरीक्षण, 10 वर्ग मीटर से अधिक न होने वाला बॉयलर",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/boilerInspectionFeeStructure.action",
+          "quote": "For boiler rating not exceeding 10 sq. meters | - | Rs.1800/-"
+        }
+      ]
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Building Plan Approval Management System (BPAMS), Urban Development and Housing Department",
+          "labelHi": "झारखंड भवन नक्शा स्वीकृति प्रबंधन प्रणाली (BPAMS), नगर विकास एवं आवास विभाग",
+          "url": "https://udhd.jharkhand.gov.in/Programs/BPAMS.aspx",
+          "sourceUrl": "https://udhd.jharkhand.gov.in/Programs/BPAMS.aspx",
+          "quote": "BPAMS covers all urban areas, all industrial areas, and regional development authorities"
+        }
+      ],
+      "office": {
+        "text": "Urban Development and Housing Department, Government of Jharkhand (urban local body or development authority of the area)",
+        "textHi": "नगर विकास एवं आवास विभाग, झारखंड सरकार (क्षेत्र का शहरी स्थानीय निकाय या विकास प्राधिकरण)",
+        "sourceUrl": "https://udhd.jharkhand.gov.in/Programs/BPAMS.aspx",
+        "quote": "Urban Development & Housing Department, Govt. of Jharkhand"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa (Jharkhand e-District), Issue of Caste Certificate",
+          "labelHi": "JharSewa (झारखंड e-District), जाति प्रमाणपत्र जारी करना",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2630001",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (line department for Issue of Caste Certificate on JharSewa)",
+        "textHi": "राजस्व विभाग (JharSewa पर जाति प्रमाणपत्र जारी करने के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2630001",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF REVENUE"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Issue of Caste Certificate' (Department of Revenue), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Issue of Caste Certificate' (राजस्व विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2630001",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Police Citizen Portal, Character Certificate Request",
+          "labelHi": "झारखंड पुलिस नागरिक पोर्टल, चरित्र प्रमाणपत्र का अनुरोध",
+          "url": "https://citizen.jhpolice.gov.in/citizen/login.htm",
+          "sourceUrl": "https://citizen.jhpolice.gov.in/citizen/login.htm",
+          "quote": "Character Certificate Request"
+        }
+      ]
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Cooperative Societies, Department of Agriculture, Animal Husbandry and Co-operative, Government of Jharkhand",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, कृषि, पशुपालन एवं सहकारिता विभाग, झारखंड सरकार",
+        "sourceUrl": "https://jharkhand.gov.in/agriculture",
+        "quote": "Registrar of Cooperative Societies"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Kiosk (Pragya Kendra / Jan Suvidha Kendra) via JharSewa Jharkhand e-District",
+          "labelHi": "JharSewa झारखंड e-District के माध्यम से कियोस्क (प्रज्ञा केंद्र / जन सुविधा केंद्र)",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2280001",
+          "quote": "The Application can be submitted by the following: Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (line department for Issue of Death Certificate on JharSewa)",
+        "textHi": "राजस्व विभाग (JharSewa पर मृत्यु प्रमाणपत्र जारी करने के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2280001",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF REVENUE"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Issue of Death Certificate' (Department of Revenue), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Issue of Death Certificate' (राजस्व विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2280001",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Local Resident Certificate",
+      "localNameHi": "स्थानीय निवासी प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Issue of Local Resident Certificate",
+          "labelHi": "JharSewa, स्थानीय निवासी प्रमाणपत्र जारी करना",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=4340002",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (line department for Issue of Local Resident Certificate on JharSewa); a separate service is issued by the Circle Officer",
+        "textHi": "राजस्व विभाग (JharSewa पर स्थानीय निवासी प्रमाणपत्र जारी करने के लिए संबंधित विभाग); एक अलग सेवा अंचल अधिकारी द्वारा जारी की जाती है",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=4340002",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF REVENUE"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Issue of Local Resident Certificate' (Department of Revenue), days exclude Government holidays; checked 14 Dec 2026. The 'Local Resident Certificate by Circle Officer' service (serviceId 11180003) also shows 30 days",
+        "basisHi": "JharSewa सेवा विवरण 'Issue of Local Resident Certificate' (राजस्व विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया। 'Local Resident Certificate by Circle Officer' सेवा (serviceId 11180003) में भी 30 दिन दिखाए गए हैं",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=4340002",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Parivahan, Jharkhand (Apply for Learner Licence / Driving Licence)",
+          "labelHi": "Sarathi Parivahan, झारखंड (लर्नर लाइसेंस / ड्राइविंग लाइसेंस के लिए आवेदन)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+          "quote": "Apply for Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (applications run through Sarathi; district RTO offices)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (आवेदन Sarathi से चलते हैं; ज़िला RTO कार्यालय)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence issue, per class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test fee (same in every state)",
+          "coversHi": "लर्नर लाइसेंस परीक्षा शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test, per class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग योग्यता परीक्षा, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "(for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence, licence fee only (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना, केवल लाइसेंस शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Parivahan, Jharkhand (Apply for DL Renewal)",
+          "labelHi": "Sarathi Parivahan, झारखंड (DL नवीनीकरण के लिए आवेदन)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+          "quote": "Apply for DL Renewal"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (applications run through Sarathi; district RTO offices)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (आवेदन Sarathi से चलते हैं; ज़िला RTO कार्यालय)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period, plus Rs 1000 for each year or part of a year of delay (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण के लिए आवेदन करने पर, देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1000 अतिरिक्त (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Rs. 300.00/- (Additional fee at the rate of Rupees One Thousand Only for delay of each year or part thereof"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "XLN Jharkhand, State Drugs Control Directorate (licensing portal)",
+          "labelHi": "XLN झारखंड, राज्य औषधि नियंत्रण निदेशालय (लाइसेंसिंग पोर्टल)",
+          "url": "https://xln.jharkhand.gov.in/",
+          "sourceUrl": "https://xln.jharkhand.gov.in/",
+          "quote": "XLN - Xtended Licensing, Laboratory & Legal Node"
+        }
+      ],
+      "office": {
+        "text": "State Drugs Control Directorate, Government of Jharkhand",
+        "textHi": "राज्य औषधि नियंत्रण निदेशालय, झारखंड सरकार",
+        "sourceUrl": "https://xln.jharkhand.gov.in/",
+        "quote": "State Drugs Control Directorate, Jharkhand"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharniyojan portal, Candidate Registration",
+          "labelHi": "Jharniyojan पोर्टल, अभ्यर्थी पंजीकरण",
+          "url": "https://jharniyojan.jharkhand.gov.in/home-page",
+          "sourceUrl": "https://jharniyojan.jharkhand.gov.in/home-page",
+          "quote": "Candidate Registration Login"
+        }
+      ],
+      "office": {
+        "text": "Department of Labour, Employment, Training & Skill Development, Government of Jharkhand (District Employment Exchange Office in each district)",
+        "textHi": "श्रम, नियोजन, प्रशिक्षण एवं कौशल विकास विभाग, झारखंड सरकार (प्रत्येक ज़िले में ज़िला रोज़गार कार्यालय)",
+        "sourceUrl": "https://jharniyojan.jharkhand.gov.in/home-page",
+        "quote": "Department of Labour, Employment, Training & Skill Development Govt of Jharkhand"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate for EWS",
+      "localNameHi": "EWS के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Income and Asset Certificate for EWS",
+          "labelHi": "JharSewa, EWS के लिए आय और संपत्ति प्रमाणपत्र",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10300006",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Personnel, Administrative Reforms and Raj Bhasa (line department on JharSewa)",
+        "textHi": "कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग (JharSewa पर संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10300006",
+        "quote": "LINE DEPARTMENT - Department of Personnel, Administrative Reforms and Raj Bhasa"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Shramadhan, Jharkhand Comprehensive Labour Management System (Factories Act registration and licence)",
+          "labelHi": "Shramadhan, झारखंड व्यापक श्रम प्रबंधन प्रणाली (कारखाना अधिनियम पंजीकरण और लाइसेंस)",
+          "url": "https://shramadhan.jharkhand.gov.in/",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/FAQ_SERVICES_PROVIDED_BY_DEPARTMENT.pdf",
+          "quote": "Services pertaining to registration / License are available on line."
+        }
+      ],
+      "office": {
+        "text": "Inspector of Factories and Chief Inspector of Factories, Department of Labour, Employment, Training and Skill Development, Government of Jharkhand",
+        "textHi": "कारखाना निरीक्षक और मुख्य कारखाना निरीक्षक, श्रम, नियोजन, प्रशिक्षण एवं कौशल विकास विभाग, झारखंड सरकार",
+        "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/Fee_Annual_Return_Closure_Factories_Rules_dated_09.04.2025.pdf",
+        "quote": "reinstated by the inspector of Factories with the approval of Chief Inspector of Factories"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "amendment of a factory licence (Jharkhand Factories (Amendment) Rules, 2025)",
+          "coversHi": "कारखाना लाइसेंस में संशोधन (झारखंड कारखाना (संशोधन) नियम, 2025)",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/Fee_Annual_Return_Closure_Factories_Rules_dated_09.04.2025.pdf",
+          "quote": "The fee for the amendment of License shall be one thousand rupees."
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "transfer of a factory licence, paid by the new occupier (Jharkhand Factories (Amendment) Rules, 2025)",
+          "coversHi": "कारखाना लाइसेंस का हस्तांतरण, नया अधिभोगी भुगतान करता है (झारखंड कारखाना (संशोधन) नियम, 2025)",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/Fee_Annual_Return_Closure_Factories_Rules_dated_09.04.2025.pdf",
+          "quote": "The fee for transfer of License shall be one thousand rupees and shall be payable by the new Occupier"
+        }
+      ]
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Issue of Income Certificate",
+          "labelHi": "JharSewa, आय प्रमाणपत्र जारी करना",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2590002",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (line department for Issue of Income Certificate on JharSewa)",
+        "textHi": "राजस्व विभाग (JharSewa पर आय प्रमाणपत्र जारी करने के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2590002",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF REVENUE"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Issue of Income Certificate' (Department of Revenue), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Issue of Income Certificate' (राजस्व विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=2590002",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi Parivahan, Jharkhand (Apply for International Driving Permit)",
+          "labelHi": "Sarathi Parivahan, झारखंड (अंतरराष्ट्रीय ड्राइविंग परमिट के लिए आवेदन)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (applications run through Sarathi; district RTO offices)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (आवेदन Sarathi से चलते हैं; ज़िला RTO कार्यालय)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharnibandhan (NGDRS) document registration portal",
+          "labelHi": "Jharnibandhan (NGDRS) दस्तावेज़ पंजीकरण पोर्टल",
+          "url": "https://jharnibandhan.gov.in/",
+          "sourceUrl": "https://jharnibandhan.gov.in/",
+          "quote": "Fee Calculator"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue, Registration & Land Reforms, Government of Jharkhand (Sub-Registrar offices)",
+        "textHi": "राजस्व, निबंधन एवं भूमि सुधार विभाग, झारखंड सरकार (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://jharnibandhan.gov.in/",
+        "quote": "Department of Revenue, Registration & Land Reforms, Government of Jharkhand"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Marriage Registration Certificate",
+          "labelHi": "JharSewa, विवाह पंजीकरण प्रमाणपत्र",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=9580002",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue (line department for Marriage Registration Certificate on JharSewa)",
+        "textHi": "राजस्व विभाग (JharSewa पर विवाह पंजीकरण प्रमाणपत्र के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=9580002",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF REVENUE"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Mines and Geology, Government of Jharkhand (Directorate of Mines) for minor minerals",
+        "textHi": "खान एवं भूविज्ञान विभाग, झारखंड सरकार (खान निदेशालय), गौण खनिजों के लिए",
+        "sourceUrl": "https://www.jharkhand.gov.in/mines",
+        "quote": "It is the administrative Department of the Directorate of Mines and the Directorate of Geology."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish and Consent to Operate",
+      "localNameHi": "स्थापना की सहमति और संचालन की सहमति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand State Pollution Control Board, Online Consent Management and Monitoring System (apply for Consent to Establish / Operate)",
+          "labelHi": "झारखंड राज्य प्रदूषण नियंत्रण बोर्ड, ऑनलाइन सहमति प्रबंधन एवं निगरानी प्रणाली (स्थापना / संचालन की सहमति के लिए आवेदन)",
+          "url": "https://jhkocmms.nic.in/",
+          "sourceUrl": "https://jhkocmms.nic.in/OCMMS/SPCB_DOCUMENTS/sop/CTE.pdf",
+          "quote": "Click on ‘Apply for Consent’"
+        }
+      ],
+      "office": {
+        "text": "Jharkhand State Pollution Control Board (Head Office, Ranchi; Regional Offices)",
+        "textHi": "झारखंड राज्य प्रदूषण नियंत्रण बोर्ड (मुख्यालय, रांची; क्षेत्रीय कार्यालय)",
+        "sourceUrl": "https://jhkocmms.nic.in/OCMMS/SPCB_DOCUMENTS/sop/CTE.pdf",
+        "quote": "JHARKHAND STATE POLLUTION CONTROL BOARD"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "Caste Certificate for EBC-I and BC-II (Non Creamy Layer)",
+      "localNameHi": "EBC-I और BC-II (नॉन क्रीमी लेयर) के लिए जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Caste Certificate for EBC I and BC II (Non Creamy Layer)",
+          "labelHi": "JharSewa, EBC I और BC II (नॉन क्रीमी लेयर) के लिए जाति प्रमाणपत्र",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10360003",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Personnel, Administrative Reforms and Raj Bhasa (line department on JharSewa)",
+        "textHi": "कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग (JharSewa पर संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10360003",
+        "quote": "LINE DEPARTMENT - Department of Personnel, Administrative Reforms and Raj Bhasa"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Caste Certificate for EBC I and BC II (Non Creamy Layer)' (Dept of Personnel, Administrative Reforms and Raj Bhasa), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Caste Certificate for EBC I and BC II (Non Creamy Layer)' (कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10360003",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Caste Certificate for OBC",
+      "localNameHi": "OBC जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Caste Certificate for OBC",
+          "labelHi": "JharSewa, OBC जाति प्रमाणपत्र",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10380004",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Personnel, Administrative Reforms and Raj Bhasa (line department for OBC caste certificate on JharSewa)",
+        "textHi": "कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग (JharSewa पर OBC जाति प्रमाणपत्र के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10380004",
+        "quote": "LINE DEPARTMENT - Department of Personnel, Administrative Reforms and Raj Bhasa"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service description 'Caste Certificate for OBC' (Dept of Personnel, Administrative Reforms and Raj Bhasa), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Caste Certificate for OBC' (कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10380004",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Building Plan Approval Management System (BPAMS), Urban Development and Housing Department",
+          "labelHi": "झारखंड भवन नक्शा स्वीकृति प्रबंधन प्रणाली (BPAMS), नगर विकास एवं आवास विभाग",
+          "url": "https://udhd.jharkhand.gov.in/Programs/BPAMS.aspx",
+          "sourceUrl": "https://udhd.jharkhand.gov.in/Programs/BPAMS.aspx",
+          "quote": "construction permits, occupancy certificates across the state"
+        }
+      ],
+      "office": {
+        "text": "Urban Development and Housing Department, Government of Jharkhand (urban local body or development authority of the area)",
+        "textHi": "नगर विकास एवं आवास विभाग, झारखंड सरकार (क्षेत्र का शहरी स्थानीय निकाय या विकास प्राधिकरण)",
+        "sourceUrl": "https://udhd.jharkhand.gov.in/Programs/BPAMS.aspx",
+        "quote": "Urban Development & Housing Department, Govt. of Jharkhand"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "localName": "Professional Tax registration / enrolment (Jharkhand Tax on Professions, Trades, Callings and Employments Act, 2011)",
+      "localNameHi": "व्यवसाय कर पंजीकरण / नामांकन (झारखंड वृत्ति, व्यापार, पेशा एवं नियोजन कर अधिनियम, 2011)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Commercial Taxes, Jharkhand (Professional Tax)",
+          "labelHi": "वाणिज्यिक कर विभाग, झारखंड (व्यवसाय कर)",
+          "url": "https://ctax.jharkhand.gov.in/",
+          "sourceUrl": "https://ctax.jharkhand.gov.in/",
+          "quote": "Professional Tax Notification"
+        }
+      ],
+      "office": {
+        "text": "Circle In-charge, Department of Commercial Taxes, Government of Jharkhand",
+        "textHi": "सर्कल प्रभारी, वाणिज्यिक कर विभाग, झारखंड सरकार",
+        "sourceUrl": "https://ctax.jharkhand.gov.in/documents/10231/139371/SOP_PT/20369750-3fd2-4634-87b7-d3c648ac7c74?version=1.0",
+        "quote": "Circle In charge will do the"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Dakhil Kharij (mutation)",
+      "localNameHi": "दाखिल खारिज (नामांतरण)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharbhoomi, online application for mutation",
+          "labelHi": "Jharbhoomi, नामांतरण के लिए ऑनलाइन आवेदन",
+          "url": "https://jharbhoomi.jharkhand.gov.in/",
+          "sourceUrl": "https://jharbhoomi.jharkhand.gov.in/",
+          "quote": "दाखिल खारिज एवं भूमि सीमांकन के आवेदन में एकल बट्टा सहित खाता नंबर एवं खेसरा नंबर की प्रविष्टि स्वीकार की जा रही हैं ।"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue, Registration and Land Reforms (Circle Office handles mutation)",
+        "textHi": "राजस्व, निबंधन एवं भूमि सुधार विभाग (नामांतरण अंचल कार्यालय करता है)",
+        "sourceUrl": "https://jharbhoomi.jharkhand.gov.in/",
+        "quote": "राजस्व एवं भूमि सुधार विभाग"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (PUC certificates issued at authorised PUC centres; national PUC portal puc.parivahan.gov.in)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (PUC प्रमाणपत्र अधिकृत PUC केंद्रों पर जारी होते हैं; राष्ट्रीय PUC पोर्टल puc.parivahan.gov.in)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Aahar Jharkhand, Ration Card Management System",
+          "labelHi": "Aahar झारखंड, राशन कार्ड प्रबंधन प्रणाली",
+          "url": "https://aahar.jharkhand.gov.in/",
+          "sourceUrl": "https://aahar.jharkhand.gov.in/",
+          "quote": "Register to Apply for Rationcard"
+        }
+      ],
+      "office": {
+        "text": "Department of Food, Public Distribution & Consumer Affairs, Jharkhand",
+        "textHi": "खाद्य, सार्वजनिक वितरण एवं उपभोक्ता मामले विभाग, झारखंड",
+        "sourceUrl": "https://aahar.jharkhand.gov.in/",
+        "quote": "Department of Food, Public Distribution & Consumer Affairs, Jharkhand"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Transport Department (vehicle registration and VAHAN services)",
+          "labelHi": "झारखंड परिवहन विभाग (वाहन पंजीकरण और VAHAN सेवाएँ)",
+          "url": "https://transport.jharkhand.gov.in/",
+          "sourceUrl": "https://transport.jharkhand.gov.in/",
+          "quote": "Vehicle registration, permits, challans,"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (district RTO / DTO offices, through VAHAN)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (ज़िला RTO / DTO कार्यालय, VAHAN के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "localName": "JHARERA project registration",
+      "localNameHi": "JHARERA परियोजना पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Real Estate Regulatory Authority (JHARERA) project registration",
+          "labelHi": "झारखंड रियल एस्टेट नियामक प्राधिकरण (JHARERA) परियोजना पंजीकरण",
+          "url": "https://jharera.jharkhand.gov.in/",
+          "sourceUrl": "https://jharera.jharkhand.gov.in/",
+          "quote": "Without Registration no promoter shall advertise, market, book, sell or offer for sale"
+        }
+      ],
+      "office": {
+        "text": "Jharkhand Real Estate Regulatory Authority (JHARERA), Ranchi",
+        "textHi": "झारखंड रियल एस्टेट नियामक प्राधिकरण (JHARERA), रांची",
+        "sourceUrl": "https://jharera.jharkhand.gov.in/",
+        "quote": "Jharkhand Real Estate Regulatory Authority"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Caste Certificate for Scheduled Caste / Caste Certificate for Scheduled Tribe",
+      "localNameHi": "अनुसूचित जाति जाति प्रमाणपत्र / अनुसूचित जनजाति जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Caste Certificate for Scheduled Caste",
+          "labelHi": "JharSewa, अनुसूचित जाति का जाति प्रमाणपत्र",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10320004",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "JharSewa, Caste Certificate for Scheduled Tribe",
+          "labelHi": "JharSewa, अनुसूचित जनजाति का जाति प्रमाणपत्र",
+          "url": "https://jharsewa.jharkhand.gov.in/",
+          "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10290003",
+          "quote": "The Application can be submitted by the following: Online Kiosk"
+        }
+      ],
+      "office": {
+        "text": "Department of Personnel, Administrative Reforms and Raj Bhasa (line department for the SC and ST caste certificate services on JharSewa)",
+        "textHi": "कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग (JharSewa पर SC और ST जाति प्रमाणपत्र सेवाओं के लिए संबंधित विभाग)",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10320004",
+        "quote": "LINE DEPARTMENT - Department of Personnel, Administrative Reforms and Raj Bhasa"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JharSewa service descriptions 'Caste Certificate for Scheduled Caste' and 'Caste Certificate for Scheduled Tribe' (Dept of Personnel, Administrative Reforms and Raj Bhasa), days exclude Government holidays; checked 14 Dec 2026",
+        "basisHi": "JharSewa सेवा विवरण 'Caste Certificate for Scheduled Caste' और 'Caste Certificate for Scheduled Tribe' (कार्मिक, प्रशासनिक सुधार एवं राजभाषा विभाग), दिनों में सरकारी छुट्टियाँ शामिल नहीं; 14 दिसंबर 2026 को देखा गया",
+        "sourceUrl": "https://jharsewa.jharkhand.gov.in/getServiceDesc.html?serviceId=10320004",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Shramadhan, Jharkhand Comprehensive Labour Management System (Shops & Establishments Act)",
+          "labelHi": "Shramadhan, झारखंड व्यापक श्रम प्रबंधन प्रणाली (दुकान एवं प्रतिष्ठान अधिनियम)",
+          "url": "https://shramadhan.jharkhand.gov.in/",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/FAQ_SERVICES_PROVIDED_BY_DEPARTMENT.pdf",
+          "quote": "Services pertaining to registration / License are available on line."
+        }
+      ],
+      "office": {
+        "text": "Department of Labour, Employment, Training and Skill Development, Government of Jharkhand",
+        "textHi": "श्रम, नियोजन, प्रशिक्षण एवं कौशल विकास विभाग, झारखंड सरकार",
+        "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+        "quote": "Department of Labour, Employment, Training & Skill Development Govt of Jharkhand"
+      },
+      "fees": [
+        {
+          "amount": 240,
+          "unit": "INR",
+          "covers": "new registration, establishment with a maximum of 10 employees",
+          "coversHi": "नया पंजीकरण, अधिकतम 10 कर्मचारियों वाला प्रतिष्ठान",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "10 | ₹ 240"
+        },
+        {
+          "amount": 420,
+          "unit": "INR",
+          "covers": "new registration, establishment with 11 to 20 employees",
+          "coversHi": "नया पंजीकरण, 11 से 20 कर्मचारियों वाला प्रतिष्ठान",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "Between 11 to 20 | ₹ 420"
+        },
+        {
+          "amount": 900,
+          "unit": "INR",
+          "covers": "new registration, establishment with 21 to 50 employees",
+          "coversHi": "नया पंजीकरण, 21 से 50 कर्मचारियों वाला प्रतिष्ठान",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "Between 21 to 50 | ₹ 900"
+        },
+        {
+          "amount": 1800,
+          "unit": "INR",
+          "covers": "new registration, establishment with 51 to 100 employees",
+          "coversHi": "नया पंजीकरण, 51 से 100 कर्मचारियों वाला प्रतिष्ठान",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "Between 51 to 100 | ₹ 1800"
+        },
+        {
+          "amount": 6000,
+          "unit": "INR",
+          "covers": "new registration, establishment with 101 or more employees",
+          "coversHi": "नया पंजीकरण, 101 या अधिक कर्मचारियों वाला प्रतिष्ठान",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "101 and Above | ₹ 6000"
+        },
+        {
+          "amount": 5,
+          "unit": "INR",
+          "covers": "amendment of registration",
+          "coversHi": "पंजीकरण में संशोधन",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "Amendment Fee | Late Fee | 1. | ₹ 5"
+        },
+        {
+          "amount": 50,
+          "unit": "percent",
+          "covers": "late fee: additional percentage of the fee for each subsequent 3 months or part of delay",
+          "coversHi": "विलंब शुल्क: देरी के प्रत्येक अगले 3 महीने या उसके हिस्से के लिए शुल्क का अतिरिक्त प्रतिशत",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/shopRegistrationAmendmentFeeStructure.action",
+          "quote": "50% additional fee shall be deposited for delay of every subsequent 3 (Three) months or part"
+        }
+      ]
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Society Registration (Jharkhand Society Registration Rules, 2025)",
+      "localNameHi": "सोसायटी पंजीकरण (झारखंड सोसायटी पंजीकरण नियम, 2025)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Nibandhan, Jharkhand Registration Department (Society / Firm Registration)",
+          "labelHi": "e-Nibandhan, झारखंड निबंधन विभाग (सोसायटी / फर्म पंजीकरण)",
+          "url": "https://enibandhan.jharkhand.gov.in/",
+          "sourceUrl": "https://enibandhan.jharkhand.gov.in/",
+          "quote": "Society / Firm Registration"
+        }
+      ],
+      "office": {
+        "text": "Inspector General of Registration and Assistant IG of Registration, Department of Revenue, Registration and Land Reforms, Government of Jharkhand",
+        "textHi": "पंजीकरण महानिरीक्षक और सहायक पंजीकरण महानिरीक्षक, राजस्व, निबंधन एवं भूमि सुधार विभाग, झारखंड सरकार",
+        "sourceUrl": "https://enibandhan.jharkhand.gov.in/Deed_Tamplates/SOP%20Regarding%20Society%20Registration.pdf",
+        "quote": "Inquiry/ Approval of Society by Officer-III IGR"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Pragya Kendra or licensed stamp vendor selling e-Stamp (list on Jharnibandhan)",
+          "labelHi": "प्रज्ञा केंद्र या ई-स्टाम्प बेचने वाला लाइसेंसधारी स्टाम्प विक्रेता (सूची Jharnibandhan पर)",
+          "url": "https://jharnibandhan.gov.in/",
+          "sourceUrl": "https://jharnibandhan.gov.in/",
+          "quote": "List of Pragya Kendra & Stamp Vendor Selling e-Stamp all over Jharkhand"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue, Registration & Land Reforms, Government of Jharkhand",
+        "textHi": "राजस्व, निबंधन एवं भूमि सुधार विभाग, झारखंड सरकार",
+        "sourceUrl": "https://jharnibandhan.gov.in/",
+        "quote": "Department of Revenue, Registration & Land Reforms, Government of Jharkhand"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Trade Unions, Labour Department (application in Form A)",
+          "labelHi": "ट्रेड यूनियन रजिस्ट्रार, श्रम विभाग (Form A में आवेदन)",
+          "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/E-Gazette%20-I.%20R._Code_(Jharkhand)_Rules_2021.pdf",
+          "quote": "Every application for registration of a trade union shall be made in Form A accompanied"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Trade Unions, Labour Department (a state-level union federation applies to the Labour Commissioner, Jharkhand)",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार, श्रम विभाग (राज्य स्तर का यूनियन महासंघ श्रम आयुक्त, झारखंड को आवेदन करता है)",
+        "sourceUrl": "https://shramadhan.jharkhand.gov.in/ftp/WebAdmin/documents/E-Gazette%20-I.%20R._Code_(Jharkhand)_Rules_2021.pdf",
+        "quote": "State Trade Union before the Labour Commissioner, Jharkhand accompanied by the registration"
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Nibandhan, Jharkhand Registration Department (deed registration; trust deed template listed)",
+          "labelHi": "e-Nibandhan, झारखंड निबंधन विभाग (विलेख पंजीकरण; ट्रस्ट विलेख का नमूना सूचीबद्ध)",
+          "url": "https://enibandhan.jharkhand.gov.in/",
+          "sourceUrl": "https://enibandhan.jharkhand.gov.in/",
+          "quote": "Trust deed"
+        }
+      ],
+      "office": {
+        "text": "Department of Revenue, Registration and Land Reforms, Government of Jharkhand (Registration Department; Sub-Registrar of the area)",
+        "textHi": "राजस्व, निबंधन एवं भूमि सुधार विभाग, झारखंड सरकार (निबंधन विभाग; क्षेत्र के उप-रजिस्ट्रार)",
+        "sourceUrl": "https://enibandhan.jharkhand.gov.in/",
+        "quote": "Department of Revenue, Registration and Land Reforms"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Transport Department (online fitness appointment and VAHAN services)",
+          "labelHi": "झारखंड परिवहन विभाग (ऑनलाइन फिटनेस अपॉइंटमेंट और VAHAN सेवाएँ)",
+          "url": "https://transport.jharkhand.gov.in/",
+          "sourceUrl": "https://transport.jharkhand.gov.in/",
+          "quote": "Regarding Online Fitness Appointment."
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (district RTO / DTO offices)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (ज़िला RTO / DTO कार्यालय)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state); test fee is extra and depends on vehicle class and manual or automated test",
+          "coversHi": "फिटनेस प्रमाणपत्र की स्वीकृति या नवीनीकरण (हर राज्य में समान); टेस्ट शुल्क अतिरिक्त है और वाहन श्रेणी तथा मैनुअल या स्वचालित टेस्ट पर निर्भर करता है",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "for each day of delay after the fitness certificate expires (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Rupees Fifty Only for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Transport Department (vehicle registration and VAHAN services)",
+          "labelHi": "झारखंड परिवहन विभाग (वाहन पंजीकरण और VAHAN सेवाएँ)",
+          "url": "https://transport.jharkhand.gov.in/",
+          "sourceUrl": "https://transport.jharkhand.gov.in/",
+          "quote": "Vehicle registration, permits, challans,"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (district RTO / DTO offices)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (ज़िला RTO / DTO कार्यालय)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jharkhand Transport Department (vehicle registration and VAHAN services)",
+          "labelHi": "झारखंड परिवहन विभाग (वाहन पंजीकरण और VAHAN सेवाएँ)",
+          "url": "https://transport.jharkhand.gov.in/",
+          "sourceUrl": "https://transport.jharkhand.gov.in/",
+          "quote": "Vehicle registration, permits, challans,"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Jharkhand (district RTO / DTO offices, through VAHAN)",
+        "textHi": "परिवहन विभाग, झारखंड सरकार (ज़िला RTO / DTO कार्यालय, VAHAN के माध्यम से)",
+        "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=JH",
+        "quote": "TRANSPORT DEPARTMENT, GOVERNMENT OF JHARKHAND"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate, motor cycle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, मोटर साइकिल (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "| (b) Motor cycle | Rupees Three Hundred Only |"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate, non-transport three-wheeler/light motor vehicle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, गैर-परिवहन तिपहिया/हल्का मोटर वाहन (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "| i) Non transport; | Rupees Six Hundred Only |"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra if the certificate is a smart card (same in every state)",
+          "coversHi": "प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ]
+    }
+  }
+}
