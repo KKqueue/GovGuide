@@ -1,0 +1,1626 @@
+{
+  "stateCode": "AS",
+  "name": {
+    "en": "Assam",
+    "hi": "असम"
+  },
+  "checkedOn": "2026-12-14",
+  "services": {
+    "ARMS_LICENSE": {
+      "localName": "Arms licence in Form III (General)",
+      "localNameHi": "फॉर्म III में शस्त्र लाइसेंस (सामान्य)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Arms licence (Form III)",
+          "labelHi": "Sewa Setu: शस्त्र लाइसेंस (फॉर्म III)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-an-arms-license-in-form-iii-general",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-an-arms-license-in-form-iii-general",
+          "quote": "Application for an Arms License in Form III (General)"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-an-arms-license-in-form-iii-general",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30."
+        }
+      ],
+      "timeLimit": {
+        "days": 90,
+        "basis": "Sewa Setu service page; the page itself says it is a non-RTPS service",
+        "basisHi": "Sewa Setu सेवा पृष्ठ; पृष्ठ पर ही लिखा है कि यह RTPS के अंतर्गत नहीं आने वाली सेवा है",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-an-arms-license-in-form-iii-general",
+        "quote": "It is a Non RTPS service. 90 Days."
+      }
+    },
+    "BAR_LICENSE": {
+      "localName": "Issuance of license for local sale, import and export permit of Spirit and Indian-made foreign liquor (IMFL)",
+      "localNameHi": "स्थानीय बिक्री के लिए लाइसेंस, तथा स्प्रिट और भारत में बनी विदेशी शराब (IMFL) के आयात और निर्यात परमिट जारी करना",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to the EODB portal",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो EODB पोर्टल पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-license-for-local-sale-import-and-export-permit-of-spirit-and-indian-made-foreign-liquor-imfl",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-license-for-local-sale-import-and-export-permit-of-spirit-and-indian-made-foreign-liquor-imfl",
+          "quote": "Dear user, you will be redirected to EODB portal for this service."
+        }
+      ],
+      "office": {
+        "text": "Commissionerate of Excise",
+        "textHi": "आबकारी आयुक्तालय",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-license-for-local-sale-import-and-export-permit-of-spirit-and-indian-made-foreign-liquor-imfl",
+        "quote": "Commissionerate of Excise"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "retail liquor licence, which includes the IMFL 'ON' licence for a bar in a running restaurant; Assam Right to Public Services timeline on the Sewa Setu page (distilleries 120 days; page carries no notification date)",
+        "basisHi": "खुदरा शराब लाइसेंस, जिसमें चालू रेस्तरां में बार के लिए IMFL 'ON' लाइसेंस भी शामिल है; Sewa Setu पृष्ठ पर दी गई असम लोक सेवा अधिकार समय-सीमा (डिस्टिलरी के लिए 120 दिन; पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-license-for-local-sale-import-and-export-permit-of-spirit-and-indian-made-foreign-liquor-imfl",
+        "quote": "For retail shops/ wholesale warehouse: 60 days"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth Registration",
+      "localNameHi": "जन्म पंजीकरण",
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Births and Deaths for the place of birth (in Guwahati, the Chief Health Officer of the Guwahati Municipal Corporation; in other towns, the Chief Health Officer of the Municipal Board or Town Committee)",
+        "textHi": "जन्म स्थान के जन्म-मृत्यु रजिस्ट्रार (गुवाहाटी में गुवाहाटी नगर निगम के मुख्य स्वास्थ्य अधिकारी; अन्य कस्बों में नगर पालिका बोर्ड या टाउन कमेटी के मुख्य स्वास्थ्य अधिकारी)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "Registrar Birth & Death"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee for registering a birth within 21 days (late registration is a separate service)",
+          "coversHi": "21 दिन के भीतर जन्म पंजीकरण के लिए आवेदन शुल्क (देर से पंजीकरण एक अलग सेवा है)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/birth-registration",
+          "quote": "Application Fee- NIL."
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "localName": "Registration and Certification of Package Boiler/Economizer (Form 1)",
+      "localNameHi": "पैकेज बॉयलर/इकोनॉमाइज़र का पंजीकरण और प्रमाणन (फॉर्म 1)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Inspectorate of Boilers",
+        "textHi": "बॉयलर निरीक्षणालय",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+        "quote": "Inspectorate of Boilers"
+      },
+      "fees": [
+        {
+          "amount": 1200,
+          "unit": "INR",
+          "covers": "registration fee, small industrial boiler (first rows of a 22-row table by boiler rating)",
+          "coversHi": "पंजीकरण शुल्क, छोटा औद्योगिक बॉयलर (बॉयलर की क्षमता के अनुसार 22 पंक्तियों वाली तालिका की पहली पंक्तियाँ)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+          "quote": "1 For Small Industrial Boiler as per Chapter XIV 1200"
+        },
+        {
+          "amount": 1800,
+          "unit": "INR",
+          "covers": "registration fee, boiler not exceeding 10 sq. metres (first rows of a 22-row table by boiler rating)",
+          "coversHi": "पंजीकरण शुल्क, 10 वर्ग मीटर से अधिक नहीं वाला बॉयलर (बॉयलर की क्षमता के अनुसार 22 पंक्तियों वाली तालिका की पहली पंक्तियाँ)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+          "quote": "2 For Boiler Rating not exceeding 10 sq. meters 1800"
+        },
+        {
+          "amount": 2400,
+          "unit": "INR",
+          "covers": "registration fee, boiler exceeding 10 but not exceeding 30 sq. metres (first rows of a 22-row table by boiler rating)",
+          "coversHi": "पंजीकरण शुल्क, 10 से अधिक पर 30 वर्ग मीटर से अधिक नहीं वाला बॉयलर (बॉयलर की क्षमता के अनुसार 22 पंक्तियों वाली तालिका की पहली पंक्तियाँ)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+          "quote": "3 For Boiler Rating exceeding 10 sq. meters but not exceeding 30 sq. meters 2400"
+        },
+        {
+          "amount": 2700,
+          "unit": "INR",
+          "covers": "registration fee, boiler exceeding 30 but not exceeding 50 sq. metres (first rows of a 22-row table by boiler rating)",
+          "coversHi": "पंजीकरण शुल्क, 30 से अधिक पर 50 वर्ग मीटर से अधिक नहीं वाला बॉयलर (बॉयलर की क्षमता के अनुसार 22 पंक्तियों वाली तालिका की पहली पंक्तियाँ)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+          "quote": "4 For Boiler Rating exceeding 30 sq. meters but not exceeding 50 sq. meters 2700"
+        }
+      ],
+      "timeLimit": {
+        "days": 63,
+        "basis": "registration of a package boiler or economiser (Form 1), working days from a complete application; Assam Right to Public Services time limit on the Sewa Setu page (page carries no notification date)",
+        "basisHi": "पैकेज बॉयलर या इकोनॉमाइज़र का पंजीकरण (फॉर्म 1), पूरा आवेदन मिलने से कार्य दिवस; Sewa Setu पृष्ठ पर दी गई असम लोक सेवा अधिकार समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-certification-of-package-boilereconomizer-form-1",
+        "quote": "Stipulated Time Limit : 63 (Sixty-three) working days from the date of submission of application, complete in all respects"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Online Building Permission (Guwahati Municipal Corporation area)",
+      "localNameHi": "ऑनलाइन भवन अनुमति (गुवाहाटी नगर निगम क्षेत्र)",
+      "scope": "CITY:Guwahati",
+      "office": {
+        "text": "Guwahati Municipal Corporation",
+        "textHi": "गुवाहाटी नगर निगम",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/online-building-permissionapplicable-for-gmc-area",
+        "quote": "Guwahati Municipal Corporation"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/online-building-permissionapplicable-for-gmc-area",
+        "quote": "Stipulated Time Limit : 30 Days"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Scheduled Caste / Scheduled Tribe / Backward Classes (OBC/MOBC) certificate",
+      "localNameHi": "अनुसूचित जाति / अनुसूचित जनजाति / पिछड़ा वर्ग (OBC/MOBC) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Scheduled Caste (SC) Certificate",
+          "labelHi": "Sewa Setu: अनुसूचित जाति (SC) प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "quote": "Issuance of Scheduled Caste (SC) Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Scheduled Tribe Certificate",
+          "labelHi": "Sewa Setu: अनुसूचित जनजाति प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-tribe-certificate-stp-sth-stp-staying-in-hills-sth-staying-in-plains",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-tribe-certificate-stp-sth-stp-staying-in-hills-sth-staying-in-plains",
+          "quote": "Issuance of Scheduled Tribe Certificate: ST(P), ST(H), ST(P) staying in Hills, ST(H) staying in Plains"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Backward Classes (OBC/MOBC) Certificate",
+          "labelHi": "Sewa Setu: पिछड़ा वर्ग (OBC/MOBC) प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+          "quote": "Issuance of Backward Classes (OBC/MOBC) Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "user/statutory charge",
+          "coversHi": "उपयोगकर्ता/वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "quote": "User/Statutory charges -Rs. 30."
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30."
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to the EODB portal",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो EODB पोर्टल पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+          "quote": "Dear user, you will be redirected to EODB portal for this service."
+        }
+      ],
+      "office": {
+        "text": "General Administration Department",
+        "textHi": "सामान्य प्रशासन विभाग",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+        "quote": "General Administration"
+      },
+      "fees": [
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "application for licence for a permanent cinema",
+          "coversHi": "स्थायी सिनेमा के लाइसेंस के लिए आवेदन",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+          "quote": "Rs. 2000/- for Application for Licence for permanent cinema,"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "application for licence for a permanent mini cinema",
+          "coversHi": "स्थायी मिनी सिनेमा के लाइसेंस के लिए आवेदन",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+          "quote": "Rs. 1000/- for Application for Licence for permanent mini cinema,"
+        },
+        {
+          "amount": 3000,
+          "unit": "INR",
+          "covers": "application for licence for a permanent multiplex cinema, first year",
+          "coversHi": "स्थायी मल्टीप्लेक्स सिनेमा के लाइसेंस के लिए आवेदन, पहला वर्ष",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+          "quote": "Rs. 3000/- for Application for Licence for permanent multiplex cinema for the first year,"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days, from a complete application",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस, पूरा आवेदन मिलने से",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/cinema-licence",
+        "quote": "Stipulated Time Limit : 21(Twenty one) working days from the date of submission of application"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "localName": "Registration of Cooperative Society with Limited Liability under the Assam Cooperative Societies Act 2007",
+      "localNameHi": "असम सहकारी समिति अधिनियम 2007 के तहत सीमित दायित्व वाली सहकारी समिति का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-cooperative-society-with-limited-liability-under-the-assam-cooperative-societies-act-2007",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-cooperative-society-with-limited-liability-under-the-assam-cooperative-societies-act-2007",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Co-operation Department (Registrar of Co-operative Societies)",
+        "textHi": "सहकारिता विभाग (सहकारी समितियों के रजिस्ट्रार)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-cooperative-society-with-limited-liability-under-the-assam-cooperative-societies-act-2007",
+        "quote": "Co-operation"
+      },
+      "fees": [
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "percent of the authorised share capital, paid by treasury challan",
+          "coversHi": "अधिकृत अंश पूंजी का प्रतिशत, कोषागार चालान से जमा",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-cooperative-society-with-limited-liability-under-the-assam-cooperative-societies-act-2007",
+          "quote": "1% of the Authorized Share Capital, Head of Account for Treasury Challan:"
+        },
+        {
+          "amount": 10,
+          "unit": "INR",
+          "covers": "online convenience fee",
+          "coversHi": "ऑनलाइन सुविधा शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-cooperative-society-with-limited-liability-under-the-assam-cooperative-societies-act-2007",
+          "quote": "Convenience fee - Rs. 10"
+        }
+      ],
+      "timeLimit": {
+        "days": 60,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days, from a complete application",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस, पूरा आवेदन मिलने से",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-cooperative-society-with-limited-liability-under-the-assam-cooperative-societies-act-2007",
+        "quote": "Stipulated Time Limit : 60 working days from the date of submission of application form, completed in all respect"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death Registration",
+      "localNameHi": "मृत्यु पंजीकरण",
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Births and Deaths for the place of death (in Guwahati, the Chief Health Officer of the Guwahati Municipal Corporation; in other towns, the Chief Health Officer of the Municipal Board or Town Committee)",
+        "textHi": "मृत्यु स्थान के जन्म-मृत्यु रजिस्ट्रार (गुवाहाटी में गुवाहाटी नगर निगम के मुख्य स्वास्थ्य अधिकारी; अन्य कस्बों में नगर पालिका बोर्ड या टाउन कमेटी के मुख्य स्वास्थ्य अधिकारी)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "Registrar Birth & Death"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "application fee for registering a death within 21 days (late registration is a separate service)",
+          "coversHi": "21 दिन के भीतर मृत्यु पंजीकरण के लिए आवेदन शुल्क (देर से पंजीकरण एक अलग सेवा है)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/death-registration",
+          "quote": "Application Fee- NIL."
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Permanent Residence Certificate (PRC) for Higher Education",
+      "localNameHi": "उच्च शिक्षा के लिए स्थायी निवास प्रमाणपत्र (PRC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: PRC for Higher Education",
+          "labelHi": "Sewa Setu: उच्च शिक्षा के लिए PRC",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-permanent-residence-certificate-prc-for-higher-education",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-permanent-residence-certificate-prc-for-higher-education",
+          "quote": "Application for Permanent Residence Certificate (PRC) for Higher Education"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner or SDO(S) as notified by the Deputy Commissioner (Home and Political Department)",
+        "textHi": "अतिरिक्त उपायुक्त या उपायुक्त द्वारा अधिसूचित SDO(S) (गृह एवं राजनीतिक विभाग)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "ADC or SDO(S) as notified by DC in the dist."
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-permanent-residence-certificate-prc-for-higher-education",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ],
+      "timeLimit": {
+        "days": 14,
+        "basis": "Permanent Residence Certificate (PRC) for higher education, under the Assam Right to Public Services Act (Sewa Setu page and ARTPS Service Index)",
+        "basisHi": "असम लोक सेवा अधिकार अधिनियम के तहत उच्च शिक्षा के लिए स्थायी निवास प्रमाणपत्र (PRC) (Sewa Setu पृष्ठ और ARTPS सेवा सूची)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-permanent-residence-certificate-prc-for-higher-education",
+        "quote": "Stipulated Time Limit : 14 Day"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal); the page also points to Parivahan",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल); पृष्ठ Parivahan की ओर भी ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+          "quote": "Driving license can be applied through the Sewa Setu portal"
+        }
+      ],
+      "office": {
+        "text": "Transport Department (District Transport Office conducts the driving test)",
+        "textHi": "परिवहन विभाग (ड्राइविंग टेस्ट जिला परिवहन कार्यालय लेता है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+        "quote": "Responsible Department: Transport Department"
+      },
+      "fees": [
+        {
+          "amount": 700,
+          "unit": "INR",
+          "covers": "total for one category of vehicle such as two wheeler or LMV, as stated on the Sewa Setu page (the page does not say what the total is made of)",
+          "coversHi": "वाहन की एक श्रेणी, जैसे दोपहिया या LMV, के लिए कुल शुल्क, जैसा Sewa Setu पृष्ठ पर बताया गया है (पृष्ठ यह नहीं बताता कि कुल शुल्क में क्या-क्या शामिल है)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+          "quote": "Fees of Rs. 700/-in total for one category of vehicle like two wheeler or LMV."
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "total for two categories of vehicles such as two wheeler and LMV together, as stated on the Sewa Setu page",
+          "coversHi": "वाहनों की दो श्रेणियों, जैसे दोपहिया और LMV, के लिए एक साथ कुल शुल्क, जैसा Sewa Setu पृष्ठ पर बताया गया है",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+          "quote": "Rs. 1000/- in total for two category of vehicles like two wheeler and LMV both."
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge at a PFC/CSC centre (the centre's own charge, not the government fee)",
+          "coversHi": "PFC/CSC केंद्र पर सेवा शुल्क (यह केंद्र का अपना शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); counted from the day the candidate appears in the driving test",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); उम्मीदवार के ड्राइविंग टेस्ट में शामिल होने के दिन से गिनी जाती है",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/driving-license-for-transportnon-transport",
+        "quote": "Stipulated Time Limit : 15 days (from the day of appearance of the candidate in the driving test)."
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to Sarathi",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो Sarathi पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/renewal-of-driving-license-for-transportnon-transport",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/renewal-of-driving-license-for-transportnon-transport",
+          "quote": "Applicant is then redirected to the site sarathi.parivahan.gov.in where they have to fill up the application form for the said service"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/renewal-of-driving-license-for-transportnon-transport",
+        "quote": "Stipulated Time Limit : 30 days."
+      }
+    },
+    "DRUG_LICENSE": {
+      "localName": "Licence to sell drugs (retail), Form 19",
+      "localNameHi": "दवा बिक्री (खुदरा) का लाइसेंस, फॉर्म 19",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/grant-of-a-license-to-sell-stock-exhibit-or-offer-for-sale-or-distribute-drugs-other-than-those-specified-in-schedule-x-form-19-and-additional-information-retail",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/grant-of-a-license-to-sell-stock-exhibit-or-offer-for-sale-or-distribute-drugs-other-than-those-specified-in-schedule-x-form-19-and-additional-information-retail",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "State Drugs Control Administration",
+        "textHi": "राज्य औषधि नियंत्रण प्रशासन",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/grant-of-a-license-to-sell-stock-exhibit-or-offer-for-sale-or-distribute-drugs-other-than-those-specified-in-schedule-x-form-19-and-additional-information-retail",
+        "quote": "State Drugs Control Administration"
+      },
+      "fees": [
+        {
+          "amount": 3000,
+          "unit": "INR",
+          "covers": "licence fee, retail sale licence for drugs other than Schedule X",
+          "coversHi": "अनुसूची X के अलावा अन्य दवाओं की खुदरा बिक्री के लाइसेंस का शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/grant-of-a-license-to-sell-stock-exhibit-or-offer-for-sale-or-distribute-drugs-other-than-those-specified-in-schedule-x-form-19-and-additional-information-retail",
+          "quote": "License fees of Rs 3000/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/grant-of-a-license-to-sell-stock-exhibit-or-offer-for-sale-or-distribute-drugs-other-than-those-specified-in-schedule-x-form-19-and-additional-information-retail",
+        "quote": "Stipulated Time Limit : 45 days from the date of submission of application form, completed in all respect"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to the EODB portal",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो EODB पोर्टल पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/electrical-contractors-license",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/electrical-contractors-license",
+          "quote": "Dear user, you will be redirected to EODB portal for this service."
+        }
+      ],
+      "office": {
+        "text": "Power (Electricity) Department",
+        "textHi": "विद्युत विभाग",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/electrical-contractors-license",
+        "quote": "Power (Electricity)"
+      },
+      "timeLimit": {
+        "days": 12,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days, from a complete application",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस, पूरा आवेदन मिलने से",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/electrical-contractors-license",
+        "quote": "Stipulated Time Limit : 12(Twelve) working days from the date of submission of application"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "localName": "New Low Tension connection (APDCL)",
+      "localNameHi": "नया लो टेंशन (LT) कनेक्शन (APDCL)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: new LT connection (APDCL)",
+          "labelHi": "Sewa Setu: नया LT कनेक्शन (APDCL)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-new-low-tension-connection-apdcl",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-new-low-tension-connection-apdcl",
+          "quote": "Application for new Low Tension connection (APDCL)"
+        }
+      ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Registration of employment seeker in Employment Exchange",
+      "localNameHi": "रोज़गार कार्यालय में रोज़गार चाहने वाले का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Employment Exchange registration",
+          "labelHi": "Sewa Setu: रोज़गार कार्यालय पंजीकरण",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-employment-seeker-in-employment-exchange",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-employment-seeker-in-employment-exchange",
+          "quote": "Registration of employment seeker in Employment Exchange"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "statutory charge",
+          "coversHi": "वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-employment-seeker-in-employment-exchange",
+          "quote": "Statutory charges: NIL"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-employment-seeker-in-employment-exchange",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non Encumbrance Certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Non Encumbrance Certificate",
+          "labelHi": "Sewa Setu: भार-मुक्त प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-non-encumbrance-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-non-encumbrance-certificate",
+          "quote": "Application for Non encumbrance Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "search fee per year searched",
+          "coversHi": "खोजे गए प्रति वर्ष खोज शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-non-encumbrance-certificate",
+          "quote": "Rs. 20/- per year search fee."
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "RTPS fee per application",
+          "coversHi": "प्रति आवेदन RTPS शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-non-encumbrance-certificate",
+          "quote": "RTPS fee of rupees 20/- per application"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-non-encumbrance-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Sewa Setu service page 'Stipulated Time Limit'; the ARTPS Service Index also says 15 days (Sub-Registrar office)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ 'निर्धारित समय-सीमा'; ARTPS सेवा सूची में भी 15 दिन बताए गए हैं (उप-रजिस्ट्रार कार्यालय)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-non-encumbrance-certificate",
+        "quote": "Stipulated Time Limit : 15 Days"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to the EODB portal",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो EODB पोर्टल पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-grant-of-factory-license-form-no-2",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-grant-of-factory-license-form-no-2",
+          "quote": "Dear user, you will be redirected to EODB portal for this service."
+        }
+      ],
+      "office": {
+        "text": "Labour Welfare Department (Factories)",
+        "textHi": "श्रम कल्याण विभाग (कारखाने)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-and-grant-of-factory-license-form-no-2",
+        "quote": "Labour Welfare"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Fire NOC under Assam Fire Service Rule 1989 (Form No I, one storied / multi-storied / high rise building)",
+      "localNameHi": "असम अग्निशमन सेवा नियम 1989 के तहत अग्निशमन NOC (फॉर्म नंबर I, एक मंज़िला / बहुमंज़िला / ऊँची इमारत)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/fire-noc-for-one-storied-multi-storied-high-rise-building-under-assam-fire-service-rule-1989-form-no-i",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/fire-noc-for-one-storied-multi-storied-high-rise-building-under-assam-fire-service-rule-1989-form-no-i",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Director, Fire & Emergency Services, Assam",
+        "textHi": "निदेशक, अग्निशमन एवं आपातकालीन सेवाएँ, असम",
+        "sourceUrl": "https://eodbmis.assam.gov.in/storage/uploads/procedure/1126_668689e43621a_Form%20I%20to%20X.pdf",
+        "quote": "is issued by the Director, Fire & Emergency Services, Assam"
+      },
+      "timeLimit": {
+        "days": 28,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/fire-noc-for-one-storied-multi-storied-high-rise-building-under-assam-fire-service-rule-1989-form-no-i",
+        "quote": "Twenty-eight (28) days from the date of submission of the application, complete in all respects, along with documents as per the checklist."
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "localNameHi": "आय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Income Certificate",
+          "labelHi": "Sewa Setu: आय प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-income-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-income-certificate",
+          "quote": "Application for Income Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "user/statutory charge",
+          "coversHi": "उपयोगकर्ता/वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-income-certificate",
+          "quote": "User/Statutory charges -Rs. 30"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-income-certificate",
+          "quote": "Service charge (incase of applying from PFC/CSC) -Rs. 30"
+        }
+      ]
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to the Transport site",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो परिवहन साइट पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/international-driving-permit-sarathi",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/international-driving-permit-sarathi",
+          "quote": "Applicant is then redirected to the Transport site vahan.nic.in where they have to fill up the application form for the said service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer",
+        "textHi": "जिला परिवहन अधिकारी",
+        "sourceUrl": "https://comtransport.assam.gov.in/information-and-services/driving-license",
+        "quote": "International Driving Permit means a driving licence issued by the District Transport Officers."
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "NOC for Re-classification of land",
+      "localNameHi": "भूमि के पुनर्वर्गीकरण के लिए NOC",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: NOC for Re-classification",
+          "labelHi": "Sewa Setu: पुनर्वर्गीकरण के लिए NOC",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/noc-for-re-classification",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/noc-for-re-classification",
+          "quote": "NOC for Re-classification"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "NOC for re-classification of land up to 3 bighas (larger land pays per extra bigha)",
+          "coversHi": "3 बीघा तक की भूमि के पुनर्वर्गीकरण के लिए NOC (इससे बड़ी भूमि पर हर अतिरिक्त बीघा के हिसाब से शुल्क लगता है)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/noc-for-re-classification",
+          "quote": "Upto 3 bighas - Rs 2000."
+        }
+      ],
+      "timeLimit": {
+        "days": 31,
+        "basis": "Sewa Setu service page 'Stipulated Time Limit'; the ARTPS Service Index says 31 days (10 days Circle Officer, 10 days Commissioner of Division, 10 days DC office)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ 'निर्धारित समय-सीमा'; ARTPS सेवा सूची में 31 दिन बताए गए हैं (सर्कल ऑफिसर 10 दिन, संभाग आयुक्त 10 दिन, DC कार्यालय 10 दिन)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/noc-for-re-classification",
+        "quote": "Stipulated Time Limit : 31 days"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "localName": "Deed registration",
+      "localNameHi": "दस्तावेज़ (डीड) पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Deed registration",
+          "labelHi": "Sewa Setu: दस्तावेज़ (डीड) पंजीकरण",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/deed-registration",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/deed-registration",
+          "quote": "Deed registration"
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Next of Kin Certificate",
+      "localNameHi": "निकटतम परिजन प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Next of Kin Certificate",
+          "labelHi": "Sewa Setu: निकटतम परिजन प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-next-of-kin-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-next-of-kin-certificate",
+          "quote": "Issuance of Next of Kin Certificate"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner nominated by the Deputy Commissioner (General Administration Department)",
+        "textHi": "उपायुक्त द्वारा नामित अतिरिक्त उपायुक्त (सामान्य प्रशासन विभाग)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "Addl. Deputy Commissioner nominated by"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "statutory charge for a Next of Kin Certificate (in Dima Hasao district a Rs 250 certificate fee is charged in advance)",
+          "coversHi": "निकटतम परिजन प्रमाणपत्र के लिए वैधानिक शुल्क (दीमा हसाओ जिले में ₹250 प्रमाणपत्र शुल्क पहले ही लिया जाता है)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-next-of-kin-certificate",
+          "quote": "Statutory charges: NIL"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-next-of-kin-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage Registration",
+      "localNameHi": "विवाह पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Marriage Registration",
+          "labelHi": "Sewa Setu: विवाह पंजीकरण",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-marriage-registration",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-marriage-registration",
+          "quote": "Marriage Registration can be applied through RTPS portal"
+        }
+      ],
+      "office": {
+        "text": "Sub Registrar Office (Marriage Officer)",
+        "textHi": "उप-रजिस्ट्रार कार्यालय (विवाह अधिकारी)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-marriage-registration",
+        "quote": "The Marriage Registration application is then verified at the Sub Registrar Office."
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "notice fee",
+          "coversHi": "नोटिस शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-marriage-registration",
+          "quote": "Rs. 50/- notice fee"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "RTPS fee per application",
+          "coversHi": "प्रति आवेदन RTPS शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-marriage-registration",
+          "quote": "RTPS fee of rupees 200/- per application"
+        }
+      ]
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish (and Consent to Operate) under the Air and Water Acts",
+      "localNameHi": "वायु और जल अधिनियमों के तहत स्थापना की सहमति (और संचालन की सहमति)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal): Consent to Establish",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल): स्थापना की सहमति",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Pollution Control Board, Assam (Member Secretary)",
+        "textHi": "प्रदूषण नियंत्रण बोर्ड, असम (सदस्य सचिव)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+        "quote": "Consent fees in favour of Member Secretary, Pollution Control Board, Assam"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "application form fee for Consent to Establish (consent fee below is payable in addition)",
+          "coversHi": "स्थापना की सहमति के लिए आवेदन पत्र शुल्क (नीचे दिया गया सहमति शुल्क इसके अतिरिक्त देना होगा)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "Application Fee- Rs. 100 followed by the consent fees as given below:"
+        },
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment up to Rs 5 lakh",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹5 लाख तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "1 | Industries having total investment upto Rs. 5.00 lakhs | 2,000/- |"
+        },
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 5 lakh up to Rs 10 lakh",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹5 लाख से अधिक और ₹10 लाख तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "2 | Industries having total investment exceeding Rs. 5.00 lakhs but not exceeding Rs. 10.00 lakhs. | 5,000/- |"
+        },
+        {
+          "amount": 8000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 10 lakh up to Rs 20 lakh",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹10 लाख से अधिक और ₹20 लाख तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "3 | Industries having total investment exceeding Rs. 10.00 lakhs but not exceeding Rs. 20.00 lakhs. | 8,000/- |"
+        },
+        {
+          "amount": 12000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 20 lakh up to Rs 50 lakh",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹20 लाख से अधिक और ₹50 लाख तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "4 | Industries having total investment exceeding Rs. 20.00 lakhs but not exceeding Rs. 50.00 lakhs. | 12,000/- |"
+        },
+        {
+          "amount": 50000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 50 lakh up to Rs 1 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹50 लाख से अधिक और ₹1 करोड़ तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "5 | Industries having total investment exceeding Rs. 50.00 lakhs but not exceeding Rs. 1.00 crores. | 50,000/- |"
+        },
+        {
+          "amount": 75000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 1 crore up to Rs 5 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹1 करोड़ से अधिक और ₹5 करोड़ तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "6 | Industries having total investment exceeding Rs. 1.00 crore but not exceeding Rs. 5.00 crores. | 75,000/- |"
+        },
+        {
+          "amount": 100000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 5 crore up to Rs 10 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹5 करोड़ से अधिक और ₹10 करोड़ तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "7 | Industries having total investment exceeding Rs. 5.00 crore but not exceeding Rs. 10.00 crores. | 1,00,000/- |"
+        },
+        {
+          "amount": 200000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 10 crore up to Rs 50 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹10 करोड़ से अधिक और ₹50 करोड़ तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "8 | Industries having total investment exceeding Rs. 10.00 crores but not exceeding Rs. 50.00 crores. | 2,00,000/- |"
+        },
+        {
+          "amount": 300000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 50 crore up to Rs 100 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹50 करोड़ से अधिक और ₹100 करोड़ तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "9 | Industries having total investment exceeding Rs 50.00 crore but not exceeding Rs. 100.00 crores. | 3,00,000/- |"
+        },
+        {
+          "amount": 500000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 100 crore up to Rs 200 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹100 करोड़ से अधिक और ₹200 करोड़ तक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "10 | Industries having total investment exceeding Rs. 100.00 crore but not exceeding Rs. 200.00 crores. | 5,00,000/- |"
+        },
+        {
+          "amount": 700000,
+          "unit": "INR",
+          "covers": "Consent to Establish (NOC) fee, investment above Rs 200 crore",
+          "coversHi": "स्थापना की सहमति (NOC) शुल्क, ₹200 करोड़ से अधिक का निवेश",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-consent-to-establish-under-the-air-prevention-and-control-of-pollution-act-1981-water-prevention-and-control-of-pollution-act-1974",
+          "quote": "11 | 200.00 crores above | 7,00,000/- |"
+        }
+      ]
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "Non Creamy Layer Certificate",
+      "localNameHi": "गैर-क्रीमी लेयर प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Non Creamy Layer Certificate",
+          "labelHi": "Sewa Setu: गैर-क्रीमी लेयर प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-non-creamy-layer-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-non-creamy-layer-certificate",
+          "quote": "Issuance of Non Creamy Layer Certificate"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner authorised by the Deputy Commissioner",
+        "textHi": "उपायुक्त द्वारा अधिकृत अतिरिक्त उपायुक्त",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "Addl. Deputy Commissioner, authorized by"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "statutory charge",
+          "coversHi": "वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-non-creamy-layer-certificate",
+          "quote": "Statutory charges - Rs. 30"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-non-creamy-layer-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ]
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Backward Classes (OBC/MOBC) Certificate",
+      "localNameHi": "पिछड़ा वर्ग (OBC/MOBC) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Backward Classes (OBC/MOBC) Certificate",
+          "labelHi": "Sewa Setu: पिछड़ा वर्ग (OBC/MOBC) प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+          "quote": "Issuance of Backward Classes (OBC/MOBC) Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "user/statutory charge",
+          "coversHi": "उपयोगकर्ता/वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+          "quote": "User/Statutory charges -Rs. 30."
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30."
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "working days; Sewa Setu service page 'Stipulated Time Limit' (the OBC row is not in the ARTPS Service Index)",
+        "basisHi": "कार्य दिवस; Sewa Setu सेवा पृष्ठ 'निर्धारित समय-सीमा' (OBC की पंक्ति ARTPS सेवा सूची में नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-backward-classes-obcmobc-certificate",
+        "quote": "Stipulated Time Limit: 30 working days"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "localName": "License of Plant Protection Chemicals (Retail)",
+      "localNameHi": "पादप संरक्षण रसायनों का लाइसेंस (खुदरा)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-license-of-plant-protection-chemicals-retail",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-license-of-plant-protection-chemicals-retail",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Agriculture and Horticulture Department",
+        "textHi": "कृषि एवं बागवानी विभाग",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-license-of-plant-protection-chemicals-retail",
+        "quote": "Agriculture and Horticulture"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "application fee for each pesticide in urban areas (one fifth of that in rural areas, up to a maximum of Rs 7,500 in urban areas)",
+          "coversHi": "शहरी क्षेत्रों में प्रत्येक कीटनाशक के लिए आवेदन शुल्क (ग्रामीण क्षेत्रों के शुल्क का पाँचवाँ हिस्सा, शहरी क्षेत्रों में अधिकतम ₹7,500 तक)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-license-of-plant-protection-chemicals-retail",
+          "quote": "Application Fee- Rs.500 for each pesticides in urban areas and 1/5 th in rural areas"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-license-of-plant-protection-chemicals-retail",
+        "quote": "Stipulated Time Limit : 30 working days"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "localName": "Professional Tax - Employer Registration (and Enrollment)",
+      "localNameHi": "व्यवसाय कर - नियोक्ता पंजीकरण (और नामांकन)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to the EODB portal",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो EODB पोर्टल पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/professional-tax-employer-registration",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/professional-tax-employer-registration",
+          "quote": "Dear user, you will be redirected to EODB portal for this service."
+        }
+      ],
+      "office": {
+        "text": "Commissionerate of Taxes",
+        "textHi": "कर आयुक्तालय",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/professional-tax-employer-registration",
+        "quote": "Commissionerate of Taxes"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date) (Employer Registration; the Enrollment page also says 3 days)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है) (नियोक्ता पंजीकरण; नामांकन पृष्ठ पर भी 3 दिन बताए गए हैं)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/professional-tax-employer-registration",
+        "quote": "3 days."
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Mutation after deed registration / Mutation by right of inheritance",
+      "localNameHi": "दस्तावेज़ पंजीकरण के बाद नामांतरण / उत्तराधिकार के आधार पर नामांतरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Mutation after deed registration",
+          "labelHi": "Sewa Setu: दस्तावेज़ पंजीकरण के बाद नामांतरण",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/mutation-after-deed-registration",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/mutation-after-deed-registration",
+          "quote": "Mutation after deed registration"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Mutation by right of inheritance",
+          "labelHi": "Sewa Setu: उत्तराधिकार के आधार पर नामांतरण",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/mutation-by-right-of-inheritance",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/mutation-by-right-of-inheritance",
+          "quote": "Mutation by right of inheritance"
+        }
+      ],
+      "office": {
+        "text": "Circle Officer (Revenue and Disaster Management)",
+        "textHi": "सर्कल ऑफिसर (राजस्व एवं आपदा प्रबंधन)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "Circle Officer / Circle Officer (Attached)"
+      },
+      "fees": [
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "user charge (mutation after deed registration; inheritance page shows Rs 500 too)",
+          "coversHi": "उपयोगकर्ता शुल्क (दस्तावेज़ पंजीकरण के बाद नामांतरण; उत्तराधिकार पृष्ठ पर भी ₹500 दिखाया गया है)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/mutation-after-deed-registration",
+          "quote": "User charge: 500/-"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/mutation-after-deed-registration",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30."
+        }
+      ],
+      "timeLimit": {
+        "days": 60,
+        "basis": "working days; Sewa Setu service page; the ARTPS Service Index also lists office mutation at 60 days if no objection",
+        "basisHi": "कार्य दिवस; Sewa Setu सेवा पृष्ठ; ARTPS सेवा सूची में आपत्ति न होने पर कार्यालय द्वारा नामांतरण 60 दिन में भी बताया गया है",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/mutation-after-deed-registration",
+        "quote": "Stipulated Time Limit : Sixty (60) working Days."
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to Vahan",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो Vahan पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/ownership-transfer-for-non-transporttransport-vehicle",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/ownership-transfer-for-non-transporttransport-vehicle",
+          "quote": "Applicant is then redirected to the Transport site vahan.nic.in where they have to fill up the application form for the said service"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "percent",
+          "covers": "percent of the new-registration fee (transfer of ownership costs half of the registration fee; same in every state; central Motor Vehicles Rules)",
+          "coversHi": "नए पंजीकरण शुल्क का प्रतिशत (स्वामित्व हस्तांतरण पर पंजीकरण शुल्क का आधा लगता है; हर राज्य में समान; केंद्रीय मोटर वाहन नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "6. | Transfer of ownership | Half of the fee mentioned against Serial No.4."
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/ownership-transfer-for-non-transporttransport-vehicle",
+        "quote": "Stipulated Time Limit : 15 days"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Real Estate Regulatory Authority, Assam (Promoter Login on the RERA Assam portal)",
+          "labelHi": "असम रियल एस्टेट नियामक प्राधिकरण (RERA असम पोर्टल पर प्रमोटर लॉगिन)",
+          "url": "https://rera.assam.gov.in/",
+          "sourceUrl": "https://rera.assam.gov.in/",
+          "quote": "Promoter Login"
+        }
+      ],
+      "office": {
+        "text": "Real Estate Regulatory Authority, Assam",
+        "textHi": "असम रियल एस्टेट नियामक प्राधिकरण",
+        "sourceUrl": "https://rera.assam.gov.in/",
+        "quote": "the web portal of Real Estate Regulatory Authority Assam. RERA, Assam"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Caste (SC) / Scheduled Tribe (ST) Certificate",
+      "localNameHi": "अनुसूचित जाति (SC) / अनुसूचित जनजाति (ST) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Scheduled Caste (SC) Certificate",
+          "labelHi": "Sewa Setu: अनुसूचित जाति (SC) प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "quote": "Issuance of Scheduled Caste (SC) Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Scheduled Tribe Certificate",
+          "labelHi": "Sewa Setu: अनुसूचित जनजाति प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-tribe-certificate-stp-sth-stp-staying-in-hills-sth-staying-in-plains",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-tribe-certificate-stp-sth-stp-staying-in-hills-sth-staying-in-plains",
+          "quote": "Issuance of Scheduled Tribe Certificate: ST(P), ST(H), ST(P) staying in Hills, ST(H) staying in Plains"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner authorised by the Deputy Commissioner (SC); Additional Deputy Commissioner deputed by the DC (ST)",
+        "textHi": "उपायुक्त द्वारा अधिकृत अतिरिक्त उपायुक्त (SC); उपायुक्त द्वारा नियुक्त अतिरिक्त उपायुक्त (ST)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/docs_download?p=p3EipzSaMF9DG1WHDHjiZwNlZF8jAP8jZl83AJAvAmN1ZGtmL2SwLwt2LmpjLJEvMQZmLmWyAmHkAF5jMTL=",
+        "quote": "Addl. Deputy Commissioner, authorized by"
+      },
+      "fees": [
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "user/statutory charge",
+          "coversHi": "उपयोगकर्ता/वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "quote": "User/Statutory charges -Rs. 30."
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-scheduled-caste-sc-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30."
+        }
+      ]
+    },
+    "SEED_LICENSE": {
+      "localName": "Dealers License Seeds (Retail / Wholesale)",
+      "localNameHi": "बीज विक्रेता लाइसेंस (खुदरा / थोक)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal): retail",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल): खुदरा",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-retail",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-retail",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal): wholesale",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल): थोक",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-wholesale",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-wholesale",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Agriculture and Horticulture Department",
+        "textHi": "कृषि एवं बागवानी विभाग",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-retail",
+        "quote": "Agriculture and Horticulture"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "application fee, retail seed dealer's licence",
+          "coversHi": "आवेदन शुल्क, खुदरा बीज विक्रेता लाइसेंस",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-retail",
+          "quote": "Application Fee- Rs. 1000"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "application fee, wholesale seed dealer's licence",
+          "coversHi": "आवेदन शुल्क, थोक बीज विक्रेता लाइसेंस",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-wholesale",
+          "quote": "Application Fee- Rs. 1000/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days (retail page)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस (खुदरा पृष्ठ)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/application-for-dealers-license-seeds-retail",
+        "quote": "Stipulated Time Limit : 30 working days"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate",
+      "localNameHi": "वरिष्ठ नागरिक प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: Senior Citizen Certificate",
+          "labelHi": "Sewa Setu: वरिष्ठ नागरिक प्रमाणपत्र",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-senior-citizen-certificate",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-senior-citizen-certificate",
+          "quote": "Issuance of Senior Citizen Certificate"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "statutory charge",
+          "coversHi": "वैधानिक शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-senior-citizen-certificate",
+          "quote": "Statutory charges: NIL"
+        },
+        {
+          "amount": 30,
+          "unit": "INR",
+          "covers": "service charge if you apply through a PFC/CSC centre (the centre's charge, not a government fee)",
+          "coversHi": "PFC/CSC केंद्र से आवेदन करने पर सेवा शुल्क (यह केंद्र का शुल्क है, सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/issuance-of-senior-citizen-certificate",
+          "quote": "Service charge (through PFC/CSC) - Rs. 30"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "localName": "Common Application for Trade Licence cum Registration of Establishment under the Assam Shops and Establishment Act, 1971",
+      "localNameHi": "असम दुकान एवं प्रतिष्ठान अधिनियम, 1971 के तहत व्यापार लाइसेंस सह प्रतिष्ठान पंजीकरण के लिए सामान्य आवेदन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Labour Welfare Department",
+        "textHi": "श्रम कल्याण विभाग",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+        "quote": "Labour Welfare"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "registration fee for a self employed small shop (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "स्वरोज़गार वाली छोटी दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "1. Self employed small shops Rs 100/- Rs 50/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration fee for a shop with no employees (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "बिना कर्मचारी वाली दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "2. Shops with no employees Rs 300/- Rs 50/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration fee for a shop with 1 to 3 employees (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "1 से 3 कर्मचारियों वाली दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "3. Shops with 1 to 3 employees Rs 1000/- Rs 50/-"
+        },
+        {
+          "amount": 2000,
+          "unit": "INR",
+          "covers": "registration fee for a shop with 4 to 9 employees (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "4 से 9 कर्मचारियों वाली दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "4. Shops with 4 to 9 employees Rs 2000/- Rs 50/-"
+        },
+        {
+          "amount": 4000,
+          "unit": "INR",
+          "covers": "registration fee for a shop with 10 to 20 employees (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "10 से 20 कर्मचारियों वाली दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "5. Shops with 10 to 20 employees Rs 4000/- Rs 50/-"
+        },
+        {
+          "amount": 10000,
+          "unit": "INR",
+          "covers": "registration fee for a shop with 21 to 50 employees (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "21 से 50 कर्मचारियों वाली दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "6. Shops with 21 to 50 employees Rs 10000/- Rs 50/-"
+        },
+        {
+          "amount": 20000,
+          "unit": "INR",
+          "covers": "registration fee for a shop with 51 or more employees (fee for a notice of change is Rs 50; the page also lists jewellery, gem and entertainment categories)",
+          "coversHi": "51 या अधिक कर्मचारियों वाली दुकान के लिए पंजीकरण शुल्क (बदलाव की सूचना का शुल्क ₹50 है; पृष्ठ पर आभूषण, रत्न और मनोरंजन की श्रेणियाँ भी दी गई हैं)",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "7. Shops with 51 and more employees Rs 20000/- Rs 50/-"
+        },
+        {
+          "amount": 250,
+          "unit": "INR",
+          "covers": "registration fee for a commercial establishment with no employees",
+          "coversHi": "बिना कर्मचारी वाले वाणिज्यिक प्रतिष्ठान के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "1. Establishments with no employees Rs 250/- Rs 50/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration fee for a commercial establishment with 1 to 3 employees",
+          "coversHi": "1 से 3 कर्मचारियों वाले वाणिज्यिक प्रतिष्ठान के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "2. Establishments with 1 to 3 employees Rs 1000/- Rs 50/-"
+        },
+        {
+          "amount": 2500,
+          "unit": "INR",
+          "covers": "registration fee for a commercial establishment with 4 to 9 employees",
+          "coversHi": "4 से 9 कर्मचारियों वाले वाणिज्यिक प्रतिष्ठान के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "3. Establishments with 4 to 9 employees Rs 2500/- Rs 50/-"
+        },
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "registration fee for a commercial establishment with 10 to 20 employees",
+          "coversHi": "10 से 20 कर्मचारियों वाले वाणिज्यिक प्रतिष्ठान के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "4. Establishments with 10 to 20 employees Rs 5000/- Rs 50/-"
+        },
+        {
+          "amount": 10000,
+          "unit": "INR",
+          "covers": "registration fee for a commercial establishment with 21 to 50 employees",
+          "coversHi": "21 से 50 कर्मचारियों वाले वाणिज्यिक प्रतिष्ठान के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "5. Establishments with 21 to 50 employees Rs 10,000/- Rs 50/-"
+        },
+        {
+          "amount": 20000,
+          "unit": "INR",
+          "covers": "registration fee for a commercial establishment with 51 or more employees",
+          "coversHi": "51 या अधिक कर्मचारियों वाले वाणिज्यिक प्रतिष्ठान के लिए पंजीकरण शुल्क",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+          "quote": "6. Establishments with 51 or more employees Rs 20,000/- Rs 50/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days, from a complete application",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस, पूरा आवेदन मिलने से",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/common-application-for-trade-licence-cum-registration-of-establishment-under-the-assam-shops-and-establishment-act-1971",
+        "quote": "Stipulated Time Limit : 15 (Fifteen) working days from the date of submission of application, complete in all respects"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal)",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-societies-under-the-societies-registration-act-xxi-of-1860",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-societies-under-the-societies-registration-act-xxi-of-1860",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Firms & Societies, Finance Department",
+        "textHi": "फर्म एवं सोसायटी रजिस्ट्रार, वित्त विभाग",
+        "sourceUrl": "https://rfsfinance.assam.gov.in/information-and-services/registration-society",
+        "quote": "Registrar of Firms & Societies"
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "unit": "INR",
+          "covers": "application fee for registration, paid by treasury challan or online",
+          "coversHi": "पंजीकरण के लिए आवेदन शुल्क, कोषागार चालान या ऑनलाइन से जमा",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-societies-under-the-societies-registration-act-xxi-of-1860",
+          "quote": "Application Fee- Fee of Rs. 2500/- (Two Thousand Rupees) only through Treasury Challan or online under the Head"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date); working days",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है); कार्य दिवस",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/registration-of-societies-under-the-societies-registration-act-xxi-of-1860",
+        "quote": "Stipulated Time Limit : 15 working days"
+      }
+    },
+    "TRADE_LICENSE": {
+      "localName": "New General Trade License under GMC Area",
+      "localNameHi": "GMC क्षेत्र में नया सामान्य व्यापार लाइसेंस",
+      "scope": "CITY:Guwahati",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), Guwahati Municipal Corporation service",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), गुवाहाटी नगर निगम की सेवा",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/new-general-trade-license-under-gmc-area",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/new-general-trade-license-under-gmc-area",
+          "quote": "Applicant has to fill up the form and upload the required supporting documents."
+        }
+      ],
+      "office": {
+        "text": "Guwahati Municipal Corporation",
+        "textHi": "गुवाहाटी नगर निगम",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/new-general-trade-license-under-gmc-area",
+        "quote": "Guwahati Municipal Corporation"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Trade Unions (information published by the Commissionerate of Labour, Assam)",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार (असम श्रम आयुक्तालय द्वारा प्रकाशित जानकारी)",
+        "sourceUrl": "https://labourcommissioner.assam.gov.in/information-and-services-level-two/process-registration-0/trade-union-registration",
+        "quote": "Every application for registration of a Trade Union shall be made to the Registrar"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to Vahan",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो Vahan पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/certificate-of-fitness-of-transport-vehicles",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/certificate-of-fitness-of-transport-vehicles",
+          "quote": "Applicant is then redirected to the Transport site vahan.nic.in where they have to fill up the application form for the said service"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state; central Motor Vehicles Rules; separate vehicle test fee and Rs 50 per day late fee also apply)",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान; केंद्रीय मोटर वाहन नियम; वाहन परीक्षण का अलग शुल्क और ₹50 प्रतिदिन विलंब शुल्क भी लगते हैं)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "11. | Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "for a transport vehicle, counted from when the documents are checked in person at the District Transport Office; Assam Right to Public Services time limit on the Sewa Setu page (page carries no notification date)",
+        "basisHi": "परिवहन वाहन के लिए, जिला परिवहन कार्यालय में दस्तावेज़ों की व्यक्तिगत जाँच होने के समय से गिनी जाती है; Sewa Setu पृष्ठ पर दी गई असम लोक सेवा अधिकार समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/certificate-of-fitness-of-transport-vehicles",
+        "quote": "Stipulated Time Limit : 7 days."
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu (Assam ARTPS portal), which redirects to Vahan",
+          "labelHi": "Sewa Setu (असम ARTPS पोर्टल), जो Vahan पर ले जाता है",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/hypothecation-termination",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/hypothecation-termination",
+          "quote": "Applicant is then redirected to the Transport site vahan.nic.in where they have to fill up the application form for the said service"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Assam Right to Public Services (ARTPS) time limit shown on the Sewa Setu service page (page carries no notification date)",
+        "basisHi": "Sewa Setu सेवा पृष्ठ पर दी गई असम लोक सेवा अधिकार (ARTPS) समय-सीमा (पृष्ठ पर अधिसूचना की तारीख नहीं है)",
+        "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/hypothecation-termination",
+        "quote": "Stipulated Time Limit : 15 days."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "issue of certificate of registration and new registration mark, motor cycle (same in every state; central Motor Vehicles Rules; road tax and state charges extra)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न जारी करना, मोटर साइकिल (हर राज्य में समान; केंद्रीय मोटर वाहन नियम; रोड टैक्स और राज्य के शुल्क अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only | 47(1)"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "issue of certificate of registration and new registration mark, non-transport three wheeler / light motor vehicle (same in every state; central Motor Vehicles Rules; road tax extra)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न जारी करना, गैर-परिवहन तिपहिया / हल्का मोटर वाहन (हर राज्य में समान; केंद्रीय मोटर वाहन नियम; रोड टैक्स अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only | 47(1)"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee when the certificate of registration is a smart card (same in every state; central Motor Vehicles Rules)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड होने पर अतिरिक्त शुल्क (हर राज्य में समान; केंद्रीय मोटर वाहन नियम)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Guwahati",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sewa Setu: GMDWSB water connection (Guwahati)",
+          "labelHi": "Sewa Setu: GMDWSB पानी का कनेक्शन (गुवाहाटी)",
+          "url": "https://sewasetu.assam.gov.in/site/service-apply/gmdwsb-water-connection",
+          "sourceUrl": "https://sewasetu.assam.gov.in/site/service-apply/gmdwsb-water-connection",
+          "quote": "GMDWSB Water Connection"
+        }
+      ]
+    }
+  }
+}
