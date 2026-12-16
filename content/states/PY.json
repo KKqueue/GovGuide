@@ -1,0 +1,1083 @@
+{
+  "stateCode": "PY",
+  "name": {
+    "en": "Puducherry",
+    "hi": "पुडुचेरी"
+  },
+  "checkedOn": "2026-12-15",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arms Licence Online (national portal, linked from the Puducherry Revenue Department)",
+          "labelHi": "ऑनलाइन शस्त्र लाइसेंस (राष्ट्रीय पोर्टल, पुडुचेरी राजस्व विभाग से जुड़ा)",
+          "url": "https://ndal-alis.gov.in/armslicence",
+          "sourceUrl": "https://revenue.py.gov.in/services_and_scheme.html",
+          "quote": "Issuance of Licences under The Arms Act and Rules https://ndal-alis.gov.in/armslicence"
+        }
+      ],
+      "office": {
+        "text": "District Collector-cum-District Magistrate, Puducherry (Revenue and Disaster Management Department)",
+        "textHi": "जिला कलेक्टर सह जिला मजिस्ट्रेट, पुडुचेरी (राजस्व एवं आपदा प्रबंधन विभाग)",
+        "sourceUrl": "https://revenue.py.gov.in/services_and_scheme.html",
+        "quote": "Office of the District Collector -cum- District Magistrate, Puducherry"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar (Commissioner) of the Municipality or Commune Panchayat of the area where the birth occurred",
+          "labelHi": "जिस क्षेत्र में जन्म हुआ उसकी नगरपालिका या कम्यून पंचायत के रजिस्ट्रार (आयुक्त)",
+          "sourceUrl": "https://py.gov.in/local-administration",
+          "quote": "registered in the Office of the Registrar of Municipalities and Commune Panchayats of the concerned area within 21 days"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Birth and Death Information System (online certificate download)",
+          "labelHi": "पुडुचेरी जन्म एवं मृत्यु सूचना प्रणाली (ऑनलाइन प्रमाणपत्र डाउनलोड)",
+          "url": "https://bdis.py.gov.in/BirthDeathCertificatedowload.aspx",
+          "sourceUrl": "https://bdis.py.gov.in/BirthDeathCertificatedowload.aspx",
+          "quote": "Online Birth and Death Certficate download"
+        }
+      ],
+      "office": {
+        "text": "Commissioner of the Municipality or Commune Panchayat (Registrar of Births and Deaths); Local Administration Department",
+        "textHi": "नगरपालिका या कम्यून पंचायत के आयुक्त (जन्म एवं मृत्यु रजिस्ट्रार); स्थानीय प्रशासन विभाग",
+        "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+        "quote": "“Registrar” means the Commissioner of respective Municipalities/Commune Panchayats"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "certificate of a birth (or death) entry under Puducherry Registration of Births and Deaths Rules, 2025",
+          "coversHi": "पुडुचेरी जन्म एवं मृत्यु पंजीकरण नियम, 2025 के तहत जन्म (या मृत्यु) प्रविष्टि का प्रमाणपत्र",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "(c) For granting Certificate relating to each Birth and Rupees Death 50.00"
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "late fee, registered after 21 days but within 30 days of the birth",
+          "coversHi": "विलंब शुल्क, जन्म के 21 दिन बाद लेकिन 30 दिन के भीतर पंजीकृत होने पर",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "shall be registered on payment of a late fee of twenty rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee, registered after 30 days but within one year (needs District Registrar permission)",
+          "coversHi": "विलंब शुल्क, 30 दिन बाद लेकिन एक वर्ष के भीतर पंजीकृत होने पर (जिला रजिस्ट्रार की अनुमति आवश्यक)",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "on payment of a late fee of fifty rupees"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "late fee, registered after one year (needs a Magistrate's order)",
+          "coversHi": "विलंब शुल्क, एक वर्ष के बाद पंजीकृत होने पर (मजिस्ट्रेट का आदेश आवश्यक)",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "on payment of a late fee of one hundred rupees"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department, Puducherry: Boilers Online Registration (B-Easy page)",
+          "labelHi": "श्रम विभाग, पुडुचेरी: बॉयलर ऑनलाइन पंजीकरण (B-Easy पृष्ठ)",
+          "url": "https://labour.py.gov.in/b-easy-ease-doing-business",
+          "sourceUrl": "https://labour.py.gov.in/b-easy-ease-doing-business",
+          "quote": "Boilers Online Registration"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Factories and Boilers, Labour Department, Puducherry",
+        "textHi": "मुख्य कारखाना एवं बॉयलर निरीक्षक, श्रम विभाग, पुडुचेरी",
+        "sourceUrl": "https://labour.py.gov.in/time-bound-clearances",
+        "quote": "Chief Inspector of Factories and Boilers"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Building or development permit (Planning Permission)",
+      "localNameHi": "भवन या विकास परमिट (योजना अनुमति)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Online Building Permission System (OBPS)",
+          "labelHi": "पुडुचेरी ऑनलाइन भवन अनुमति प्रणाली (OBPS)",
+          "url": "https://obps.py.gov.in/",
+          "sourceUrl": "https://obps.py.gov.in/",
+          "quote": "apply online and would be able to get the development permission certificate anywhere and anytime"
+        }
+      ],
+      "office": {
+        "text": "Department of Town and Country Planning",
+        "textHi": "नगर एवं ग्राम नियोजन विभाग",
+        "sourceUrl": "https://py.gov.in/onlineservices?page=1",
+        "quote": "Building or development Permit | https://obps.py.gov.in/ | Town and Country Planning"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste/Community Certificate",
+      "localNameHi": "जाति/समुदाय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online certificate application; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन प्रमाणपत्र आवेदन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Issuance of Residence / Nativity / Caste / EWS / Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar (Taluk) or Deputy Tahsildar-cum-Executive Magistrate (Sub-Taluk), Revenue and Disaster Management Department",
+        "textHi": "तहसीलदार (तालुक) या उप तहसीलदार सह कार्यकारी मजिस्ट्रेट (उप-तालुक), राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/33-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "the Certificate Issuing Authority, viz., the Tahsildar/Deputy Tahsildar"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Revenue and Disaster Management G.O. Ms. No. 8 dated 19 March 2025, Gazette of Puducherry 8 April 2025 (OBC/MBC/EBC/BCM/BT community certificate; working days; issued by Tahsildar or Deputy Tahsildar)",
+        "basisHi": "राजस्व एवं आपदा प्रबंधन G.O. Ms. No. 8 दिनांक 19 मार्च 2025, पुडुचेरी राजपत्र 8 अप्रैल 2025 (OBC/MBC/EBC/BCM/BT समुदाय प्रमाणपत्र; कार्य दिवस; तहसीलदार या उप तहसीलदार द्वारा जारी)",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/33-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "within a period of 60 working days from the date of application"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Police website: Citizen Services list (Character Certificate); applications go through the police CCTNS citizen portal",
+          "labelHi": "पुडुचेरी पुलिस की वेबसाइट: नागरिक सेवा सूची (चरित्र प्रमाणपत्र); आवेदन पुलिस के CCTNS नागरिक पोर्टल के माध्यम से जाते हैं",
+          "url": "https://police.py.gov.in/",
+          "sourceUrl": "https://police.py.gov.in/",
+          "quote": "Character Certificate"
+        }
+      ],
+      "office": {
+        "text": "Puducherry Police (Home Department), Government of Puducherry",
+        "textHi": "पुडुचेरी पुलिस (गृह विभाग), पुडुचेरी सरकार",
+        "sourceUrl": "https://police.py.gov.in/",
+        "quote": "Puducherry Police"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Co-operative Societies, Co-operative Department, Puducherry",
+        "textHi": "सहकारी सभाओं के रजिस्ट्रार, सहकारिता विभाग, पुडुचेरी",
+        "sourceUrl": "https://cooperative.py.gov.in/sites/default/files/citizencharter.pdf",
+        "quote": "To organise and register various kinds of co-operatives"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar (Commissioner) of the Municipality or Commune Panchayat of the area where the death occurred",
+          "labelHi": "जिस क्षेत्र में मृत्यु हुई उसकी नगरपालिका या कम्यून पंचायत के रजिस्ट्रार (आयुक्त)",
+          "sourceUrl": "https://py.gov.in/local-administration",
+          "quote": "registered in the Office of the Registrar of Municipalities and Commune Panchayats of the concerned area within 21 days"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Birth and Death Information System (online certificate download)",
+          "labelHi": "पुडुचेरी जन्म एवं मृत्यु सूचना प्रणाली (ऑनलाइन प्रमाणपत्र डाउनलोड)",
+          "url": "https://bdis.py.gov.in/BirthDeathCertificatedowload.aspx",
+          "sourceUrl": "https://bdis.py.gov.in/BirthDeathCertificatedowload.aspx",
+          "quote": "Online Birth and Death Certficate download"
+        }
+      ],
+      "office": {
+        "text": "Commissioner of the Municipality or Commune Panchayat (Registrar of Births and Deaths); Local Administration Department",
+        "textHi": "नगरपालिका या कम्यून पंचायत के आयुक्त (जन्म एवं मृत्यु रजिस्ट्रार); स्थानीय प्रशासन विभाग",
+        "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+        "quote": "“Registrar” means the Commissioner of respective Municipalities/Commune Panchayats"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "certificate of a death (or birth) entry under Puducherry Registration of Births and Deaths Rules, 2025",
+          "coversHi": "पुडुचेरी जन्म एवं मृत्यु पंजीकरण नियम, 2025 के तहत मृत्यु (या जन्म) प्रविष्टि का प्रमाणपत्र",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "(c) For granting Certificate relating to each Birth and Rupees Death 50.00"
+        },
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "late fee, registered after 21 days but within 30 days of the death",
+          "coversHi": "विलंब शुल्क, मृत्यु के 21 दिन बाद लेकिन 30 दिन के भीतर पंजीकृत होने पर",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "shall be registered on payment of a late fee of twenty rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee, registered after 30 days but within one year (needs District Registrar permission)",
+          "coversHi": "विलंब शुल्क, 30 दिन बाद लेकिन एक वर्ष के भीतर पंजीकृत होने पर (जिला रजिस्ट्रार की अनुमति आवश्यक)",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "on payment of a late fee of fifty rupees"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "late fee, registered after one year (needs a Magistrate's order)",
+          "coversHi": "विलंब शुल्क, एक वर्ष के बाद पंजीकृत होने पर (मजिस्ट्रेट का आदेश आवश्यक)",
+          "sourceUrl": "https://lad.py.gov.in/sites/default/files/puducherry-registration-births-and-deaths-rules-2025.pdf",
+          "quote": "on payment of a late fee of one hundred rupees"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Residence / Nativity Certificate",
+      "localNameHi": "निवास / मूल निवासी प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online certificate application; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन प्रमाणपत्र आवेदन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Issuance of Residence / Nativity / Caste / EWS / Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar / Deputy Tahsildar of Taluk / Sub-Taluk, Revenue and Disaster Management Department",
+        "textHi": "तालुक / उप-तालुक के तहसीलदार / उप तहसीलदार, राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://revenue.py.gov.in/services_and_scheme.html",
+        "quote": "Issuance of Residence / Nativity Certificate | Tahsildar / Deputy Tahsildar of Taluk / Sub-Taluk"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Transport Department: apply online for LLR / DL (through Sarathi)",
+          "labelHi": "पुडुचेरी परिवहन विभाग: LLR / DL के लिए ऑनलाइन आवेदन करें (Sarathi के माध्यम से)",
+          "url": "https://transport.py.gov.in/",
+          "sourceUrl": "https://transport.py.gov.in/",
+          "quote": "APPLY ONLINE LLR/DL/REN"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Transport Department guide to applying for LLR and DL online",
+          "labelHi": "LLR और DL के लिए ऑनलाइन आवेदन करने की परिवहन विभाग की मार्गदर्शिका",
+          "url": "https://transport.py.gov.in/sites/default/files/LLR-DL_0_2.pdf",
+          "sourceUrl": "https://transport.py.gov.in/sites/default/files/LLR-DL_0_2.pdf",
+          "quote": "After 30 days of obtaining Learners' Licence, they can apply for Driving Licence."
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "issue of learner's licence, for each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test fee or repeat test fee (same in every state)",
+          "coversHi": "लर्नर लाइसेंस परीक्षा शुल्क या दोबारा परीक्षा शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test (or repeat test), for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट (या दोबारा टेस्ट), प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Transport Department, Puducherry, 'Time Limit' page, 'Issue of Fresh Driving Licence' (column is headed No. of Working days; page undated)",
+        "basisHi": "परिवहन विभाग, पुडुचेरी, 'Time Limit' पृष्ठ, 'Issue of Fresh Driving Licence' (कॉलम का शीर्षक 'No. of Working days' है; पृष्ठ पर तिथि नहीं)",
+        "sourceUrl": "https://transport.py.gov.in/time-limit",
+        "quote": "Issue of Fresh Driving Licence | 7 Days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Transport Department: apply online for LLR / DL / renewal (through Sarathi)",
+          "labelHi": "पुडुचेरी परिवहन विभाग: LLR / DL / नवीनीकरण के लिए ऑनलाइन आवेदन करें (Sarathi के माध्यम से)",
+          "url": "https://transport.py.gov.in/",
+          "sourceUrl": "https://transport.py.gov.in/",
+          "quote": "APPLY ONLINE LLR/DL/REN"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Transport Department guide to renewing a driving licence online",
+          "labelHi": "ड्राइविंग लाइसेंस का ऑनलाइन नवीनीकरण करने की परिवहन विभाग की मार्गदर्शिका",
+          "url": "https://transport.py.gov.in/sites/default/files/LLR-DL_0_2.pdf",
+          "sourceUrl": "https://transport.py.gov.in/sites/default/files/LLR-DL_0_2.pdf",
+          "quote": "How can I apply Driving Licence Renewal online in Pondicherry?"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal when applied for after the grace period, plus Rs 1000 for each year or part of a year of delay (same in every state)",
+          "coversHi": "छूट अवधि के बाद आवेदन करने पर नवीनीकरण, साथ ही देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1000 (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Transport Department, Puducherry, 'Time Limit' page, 'Renewal of Driving Licence (Home State)' (column is headed No. of Working days; page undated)",
+        "basisHi": "परिवहन विभाग, पुडुचेरी, 'Time Limit' पृष्ठ, 'Renewal of Driving Licence (Home State)' (कॉलम का शीर्षक 'No. of Working days' है; पृष्ठ पर तिथि नहीं)",
+        "sourceUrl": "https://transport.py.gov.in/time-limit",
+        "quote": "Renewal of Driving Licence (Home State) | 7 Days"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "office": {
+        "text": "Puducherry Electrical Licensing Board (Member-Secretary: Superintending Engineer-I, Electricity Department); the Board's page says new licences and permits are on hold while the rules are revised",
+        "textHi": "पुडुचेरी विद्युत लाइसेंसिंग बोर्ड (सदस्य-सचिव: अधीक्षण अभियंता-I, बिजली विभाग); बोर्ड के पृष्ठ के अनुसार नियमों में संशोधन होने तक नए लाइसेंस और परमिट रोके गए हैं",
+        "sourceUrl": "https://electricity.py.gov.in/electrical-licensing-board",
+        "quote": "Office of the Superintending Engineer-I"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Electricity Department, Puducherry: New Services Connection (domestic); online applications also via pedservices.py.gov.in",
+          "labelHi": "बिजली विभाग, पुडुचेरी: नई सेवा कनेक्शन (घरेलू); ऑनलाइन आवेदन pedservices.py.gov.in के माध्यम से भी",
+          "url": "https://electricity.py.gov.in/domestic",
+          "sourceUrl": "https://electricity.py.gov.in/domestic",
+          "quote": "Apply online for New Services Connection"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Operation and Maintenance (O&M) Sub-division Office, Electricity Department, Government of Puducherry",
+        "textHi": "अधिकार क्षेत्र वाला संचालन एवं रखरखाव (O&M) उप-मंडल कार्यालय, बिजली विभाग, पुडुचेरी सरकार",
+        "sourceUrl": "https://electricity.py.gov.in/domestic",
+        "quote": "registered at the jurisdictional O&M Sub-division Office"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Employment Exchange registration",
+      "localNameHi": "रोजगार कार्यालय पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Employment Exchange of your region (Labour Department); registration guide page",
+          "labelHi": "आपके क्षेत्र का रोजगार कार्यालय (श्रम विभाग); पंजीकरण मार्गदर्शिका पृष्ठ",
+          "url": "https://labour.py.gov.in/employment-exchange-registration-guide",
+          "sourceUrl": "https://labour.py.gov.in/employment-exchange-registration-guide",
+          "quote": "residing in Puducherry, Karaikal, Mahe & Yanam regions are eligible to register their names in the Employment Exchange in their region"
+        }
+      ],
+      "office": {
+        "text": "Employment Exchange of the applicant's region, Labour Department, Government of Puducherry",
+        "textHi": "आवेदक के क्षेत्र का रोजगार कार्यालय, श्रम विभाग, पुडुचेरी सरकार",
+        "sourceUrl": "https://labour.py.gov.in/employment-exchange-registration-guide",
+        "quote": "register their names in the Employment Exchange in their region"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration, renewal and other Employment Exchange services",
+          "coversHi": "पंजीकरण, नवीनीकरण और अन्य रोजगार कार्यालय सेवाएँ",
+          "sourceUrl": "https://labour.py.gov.in/employment-exchange-registration-guide",
+          "quote": "All services in the Employment Exchange as mentioned above are done free of cost."
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registration Department e-Services (online EC, certified copy and marriage certificate)",
+          "labelHi": "पंजीकरण विभाग ई-सेवाएँ (ऑनलाइन EC, प्रमाणित प्रति और विवाह प्रमाणपत्र)",
+          "url": "https://regn.py.gov.in/",
+          "sourceUrl": "https://regn.py.gov.in/",
+          "quote": "Online Encumbrance Certificate / Online Certified Copy / Online Marriage Certificate"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar offices under the District Registrar, Registration Department (Revenue and Disaster Management)",
+        "textHi": "जिला रजिस्ट्रार के अधीन उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग (राजस्व एवं आपदा प्रबंधन)",
+        "sourceUrl": "https://regn.py.gov.in/",
+        "quote": "This department comprises of District registrar office and 12 Sub-registrar offices"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "EWS (Economically Weaker Sections) Certificate",
+      "localNameHi": "EWS (आर्थिक रूप से कमजोर वर्ग) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online certificate application; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन प्रमाणपत्र आवेदन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Issuance of Residence / Nativity / Caste / EWS / Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department, Government of Puducherry",
+        "textHi": "राजस्व एवं आपदा प्रबंधन विभाग, पुडुचेरी सरकार",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/32-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "is entrusted with the issuance of various Certificates, viz., Caste/Community, Residence/Nativity, Income, Economically Weaker Sections (EWS) Certificates"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department, Puducherry: Factories On-line Registration (B-Easy page)",
+          "labelHi": "श्रम विभाग, पुडुचेरी: कारखाना ऑनलाइन पंजीकरण (B-Easy पृष्ठ)",
+          "url": "https://labour.py.gov.in/b-easy-ease-doing-business",
+          "sourceUrl": "https://labour.py.gov.in/b-easy-ease-doing-business",
+          "quote": "Factories On-line Registration"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Factories, Labour Department, Puducherry",
+        "textHi": "मुख्य कारखाना निरीक्षक, श्रम विभाग, पुडुचेरी",
+        "sourceUrl": "https://labour.py.gov.in/time-bound-clearances",
+        "quote": "Registration and grant of licence for the new factories | Form 2 | Chief Inspector of Factories"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Labour Department approvals sheet 'Registration and Grant/Renewal of Licence for Factories' (undated), Chief Inspector of Factories; its Time Bound Clearances page says within one month",
+        "basisHi": "श्रम विभाग की मंजूरी तालिका 'Registration and Grant/Renewal of Licence for Factories' (बिना तारीख), मुख्य कारखाना निरीक्षक; इसके Time Bound Clearances पृष्ठ पर एक महीने के भीतर लिखा है",
+        "sourceUrl": "https://labour.py.gov.in/sites/default/files/lrdcifbregistration-and-grantrenewal-licence-factories.pdf",
+        "quote": "30 days"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Apply to the Divisional Fire Officer, Fire Service Department",
+          "labelHi": "मंडल अग्निशमन अधिकारी, अग्निशमन सेवा विभाग के पास आवेदन करें",
+          "sourceUrl": "https://fire.py.gov.in/services",
+          "quote": "the applicants has to apply to The Divisional Fire Officer, Fire Service Department, Puducherry"
+        }
+      ],
+      "office": {
+        "text": "Divisional Fire Officer, Fire Service Department, Puducherry",
+        "textHi": "मंडल अग्निशमन अधिकारी, अग्निशमन सेवा विभाग, पुडुचेरी",
+        "sourceUrl": "https://fire.py.gov.in/services",
+        "quote": "Issue of NOC/ Licence | This service is free of cost | Divisional Fire Officer"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "issue of fire NOC / licence",
+          "coversHi": "अग्निशमन NOC / लाइसेंस जारी करना",
+          "sourceUrl": "https://fire.py.gov.in/services",
+          "quote": "This service is free of cost"
+        }
+      ]
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online certificate application; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन प्रमाणपत्र आवेदन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Issuance of Residence / Nativity / Caste / EWS / Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue and Disaster Management Department, Government of Puducherry",
+        "textHi": "राजस्व एवं आपदा प्रबंधन विभाग, पुडुचेरी सरकार",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/32-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "is entrusted with the issuance of various Certificates, viz., Caste/Community, Residence/Nativity, Income, Economically Weaker Sections (EWS) Certificates"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Transport Department guide to applying for DL services (includes IDP) on Sarathi",
+          "labelHi": "Sarathi पर DL सेवाओं (IDP सहित) के लिए आवेदन करने की परिवहन विभाग की मार्गदर्शिका",
+          "url": "https://transport.py.gov.in/sites/default/files/LLR-DL_0_2.pdf",
+          "sourceUrl": "https://transport.py.gov.in/sites/default/files/LLR-DL_0_2.pdf",
+          "quote": "13. ISSUE INTERNATIONAL DRIVING"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Pathirapathivu (online document registration, Registration Department)",
+          "labelHi": "e-Pathirapathivu (ऑनलाइन दस्तावेज़ पंजीकरण, पंजीकरण विभाग)",
+          "url": "https://epathirapathivu.py.gov.in/",
+          "sourceUrl": "https://epathirapathivu.py.gov.in/",
+          "quote": "A Digital initiative by Registration Department, Government of Puducherry to enable online registration facility to public of Puducherry."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar office (appointment can be booked online; party and witnesses attend in person)",
+          "labelHi": "उप-रजिस्ट्रार कार्यालय (अपॉइंटमेंट ऑनलाइन बुक की जा सकती है; पक्षकार और गवाह व्यक्तिगत रूप से उपस्थित होते हैं)",
+          "sourceUrl": "https://regn.py.gov.in/",
+          "quote": "Online appointment Booking for Document Registration"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar offices under the District Registrar, Registration Department (Revenue and Disaster Management)",
+        "textHi": "जिला रजिस्ट्रार के अधीन उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग (राजस्व एवं आपदा प्रबंधन)",
+        "sourceUrl": "https://regn.py.gov.in/",
+        "quote": "This department comprises of District registrar office and 12 Sub-registrar offices"
+      }
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Legal Heir Certificate"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Thirumanam (online application and appointment booking, Registration Department)",
+          "labelHi": "e-Thirumanam (ऑनलाइन आवेदन और अपॉइंटमेंट बुकिंग, पंजीकरण विभाग)",
+          "url": "https://ethirumanam.py.gov.in/",
+          "sourceUrl": "https://ethirumanam.py.gov.in/",
+          "quote": "Apply for Hindu, Special & Intended Marriage"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar (Marriage) office",
+          "labelHi": "उप-रजिस्ट्रार (विवाह) कार्यालय",
+          "sourceUrl": "https://regn.py.gov.in/marriage.html",
+          "quote": "any one of the parent of bride and bridegroom and Three witnesses must appear before the sub-registrar"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Marriage), Registration Department (under Revenue and Disaster Management)",
+        "textHi": "उप-रजिस्ट्रार (विवाह), पंजीकरण विभाग (राजस्व एवं आपदा प्रबंधन के अंतर्गत)",
+        "sourceUrl": "https://regn.py.gov.in/services.html",
+        "quote": "Hindu Marriage | 5 Days from the date of receipt of application for certificate | Sub-Registrar (Marriage)"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "Hindu marriage registration fee, paid by the parties (Puducherry Hindu Marriage (Registration) Amendment Rules, 2025)",
+          "coversHi": "पक्षकारों द्वारा भुगतान किया जाने वाला हिंदू विवाह पंजीकरण शुल्क (पुडुचेरी हिंदू विवाह (पंजीकरण) संशोधन नियम, 2025)",
+          "sourceUrl": "https://regn.py.gov.in/downloads/49-PART-II%20dated%2018-06-2025.pdf",
+          "quote": "For the registration of a marriage (to be paid by the . . 100.00 parties to the marriage)"
+        },
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "computer fee added to the Hindu marriage registration",
+          "coversHi": "हिंदू विवाह पंजीकरण में जोड़ा जाने वाला कंप्यूटर शुल्क",
+          "sourceUrl": "https://regn.py.gov.in/downloads/49-PART-II%20dated%2018-06-2025.pdf",
+          "quote": "(iv) Computer fees. . . 100.00"
+        }
+      ]
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Director, Directorate of Stationery and Printing (Government Press), Puducherry",
+        "textHi": "निदेशक, लेखन सामग्री एवं मुद्रण निदेशालय (सरकारी प्रेस), पुडुचेरी",
+        "sourceUrl": "https://py.gov.in/sites/default/files/stationeryrtimanual.pdf",
+        "quote": "Request to be made to the Director, Stationery and Printing, Pondicherry"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Consent to Operate (PPCC)",
+      "localNameHi": "स्थापना की सहमति / संचालन की सहमति (PPCC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online Consent Management & Monitoring System (OCMMS), Puducherry",
+          "labelHi": "ऑनलाइन सहमति प्रबंधन एवं निगरानी प्रणाली (OCMMS), पुडुचेरी",
+          "url": "https://ponocmms.nic.in/",
+          "sourceUrl": "https://dste.py.gov.in/ppcc/pdf/EoDB/2.pdf",
+          "quote": "The project proponent shall apply for consent only through Online Consent Management & Monitoring System (OCMMS)."
+        }
+      ],
+      "office": {
+        "text": "Puducherry Pollution Control Committee (PPCC), Department of Science, Technology and Environment",
+        "textHi": "पुडुचेरी प्रदूषण नियंत्रण समिति (PPCC), विज्ञान, प्रौद्योगिकी एवं पर्यावरण विभाग",
+        "sourceUrl": "https://dste.py.gov.in/ppcc/pdf/EoDB/2.pdf",
+        "quote": "the industries have to obtain the consent of the Puducherry Pollution Control Committee (PPCC)"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "OBC (Non-Creamy Layer) Certificate",
+      "localNameHi": "OBC (नॉन-क्रीमी लेयर) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Tahsildar or Deputy Tahsildar office of the taluk or sub-taluk",
+          "labelHi": "तालुक या उप-तालुक का तहसीलदार या उप तहसीलदार कार्यालय",
+          "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/33-PART-II%20dated%2008-04-2025.pdf",
+          "quote": "the Certificate issuing Authorities, in such cases, shall verify the residence status for the past five years and the creamy layer status alone"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar (Taluk) or Deputy Tahsildar-cum-Executive Magistrate (Sub-Taluk), Revenue and Disaster Management Department",
+        "textHi": "तहसीलदार (तालुक) या उप तहसीलदार सह कार्यकारी मजिस्ट्रेट (उप-तालुक), राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/33-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "the Certificate Issuing Authority, viz., the Tahsildar/Deputy Tahsildar"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Caste/Community Certificate (OBC/MBC/EBC/BCM/BT)",
+      "localNameHi": "जाति/समुदाय प्रमाणपत्र (OBC/MBC/EBC/BCM/BT)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online certificate application; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन प्रमाणपत्र आवेदन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Issuance of Residence / Nativity / Caste / EWS / Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar (Taluk) or Deputy Tahsildar-cum-Executive Magistrate (Sub-Taluk), Revenue and Disaster Management Department",
+        "textHi": "तहसीलदार (तालुक) या उप तहसीलदार सह कार्यकारी मजिस्ट्रेट (उप-तालुक), राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/33-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "the Certificate Issuing Authority, viz., the Tahsildar/Deputy Tahsildar"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Revenue and Disaster Management G.O. Ms. No. 8 dated 19 March 2025, Gazette of Puducherry 8 April 2025 (working days; issued by Tahsildar or Deputy Tahsildar)",
+        "basisHi": "राजस्व एवं आपदा प्रबंधन G.O. Ms. No. 8 दिनांक 19 मार्च 2025, पुडुचेरी राजपत्र 8 अप्रैल 2025 (कार्य दिवस; तहसीलदार या उप तहसीलदार द्वारा जारी)",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/33-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "within a period of 60 working days from the date of application"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Quality Control Section, Directorate of Agriculture, Puducherry",
+          "labelHi": "गुणवत्ता नियंत्रण अनुभाग, कृषि निदेशालय, पुडुचेरी",
+          "sourceUrl": "https://agri.py.gov.in/shortguide.html",
+          "quote": "Quality Control Section, Directorate of Agriculture, Puducherry – 605001."
+        }
+      ],
+      "office": {
+        "text": "Directorate of Agriculture and Farmers Welfare, Puducherry: apply to the Agricultural Officer (Quality Control); the licence is issued by the Additional Director of Agriculture (T&V)",
+        "textHi": "कृषि एवं किसान कल्याण निदेशालय, पुडुचेरी: कृषि अधिकारी (गुणवत्ता नियंत्रण) के पास आवेदन करें; लाइसेंस अतिरिक्त कृषि निदेशक (T&V) द्वारा जारी किया जाता है",
+        "sourceUrl": "https://agri.py.gov.in/faq.html",
+        "quote": "The Agricultural officer (Quality Control) in the Directorate of Agriculture & Farmers Welfare, Puducherry."
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Pathirapathivu (online document registration, Registration Department)",
+          "labelHi": "e-Pathirapathivu (ऑनलाइन दस्तावेज़ पंजीकरण, पंजीकरण विभाग)",
+          "url": "https://epathirapathivu.py.gov.in/",
+          "sourceUrl": "https://epathirapathivu.py.gov.in/",
+          "quote": "A Digital initiative by Registration Department, Government of Puducherry to enable online registration facility to public of Puducherry."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar offices under the District Registrar, Registration Department (Revenue and Disaster Management)",
+        "textHi": "जिला रजिस्ट्रार के अधीन उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग (राजस्व एवं आपदा प्रबंधन)",
+        "sourceUrl": "https://regn.py.gov.in/",
+        "quote": "This department comprises of District registrar office and 12 Sub-registrar offices"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "localName": "Profession tax (levied by municipalities)",
+      "localNameHi": "व्यवसाय कर (नगरपालिकाओं द्वारा लगाया जाता है)",
+      "scope": "STATE",
+      "office": {
+        "text": "Municipalities and Village Panchayats (Local Administration Department)",
+        "textHi": "नगरपालिकाएँ और ग्राम पंचायतें (स्थानीय प्रशासन विभाग)",
+        "sourceUrl": "https://lad.py.gov.in/sites/default/files/ladprofessiontaxwrite.pdf",
+        "quote": "levied every half-year by the Municipalities and Village Panchayats"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Patta Transfer",
+      "localNameHi": "पट्टा हस्तांतरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Patta Transfer"
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Civil Supplies and Consumer Affairs, Government of Puducherry",
+        "textHi": "नागरिक आपूर्ति एवं उपभोक्ता मामले विभाग, पुडुचेरी सरकार",
+        "sourceUrl": "https://www.py.gov.in/apply-new-ration-card",
+        "quote": "Department: Civil Supplies and Consumer Affairs"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Transport Department registration services page",
+          "labelHi": "परिवहन विभाग का पंजीकरण सेवा पृष्ठ",
+          "url": "https://transport.py.gov.in/registration",
+          "sourceUrl": "https://transport.py.gov.in/registration",
+          "quote": "Transfer of Ownership"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Transport Department, Puducherry, 'Time Limit' page, 'Transfer of Ownership endorsement in the Registration Certificate' (column is headed No. of Working days; page undated)",
+        "basisHi": "परिवहन विभाग, पुडुचेरी, 'Time Limit' पृष्ठ, 'Transfer of Ownership endorsement in the Registration Certificate' (कॉलम का शीर्षक 'No. of Working days' है; पृष्ठ पर तिथि नहीं)",
+        "sourceUrl": "https://transport.py.gov.in/time-limit",
+        "quote": "Transfer of Ownership endorsement in the Registration Certificate | 3 Days"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Caste Certificate for Scheduled Castes/Scheduled Tribes of Puducherry (permanent, lifetime validity)",
+      "localNameHi": "पुडुचेरी के अनुसूचित जाति/अनुसूचित जनजाति के लिए जाति प्रमाणपत्र (स्थायी, आजीवन वैधता)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Revenue Services (online certificate application; login or registration needed)",
+          "labelHi": "पुडुचेरी राजस्व सेवाएँ (ऑनलाइन प्रमाणपत्र आवेदन; लॉगिन या पंजीकरण आवश्यक)",
+          "url": "https://revenueservices.py.gov.in/",
+          "sourceUrl": "https://revenueservices.py.gov.in/",
+          "quote": "Application for Issuance of Residence / Nativity / Caste / EWS / Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tahsildar (Taluk) or Deputy Tahsildar-cum-Executive Magistrate (Sub-Taluk), Revenue and Disaster Management Department",
+        "textHi": "तहसीलदार (तालुक) या उप तहसीलदार सह कार्यकारी मजिस्ट्रेट (उप-तालुक), राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/32-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "the Certificate Issuing Authority, viz., the Tahsildar/Deputy Tahsildar"
+      },
+      "timeLimit": {
+        "days": 60,
+        "basis": "Revenue and Disaster Management G.O. Ms. No. 7 dated 19 March 2025, Gazette of Puducherry 8 April 2025 (working days; issued by Tahsildar or Deputy Tahsildar; appeal goes to Sub/Deputy Collector)",
+        "basisHi": "राजस्व एवं आपदा प्रबंधन G.O. Ms. No. 7 दिनांक 19 मार्च 2025, पुडुचेरी राजपत्र 8 अप्रैल 2025 (कार्य दिवस; तहसीलदार या उप तहसीलदार द्वारा जारी; अपील सब-कलेक्टर/उप कलेक्टर के पास जाती है)",
+        "sourceUrl": "https://styandptg.py.gov.in/2025/APRIL/EXTRAORDINARYPART-II/1/32-PART-II%20dated%2008-04-2025.pdf",
+        "quote": "within a period of 60 working days from the date of application"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Seed Section, Directorate of Agriculture, Puducherry",
+          "labelHi": "बीज अनुभाग, कृषि निदेशालय, पुडुचेरी",
+          "sourceUrl": "https://agri.py.gov.in/shortguide.html",
+          "quote": "Seed Section, Directorate of Agriculture, Puducherry – 605001"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Agriculture and Farmers Welfare, Puducherry: apply to the Agricultural Officer (Seeds); the licence is issued by the Additional Director of Agriculture (T&V)",
+        "textHi": "कृषि एवं किसान कल्याण निदेशालय, पुडुचेरी: कृषि अधिकारी (बीज) के पास आवेदन करें; लाइसेंस अतिरिक्त कृषि निदेशक (T&V) द्वारा जारी किया जाता है",
+        "sourceUrl": "https://agri.py.gov.in/faq.html",
+        "quote": "The Agricultural officer (Seeds) in the Directorate of Agriculture & Farmers Welfare, Puducherry."
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registration Department e-Services: Online e-Stamp",
+          "labelHi": "पंजीकरण विभाग ई-सेवाएँ: ऑनलाइन e-Stamp",
+          "url": "https://regn.py.gov.in/",
+          "sourceUrl": "https://regn.py.gov.in/",
+          "quote": "Online e-Stamp"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar offices under the District Registrar, Registration Department (Revenue and Disaster Management)",
+        "textHi": "जिला रजिस्ट्रार के अधीन उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग (राजस्व एवं आपदा प्रबंधन)",
+        "sourceUrl": "https://regn.py.gov.in/",
+        "quote": "This department comprises of District registrar office and 12 Sub-registrar offices"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Puducherry Online Trade Licence System (Local Administration Department)",
+          "labelHi": "पुडुचेरी ऑनलाइन व्यापार लाइसेंस प्रणाली (स्थानीय प्रशासन विभाग)",
+          "url": "https://lgrams.py.gov.in/tradelicence",
+          "sourceUrl": "https://lgrams.py.gov.in/tradelicence",
+          "quote": "Online Trade Licence System"
+        }
+      ],
+      "office": {
+        "text": "Commissioner of the Municipality (Puducherry Municipality for the Puducherry region); Commune Panchayats elsewhere",
+        "textHi": "नगरपालिका के आयुक्त (पुडुचेरी क्षेत्र के लिए पुडुचेरी नगरपालिका); अन्यत्र कम्यून पंचायतें",
+        "sourceUrl": "https://lad.py.gov.in/sites/default/files/ladtradlicenseapplication.pdf",
+        "quote": "The Commissioner, Municipality"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Apply to the Registrar of Trade Unions (Commissioner of Labour)",
+          "labelHi": "ट्रेड यूनियनों के रजिस्ट्रार (श्रम आयुक्त) के पास आवेदन करें",
+          "sourceUrl": "https://py.gov.in/sites/default/files/labour-tradeunions.pdf",
+          "quote": "apply to the Registrar for its registration"
+        }
+      ],
+      "office": {
+        "text": "Commissioner of Labour, Puducherry (Registrar of Trade Unions)",
+        "textHi": "श्रम आयुक्त, पुडुचेरी (ट्रेड यूनियनों के रजिस्ट्रार)",
+        "sourceUrl": "https://py.gov.in/sites/default/files/labour-tradeunions.pdf",
+        "quote": "The Commissioner of Labour of this Union Territory of Puducherry functions as the Registrar of Trade Union for the purpose of the Act."
+      }
+    },
+    "TRUST_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registration Department: District Registrar and Sub-Registrar offices",
+          "labelHi": "पंजीकरण विभाग: जिला रजिस्ट्रार और उप-रजिस्ट्रार कार्यालय",
+          "sourceUrl": "https://regn.py.gov.in/",
+          "quote": "This department comprises of District registrar office and 12 Sub-registrar offices"
+        }
+      ],
+      "office": {
+        "text": "Registration Department, Puducherry (under the Department of Revenue and Disaster Management)",
+        "textHi": "पंजीकरण विभाग, पुडुचेरी (राजस्व एवं आपदा प्रबंधन विभाग के अंतर्गत)",
+        "sourceUrl": "https://regn.py.gov.in/",
+        "quote": "Registration Department functions under the Department of Revenue and Disaster Management."
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Transport Department registration services page (Certificate of Fitness)",
+          "labelHi": "परिवहन विभाग का पंजीकरण सेवा पृष्ठ (फिटनेस प्रमाणपत्र)",
+          "url": "https://transport.py.gov.in/registration",
+          "sourceUrl": "https://transport.py.gov.in/registration",
+          "quote": "Certificate of Fitness."
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "timeLimit": {
+        "days": 2,
+        "basis": "Transport Department, Puducherry, 'Time Limit' page, 'Issue of F.C & Renewal' (column is headed No. of Working days; page undated)",
+        "basisHi": "परिवहन विभाग, पुडुचेरी, 'Time Limit' पृष्ठ, 'Issue of F.C & Renewal' (कॉलम का शीर्षक 'No. of Working days' है; पृष्ठ पर तिथि नहीं)",
+        "sourceUrl": "https://transport.py.gov.in/time-limit",
+        "quote": "Issue of F.C & Renewal | 2 Days"
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Transport Department registration services page (hypothecation termination)",
+          "labelHi": "परिवहन विभाग का पंजीकरण सेवा पृष्ठ (बंधक समाप्ति)",
+          "url": "https://transport.py.gov.in/registration",
+          "sourceUrl": "https://transport.py.gov.in/registration",
+          "quote": "Termination of Hire Purchase /Hypothecation."
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Transport Department, Puducherry, 'Time Limit' page, 'Hypothecation termination in the Registration Certificate' (column is headed No. of Working days; page undated)",
+        "basisHi": "परिवहन विभाग, पुडुचेरी, 'Time Limit' पृष्ठ, 'Hypothecation termination in the Registration Certificate' (कॉलम का शीर्षक 'No. of Working days' है; पृष्ठ पर तिथि नहीं)",
+        "sourceUrl": "https://transport.py.gov.in/time-limit",
+        "quote": "Hypothecation termination in the Registration Certificate | 7 Days"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Transport Department registration services page",
+          "labelHi": "परिवहन विभाग का पंजीकरण सेवा पृष्ठ",
+          "url": "https://transport.py.gov.in/registration",
+          "sourceUrl": "https://transport.py.gov.in/registration",
+          "quote": "Registration of Motor Vehicle."
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Puducherry (Regional Transport Offices)",
+        "textHi": "परिवहन विभाग, पुडुचेरी सरकार (क्षेत्रीय परिवहन कार्यालय)",
+        "sourceUrl": "https://transport.py.gov.in/",
+        "quote": "Content on this website is published and managed by Transport Department, Government of Puducherry"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Transport Department, Puducherry, 'Time Limit' page, 'Issue of Registration Certificate' (column is headed No. of Working days; page undated)",
+        "basisHi": "परिवहन विभाग, पुडुचेरी, 'Time Limit' पृष्ठ, 'Issue of Registration Certificate' (कॉलम का शीर्षक 'No. of Working days' है; पृष्ठ पर तिथि नहीं)",
+        "sourceUrl": "https://transport.py.gov.in/time-limit",
+        "quote": "Issue of Registration Certificate | 10 Days"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Public Works Department online water services portal (citizen registration needed)",
+          "labelHi": "लोक निर्माण विभाग का ऑनलाइन जल सेवा पोर्टल (नागरिक पंजीकरण आवश्यक)",
+          "url": "https://pwdservices.py.gov.in/new-application-information",
+          "sourceUrl": "https://pwdservices.py.gov.in/new-application-information",
+          "quote": "New Water Connection Application – Easily submit applications for new water connections and track the status."
+        }
+      ]
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Pathirapathivu (online document registration, Registration Department)",
+          "labelHi": "e-Pathirapathivu (ऑनलाइन दस्तावेज़ पंजीकरण, पंजीकरण विभाग)",
+          "url": "https://epathirapathivu.py.gov.in/",
+          "sourceUrl": "https://epathirapathivu.py.gov.in/",
+          "quote": "A Digital initiative by Registration Department, Government of Puducherry to enable online registration facility to public of Puducherry."
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Registrar (sealed cover will deposit); registration at a Sub-Registrar office",
+          "labelHi": "जिला रजिस्ट्रार (सीलबंद लिफाफे में वसीयत जमा करना); पंजीकरण उप-रजिस्ट्रार कार्यालय में",
+          "sourceUrl": "https://regn.py.gov.in/services.html",
+          "quote": "Deposit of sealed cover will"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar offices under the District Registrar, Registration Department (Revenue and Disaster Management)",
+        "textHi": "जिला रजिस्ट्रार के अधीन उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग (राजस्व एवं आपदा प्रबंधन)",
+        "sourceUrl": "https://regn.py.gov.in/",
+        "quote": "This department comprises of District registrar office and 12 Sub-registrar offices"
+      }
+    }
+  }
+}

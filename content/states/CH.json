@@ -1,0 +1,1081 @@
+{
+  "stateCode": "CH",
+  "name": {
+    "en": "Chandigarh",
+    "hi": "चंडीगढ़"
+  },
+  "checkedOn": "2026-12-15",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "National Database of Arms Licenses portal (NDAL-ALIS), Ministry of Home Affairs (same portal in every state)",
+          "labelHi": "राष्ट्रीय शस्त्र लाइसेंस डेटाबेस पोर्टल (NDAL-ALIS), गृह मंत्रालय (हर राज्य में एक ही पोर्टल)",
+          "url": "https://ndal-alis.gov.in/armslicence/",
+          "sourceUrl": "https://ndal-alis.gov.in/armslicence/",
+          "quote": "to facilitate individuals applying for arms licenses under Arms Act, 1959 and Arms Rules, 2016"
+        }
+      ],
+      "office": {
+        "text": "Arms Branch, Deputy Commissioner's office (District Magistrate), Chandigarh",
+        "textHi": "शस्त्र शाखा, उपायुक्त कार्यालय (जिला मजिस्ट्रेट), चंडीगढ़",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "New Arms License | DC Office | Arms Branch | 65 days(a) A letter will be written"
+      }
+    },
+    "BAR_LICENSE": {
+      "localName": "Bar licence classes L-3, L-4, L-5, L-4A, L-5A, L-12C and others",
+      "localNameHi": "बार लाइसेंस श्रेणियाँ L-3, L-4, L-5, L-4A, L-5A, L-12C और अन्य",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration single-window (Excise and Taxation) listing - L-4A, L-5A restaurant or bar licence",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल-विंडो (आबकारी एवं कराधान) सूची - L-4A, L-5A रेस्तरां या बार लाइसेंस",
+          "url": "http://admser.chd.nic.in/eodb/business.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/business.html",
+          "quote": "L-4A,L-5A(Retail sale of Beer, Wine and Ready To Drink in Restaurant/Bar)"
+        }
+      ],
+      "office": {
+        "text": "Excise and Taxation Department, Chandigarh (Collector Excise / Excise and Taxation Officer)",
+        "textHi": "आबकारी एवं कराधान विभाग, चंडीगढ़ (कलेक्टर आबकारी / आबकारी एवं कराधान अधिकारी)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Bar license to clubs/ Restaurants | Excise and taxation | Excise & Taxation"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar (Births and Deaths), Municipal Corporation Chandigarh; certificates also issued at any e-Sampark centre",
+          "labelHi": "जन्म एवं मृत्यु रजिस्ट्रार, नगर निगम चंडीगढ़; प्रमाणपत्र किसी भी e-Sampark केंद्र पर भी जारी किए जाते हैं",
+          "sourceUrl": "https://mcchandigarh.gov.in/",
+          "quote": "Citizen should inform about the occurrence of birth and death at home within 21 days to the Registrar of their jurisdiction"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "e-Sampark centres across the city",
+          "labelHi": "शहर भर के e-Sampark केंद्र",
+          "sourceUrl": "https://sampark.chd.nic.in/epayment/staticpages/municipalcorp.aspx",
+          "quote": "Citizen can get birth & death certificate issued from all the sampark centre across city."
+        }
+      ],
+      "office": {
+        "text": "Registrar (Births and Deaths), Municipal Corporation Chandigarh (Medical Officer of Health branch)",
+        "textHi": "जन्म एवं मृत्यु रजिस्ट्रार, नगर निगम चंडीगढ़ (चिकित्सा स्वास्थ्य अधिकारी शाखा)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issue of Birth Certificate | Municipal Corporation | MOH (Medical Officer Health) | 07 days | Registrar (B&D)"
+      },
+      "fees": [
+        {
+          "amount": 21,
+          "unit": "INR",
+          "covers": "first copy of a birth certificate (e-Sampark page for the Municipal Corporation; Rs 18 for each later copy)",
+          "coversHi": "जन्म प्रमाणपत्र की पहली प्रति (नगर निगम के लिए e-Sampark पृष्ठ; बाद की प्रत्येक प्रति ₹18)",
+          "sourceUrl": "https://sampark.chd.nic.in/epayment/staticpages/municipalcorp.aspx",
+          "quote": "Fee for the first copy of birth & death certificate is Rs.21 and Rs.18 subsequently for each copy."
+        },
+        {
+          "amount": 18,
+          "unit": "INR",
+          "covers": "each later copy of a birth certificate",
+          "coversHi": "जन्म प्रमाणपत्र की प्रत्येक बाद की प्रति",
+          "sourceUrl": "https://sampark.chd.nic.in/epayment/staticpages/municipalcorp.aspx",
+          "quote": "Fee for the first copy of birth & death certificate is Rs.21 and Rs.18 subsequently for each copy."
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Chandigarh Right to Service notified services list (Punjab Right to Service Act 2011 as extended to Chandigarh), page updated 15 Dec 2026; designated officer Registrar (B&D), Municipal Corporation",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची (पंजाब सेवा का अधिकार अधिनियम 2011, जैसा कि चंडीगढ़ पर लागू किया गया), पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी रजिस्ट्रार (जन्म एवं मृत्यु), नगर निगम",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issue of Birth Certificate | Municipal Corporation | MOH (Medical Officer Health) | 07 days | Registrar (B&D)"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Chief Inspector of Boilers, Chandigarh (Directorate of Industries)",
+        "textHi": "मुख्य बॉयलर निरीक्षक, चंडीगढ़ (उद्योग निदेशालय)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Boilers under the Indian Boiler Act, 1923 | Director Industries | Director Industries | 30 days | Chief Inspector of Boilers Chandigarh"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Chief Inspector of Boilers Chandigarh; first appeal to Director Industries. Stages inside it: 7 days inspection notice, 8 days provisional order, 15 days certificate",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी मुख्य बॉयलर निरीक्षक चंडीगढ़; पहली अपील निदेशक उद्योग को। इसके भीतर के चरण: 7 दिन निरीक्षण नोटिस, 8 दिन अनंतिम आदेश, 15 दिन प्रमाणपत्र",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Boilers under the Indian Boiler Act, 1923 | Director Industries | Director Industries | 30 days"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Estate Office Chandigarh - Building Plan Approval (Apply Online)",
+          "labelHi": "एस्टेट ऑफिस चंडीगढ़ - भवन नक्शा अनुमोदन (ऑनलाइन आवेदन करें)",
+          "url": "https://estateoffice.chd.gov.in/",
+          "sourceUrl": "https://estateoffice.chd.gov.in/Home/RTS",
+          "quote": "Building Plan Approval (Apply Online)"
+        }
+      ],
+      "office": {
+        "text": "Estate Office, Chandigarh Administration (Assistant Estate Officer; SDO Building)",
+        "textHi": "एस्टेट ऑफिस, चंडीगढ़ प्रशासन (सहायक एस्टेट अधिकारी; SDO भवन)",
+        "sourceUrl": "https://estateoffice.chd.gov.in/Home/RTS",
+        "quote": "Verification of fresh and revised building plans (under self-certification)"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Scheduled Caste / Other Backward Class certificate",
+      "localNameHi": "अनुसूचित जाति / अन्य पिछड़ा वर्ग प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh District (UT) website: Application for issuance of Scheduled Caste Certificate (register and apply/track links)",
+          "labelHi": "चंडीगढ़ ज़िला (संघ राज्य क्षेत्र) वेबसाइट: अनुसूचित जाति प्रमाणपत्र जारी करने हेतु आवेदन (पंजीकरण और आवेदन/ट्रैक करने के लिंक)",
+          "url": "https://chandigarhdistrict.nic.in/service/scheduled-caste-certificate/",
+          "sourceUrl": "https://chandigarhdistrict.nic.in/service/scheduled-caste-certificate/",
+          "quote": "Click here to Register."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh District (UT) website: Application for issuance of Other Backward Class Certificate",
+          "labelHi": "चंडीगढ़ ज़िला (संघ राज्य क्षेत्र) वेबसाइट: अन्य पिछड़ा वर्ग प्रमाणपत्र जारी करने हेतु आवेदन",
+          "url": "https://chandigarhdistrict.nic.in/service/obc/",
+          "sourceUrl": "https://chandigarhdistrict.nic.in/service/obc/",
+          "quote": "Click here to Register."
+        }
+      ],
+      "office": {
+        "text": "Sub Divisional Magistrate (SDM) of the area, Deputy Commissioner's office",
+        "textHi": "क्षेत्र के उप-मंडल मजिस्ट्रेट (SDM), उपायुक्त कार्यालय",
+        "sourceUrl": "https://chandigarhdistrict.nic.in/service/scheduled-caste-certificate/",
+        "quote": "Authority : Sub Divisional Magistrate"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; SC certificate (Bonafide) and OBC certificate (Bonafide) both 40 days; designated officer SDA (Sub Divisional Assistant) of the area, first appeal SDM",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; SC प्रमाणपत्र (बोनाफाइड) और OBC प्रमाणपत्र (बोनाफाइड) दोनों 40 दिन; नामित अधिकारी क्षेत्र के SDA (उप-मंडल सहायक), पहली अपील SDM",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of SC certificate (Bonafide) | DC Office | Certificate Branch of SDM Office | 40 days(a) A letter will be sent"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Station House Officer (SHO) of the police station, Chandigarh Police; first appeal SDPO",
+        "textHi": "थाने के थाना प्रभारी (SHO), चंडीगढ़ पुलिस; पहली अपील SDPO",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Character Certificate | Police | Police | 15 days | SHO"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; designated officer SHO, first appeal SDPO",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी SHO, पहली अपील SDPO",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Character Certificate | Police | Police | 15 days | SHO"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar Co-operative Societies, Chandigarh",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, चंडीगढ़",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Co-operative Societies | Office of Registrar Co-operative Societies | Registrar Co-Operative Societies"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Superintendent / Senior Assistant; first appeal to Assistant/Joint/Additional Registrar Co-Operative Societies",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी अधीक्षक / वरिष्ठ सहायक; पहली अपील सहायक/संयुक्त/अपर सहकारी समितियों के रजिस्ट्रार को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Co-operative Societies | Office of Registrar Co-operative Societies | Registrar Co-Operative Societies | 30 days"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar (Births and Deaths), Municipal Corporation Chandigarh",
+          "labelHi": "जन्म एवं मृत्यु रजिस्ट्रार, नगर निगम चंडीगढ़",
+          "sourceUrl": "https://mcchandigarh.gov.in/",
+          "quote": "Citizen should inform about the occurrence of birth and death at home within 21 days to the Registrar of their jurisdiction"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "e-Sampark centres across the city",
+          "labelHi": "शहर भर के e-Sampark केंद्र",
+          "sourceUrl": "https://sampark.chd.nic.in/epayment/staticpages/municipalcorp.aspx",
+          "quote": "Citizen can get birth & death certificate issued from all the sampark centre across city."
+        }
+      ],
+      "office": {
+        "text": "Registrar (Births and Deaths), Municipal Corporation Chandigarh (Medical Officer of Health branch)",
+        "textHi": "जन्म एवं मृत्यु रजिस्ट्रार, नगर निगम चंडीगढ़ (चिकित्सा स्वास्थ्य अधिकारी शाखा)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issue of Death Certificate | Municipal Corporation | MOH (Medical Officer Health) | 07 days | Registrar (B&D)"
+      },
+      "fees": [
+        {
+          "amount": 21,
+          "unit": "INR",
+          "covers": "first copy of a death certificate (e-Sampark page for the Municipal Corporation; Rs 18 for each later copy)",
+          "coversHi": "मृत्यु प्रमाणपत्र की पहली प्रति (नगर निगम के लिए e-Sampark पृष्ठ; बाद की प्रत्येक प्रति ₹18)",
+          "sourceUrl": "https://sampark.chd.nic.in/epayment/staticpages/municipalcorp.aspx",
+          "quote": "Fee for the first copy of birth & death certificate is Rs.21 and Rs.18 subsequently for each copy."
+        },
+        {
+          "amount": 18,
+          "unit": "INR",
+          "covers": "each later copy of a death certificate",
+          "coversHi": "मृत्यु प्रमाणपत्र की प्रत्येक बाद की प्रति",
+          "sourceUrl": "https://sampark.chd.nic.in/epayment/staticpages/municipalcorp.aspx",
+          "quote": "Fee for the first copy of birth & death certificate is Rs.21 and Rs.18 subsequently for each copy."
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Chandigarh Right to Service notified services list (Punjab Right to Service Act 2011 as extended to Chandigarh), page updated 15 Dec 2026; designated officer Registrar (B&D), Municipal Corporation",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची (पंजाब सेवा का अधिकार अधिनियम 2011, जैसा कि चंडीगढ़ पर लागू किया गया), पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी रजिस्ट्रार (जन्म एवं मृत्यु), नगर निगम",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issue of Death Certificate | Municipal Corporation | MOH (Medical Officer Health) | 07 days | Registrar (B&D)"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Residence Certificate",
+      "localNameHi": "निवास प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh e-District portal: Citizen Login for Income/Residence Certificate",
+          "labelHi": "चंडीगढ़ e-District पोर्टल: आय/निवास प्रमाणपत्र के लिए नागरिक लॉगिन",
+          "url": "http://chdservices.gov.in/",
+          "sourceUrl": "http://chdservices.gov.in/",
+          "quote": "Citizen Login for Income/Residence Certificate/Social Welfare Services"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Apply through an e-Sampark centre",
+          "labelHi": "e-Sampark केंद्र के माध्यम से आवेदन करें",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "Apply through e-Sampark Centre"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (Revenue), Revenue Branch, Deputy Commissioner's office; first appeal Additional Deputy Commissioner",
+        "textHi": "तहसीलदार (राजस्व), राजस्व शाखा, उपायुक्त कार्यालय; पहली अपील अपर उपायुक्त",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Residence certificate | DC Office | Revenue Branch | 45 days | Tehsildar (Revenue)"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; designated officer Tehsildar (Revenue), first appeal Additional Deputy Commissioner",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी तहसीलदार (राजस्व), पहली अपील अपर उपायुक्त",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Residence certificate | DC Office | Revenue Branch | 45 days | Tehsildar (Revenue)"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registering & Licensing Authority (RLA), Chandigarh - Regular Driving Licence checklist",
+          "labelHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), चंडीगढ़ - नियमित ड्राइविंग लाइसेंस चेकलिस्ट",
+          "url": "https://chdtransport.gov.in/regular-driving-licence",
+          "sourceUrl": "https://chdtransport.gov.in/regular-driving-licence",
+          "quote": "Form No. 2 (Application for licence to drive a motor vehicle)"
+        }
+      ],
+      "office": {
+        "text": "Registering & Licensing Authority (RLA), Transport Department, Sector 17, Chandigarh",
+        "textHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), परिवहन विभाग, सेक्टर 17, चंडीगढ़",
+        "sourceUrl": "https://chdtransport.gov.in/service/rla",
+        "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+      },
+      "fees": [
+        {
+          "amount": 950,
+          "unit": "INR",
+          "covers": "learner's licence, single class of vehicle (first stage of a fresh licence; Chandigarh RLA fee table)",
+          "coversHi": "लर्नर लाइसेंस, वाहन की एक श्रेणी (नए लाइसेंस का पहला चरण; चंडीगढ़ RLA शुल्क तालिका)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "950/- (Single Class of Vehicle) + 450/- (Additional fee per extra class of vehicle)"
+        },
+        {
+          "amount": 450,
+          "unit": "INR",
+          "covers": "learner's licence, additional fee for each extra class of vehicle",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक अतिरिक्त वाहन श्रेणी के लिए अतिरिक्त शुल्क",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "950/- (Single Class of Vehicle) + 450/- (Additional fee per extra class of vehicle)"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Branch Incharge (License); first appeal to Officer Incharge (RLA)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी शाखा प्रभारी (लाइसेंस); पहली अपील प्रभारी अधिकारी (RLA) को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of a new Driving License | Registering & Licensing Authority | Registering & Licensing Authority | 10 days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registering & Licensing Authority (RLA), Chandigarh - services list",
+          "labelHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), चंडीगढ़ - सेवा सूची",
+          "url": "https://chdtransport.gov.in/service/rla",
+          "sourceUrl": "https://chdtransport.gov.in/service/rla",
+          "quote": "Renewal of Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Registering & Licensing Authority (RLA), Transport Department, Sector 17, Chandigarh",
+        "textHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), परिवहन विभाग, सेक्टर 17, चंडीगढ़",
+        "sourceUrl": "https://chdtransport.gov.in/service/rla",
+        "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+      },
+      "fees": [
+        {
+          "amount": 420,
+          "unit": "INR",
+          "covers": "renewal of driving licence (Chandigarh RLA fee table; the page does not say what the amount is made of)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (चंडीगढ़ RLA शुल्क तालिका; पृष्ठ यह नहीं बताता कि राशि किन मदों से बनी है)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "Renewal of DL | 420/-"
+        },
+        {
+          "amount": 1520,
+          "unit": "INR",
+          "covers": "renewal after the grace period of the licence has expired",
+          "coversHi": "लाइसेंस की छूट अवधि समाप्त होने के बाद नवीनीकरण",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "Renewal of Driving License after the expiry of the grace period of the Driving License | 1520/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Branch Incharge (License); first appeal to Officer Incharge (RLA)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी शाखा प्रभारी (लाइसेंस); पहली अपील प्रभारी अधिकारी (RLA) को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Renewal of Driving License | Registering & Licensing Authority | Registering & Licensing Authority | 10 days"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Drug Inspector / Drug Controller, Health and Family Welfare Department (GMSH-16), Chandigarh",
+        "textHi": "औषधि निरीक्षक / औषधि नियंत्रक, स्वास्थ्य एवं परिवार कल्याण विभाग (GMSH-16), चंडीगढ़",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Health & Family Welfare (GMSH-16) | Drug"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Electrical Inspectorate, Chandigarh Administration - forms (A Class and B Class contractor)",
+          "labelHi": "विद्युत निरीक्षणालय, चंडीगढ़ प्रशासन - फ़ॉर्म (A श्रेणी और B श्रेणी ठेकेदार)",
+          "url": "https://chandigarh.gov.in/electrical-inspectorate",
+          "sourceUrl": "https://chandigarh.gov.in/electrical-inspectorate",
+          "quote": "Application for A Class Contractor"
+        }
+      ],
+      "office": {
+        "text": "Electrical Inspector-cum-Secretary, Chandigarh Licensing Board",
+        "textHi": "विद्युत निरीक्षक-सह-सचिव, चंडीगढ़ लाइसेंसिंग बोर्ड",
+        "sourceUrl": "https://chandigarh.gov.in/electrical-inspectorate",
+        "quote": "The office of Electrical Inspector-cum-Secretary, Chandigarh Licensing Board is basically statutory."
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration Single Window (Citizen Services) page, Engineering: New Electricity Connection (LT): Apply",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल विंडो (नागरिक सेवाएँ) पृष्ठ, अभियांत्रिकी: नया बिजली कनेक्शन (LT): आवेदन करें",
+          "url": "http://admser.chd.nic.in/eodb/citizen.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "New Electricity Connection(LT) | Procedure | Checklist | View Timeline | View Fee | View | Apply"
+        }
+      ],
+      "office": {
+        "text": "Chandigarh Power Distribution Limited (CPDL); first appeal Commercial Manager",
+        "textHi": "चंडीगढ़ पावर डिस्ट्रीब्यूशन लिमिटेड (CPDL); पहली अपील वाणिज्यिक प्रबंधक",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "New Connection | Chandigarh Power Distribution Limited (CPDL) | Electricity-CPDL"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration Single Window (Citizen Services) page, Employment Exchange: Apply",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल विंडो (नागरिक सेवाएँ) पृष्ठ, रोज़गार कार्यालय: आवेदन करें",
+          "url": "http://admser.chd.nic.in/eodb/citizen.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "Registration & Renewal of job seekers on employment exchange"
+        }
+      ],
+      "office": {
+        "text": "Regional Employment Office, Chandigarh",
+        "textHi": "क्षेत्रीय रोज़गार कार्यालय, चंडीगढ़",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of applicants | Regional Employment Office | Regional Employment Office | 01 day | Statistical Assistant"
+      },
+      "timeLimit": {
+        "days": 1,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; designated officer Statistical Assistant, first appeal Sub-Regional Employment Officer (PH Cell)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी सांख्यिकी सहायक, पहली अपील उप-क्षेत्रीय रोज़गार अधिकारी (PH प्रकोष्ठ)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of applicants | Regional Employment Office | Regional Employment Office | 01 day | Statistical Assistant"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration Single Window (Citizen Services) page, Revenue: Encumbrance Certificate / No Dues Certificate: Apply",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल विंडो (नागरिक सेवाएँ) पृष्ठ, राजस्व: भार-मुक्त प्रमाणपत्र / बकाया-रहित प्रमाणपत्र: आवेदन करें",
+          "url": "http://admser.chd.nic.in/eodb/citizen.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "Encumbrance Certificate / No Dues Certificate | Workflow View Procedure | View Checklist"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Deputy Commissioner's office (for Estate Office plots, the Estate Office issues a No Dues / Encumbrance Certificate)",
+        "textHi": "राजस्व विभाग, उपायुक्त कार्यालय (एस्टेट ऑफिस के भूखंडों के लिए एस्टेट ऑफिस बकाया-रहित / भार-मुक्त प्रमाणपत्र जारी करता है)",
+        "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+        "quote": "Revenue Total Services : 4"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration single-window (Labour) listing - Registration of Factory Licence",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल-विंडो (श्रम) सूची - कारखाना लाइसेंस का पंजीकरण",
+          "url": "http://admser.chd.nic.in/eodb/business.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/business.html",
+          "quote": "Application for Registration of Factory License under The Factory Act, 1948"
+        }
+      ],
+      "office": {
+        "text": "Labour Department (Additional Chief Inspector of Factories-cum-Assistant Labour Commissioner), Chandigarh Administration",
+        "textHi": "श्रम विभाग (अपर मुख्य कारखाना निरीक्षक-सह-सहायक श्रम आयुक्त), चंडीगढ़ प्रशासन",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of factory license under the Factories Act, 1948 | Labour | Labour Department"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Fire Safety Certificate",
+      "localNameHi": "अग्नि सुरक्षा प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Municipal Corporation Chandigarh - Issuance of Fire Safety Certificate (online service on home page)",
+          "labelHi": "नगर निगम चंडीगढ़ - अग्नि सुरक्षा प्रमाणपत्र जारी करना (मुख्य पृष्ठ पर ऑनलाइन सेवा)",
+          "url": "https://mcchandigarh.gov.in/",
+          "sourceUrl": "https://mcchandigarh.gov.in/",
+          "quote": "Issuance of Fire Safety Certificate"
+        }
+      ],
+      "office": {
+        "text": "Fire Branch, Municipal Corporation Chandigarh (Station Fire Officer)",
+        "textHi": "अग्निशमन शाखा, नगर निगम चंडीगढ़ (स्टेशन अग्निशमन अधिकारी)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of Fire Safety Certificate | Municipal Corporation | Fire Branch"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Station Fire Officer; first appeal to Chief Fire Officer",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी स्टेशन अग्निशमन अधिकारी; पहली अपील मुख्य अग्निशमन अधिकारी को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of Fire Safety Certificate | Municipal Corporation | Fire Branch | 30 days"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh e-District portal: Citizen Login for Income/Residence Certificate",
+          "labelHi": "चंडीगढ़ e-District पोर्टल: आय/निवास प्रमाणपत्र के लिए नागरिक लॉगिन",
+          "url": "http://chdservices.gov.in/",
+          "sourceUrl": "http://chdservices.gov.in/",
+          "quote": "Citizen Login for Income/Residence Certificate/Social Welfare Services"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Apply through an e-Sampark centre",
+          "labelHi": "e-Sampark केंद्र के माध्यम से आवेदन करें",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "Apply through e-Sampark Centre"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar, Revenue Branch, Deputy Commissioner's office; first appeal SDM",
+        "textHi": "तहसीलदार, राजस्व शाखा, उपायुक्त कार्यालय; पहली अपील SDM",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Income Certificate | DC Office | Revenue Branch | 30 days | Tehsildar | SDM | Deputy Commissioner"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; designated officer Tehsildar, first appeal SDM",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी तहसीलदार, पहली अपील SDM",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Income Certificate | DC Office | Revenue Branch | 30 days | Tehsildar | SDM | Deputy Commissioner"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Transport Department - International Driving Permit (faceless service)",
+          "labelHi": "चंडीगढ़ परिवहन विभाग - अंतर्राष्ट्रीय ड्राइविंग परमिट (फेसलेस सेवा)",
+          "url": "https://chdtransport.gov.in/international-driving-permit",
+          "sourceUrl": "https://chdtransport.gov.in/international-driving-permit",
+          "quote": "The procedure of Faceless Service for International Driving Permit"
+        }
+      ],
+      "office": {
+        "text": "Registering & Licensing Authority (RLA), Transport Department, Sector 17, Chandigarh",
+        "textHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), परिवहन विभाग, सेक्टर 17, चंडीगढ़",
+        "sourceUrl": "https://chdtransport.gov.in/service/rla",
+        "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "International Driving Permit (Chandigarh RLA fee table)",
+          "coversHi": "अंतर्राष्ट्रीय ड्राइविंग परमिट (चंडीगढ़ RLA शुल्क तालिका)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "International Driving Permit | 1000/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Officer Incharge (RLA); first appeal to Registering & Licensing Authority (RLA)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी प्रभारी अधिकारी (RLA); पहली अपील पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA) को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of International Driving Permit (IDP) | Registering & Licensing Authority | Registering & Licensing Authority | 03 days"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration Single Window (Citizen Services) page, Sub Registrar Office: Online Appointment",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल विंडो (नागरिक सेवाएँ) पृष्ठ, उप-रजिस्ट्रार कार्यालय: ऑनलाइन अपॉइंटमेंट",
+          "url": "http://admser.chd.nic.in/eodb/citizen.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "2 | Online Appointment | - | - | - | - | View"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar, Deputy Commissioner's office (appeals: Registrar, then Inspector General of Registration)",
+        "textHi": "उप-रजिस्ट्रार, उपायुक्त कार्यालय (अपील: रजिस्ट्रार, फिर पंजीकरण महानिरीक्षक)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of documents/ instruments under the Indian Registration Act, 1908 | DC Office | Sub-Registrar | Within 15 days"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; registration of documents under the Indian Registration Act, 1908 ('Within 15 days'); designated officer Sub Registrar",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; भारतीय पंजीकरण अधिनियम, 1908 के तहत दस्तावेज़ों का पंजीकरण ('Within 15 days'); नामित अधिकारी उप-रजिस्ट्रार",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of documents/ instruments under the Indian Registration Act, 1908 | DC Office | Sub-Registrar | Within 15 days"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh e-District portal: Citizen Login for Marriage Certificate",
+          "labelHi": "चंडीगढ़ e-District पोर्टल: विवाह प्रमाणपत्र के लिए नागरिक लॉगिन",
+          "url": "http://chdservices.gov.in/",
+          "sourceUrl": "http://chdservices.gov.in/",
+          "quote": "Login for Marriage Certificate"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Marriages, Marriage Branch, Deputy Commissioner's office; first appeal Additional Deputy Commissioner",
+        "textHi": "विवाह रजिस्ट्रार, विवाह शाखा, उपायुक्त कार्यालय; पहली अपील अपर उपायुक्त",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Marriage within 90 days under Chandigarh Compulsory Registration of Marriage Act, 2012 | DC Office | Marriage Branch | 08 days"
+      },
+      "timeLimit": {
+        "days": 8,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; marriages registered within 90 days; designated officer Registrar of Marriages",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; 90 दिन के भीतर पंजीकृत विवाह; नामित अधिकारी विवाह रजिस्ट्रार",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Marriage within 90 days under Chandigarh Compulsory Registration of Marriage Act, 2012 | DC Office | Marriage Branch | 08 days"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Consent to Operate (CPCC)",
+      "localNameHi": "स्थापना की सहमति / संचालन की सहमति (CPCC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Pollution Control Committee - Online Consent Management & Monitoring System",
+          "labelHi": "चंडीगढ़ प्रदूषण नियंत्रण समिति - ऑनलाइन सहमति प्रबंधन एवं निगरानी प्रणाली",
+          "url": "https://chocmms.nic.in/",
+          "sourceUrl": "https://chocmms.nic.in/",
+          "quote": "Online Consent Management & Monitoring System"
+        }
+      ],
+      "office": {
+        "text": "Chandigarh Pollution Control Committee",
+        "textHi": "चंडीगढ़ प्रदूषण नियंत्रण समिति",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Grant of consent/ Authorization to Establish/ Operate units falling under Red Category | Chandigarh Pollution Control Committee | Chandigarh Pollution Control Committee"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Other Backward Class (OBC) Certificate",
+      "localNameHi": "अन्य पिछड़ा वर्ग (OBC) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh District (UT) website: Application for Issuance of Other Backward Class Certificate (register and apply/track links)",
+          "labelHi": "चंडीगढ़ ज़िला (संघ राज्य क्षेत्र) वेबसाइट: अन्य पिछड़ा वर्ग प्रमाणपत्र जारी करने हेतु आवेदन (पंजीकरण और आवेदन/ट्रैक करने के लिंक)",
+          "url": "https://chandigarhdistrict.nic.in/service/obc/",
+          "sourceUrl": "https://chandigarhdistrict.nic.in/service/obc/",
+          "quote": "Click here to Register."
+        }
+      ],
+      "office": {
+        "text": "Sub Divisional Magistrate (SDM) of the area, Deputy Commissioner's office",
+        "textHi": "क्षेत्र के उप-मंडल मजिस्ट्रेट (SDM), उपायुक्त कार्यालय",
+        "sourceUrl": "https://chandigarhdistrict.nic.in/service/obc/",
+        "quote": "Authority : Sub Divisional Magistrate"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; OBC certificate (Bonafide); designated officer SDA (Sub Divisional Assistant) of the area, first appeal SDM",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; OBC प्रमाणपत्र (बोनाफाइड); नामित अधिकारी क्षेत्र के SDA (उप-मंडल सहायक), पहली अपील SDM",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of OBC certificate (Bonafide) | DC Office | Certificate Branch of SDM Office | 40 days(a) A letter will be sent"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "localName": "Occupation Certificate",
+      "localNameHi": "अधिभोग प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Estate Office, Chandigarh Administration (Assistant Estate Officer)",
+        "textHi": "एस्टेट ऑफिस, चंडीगढ़ प्रशासन (सहायक एस्टेट अधिकारी)",
+        "sourceUrl": "https://estateoffice.chd.gov.in/Home/RTS",
+        "quote": "Grant of Occupation Certificate upto 2 Kanal (Residential, Institutional and Commercial buildings)"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration single-window (Agriculture) listing - licence to sell or stock insecticides",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल-विंडो (कृषि) सूची - कीटनाशक बेचने या रखने का लाइसेंस",
+          "url": "http://admser.chd.nic.in/eodb/business.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/business.html",
+          "quote": "Grant of License to Sell, Stock or Exhibit for Sale or Distribute Insecticides"
+        }
+      ],
+      "office": {
+        "text": "Director Agriculture (Licensing Officer under the Insecticides Act, 1968), Chandigarh",
+        "textHi": "निदेशक कृषि (कीटनाशक अधिनियम, 1968 के तहत लाइसेंसिंग अधिकारी), चंडीगढ़",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Insecticides/ Pesticides License to the applicants under the Insecticide Act,1968 | Agriculture | Director Agriculture"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Station House Officer (SHO) of the police station, Chandigarh Police; first appeal SDPO",
+        "textHi": "थाने के थाना प्रभारी (SHO), चंडीगढ़ पुलिस; पहली अपील SDPO",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Police Clearance Certificate | Police | Police | 15 days | SHO"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; designated officer SHO, first appeal SDPO",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी SHO, पहली अपील SDPO",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Police Clearance Certificate | Police | Police | 15 days | SHO"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar, Deputy Commissioner's office (registration of documents)",
+        "textHi": "उप-रजिस्ट्रार, उपायुक्त कार्यालय (दस्तावेज़ों का पंजीकरण)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of documents/ instruments under the Indian Registration Act, 1908 | DC Office | Sub-Registrar | Within 15 days"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration Single Window (Citizen Services) page, Revenue: Apply for Mutation",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल विंडो (नागरिक सेवाएँ) पृष्ठ, राजस्व: नामांतरण के लिए आवेदन करें",
+          "url": "http://admser.chd.nic.in/eodb/citizen.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "Apply for Mutation | Workflow View Procedure | View Checklist"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (Revenue), Deputy Commissioner's office (first appeal Assistant Collector Grade I/SDM)",
+        "textHi": "तहसीलदार (राजस्व), उपायुक्त कार्यालय (पहली अपील सहायक कलेक्टर ग्रेड I/SDM)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Mutation of Revenue Records (G2C) | DC Office | Tehsildar (Revenue)"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "New Enrollment of Household under DBT Scheme",
+      "localNameHi": "DBT योजना के अंतर्गत परिवार का नया नामांकन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration Single Window (Citizen Services) page, Food and Supplies: Apply",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल विंडो (नागरिक सेवाएँ) पृष्ठ, खाद्य एवं आपूर्ति: आवेदन करें",
+          "url": "http://admser.chd.nic.in/eodb/citizen.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+          "quote": "New Enrollment of Household under DBT Scheme | Workflow View Procedure | View Checklist | 10 Days"
+        }
+      ],
+      "office": {
+        "text": "Department of Food and Supplies and Consumer Affairs and Legal Metrology, Chandigarh Administration",
+        "textHi": "खाद्य एवं आपूर्ति तथा उपभोक्ता मामले एवं विधिक माप विज्ञान विभाग, चंडीगढ़ प्रशासन",
+        "sourceUrl": "http://admser.chd.nic.in/eodb/citizen.html",
+        "quote": "Food and Supplies & Consumer Affairs and Legal Metrology Total Services : 7"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh RLA - transfer of ownership within state (available online via Parivahan in contactless mode)",
+          "labelHi": "चंडीगढ़ RLA - राज्य के भीतर स्वामित्व का हस्तांतरण (Parivahan के माध्यम से संपर्क-रहित तरीके से ऑनलाइन उपलब्ध)",
+          "url": "https://chdtransport.gov.in/transfer-ownership-within-state",
+          "sourceUrl": "https://chdtransport.gov.in/service/rla",
+          "quote": "These services are available online through contactless mode on www.parivahan.gov.in"
+        }
+      ],
+      "office": {
+        "text": "Registering & Licensing Authority (RLA), Transport Department, Sector 17, Chandigarh",
+        "textHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), परिवहन विभाग, सेक्टर 17, चंडीगढ़",
+        "sourceUrl": "https://chdtransport.gov.in/service/rla",
+        "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "transfer of ownership within the state, two-wheeler (plus Rs 200 smart card and Rs 20 postal charges)",
+          "coversHi": "राज्य के भीतर स्वामित्व का हस्तांतरण, दोपहिया वाहन (साथ में ₹200 स्मार्ट कार्ड और ₹20 डाक शुल्क)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "Transfer of Ownership within the State | Two Wheeler - 150/- Four Wheeler - 300/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "transfer of ownership within the state, four-wheeler (plus Rs 200 smart card and Rs 20 postal charges)",
+          "coversHi": "राज्य के भीतर स्वामित्व का हस्तांतरण, चारपहिया वाहन (साथ में ₹200 स्मार्ट कार्ड और ₹20 डाक शुल्क)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "Transfer of Ownership within the State | Two Wheeler - 150/- Four Wheeler - 300/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Branch Incharge (Registration); first appeal to Registering & Licensing Authority (RLA)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी शाखा प्रभारी (पंजीकरण); पहली अपील पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA) को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Transfer of ownership of vehicle within state | Registering & Licensing Authority | Registering & Licensing Authority | 10 days"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Caste Certificate",
+      "localNameHi": "अनुसूचित जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh District (UT) website: Application for issuance of Scheduled Caste Certificate (register and apply/track links)",
+          "labelHi": "चंडीगढ़ ज़िला (संघ राज्य क्षेत्र) वेबसाइट: अनुसूचित जाति प्रमाणपत्र जारी करने हेतु आवेदन (पंजीकरण और आवेदन/ट्रैक करने के लिंक)",
+          "url": "https://chandigarhdistrict.nic.in/service/scheduled-caste-certificate/",
+          "sourceUrl": "https://chandigarhdistrict.nic.in/service/scheduled-caste-certificate/",
+          "quote": "Click here to Register."
+        }
+      ],
+      "office": {
+        "text": "Sub Divisional Magistrate (SDM) of the area, Deputy Commissioner's office",
+        "textHi": "क्षेत्र के उप-मंडल मजिस्ट्रेट (SDM), उपायुक्त कार्यालय",
+        "sourceUrl": "https://chandigarhdistrict.nic.in/service/scheduled-caste-certificate/",
+        "quote": "Authority : Sub Divisional Magistrate"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; SC certificate (Bonafide); designated officer SDA (Sub Divisional Assistant) of the area, first appeal SDM",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; SC प्रमाणपत्र (बोनाफाइड); नामित अधिकारी क्षेत्र के SDA (उप-मंडल सहायक), पहली अपील SDM",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of SC certificate (Bonafide) | DC Office | Certificate Branch of SDM Office | 40 days(a) A letter will be sent"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Identity Card",
+      "localNameHi": "वरिष्ठ नागरिक पहचान पत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Social Welfare, Women and Child Development, Chandigarh Administration",
+        "textHi": "समाज कल्याण, महिला एवं बाल विकास विभाग, चंडीगढ़ प्रशासन",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Senior Citizen Identity Card | Social Welfare, Women & Child Development | Department of Social Welfare, Women & Child Development | 15 days"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Chandigarh Right to Service notified services list, page updated 15 Dec 2026; designated officer Superintendent, first appeal Director Social Welfare; subject to eligibility and availability of funds",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार अधिसूचित सेवा सूची, पृष्ठ 15 दिसंबर 2026 को अद्यतन; नामित अधिकारी अधीक्षक, पहली अपील निदेशक समाज कल्याण; पात्रता और निधि की उपलब्धता के अधीन",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Senior Citizen Identity Card | Social Welfare, Women & Child Development | Department of Social Welfare, Women & Child Development | 15 days"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "localName": "Registration under the Punjab Shop and Commercial Establishment Act, 1958",
+      "localNameHi": "पंजाब दुकान एवं वाणिज्यिक प्रतिष्ठान अधिनियम, 1958 के तहत पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration single-window (Labour) listing - Registration under Shop and Commercial Establishments",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल-विंडो (श्रम) सूची - दुकान एवं वाणिज्यिक प्रतिष्ठान के तहत पंजीकरण",
+          "url": "http://admser.chd.nic.in/eodb/business.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/business.html",
+          "quote": "Registration under Shop and Commerical Establishments AND / OR Trade License"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Chandigarh Administration (Labour Inspector)",
+        "textHi": "श्रम विभाग, चंडीगढ़ प्रशासन (श्रम निरीक्षक)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of shop and commercial establishments under the Punjab Shop and Commercial Establishment Act, 1958 | Labour | Labour Department"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration single-window (Deputy Commissioner Office) listing - Registration of Societies",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल-विंडो (उपायुक्त कार्यालय) सूची - समितियों का पंजीकरण",
+          "url": "http://admser.chd.nic.in/eodb/business.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/business.html",
+          "quote": "Registration of Socities"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner's Office, Chandigarh (RIA branch)",
+        "textHi": "उपायुक्त कार्यालय, चंडीगढ़ (RIA शाखा)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Welfare Society | DC Office | RIA (Receipt & Issue Assistant) Branch"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Chandigarh Right to Service Commission notified services list (page last updated 15 December 2026), entry 'Registration of Welfare Society'; the single-window listing gives the same 40 days for 'Registration of Societies'; designated officer Superintendent (DC Office), first appeal Additional Deputy Commissioner; includes 5 days to ask the police, 15 days for the police report and 20 days to issue the certificate",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (पृष्ठ अंतिम अद्यतन 15 दिसंबर 2026), प्रविष्टि 'Registration of Welfare Society'; सिंगल-विंडो सूची 'Registration of Societies' के लिए यही 40 दिन देती है; नामित अधिकारी अधीक्षक (उपायुक्त कार्यालय), पहली अपील अपर उपायुक्त; इसमें पुलिस से पूछने के लिए 5 दिन, पुलिस रिपोर्ट के लिए 15 दिन और प्रमाणपत्र जारी करने के लिए 20 दिन शामिल हैं",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of Welfare Society | DC Office | RIA (Receipt & Issue Assistant) Branch | 40 days"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh Administration single-window (Labour) listing - Apply for Trade License",
+          "labelHi": "चंडीगढ़ प्रशासन सिंगल-विंडो (श्रम) सूची - ट्रेड लाइसेंस के लिए आवेदन करें",
+          "url": "http://admser.chd.nic.in/eodb/business.html",
+          "sourceUrl": "http://admser.chd.nic.in/eodb/business.html",
+          "quote": "Apply for Trade License"
+        }
+      ]
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "State Transport Authority (STA), Chandigarh - fitness certificate (vehicle produced for inspection)",
+          "labelHi": "राज्य परिवहन प्राधिकरण (STA), चंडीगढ़ - फिटनेस प्रमाणपत्र (वाहन निरीक्षण के लिए प्रस्तुत किया गया)",
+          "url": "https://chdtransport.gov.in/faqs/vehicle-fitness",
+          "sourceUrl": "https://chdtransport.gov.in/faqs/vehicle-fitness",
+          "quote": "The owner shall apply for issue of fitness certificate in form KMV 20 along with prescribed fee"
+        }
+      ],
+      "office": {
+        "text": "State Transport Authority (STA), Chandigarh Transport Department",
+        "textHi": "राज्य परिवहन प्राधिकरण (STA), चंडीगढ़ परिवहन विभाग",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Renewal of Fitness Certificate | State Transport Authority | STA"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness for a motor vehicle",
+          "coversHi": "मोटर वाहन के फिटनेस प्रमाणपत्र का अनुदान या नवीनीकरण",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/sta",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Two hundred rupees."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the fitness certificate has expired",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन के लिए विलंब शुल्क",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/sta",
+          "quote": "Additional fee of fifty rupees for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Chandigarh RLA - termination of hypothecation (available online via Parivahan in contactless mode)",
+          "labelHi": "चंडीगढ़ RLA - हाइपोथेकेशन की समाप्ति (Parivahan के माध्यम से संपर्क-रहित तरीके से ऑनलाइन उपलब्ध)",
+          "url": "https://chdtransport.gov.in/service/rla",
+          "sourceUrl": "https://chdtransport.gov.in/service/rla",
+          "quote": "These services are available online through contactless mode on www.parivahan.gov.in"
+        }
+      ],
+      "office": {
+        "text": "Registering & Licensing Authority (RLA), Transport Department, Sector 17, Chandigarh",
+        "textHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), परिवहन विभाग, सेक्टर 17, चंडीगढ़",
+        "sourceUrl": "https://chdtransport.gov.in/service/rla",
+        "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); designated officer Branch Incharge (Registration); first appeal to Registering & Licensing Authority (RLA)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); नामित अधिकारी शाखा प्रभारी (पंजीकरण); पहली अपील पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA) को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Termination of Hypothecation from RC | Registering & Licensing Authority | Registering & Licensing Authority | 10 days"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registering & Licensing Authority (RLA), Chandigarh - services list",
+          "labelHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), चंडीगढ़ - सेवा सूची",
+          "url": "https://chdtransport.gov.in/service/rla",
+          "sourceUrl": "https://chdtransport.gov.in/service/rla",
+          "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+        }
+      ],
+      "office": {
+        "text": "Registering & Licensing Authority (RLA), Transport Department, Sector 17, Chandigarh",
+        "textHi": "पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA), परिवहन विभाग, सेक्टर 17, चंडीगढ़",
+        "sourceUrl": "https://chdtransport.gov.in/service/rla",
+        "quote": "Registering & Licensing Authority Office, Near Municipal Corporation, Sector 17, Chandigarh."
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration of a new two-wheeler (non-transport), registration fee; the page also lists Rs 200 smart card and Rs 20 postal charges",
+          "coversHi": "नए दोपहिया वाहन (गैर-परिवहन) का पंजीकरण, पंजीकरण शुल्क; पृष्ठ पर ₹200 स्मार्ट कार्ड और ₹20 डाक शुल्क भी दर्शाए गए हैं",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "Registration of New Vehicle | Invalid Carriage/Adapted Vehicle - 50/- Two Wheeler (NT) - 300/-, Four Wheeler(NT) - 600/-"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration of a new four-wheeler (non-transport), registration fee; the page also lists Rs 200 smart card and Rs 20 postal charges",
+          "coversHi": "नए चारपहिया वाहन (गैर-परिवहन) का पंजीकरण, पंजीकरण शुल्क; पृष्ठ पर ₹200 स्मार्ट कार्ड और ₹20 डाक शुल्क भी दर्शाए गए हैं",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "Registration of New Vehicle | Invalid Carriage/Adapted Vehicle - 50/- Two Wheeler (NT) - 300/-, Four Wheeler(NT) - 600/-"
+        },
+        {
+          "amount": 8,
+          "unit": "percent",
+          "covers": "one-time motor vehicle tax, two-wheeler costing up to Rs 1 lakh bought within Chandigarh (10% if bought outside)",
+          "coversHi": "एकमुश्त मोटर वाहन कर, चंडीगढ़ के भीतर खरीदा गया ₹1 लाख तक की कीमत का दोपहिया वाहन (बाहर से खरीदने पर 10%)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "8% on vehicles costing upto Rs.1 lac if the vehicle is purchased within U.T., Chandigarh."
+        },
+        {
+          "amount": 10,
+          "unit": "percent",
+          "covers": "one-time motor vehicle tax, four-wheeler costing up to Rs 15 lakh bought within Chandigarh (12% if bought outside)",
+          "coversHi": "एकमुश्त मोटर वाहन कर, चंडीगढ़ के भीतर खरीदा गया ₹15 लाख तक की कीमत का चारपहिया वाहन (बाहर से खरीदने पर 12%)",
+          "sourceUrl": "https://chdtransport.gov.in/fees-taxes/rla",
+          "quote": "10% on vehicles costing upto Rs.15 lac if the vehicle is purchased within U.T., Chandigarh."
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Chandigarh Right to Service Commission notified services list (rtsc.chd.gov.in, page shows last updated 15 December 2026); counted from receipt of the new-registration file from the dealer; designated officer Branch Incharge (Registration); first appeal to Registering & Licensing Authority (RLA)",
+        "basisHi": "चंडीगढ़ सेवा का अधिकार आयोग अधिसूचित सेवा सूची (rtsc.chd.gov.in, पृष्ठ पर अंतिम अद्यतन 15 दिसंबर 2026 दिखता है); डीलर से नए पंजीकरण की फ़ाइल प्राप्त होने से गिना गया; नामित अधिकारी शाखा प्रभारी (पंजीकरण); पहली अपील पंजीकरण एवं लाइसेंसिंग प्राधिकारी (RLA) को",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of a new vehicle | Registering & Licensing Authority | Registering & Licensing Authority | 10 days"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Municipal Corporation Chandigarh website: Apply for Water Connection (links to the Chandigarh Smart City citizen portal)",
+          "labelHi": "नगर निगम चंडीगढ़ वेबसाइट: जल कनेक्शन के लिए आवेदन करें (चंडीगढ़ स्मार्ट सिटी नागरिक पोर्टल से जुड़ता है)",
+          "url": "https://mcchandigarh.gov.in/",
+          "sourceUrl": "https://mcchandigarh.gov.in/",
+          "quote": "Apply for Water Connection"
+        }
+      ],
+      "office": {
+        "text": "Municipal Corporation Chandigarh, Engineering (Public Health) wing; first appeal Superintending Engineer (PH)",
+        "textHi": "नगर निगम चंडीगढ़, अभियांत्रिकी (जन स्वास्थ्य) विंग; पहली अपील अधीक्षण अभियंता (PH)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Issuance of Regular Water Connection (Upto 15 mm ferrule size) | Municipal Corporation | Engineering-Public Health"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar, Deputy Commissioner's office (registration of documents)",
+        "textHi": "उप-रजिस्ट्रार, उपायुक्त कार्यालय (दस्तावेज़ों का पंजीकरण)",
+        "sourceUrl": "https://rtsc.chd.gov.in/index.php/notified_service",
+        "quote": "Registration of documents/ instruments under the Indian Registration Act, 1908 | DC Office | Sub-Registrar | Within 15 days"
+      }
+    }
+  }
+}

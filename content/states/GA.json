@@ -1,0 +1,951 @@
+{
+  "stateCode": "GA",
+  "name": {
+    "en": "Goa",
+    "hi": "गोवा"
+  },
+  "checkedOn": "2026-12-15",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Magistrate (Collector), arms licensing branch; appeal to Secretary (Home)",
+        "textHi": "जिला मजिस्ट्रेट (कलेक्टर), शस्त्र लाइसेंसिंग शाखा; अपील सचिव (गृह) के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Issue of New Arms License / Transfer of Arms License – Decision on the application | District Magistrate"
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Licence for Retail Sale of IMFL, CL and FL for Consumption (Excise Department)",
+          "labelHi": "Goa Online: उपभोग के लिए IMFL, CL और FL की खुदरा बिक्री का लाइसेंस (आबकारी विभाग)",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=EXC&__ServiceId=EXC03",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=EXC&__ServiceId=EXC03",
+          "quote": "Application in Form E-28"
+        }
+      ],
+      "office": {
+        "text": "Excise Department, Government of Goa",
+        "textHi": "आबकारी विभाग, गोवा सरकार",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=EXC&__ServiceId=EXC03",
+        "quote": "Licence for Retail Sale of IMFL,CL and Fl for Consumption Excise Department"
+      },
+      "timeLimit": {
+        "days": 37,
+        "basis": "Goa Online real-time dashboard for G2B services, column \"Time limit prescribed as per Goa (Right of citizens to Time-bound Delivery of public Services) Act 2013 (Days)\"; page updated 15-Dec-2026; officer level not stated",
+        "basisHi": "G2B सेवाओं के लिए Goa Online रियल-टाइम डैशबोर्ड, स्तंभ \"Time limit prescribed as per Goa (Right of citizens to Time-bound Delivery of public Services) Act 2013 (Days)\"; पृष्ठ 15-Dec-2026 को अद्यतन; अधिकारी का स्तर नहीं बताया गया",
+        "sourceUrl": "https://goaonline.gov.in/brapDashboard",
+        "quote": "Licence for Retail Sale of IMFL,CL & Fl for Consumption | 37"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth Certificate (1972 to date)",
+      "localNameHi": "जन्म प्रमाणपत्र (1972 से अब तक)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Birth Certificate (1972 to date), Planning & Statistics Department",
+          "labelHi": "Goa Online: जन्म प्रमाणपत्र (1972 से अब तक), योजना एवं सांख्यिकी विभाग",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PSE&__ServiceId=PSE03",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PSE&__ServiceId=PSE03",
+          "quote": "Application for Birth Certificate(1972-to till date)"
+        }
+      ],
+      "office": {
+        "text": "Registrar/Sub-Registrar of the registering body (Municipal Council or Village Panchayat) where the birth is registered",
+        "textHi": "पंजीकरण करने वाली संस्था (नगर परिषद या ग्राम पंचायत) का रजिस्ट्रार/उप-रजिस्ट्रार, जहाँ जन्म पंजीकृत है",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PSE&__ServiceId=PSE03",
+        "quote": "Registrar/Sub-Registrar of respective registering body (Municipal Council/Village Panchayat) where the birth is registered"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Register Boilers (Factories & Boilers Department)",
+          "labelHi": "Goa Online: बॉयलरों का पंजीकरण (कारखाना एवं बॉयलर विभाग)",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB72",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB72",
+          "quote": "Register Boilers"
+        }
+      ],
+      "office": {
+        "text": "Inspector of Boiler & Factories (appeal: Chief Inspector of Boiler)",
+        "textHi": "बॉयलर एवं कारखाना निरीक्षक (अपील: मुख्य बॉयलर निरीक्षक)",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB72",
+        "quote": "Designated officer : Inspector of Boiler & Factories"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Goa Online service page citing the Goa (Right of Citizens to Time-bound Delivery of Public Services) Act, 2013; calendar or working days not stated; designated officer: Inspector of Boiler & Factories",
+        "basisHi": "Goa Online सेवा पृष्ठ, जो गोवा (नागरिकों को लोक सेवाओं की समयबद्ध सुपुर्दगी का अधिकार) अधिनियम, 2013 का हवाला देता है; कैलेंडर दिन या कार्य दिवस नहीं बताए गए; नामित अधिकारी: बॉयलर एवं कारखाना निरीक्षक",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB72",
+        "quote": "Processing time: Thirty days"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Town Planner in charge of the Taluka, Town and Country Planning Department, for the technical clearance (appeal: Chief Town Planner); the construction licence itself is then issued by the Village Panchayat or Municipal Council",
+        "textHi": "तालुका के प्रभारी नगर नियोजक, नगर एवं ग्राम नियोजन विभाग, तकनीकी मंज़ूरी के लिए (अपील: मुख्य नगर नियोजक); निर्माण लाइसेंस स्वयं उसके बाद ग्राम पंचायत या नगर परिषद द्वारा जारी किया जाता है",
+        "sourceUrl": "https://tcp.goa.gov.in/goa-right-to-citizens-to-time-bound-delivery-of-public-services/",
+        "quote": "Technical clearances for Building/Development Plan | Town Planner in charge of the Taluka | Thirty days"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Caste Certificate (Revenue Department)",
+          "labelHi": "Goa Online: जाति प्रमाणपत्र (राजस्व विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+          "quote": "All Services --> Revenue --> Caste Certificate."
+        }
+      ],
+      "office": {
+        "text": "Deputy Collector / Sub-Divisional Officer (Revenue Department); appeal to Additional Collector-II",
+        "textHi": "उप कलेक्टर / उप-विभागीय अधिकारी (राजस्व विभाग); अपील अपर कलेक्टर-II के पास",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+        "quote": "Designated officer : Dy. Collector/Sub Divisional Officer"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Magistrate decides on character verification (Collectorate); the police report comes from the Superintendent of Police (Crime)",
+        "textHi": "जिला मजिस्ट्रेट चरित्र सत्यापन पर निर्णय लेते हैं (कलेक्टरेट); पुलिस रिपोर्ट पुलिस अधीक्षक (अपराध) से आती है",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Character Verification – Decision | District Magistrate | Ten days"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Cooperation portal: Signup for Society Registration",
+          "labelHi": "सहकारिता विभाग पोर्टल: समिति पंजीकरण के लिए साइन-अप",
+          "url": "https://www.coopgoa.gov.in/OnlineServices.aspx",
+          "sourceUrl": "https://www.coopgoa.gov.in/OnlineServices.aspx",
+          "quote": "Signup For Society Registration"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Registration of Cooperative Societies",
+          "labelHi": "Goa Online: सहकारी समितियों का पंजीकरण",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=CSI&__ServiceId=CSI99",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=CSI&__ServiceId=CSI99",
+          "quote": "Registration of Cooperative Societies"
+        }
+      ],
+      "office": {
+        "text": "Office of the Registrar of Cooperative Societies, Department of Cooperation",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार का कार्यालय, सहकारिता विभाग",
+        "sourceUrl": "https://www.coopgoa.gov.in/OnlineServices.aspx",
+        "quote": "Department of Cooperation Office of the Registrar of Cooperative Societies"
+      },
+      "timeLimit": {
+        "days": 45,
+        "basis": "Goa Online real-time dashboard for G2B services, column \"Time limit prescribed as per Goa (Right of citizens to Time-bound Delivery of public Services) Act 2013 (Days)\"; page updated 15-Dec-2026; officer level not stated; row \"Registration Cooperative societies\"",
+        "basisHi": "G2B सेवाओं के लिए Goa Online रियल-टाइम डैशबोर्ड, स्तंभ \"Time limit prescribed as per Goa (Right of citizens to Time-bound Delivery of public Services) Act 2013 (Days)\"; पृष्ठ 15-Dec-2026 को अद्यतन; अधिकारी का स्तर नहीं बताया गया; पंक्ति \"Registration Cooperative societies\"",
+        "sourceUrl": "https://goaonline.gov.in/brapDashboard",
+        "quote": "Registration Cooperative societies | 45"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death Certificate (1972 to date)",
+      "localNameHi": "मृत्यु प्रमाणपत्र (1972 से अब तक)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Death Certificate (1972 to date), Planning & Statistics Department",
+          "labelHi": "Goa Online: मृत्यु प्रमाणपत्र (1972 से अब तक), योजना एवं सांख्यिकी विभाग",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PSE&__ServiceId=PSE04",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PSE&__ServiceId=PSE04",
+          "quote": "Application for Death Certificate(1972-to till date)"
+        }
+      ],
+      "office": {
+        "text": "Registrar/Sub-Registrar of the registering body (Municipal Council or Village Panchayat) where the death is registered",
+        "textHi": "पंजीकरण करने वाली संस्था (नगर परिषद या ग्राम पंचायत) का रजिस्ट्रार/उप-रजिस्ट्रार, जहाँ मृत्यु पंजीकृत है",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PSE&__ServiceId=PSE04",
+        "quote": "Registrar/Sub-Registrar of respective registering body (Municipal Council/Village Panchayat) where the death is registered"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile Certificate (Collector); the Residence Certificate (Mamlatdar, 15 years) is a separate service",
+      "localNameHi": "अधिवास प्रमाणपत्र (कलेक्टर); निवास प्रमाणपत्र (मामलतदार, 15 वर्ष) एक अलग सेवा है",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Domicile Certificate (Revenue Department)",
+          "labelHi": "Goa Online: अधिवास प्रमाणपत्र (राजस्व विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV03",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV03",
+          "quote": "Application for Domicile Certificate"
+        }
+      ],
+      "office": {
+        "text": "Collector (Revenue Department); appeal to Secretary (Revenue)",
+        "textHi": "कलेक्टर (राजस्व विभाग); अपील सचिव (राजस्व) के पास",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV03",
+        "quote": "Designated officer : Collector"
+      },
+      "timeLimit": {
+        "days": 5,
+        "basis": "Designated officer: Collector; Goa Right of Citizens to Time-Bound Delivery of Public Services Act, 2013 service list (DPG Goa Service Delivery Timeline Search, read 2026-12-15, undated)",
+        "basisHi": "नामित अधिकारी: कलेक्टर; गोवा नागरिकों को लोक सेवाओं की समयबद्ध सुपुर्दगी का अधिकार अधिनियम, 2013 की सेवा सूची (DPG Goa Service Delivery Timeline Search, 2026-12-15 को देखी गई, बिना तारीख)",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Issue of Domicile Certificate | Collector | Five days"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Department of Transport portal (Online Services > Licence)",
+          "labelHi": "गोवा परिवहन विभाग पोर्टल (Online Services > Licence)",
+          "url": "https://www.goatransport.gov.in/Default",
+          "sourceUrl": "https://www.goatransport.gov.in/Default",
+          "quote": "Online Services Registration Licence EChallan"
+        }
+      ],
+      "office": {
+        "text": "Assistant Director of Transport of the area where the applicant lives",
+        "textHi": "आवेदक जिस क्षेत्र में रहता है वहाँ के सहायक परिवहन निदेशक",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "approach the office of the Assistant Director of Transport of the area, in which he resides"
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner’s licence issue, per class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner’s licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस परीक्षा या पुनः परीक्षा (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "test of competence to drive, per class of vehicle (test fee; licence issue fee is separate) (same in every state)",
+          "coversHi": "वाहन चलाने की योग्यता की परीक्षा, प्रति वाहन श्रेणी (परीक्षा शुल्क; लाइसेंस जारी करने का शुल्क अलग है) (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (licence fee only; any smart-card or user charge is not on this page) (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (केवल लाइसेंस शुल्क; स्मार्ट कार्ड या उपयोगकर्ता शुल्क इस पृष्ठ पर नहीं है) (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Department of Transport portal (Online Services > Licence)",
+          "labelHi": "गोवा परिवहन विभाग पोर्टल (Online Services > Licence)",
+          "url": "https://www.goatransport.gov.in/Default",
+          "sourceUrl": "https://www.goatransport.gov.in/Default",
+          "quote": "Online Services Registration Licence EChallan"
+        }
+      ],
+      "office": {
+        "text": "Assistant Director of Transport (licensing authority) of the area",
+        "textHi": "क्षेत्र के सहायक परिवहन निदेशक (लाइसेंसिंग प्राधिकारी)",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "approach the office of the Assistant Director of Transport of the area, in which he resides"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period (plus Rs 1000 for each year or part of a year of delay after the grace period) (same in every state)",
+          "coversHi": "छूट अवधि के बाद आवेदन करने पर नवीनीकरण (साथ में छूट अवधि के बाद देरी के प्रत्येक वर्ष या वर्ष के भाग के लिए ₹1000) (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online National Drugs Licensing System (ONDLS), used by the Goa Food and Drugs Administration; also reachable through Goa Online",
+          "labelHi": "ऑनलाइन राष्ट्रीय औषधि लाइसेंसिंग प्रणाली (ONDLS), जिसका उपयोग गोवा खाद्य एवं औषधि प्रशासन करता है; Goa Online के माध्यम से भी पहुँचा जा सकता है",
+          "url": "https://statedrugs.gov.in/",
+          "sourceUrl": "https://www.goaipb.goa.gov.in/wp-content/uploads/2025/01/266-DFDA-Retail-Drug-License.pdf",
+          "quote": "Online through Goaonline / ONDLS"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Food and Drugs Administration (DFDA), Government of Goa",
+        "textHi": "खाद्य एवं औषधि प्रशासन निदेशालय (DFDA), गोवा सरकार",
+        "sourceUrl": "https://www.goaipb.goa.gov.in/wp-content/uploads/2025/01/266-DFDA-Retail-Drug-License.pdf",
+        "quote": "Directorate of Food & Drug Administration (DFDA), Government of Goa"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Department of Food & Drug Administration service information sheet (retail drug licence; undated, on goaipb.goa.gov.in); the same 30 days is listed for manufacturing licences in the 2017 time-bound services notification (30 days from receipt of completed application) and on the Goa Online dashboard",
+        "basisHi": "खाद्य एवं औषधि प्रशासन विभाग की सेवा सूचना पत्रक (खुदरा औषधि लाइसेंस; बिना तारीख, goaipb.goa.gov.in पर); 2017 की समयबद्ध सेवा अधिसूचना (पूर्ण आवेदन प्राप्त होने से 30 दिन) और Goa Online डैशबोर्ड पर भी विनिर्माण लाइसेंसों के लिए यही 30 दिन दिए गए हैं",
+        "sourceUrl": "https://www.goaipb.goa.gov.in/wp-content/uploads/2025/01/266-DFDA-Retail-Drug-License.pdf",
+        "quote": "Timeline for approval 30 days. Pls see the timeline section below."
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "office": {
+        "text": "Licensing Board, Electricity Department, Government of Goa",
+        "textHi": "लाइसेंसिंग बोर्ड, विद्युत विभाग, गोवा सरकार",
+        "sourceUrl": "https://www.goaelectricity.gov.in/general-information/electrical-inspectorate-procedures-forms/",
+        "quote": "List of Licensed Contractors for Low Tension (LT installations)"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Electricity Department e-services: New Connection",
+          "labelHi": "गोवा विद्युत विभाग e-सेवाएँ: नया कनेक्शन",
+          "url": "https://eservices.goaelectricity.gov.in/FirstPage_NewConn",
+          "sourceUrl": "https://eservices.goaelectricity.gov.in/FirstPage_NewConn",
+          "quote": "Procedure to follow for filling the New Connection Online Application Form"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: New LT (Low Tension) Electricity Connection",
+          "labelHi": "Goa Online: नया LT (निम्न दाब) बिजली कनेक्शन",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=ELE&__ServiceId=ELE61",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=ELE&__ServiceId=ELE61",
+          "quote": "Application for New LT(Low Tension) Electricity Connection Electricity Department"
+        }
+      ],
+      "office": {
+        "text": "Electricity Department, Government of Goa",
+        "textHi": "विद्युत विभाग, गोवा सरकार",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=ELE&__ServiceId=ELE61",
+        "quote": "Application for New LT(Low Tension) Electricity Connection Electricity Department"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Labour & Employment Card (Regional Employment Exchange, Goa)",
+      "localNameHi": "श्रम एवं रोज़गार कार्ड (क्षेत्रीय रोज़गार कार्यालय, गोवा)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Labour & Employment (Employment Card)",
+          "labelHi": "Goa Online: श्रम एवं रोज़गार (रोज़गार कार्ड)",
+          "url": "https://goaonline.gov.in/",
+          "sourceUrl": "https://labour.goa.gov.in/wp-content/uploads/2022/11/Reform-331-Employee-Registration-Renewal-Flow-2.pdf",
+          "quote": "Step 1: Log on to Goa online https://goaonline.gov.in/HomePage"
+        }
+      ],
+      "office": {
+        "text": "Regional Employment Exchange, Goa (Assistant Employment Officers approve cards)",
+        "textHi": "क्षेत्रीय रोज़गार कार्यालय, गोवा (सहायक रोज़गार अधिकारी कार्डों को स्वीकृत करते हैं)",
+        "sourceUrl": "https://labour.goa.gov.in/wp-content/uploads/2022/11/Reform-331-Employee-Registration-Renewal-Flow-2.pdf",
+        "quote": "Regional Employment Exchange, Goa"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Nil Encumbrance Certificate",
+      "localNameHi": "शून्य भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar (Civil Registrar-cum-Sub-Registrar of the taluka); appeal to District Registrar",
+        "textHi": "उप-रजिस्ट्रार (तालुका के सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार); अपील जिला रजिस्ट्रार के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Nil Encumbrance Certificate – Where records are computerized | Sub Registrar | Three days"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Income Certificate (choose purpose 'Economically Weaker Sections')",
+          "labelHi": "Goa Online: आय प्रमाणपत्र ('Economically Weaker Sections' उद्देश्य चुनें)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV07",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV07",
+          "quote": "Purpose (i.e Construction/Repair Of Toilet, Economically Weaker Sections, Griha Aadhar Scheme, Mediclaim)"
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar of the taluka (Revenue Department); appeal to Dy. Collector / SDO",
+        "textHi": "तालुका के मामलतदार (राजस्व विभाग); अपील उप कलेक्टर / SDO के पास",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV07",
+        "quote": "Designated officer : Mamlatdar"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Registration & grant of factory licence (Factories & Boilers Department)",
+          "labelHi": "Goa Online: कारखाना लाइसेंस का पंजीकरण और अनुदान (कारखाना एवं बॉयलर विभाग)",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB70",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB70",
+          "quote": "Register & grant of factory license"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Boiler & Factories (appeal: Secretary, Factories & Boiler)",
+        "textHi": "बॉयलर एवं कारखाना मुख्य निरीक्षक (अपील: सचिव, कारखाना एवं बॉयलर)",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB70",
+        "quote": "Designated officer : Chief Inspector of Boiler & Factories"
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "Goa Online service page citing the Goa (Right of Citizens to Time-bound Delivery of Public Services) Act, 2013; calendar or working days not stated; designated officer: Chief Inspector of Boiler & Factories",
+        "basisHi": "Goa Online सेवा पृष्ठ, जो गोवा (नागरिकों को लोक सेवाओं की समयबद्ध सुपुर्दगी का अधिकार) अधिनियम, 2013 का हवाला देता है; कैलेंडर दिन या कार्य दिवस नहीं बताए गए; नामित अधिकारी: बॉयलर एवं कारखाना मुख्य निरीक्षक",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FAB&__ServiceId=FAB70",
+        "quote": "Processing time: Twenty-one days"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Initial NOC (Form-I) and Final NOC (Form-F) from the Directorate of Fire and Emergency Services",
+      "localNameHi": "अग्निशमन एवं आपातकालीन सेवा निदेशालय से प्रारंभिक NOC (Form-I) और अंतिम NOC (Form-F)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Initial Fire NOC (Fire & Emergency Services)",
+          "labelHi": "Goa Online: प्रारंभिक अग्नि NOC (अग्निशमन एवं आपातकालीन सेवाएँ)",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FES&__ServiceId=FES91",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FES&__ServiceId=FES91",
+          "quote": "Initial Fire NOC"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Fire and Emergency Services, Goa (the deciding officer depends on the type of building)",
+        "textHi": "अग्निशमन एवं आपातकालीन सेवा निदेशालय, गोवा (निर्णय लेने वाला अधिकारी भवन के प्रकार पर निर्भर करता है)",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=FES&__ServiceId=FES91",
+        "quote": "Designated officer : Director of Fire and Emergency Services"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Income Certificate (Revenue Department)",
+          "labelHi": "Goa Online: आय प्रमाणपत्र (राजस्व विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV07",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV07",
+          "quote": "All Services --> Revenue --> Income Certificate."
+        }
+      ],
+      "office": {
+        "text": "Mamlatdar of the taluka (Revenue Department); appeal to Dy. Collector / SDO",
+        "textHi": "तालुका के मामलतदार (राजस्व विभाग); अपील उप कलेक्टर / SDO के पास",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV07",
+        "quote": "Designated officer : Mamlatdar"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Licensing Authority, Goa Department of Transport (Form 4-A)",
+          "labelHi": "लाइसेंसिंग प्राधिकारी, गोवा परिवहन विभाग (Form 4-A)",
+          "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+          "quote": "An application for an International Driving License shall be made in Form 4 - A to the concern Licensing Authority"
+        }
+      ],
+      "office": {
+        "text": "Licensing Authority, Goa Department of Transport",
+        "textHi": "लाइसेंसिंग प्राधिकारी, गोवा परिवहन विभाग",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "to the concern Licensing Authority"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Conversion of land (Sanad)",
+      "localNameHi": "भूमि का रूपांतरण (सनद)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Conversion of Land (Sanad), Revenue Department",
+          "labelHi": "Goa Online: भूमि का रूपांतरण (सनद), राजस्व विभाग",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV10",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV10",
+          "quote": "Navigate to Services Menu -> All Services -> Revenue -> Conversion Of Land (Sanad)"
+        }
+      ],
+      "office": {
+        "text": "Collector / Dy. Collector / Sub-Divisional Officer (Revenue Department)",
+        "textHi": "कलेक्टर / उप कलेक्टर / उप-विभागीय अधिकारी (राजस्व विभाग)",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV10",
+        "quote": "Collector /Dy. Collector/Sub Divisional Officer"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar (Civil Registrar-cum-Sub-Registrar of the taluka); appeal to District Registrar",
+        "textHi": "उप-रजिस्ट्रार (तालुका के सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार); अपील जिला रजिस्ट्रार के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Registration of documents under the Indian Registration Act, 1908 | Sub Registrar"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Civil registration of marriage (Goa Code of Civil Registration)",
+      "localNameHi": "विवाह का सिविल पंजीकरण (गोवा सिविल पंजीकरण संहिता)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Marriage Portal, Department of Registration",
+          "labelHi": "गोवा विवाह पोर्टल, पंजीकरण विभाग",
+          "url": "https://reg.goa.gov.in/",
+          "sourceUrl": "https://reg.goa.gov.in/",
+          "quote": "Online Registration of Marriage Department of Registration, Goa"
+        }
+      ],
+      "office": {
+        "text": "Civil Registrar-cum-Sub-Registrar of the taluka (Department of Registration)",
+        "textHi": "तालुका के सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार (पंजीकरण विभाग)",
+        "sourceUrl": "https://reg.goa.gov.in/Download/charter.pdf",
+        "quote": "Each Civil Registrar-cum-Sub-Registrar in capital town of each Taluka"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Directorate of Mines and Geology, Minor Minerals Section (minor mineral quarrying leases)",
+        "textHi": "खान एवं भूविज्ञान निदेशालय, गौण खनिज अनुभाग (गौण खनिज खनन पट्टे)",
+        "sourceUrl": "https://dmg.goa.gov.in/",
+        "quote": "The Minor Minerals Section of the Directorate of Mines deals with grant of quarrying licence and quarrying permit for different minor minerals available in Goa"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "localName": "Change of name or surname under the Goa Change of Name and Surname Act, 1990",
+      "localNameHi": "गोवा नाम और उपनाम परिवर्तन अधिनियम, 1990 के तहत नाम या उपनाम में परिवर्तन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Civil Registrar-cum-Sub-Registrar office where the birth was registered",
+          "labelHi": "सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार कार्यालय, जहाँ जन्म पंजीकृत किया गया था",
+          "sourceUrl": "https://www.goa.gov.in/wp-content/uploads/2022/02/citizen-charter-registration.pdf",
+          "quote": "Office of the Civil Registrar-cum-Sub-Registrar"
+        }
+      ],
+      "office": {
+        "text": "Civil Registrar (Registration Department); appeal to District Registrar",
+        "textHi": "सिविल रजिस्ट्रार (पंजीकरण विभाग); अपील जिला रजिस्ट्रार के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Change of name or surname under the Goa Change of Name and Surname Act, 1990 | Civil Registrar"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Consent to Operate (Goa State Pollution Control Board)",
+      "localNameHi": "स्थापना की सहमति / संचालन की सहमति (गोवा राज्य प्रदूषण नियंत्रण बोर्ड)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa State Pollution Control Board OCMMS (consent applications)",
+          "labelHi": "गोवा राज्य प्रदूषण नियंत्रण बोर्ड OCMMS (सहमति आवेदन)",
+          "url": "https://goaocmms.nic.in/",
+          "sourceUrl": "https://goaocmms.nic.in/",
+          "quote": "Goa State Pollution Control Board Online Consent Management & Monitoring System"
+        }
+      ],
+      "office": {
+        "text": "Goa State Pollution Control Board",
+        "textHi": "गोवा राज्य प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://goaocmms.nic.in/",
+        "quote": "Goa State Pollution Control Board"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Collector and Sub-Divisional Officer (OBC status certificate)",
+        "textHi": "उप कलेक्टर और उप-विभागीय अधिकारी (OBC स्थिति प्रमाणपत्र)",
+        "sourceUrl": "https://goaonline.gov.in/Downloads/Forms/SDREV04.pdf",
+        "quote": "the Office of Dy. Collector and S.D.O."
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Caste Certificate (Revenue Department)",
+          "labelHi": "Goa Online: जाति प्रमाणपत्र (राजस्व विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+          "quote": "All Services --> Revenue --> Caste Certificate."
+        }
+      ],
+      "office": {
+        "text": "Deputy Collector / Sub-Divisional Officer (Revenue Department); appeal to Additional Collector-II",
+        "textHi": "उप कलेक्टर / उप-विभागीय अधिकारी (राजस्व विभाग); अपील अपर कलेक्टर-II के पास",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+        "quote": "Designated officer : Dy. Collector/Sub Divisional Officer"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "VARIES",
+      "office": {
+        "text": "Sarpanch and Village Panchayat (panchayat areas); municipal councils in towns",
+        "textHi": "सरपंच और ग्राम पंचायत (पंचायत क्षेत्र); कस्बों में नगर परिषदें",
+        "sourceUrl": "https://panchayatsgoa.gov.in/pdfdoc/Flowchart_for_Issue_of_Construction_License.pdf",
+        "quote": "to Sarpanch, Village Panchayat"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Police citizen portal: Police Clearance Certificate application",
+          "labelHi": "गोवा पुलिस नागरिक पोर्टल: पुलिस क्लीयरेंस प्रमाणपत्र आवेदन",
+          "url": "https://citizen.goapolice.gov.in/web/guest/applypcc2",
+          "sourceUrl": "https://citizen.goapolice.gov.in/web/guest/applypcc2",
+          "quote": "Attach relevant documents and proceed to payment section."
+        }
+      ],
+      "office": {
+        "text": "Goa Police; the applicant's concerned police station",
+        "textHi": "गोवा पुलिस; आवेदक का संबंधित थाना",
+        "sourceUrl": "https://citizen.goapolice.gov.in/web/guest/applypcc2",
+        "quote": "For more clarification, applicant may contact concern Police Station."
+      },
+      "timeLimit": {
+        "days": 5,
+        "basis": "working days; Goa Police citizen portal PCC page, 'Application Processing Time'",
+        "basisHi": "कार्य दिवस; गोवा पुलिस नागरिक पोर्टल PCC पृष्ठ, 'Application Processing Time'",
+        "sourceUrl": "https://citizen.goapolice.gov.in/web/guest/applypcc2",
+        "quote": "Five Working Days."
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Mutation of Land (Revenue Department)",
+          "labelHi": "Goa Online: भूमि का नामांतरण (राजस्व विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV28",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV28",
+          "quote": "navigate to Services -> All Services -> Revenue."
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Government of Goa",
+        "textHi": "राजस्व विभाग, गोवा सरकार",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Mutation (no objection) | Mamlatdar | Thirty days | Dy. Collector & Sub-Divisional Officer"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Civil Supplies and Consumer Affairs, Goa: online application for ration card",
+          "labelHi": "नागरिक आपूर्ति एवं उपभोक्ता मामले विभाग, गोवा: राशन कार्ड के लिए ऑनलाइन आवेदन",
+          "url": "https://goacivilsupplies.gov.in/",
+          "sourceUrl": "https://goacivilsupplies.gov.in/",
+          "quote": "ONLINE APPLICATION FOR RATION CARD"
+        }
+      ],
+      "office": {
+        "text": "Inspector of Civil Supplies (taluka); appeal to Mamlatdar / Joint Mamlatdar-I",
+        "textHi": "नागरिक आपूर्ति निरीक्षक (तालुका); अपील मामलतदार / संयुक्त मामलतदार-I के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Issue of a new ration card where cancellation certificate and proof of residence is provided | Inspector of Civil Supplies"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Department of Transport portal (Online Services > Registration)",
+          "labelHi": "गोवा परिवहन विभाग पोर्टल (Online Services > Registration)",
+          "url": "https://www.goatransport.gov.in/Default",
+          "sourceUrl": "https://www.goatransport.gov.in/Default",
+          "quote": "Online Services Registration Licence EChallan"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority, Goa Department of Transport",
+        "textHi": "पंजीकरण प्राधिकारी, गोवा परिवहन विभाग",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "For transfer of ownership, application should be submitted in Form No. 30"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Goa Department of Transport citizen charter, Annexure A, 'Transfer of Ownership' (undated PDF); the DPG time-bound services list also gives seven days (designated officer: Assistant Director of Transport)",
+        "basisHi": "गोवा परिवहन विभाग नागरिक चार्टर, अनुलग्नक A, 'Transfer of Ownership' (बिना तारीख का PDF); DPG समयबद्ध सेवा सूची में भी सात दिन दिए गए हैं (नामित अधिकारी: सहायक परिवहन निदेशक)",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "12 Transfer of Ownership 7th day"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa RERA portal (Real Estate Regulatory Authority)",
+          "labelHi": "गोवा RERA पोर्टल (रियल एस्टेट विनियामक प्राधिकरण)",
+          "url": "https://rera.goa.gov.in/reraApp/home",
+          "sourceUrl": "https://rera.goa.gov.in/reraApp/home",
+          "quote": "User guide for registered Projects/Agents"
+        }
+      ]
+    },
+    "SC_ST_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Caste Certificate (Revenue Department)",
+          "labelHi": "Goa Online: जाति प्रमाणपत्र (राजस्व विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+          "quote": "All Services --> Revenue --> Caste Certificate."
+        }
+      ],
+      "office": {
+        "text": "Deputy Collector / Sub-Divisional Officer (Revenue Department); appeal to Additional Collector-II",
+        "textHi": "उप कलेक्टर / उप-विभागीय अधिकारी (राजस्व विभाग); अपील अपर कलेक्टर-II के पास",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=REV&__ServiceId=REV06",
+        "quote": "Designated officer : Dy. Collector/Sub Divisional Officer"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Directorate of Social Welfare, 18th June Road, Panaji (no online service found)",
+          "labelHi": "समाज कल्याण निदेशालय, 18 जून रोड, पणजी (कोई ऑनलाइन सेवा नहीं मिली)",
+          "sourceUrl": "https://www.goa.gov.in/wp-content/uploads/2023/11/Social-Welfare-Citizen-Charter.pdf",
+          "quote": "Application in prescribed form."
+        }
+      ],
+      "office": {
+        "text": "Directorate of Social Welfare (Assistant Director, Social Development); appeal to Director of Social Welfare",
+        "textHi": "समाज कल्याण निदेशालय (सहायक निदेशक, सामाजिक विकास); अपील समाज कल्याण निदेशक के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Issue of identity cards to senior citizens | Assistant Director (SD) | Ten days | Director of Social Welfare"
+      },
+      "timeLimit": {
+        "days": 10,
+        "basis": "First officer: Assistant Director (SD); Goa Right of Citizens to Time-Bound Delivery of Public Services Act, 2013 service list (DPG Goa Service Delivery Timeline Search, read 2026-12-15, undated)",
+        "basisHi": "प्रथम अधिकारी: सहायक निदेशक (SD); गोवा नागरिकों को लोक सेवाओं की समयबद्ध सुपुर्दगी का अधिकार अधिनियम, 2013 की सेवा सूची (DPG Goa Service Delivery Timeline Search, 2026-12-15 को देखी गई, बिना तारीख)",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Issue of identity cards to senior citizens | Assistant Director (SD) | Ten days"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "localName": "Registration under the Goa Shops and Establishments Act",
+      "localNameHi": "गोवा दुकान एवं प्रतिष्ठान अधिनियम के तहत पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Register Shop & Establishment (Labour and Employment Department)",
+          "labelHi": "Goa Online: दुकान एवं प्रतिष्ठान का पंजीकरण (श्रम एवं रोज़गार विभाग)",
+          "url": "https://goaonline.gov.in/Appln/UIL/DeptServices?__DocId=LEM&__ServiceId=LEM37",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/DeptServices?__DocId=LEM&__ServiceId=LEM37",
+          "quote": "Register Shop & Establishment"
+        }
+      ],
+      "office": {
+        "text": "Labour Inspector (appeal: Labour Commissioner), Labour and Employment Department",
+        "textHi": "श्रम निरीक्षक (अपील: श्रम आयुक्त), श्रम एवं रोज़गार विभाग",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/DeptServices?__DocId=LEM&__ServiceId=LEM37",
+        "quote": "Designated officer : Labour Inspector"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Goa Online service page citing the Goa (Right of Citizens to Time-bound Delivery of Public Services) Act, 2013 (designated officer: Labour Inspector); the DPG time-bound services list gives the same limit as seven working days",
+        "basisHi": "Goa Online सेवा पृष्ठ, जो गोवा (नागरिकों को लोक सेवाओं की समयबद्ध सुपुर्दगी का अधिकार) अधिनियम, 2013 का हवाला देता है (नामित अधिकारी: श्रम निरीक्षक); DPG समयबद्ध सेवा सूची में वही सीमा सात कार्य दिवस दी गई है",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/DeptServices?__DocId=LEM&__ServiceId=LEM37",
+        "quote": "Processing time: Seven days"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Society Registration Portal (Department of Registration)",
+          "labelHi": "गोवा सोसाइटी पंजीकरण पोर्टल (पंजीकरण विभाग)",
+          "url": "https://societyreg.goa.gov.in/",
+          "sourceUrl": "https://societyreg.goa.gov.in/",
+          "quote": "Apply Online"
+        }
+      ],
+      "office": {
+        "text": "Department of Registration, Government of Goa",
+        "textHi": "पंजीकरण विभाग, गोवा सरकार",
+        "sourceUrl": "https://societyreg.goa.gov.in/",
+        "quote": "Registration Of Societies Department of Registration ,Goa"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Register for Trade Establishment Licence (Directorate of Panchayat), only for the Village Panchayats onboarded so far",
+          "labelHi": "Goa Online: व्यापार प्रतिष्ठान लाइसेंस के लिए पंजीकरण करें (पंचायत निदेशालय), केवल अब तक जुड़ी ग्राम पंचायतों के लिए",
+          "url": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=PAN&__ServiceId=PAN01",
+          "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=PAN&__ServiceId=PAN01",
+          "quote": "Register for Trade Establishment License"
+        }
+      ],
+      "office": {
+        "text": "Village Panchayat (digitally signed licence issued by the Panchayat); in towns, the Municipal Council",
+        "textHi": "ग्राम पंचायत (पंचायत द्वारा जारी डिजिटल हस्ताक्षरित लाइसेंस); कस्बों में नगर परिषद",
+        "sourceUrl": "https://goaonline.gov.in/Appln/UIL/deptServices?__DocId=PAN&__ServiceId=PAN01",
+        "quote": "digitally signed License will be issued by Panchayat"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Department of Transport portal (Online Services > Registration)",
+          "labelHi": "गोवा परिवहन विभाग पोर्टल (Online Services > Registration)",
+          "url": "https://www.goatransport.gov.in/Default",
+          "sourceUrl": "https://www.goatransport.gov.in/Default",
+          "quote": "Online Services Registration Licence EChallan"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspectors, Goa Department of Transport",
+        "textHi": "मोटर वाहन निरीक्षक, गोवा परिवहन विभाग",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "All transport vehicles shall be produced before the Motor Vehicle Inspectors for fitness check."
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registering Authority, Goa Department of Transport (Form 35)",
+          "labelHi": "पंजीकरण प्राधिकारी, गोवा परिवहन विभाग (Form 35)",
+          "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+          "quote": "For cancellation of HPA, an application should be submitted in Form No. 35"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority, Goa Department of Transport",
+        "textHi": "पंजीकरण प्राधिकारी, गोवा परिवहन विभाग",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "For cancellation of HPA, an application should be submitted in Form No. 35"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Department of Transport portal (Online Services > Registration)",
+          "labelHi": "गोवा परिवहन विभाग पोर्टल (Online Services > Registration)",
+          "url": "https://www.goatransport.gov.in/Default",
+          "sourceUrl": "https://www.goatransport.gov.in/Default",
+          "quote": "Online Services Registration Licence EChallan"
+        }
+      ],
+      "office": {
+        "text": "Registering Authority (Assistant Director of Transport office), Goa Department of Transport",
+        "textHi": "पंजीकरण प्राधिकारी (सहायक परिवहन निदेशक कार्यालय), गोवा परिवहन विभाग",
+        "sourceUrl": "https://goatransport.gov.in/Documents/CitizenCharter/CitizenCharter.pdf",
+        "quote": "The purchase of a new vehicle is required to produce the below mentioned documents to the Registering Authority."
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Goa Online: Water Connection, Public Works Department",
+          "labelHi": "Goa Online: जल कनेक्शन, लोक निर्माण विभाग",
+          "url": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PWD&__ServiceId=PWD68",
+          "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PWD&__ServiceId=PWD68",
+          "quote": "Application for Water Connection Public Works Department"
+        }
+      ],
+      "office": {
+        "text": "Assistant Engineer, Public Works Department (sub-division); appeal to Executive Engineer",
+        "textHi": "सहायक अभियंता, लोक निर्माण विभाग (उप-मंडल); अपील कार्यकारी अभियंता के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Water connection | Assistant Engineer | Thirty days | Executive Engineer"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Assistant Engineer, PWD; Goa Right of Citizens to Time-Bound Delivery of Public Services Act, 2013 service list (DPG Goa Service Delivery Timeline Search, read 2026-12-15, undated); same number on the Goa Online service page",
+        "basisHi": "सहायक अभियंता, PWD; गोवा नागरिकों को लोक सेवाओं की समयबद्ध सुपुर्दगी का अधिकार अधिनियम, 2013 की सेवा सूची (DPG Goa Service Delivery Timeline Search, 2026-12-15 को देखी गई, बिना तारीख); Goa Online सेवा पृष्ठ पर भी यही संख्या है",
+        "sourceUrl": "https://goaonline.gov.in/Appln/Uil/DeptServices?__DocId=PWD&__ServiceId=PWD68",
+        "quote": "Processing time: Thirty days"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Civil Registrar / Notary (Registration Department); appeal to District Registrar",
+        "textHi": "सिविल रजिस्ट्रार / नोटरी (पंजीकरण विभाग); अपील जिला रजिस्ट्रार के पास",
+        "sourceUrl": "https://dpg.goa.gov.in/time-bound-services/search",
+        "quote": "Registration of a Will under the Notarial Act | Civil Registrar/Notary | Seven days"
+      }
+    }
+  }
+}
