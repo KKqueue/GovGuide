@@ -1,0 +1,612 @@
+{
+  "stateCode": "JK",
+  "name": {
+    "en": "Jammu and Kashmir",
+    "hi": "जम्मू और कश्मीर"
+  },
+  "checkedOn": "2026-12-15",
+  "services": {
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Srinagar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Srinagar Municipal Corporation - Birth & Death Registration",
+          "labelHi": "श्रीनगर नगर निगम - जन्म एवं मृत्यु पंजीकरण",
+          "url": "https://smcsrinagar.jk.gov.in/Home/Birth",
+          "sourceUrl": "https://smcsrinagar.jk.gov.in/Home/Birth",
+          "quote": "Access online services for Birth and Death Registration provided by Srinagar Municipal Corporation."
+        }
+      ],
+      "office": {
+        "text": "Srinagar Municipal Corporation (Registrar, Births and Deaths)",
+        "textHi": "श्रीनगर नगर निगम (रजिस्ट्रार, जन्म एवं मृत्यु)",
+        "sourceUrl": "https://smcsrinagar.jk.gov.in/Home/Birth",
+        "quote": "Access online services for Birth and Death Registration provided by Srinagar Municipal Corporation."
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Single Window System (Information Wizard)",
+          "labelHi": "J&K सिंगल विंडो सिस्टम (Information Wizard)",
+          "url": "https://singlewindow.jk.gov.in/information_wizard",
+          "sourceUrl": "https://singlewindow.jk.gov.in/information_wizard",
+          "quote": "Registration of Boilers under The Boilers Act, 1923 | Pre-operation Approvals | 45 |"
+        }
+      ],
+      "office": {
+        "text": "Inspector of Boilers, Labour and Employment Department (appeal to Chief Inspector of Boilers)",
+        "textHi": "बॉयलर निरीक्षक, श्रम एवं रोजगार विभाग (अपील मुख्य बॉयलर निरीक्षक के पास)",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Registration and lnspector of Boilers Within 45 days"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Srinagar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JKHUDD Online Building Permission System (covers Srinagar Municipal Corporation)",
+          "labelHi": "JKHUDD ऑनलाइन भवन अनुमति प्रणाली (श्रीनगर नगर निगम शामिल)",
+          "url": "https://huddobps.jk.gov.in/",
+          "sourceUrl": "https://huddobps.jk.gov.in/",
+          "quote": "Online Building Permission System is activated for Jammu Muncipal Corporation, Srinagar Muncipal Corporation"
+        }
+      ],
+      "office": {
+        "text": "Srinagar Municipal Corporation (municipal authority); Housing and Urban Development Department runs the portal",
+        "textHi": "श्रीनगर नगर निगम (नगरपालिका प्राधिकारी); आवास एवं शहरी विकास विभाग पोर्टल चलाता है",
+        "sourceUrl": "https://huddobps.jk.gov.in/timeline.html",
+        "quote": "Building Permit Issue (All NOCs) | Municipal Authority |"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "JKHUDD Online Building Permission portal timelines page (building permit, all NOCs, municipal authority); 60 days for high-rise and tall buildings; SRO 467 of 2018 also gives 30 days",
+        "basisHi": "JKHUDD ऑनलाइन भवन अनुमति पोर्टल की समय-सीमा का पृष्ठ (भवन परमिट, सभी NOC, नगरपालिका प्राधिकारी); बहुमंजिला और ऊँची इमारतों के लिए 60 दिन; SRO 467 of 2018 में भी 30 दिन दिए गए हैं",
+        "sourceUrl": "https://huddobps.jk.gov.in/timeline.html",
+        "quote": "Building Permit Issue (All NOCs) | Municipal Authority | Pre-construction | 30 (60 days for High Rise and Tall buildings) |"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jansugam (J&K UT e-services portal)",
+          "labelHi": "Jansugam (J&K केंद्र शासित प्रदेश का ई-सेवा पोर्टल)",
+          "url": "https://jansugam.jk.gov.in/",
+          "sourceUrl": "https://budgam.nic.in/revenue-online-services/",
+          "quote": "Application for Issuance of Character Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar, Revenue Department (police verification is done by J&K Police)",
+        "textHi": "तहसीलदार, राजस्व विभाग (पुलिस सत्यापन J&K पुलिस द्वारा किया जाता है)",
+        "sourceUrl": "https://jansugam.jk.gov.in/applyService.do?serviceId=18360014&state=1&tempId=7068&templStatus=243&backButtonUrl=&grievDefined=0",
+        "quote": "Application for Issuance of Character Certificate by Tehsildar"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar Cooperative Societies, J&K (Cooperative Department)",
+        "textHi": "सहकारी सभाओं के रजिस्ट्रार, J&K (सहकारिता विभाग)",
+        "sourceUrl": "https://rcsjk.nic.in/",
+        "quote": "Registrar Cooperative Societies, J&K"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Srinagar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Srinagar Municipal Corporation - Birth & Death Registration",
+          "labelHi": "श्रीनगर नगर निगम - जन्म एवं मृत्यु पंजीकरण",
+          "url": "https://smcsrinagar.jk.gov.in/Home/Birth",
+          "sourceUrl": "https://smcsrinagar.jk.gov.in/Home/Birth",
+          "quote": "Access online services for Birth and Death Registration provided by Srinagar Municipal Corporation."
+        }
+      ],
+      "office": {
+        "text": "Srinagar Municipal Corporation (Registrar, Births and Deaths)",
+        "textHi": "श्रीनगर नगर निगम (रजिस्ट्रार, जन्म एवं मृत्यु)",
+        "sourceUrl": "https://smcsrinagar.jk.gov.in/Home/Birth",
+        "quote": "Access online services for Birth and Death Registration provided by Srinagar Municipal Corporation."
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jansugam - Application for Issuance of Domicile Certificate (online, in person or kiosk)",
+          "labelHi": "Jansugam - अधिवास प्रमाणपत्र जारी करने के लिए आवेदन (ऑनलाइन, व्यक्तिगत रूप से या कियोस्क पर)",
+          "url": "https://jansugam.jk.gov.in/",
+          "sourceUrl": "https://jansugam.jk.gov.in/getServiceDesc.html?serviceId=19080003",
+          "quote": "Application for Issuance of Domicile Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Jammu and Kashmir",
+        "textHi": "राजस्व विभाग, जम्मू और कश्मीर",
+        "sourceUrl": "https://jansugam.jk.gov.in/getServiceDesc.html?serviceId=19080003",
+        "quote": "LINE DEPARTMENT - Department of Revenue (STATE)"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Regional Transport Officer / Assistant Regional Transport Officer",
+          "labelHi": "क्षेत्रीय परिवहन अधिकारी / सहायक क्षेत्रीय परिवहन अधिकारी",
+          "sourceUrl": "https://jkgad.nic.in/pdf/notified-ser-sro-224.pdf",
+          "quote": "Driving License. Regional Transport 30 days"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Officer (RTO) or Assistant Regional Transport Officer (ARTO) concerned, Transport Department",
+        "textHi": "संबंधित क्षेत्रीय परिवहन अधिकारी (RTO) या सहायक क्षेत्रीय परिवहन अधिकारी (ARTO), परिवहन विभाग",
+        "sourceUrl": "https://jkgad.nic.in/pdf/notified-ser-sro-224.pdf",
+        "quote": "Driving License. Regional Transport 30 days"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "J&K Public Services Guarantee Act 2011, SRO 224 of 21 July 2011 (General Administration Department): driving licence, designated officer RTO/ARTO. A learner licence has its own 15 days.",
+        "basisHi": "J&K लोक सेवा गारंटी अधिनियम 2011, SRO 224 दिनांक 21 जुलाई 2011 (सामान्य प्रशासन विभाग): ड्राइविंग लाइसेंस, नामित अधिकारी RTO/ARTO। लर्नर लाइसेंस के लिए अलग से 15 दिन हैं।",
+        "sourceUrl": "https://jkgad.nic.in/pdf/notified-ser-sro-224.pdf",
+        "quote": "Driving License. Regional Transport 30 days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "RTO / ARTO",
+          "labelHi": "RTO / ARTO कार्यालय",
+          "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0338773001655743880.pdf",
+          "quote": "Renewal of RTO/ARTO"
+        }
+      ],
+      "office": {
+        "text": "RTO / ARTO concerned, Transport Department (designated officer for renewal of driving licences)",
+        "textHi": "संबंधित RTO / ARTO, परिवहन विभाग (ड्राइविंग लाइसेंस के नवीनीकरण के लिए नामित अधिकारी)",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0338773001655743880.pdf",
+        "quote": "Renewal of RTO/ARTO"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JPDCL Bijli Mitra - New Connection Service (Jammu division only)",
+          "labelHi": "JPDCL Bijli Mitra - नई कनेक्शन सेवा (केवल जम्मू संभाग)",
+          "url": "https://jpdcl.jk.gov.in/",
+          "sourceUrl": "https://jpdcl.jk.gov.in/",
+          "quote": "New Connection Service"
+        }
+      ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Employment Portal (Jobseeker registration)",
+          "labelHi": "J&K रोजगार पोर्टल (नौकरी चाहने वालों का पंजीकरण)",
+          "url": "https://jakemp.nic.in/",
+          "sourceUrl": "https://jakemp.nic.in/faq.aspx",
+          "quote": "Online Employment Portal has been created for this service i.e. jakemp.nic.in"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Employment, Department of Labour and Employment",
+        "textHi": "रोजगार निदेशालय, श्रम एवं रोजगार विभाग",
+        "sourceUrl": "https://jakemp.nic.in/",
+        "quote": "DIRECTORATE OF EMPLOYMENT"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Single Window System (Information Wizard)",
+          "labelHi": "J&K सिंगल विंडो सिस्टम (Information Wizard)",
+          "url": "https://singlewindow.jk.gov.in/information_wizard",
+          "sourceUrl": "https://singlewindow.jk.gov.in/information_wizard",
+          "quote": "Registration under Factories Act. | Pre-operation Approvals | 30 |"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Factories (registration); Inspector of Factories (renewal), Labour and Employment Department",
+        "textHi": "मुख्य कारखाना निरीक्षक (पंजीकरण); कारखाना निरीक्षक (नवीनीकरण), श्रम एवं रोजगार विभाग",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Issuance of Registration Chief lnspector of 30 days"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "J&K Public Services Guarantee Act 2011, SRO 467 of 16 Oct 2018 (registration under the Factories Act, Chief Inspector of Factories); the Single Window portal also shows 30 days",
+        "basisHi": "J&K लोक सेवा गारंटी अधिनियम 2011, SRO 467 दिनांक 16 अक्टूबर 2018 (कारखाना अधिनियम के तहत पंजीकरण, मुख्य कारखाना निरीक्षक); सिंगल विंडो पोर्टल पर भी 30 दिन दिखाए गए हैं",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Issuance of Registration Chief lnspector of 30 days"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "office": {
+        "text": "Fire and Emergency Services, Home Department",
+        "textHi": "अग्निशमन एवं आपातकालीन सेवाएँ, गृह विभाग",
+        "sourceUrl": "https://singlewindow.jk.gov.in/turn_around_time",
+        "quote": "Home-Fire and Emergency Services | TAT-1 | Provisional NOC from Fire Department"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar offices, Department of Registration (under Revenue Department)",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग (राजस्व विभाग के अंतर्गत)",
+        "sourceUrl": "https://igr.jk.gov.in/services.html",
+        "quote": "The Registration Department through its network of offices offers the following services"
+      },
+      "fees": [
+        {
+          "amount": 7,
+          "unit": "percent",
+          "covers": "stamp duty on a sale deed (conveyance), on market value",
+          "coversHi": "बाज़ार मूल्य पर बिक्री विलेख (हस्तांतरण) पर स्टांप शुल्क",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "7% of the market value of such land or area."
+        },
+        {
+          "amount": 3,
+          "unit": "percent",
+          "covers": "stamp duty when the property is registered in the name of a female member of the family",
+          "coversHi": "संपत्ति परिवार की महिला सदस्य के नाम पंजीकृत होने पर स्टांप शुल्क",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "3% of the market value of such land or area."
+        },
+        {
+          "amount": 5,
+          "unit": "percent",
+          "covers": "stamp duty when registered jointly in the name of husband and wife",
+          "coversHi": "पति और पत्नी के संयुक्त नाम पर पंजीकरण होने पर स्टांप शुल्क",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "5% of the market value of such land or area"
+        },
+        {
+          "amount": 1.2,
+          "unit": "percent",
+          "covers": "registration fee on the value of the immovable property",
+          "coversHi": "अचल संपत्ति के मूल्य पर पंजीकरण शुल्क",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "1.2% of the value of the immovable property"
+        }
+      ]
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Geology and Mining, J&K",
+        "textHi": "भूविज्ञान एवं खनन विभाग, J&K",
+        "sourceUrl": "https://geologymining.jk.gov.in/",
+        "quote": "The Department of Geology and Mining J&K was established in the year 1960 to explore the mineral wealth of the State."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Single Window System (consent applications)",
+          "labelHi": "J&K सिंगल विंडो सिस्टम (सहमति आवेदन)",
+          "url": "https://singlewindow.jk.gov.in/information_wizard",
+          "sourceUrl": "https://jkocmms.nic.in/",
+          "quote": "Unit holders are advised to apply for their consent cases on single window portal of UT of jammu and kashmir only"
+        }
+      ],
+      "office": {
+        "text": "J&K Pollution Control Committee",
+        "textHi": "J&K प्रदूषण नियंत्रण समिति",
+        "sourceUrl": "https://jkocmms.nic.in/",
+        "quote": "Content Owned, Updated and Maintained by J & K Pollution Control Committee"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "CITY:Srinagar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "JKHUDD Online Building Permission System (Building Use Certificate)",
+          "labelHi": "JKHUDD ऑनलाइन भवन अनुमति प्रणाली (भवन उपयोग प्रमाणपत्र)",
+          "url": "https://huddobps.jk.gov.in/",
+          "sourceUrl": "https://huddobps.jk.gov.in/timeline.html",
+          "quote": "Building Use Certificate | Municipal Authority |"
+        }
+      ],
+      "office": {
+        "text": "Municipal authority (Srinagar Municipal Corporation); Housing and Urban Development Department runs the portal",
+        "textHi": "नगरपालिका प्राधिकारी (श्रीनगर नगर निगम); आवास एवं शहरी विकास विभाग पोर्टल चलाता है",
+        "sourceUrl": "https://huddobps.jk.gov.in/timeline.html",
+        "quote": "Building Use Certificate | Municipal Authority |"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agriculture Production and Farmers Welfare Department licensing portal",
+          "labelHi": "कृषि उत्पादन एवं किसान कल्याण विभाग का लाइसेंसिंग पोर्टल",
+          "url": "https://agriculture.jk.gov.in/",
+          "sourceUrl": "https://agriculture.jk.gov.in/CommonForms/frm_CircularDisplay.aspx",
+          "quote": "Agriculture Services through Online portal"
+        }
+      ],
+      "office": {
+        "text": "Plant Protection Officer, Agriculture Production Department",
+        "textHi": "पौध संरक्षण अधिकारी, कृषि उत्पादन विभाग",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Insecticide1 Selling and Plant 30 days after"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar offices, Department of Registration",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग",
+        "sourceUrl": "https://igr.jk.gov.in/services.html",
+        "quote": "The Registration Department through its network of offices offers the following services"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "stamp duty on a power of attorney for a single transaction (Article 42(a))",
+          "coversHi": "एकल लेन-देन के लिए मुख्तारनामे पर स्टांप शुल्क (अनुच्छेद 42(a))",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "One hundred rupees."
+        },
+        {
+          "amount": 0.5,
+          "unit": "percent",
+          "covers": "registration fee on a power of attorney, minimum Rs 1000, maximum Rs 20000",
+          "coversHi": "मुख्तारनामे पर पंजीकरण शुल्क, न्यूनतम ₹1000, अधिकतम ₹20000",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "0.5% of the value subject to minimum of Rs. 1000 and Maximum of Rs. 20000"
+        }
+      ]
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Real Estate Regulatory Authority (project registration)",
+          "labelHi": "J&K रियल एस्टेट विनियामक प्राधिकरण (परियोजना पंजीकरण)",
+          "url": "https://rera.jk.gov.in/",
+          "sourceUrl": "https://rera.jk.gov.in/",
+          "quote": "SignUp to register a Project"
+        }
+      ],
+      "office": {
+        "text": "J&K Real Estate Regulatory Authority (JKRERA)",
+        "textHi": "J&K रियल एस्टेट विनियामक प्राधिकरण (JKRERA)",
+        "sourceUrl": "https://rera.jk.gov.in/",
+        "quote": "JK Real Estate Regulatory Authority"
+      }
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agriculture Production and Farmers Welfare Department licensing portal",
+          "labelHi": "कृषि उत्पादन एवं किसान कल्याण विभाग का लाइसेंसिंग पोर्टल",
+          "url": "https://agriculture.jk.gov.in/",
+          "sourceUrl": "https://agriculture.jk.gov.in/CommonForms/frm_CircularDisplay.aspx",
+          "quote": "Agriculture Services through Online portal"
+        }
+      ],
+      "office": {
+        "text": "Joint Director Agriculture (Extension) for wholesale; Chief Agriculture Officer for retail",
+        "textHi": "थोक के लिए संयुक्त निदेशक कृषि (विस्तार); खुदरा के लिए मुख्य कृषि अधिकारी",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Wholesale Joint Director 15 Days after"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "registration for seed retailer (page also shows the same amount for renewal)",
+          "coversHi": "बीज खुदरा विक्रेता के लिए पंजीकरण (पृष्ठ पर नवीनीकरण के लिए भी यही राशि दिखाई गई है)",
+          "sourceUrl": "https://agriculture.jk.gov.in/CommonForms/frm_FeeStructure.aspx",
+          "quote": "Registration for Seed Retailer | 1000.00 | 1000.00 |"
+        },
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "registration for seed wholesaler (page also shows the same amount for renewal)",
+          "coversHi": "बीज थोक विक्रेता के लिए पंजीकरण (पृष्ठ पर नवीनीकरण के लिए भी यही राशि दिखाई गई है)",
+          "sourceUrl": "https://agriculture.jk.gov.in/CommonForms/frm_FeeStructure.aspx",
+          "quote": "Registration for Seed Whole Seller | 1500.00 | 1500.00 |"
+        }
+      ]
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate",
+      "localNameHi": "वरिष्ठ नागरिक प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jansugam - Senior Citizen Certificate",
+          "labelHi": "Jansugam - वरिष्ठ नागरिक प्रमाणपत्र",
+          "url": "https://jansugam.jk.gov.in/",
+          "sourceUrl": "https://jansugam.jk.gov.in/applyService.do?serviceId=22470003&state=1&tempId=8510&templStatus=243&backButtonUrl=&grievDefined=0",
+          "quote": "Application for issuance of Senior Citizen Certificate"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Single Window System (Information Wizard)",
+          "labelHi": "J&K सिंगल विंडो सिस्टम (Information Wizard)",
+          "url": "https://singlewindow.jk.gov.in/information_wizard",
+          "sourceUrl": "https://singlewindow.jk.gov.in/information_wizard",
+          "quote": "Registration under The Shops and Establishment Act | Pre-establishment Approvals | 1 |"
+        }
+      ],
+      "office": {
+        "text": "Labour Inspector, Labour and Employment Department (designated officer; appeal to Assistant Labour Commissioner)",
+        "textHi": "श्रम निरीक्षक, श्रम एवं रोजगार विभाग (नामित अधिकारी; अपील सहायक श्रम आयुक्त के पास)",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Renewal of Labour lnspector 15 days"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Registration, J&K",
+        "textHi": "पंजीकरण विभाग, J&K",
+        "sourceUrl": "https://igr.jk.gov.in/services.html",
+        "quote": "The Registration Department through its network of offices offers the following services"
+      },
+      "fees": [
+        {
+          "amount": 7,
+          "unit": "percent",
+          "covers": "stamp duty on a conveyance (sale deed), on market value",
+          "coversHi": "बाज़ार मूल्य पर हस्तांतरण (बिक्री विलेख) पर स्टांप शुल्क",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "7% of the market value of such land or area."
+        },
+        {
+          "amount": 3,
+          "unit": "percent",
+          "covers": "stamp duty on a conveyance in the name of a female family member",
+          "coversHi": "परिवार की महिला सदस्य के नाम पर हस्तांतरण पर स्टांप शुल्क",
+          "sourceUrl": "https://igr.jk.gov.in/services.html",
+          "quote": "3% of the market value of such land or area."
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Srinagar",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Srinagar Municipal Corporation e-Billing and Revenue Portal (new trade registration)",
+          "labelHi": "श्रीनगर नगर निगम ई-बिलिंग और राजस्व पोर्टल (नया व्यापार पंजीकरण)",
+          "url": "https://smctradetax.jk.gov.in/",
+          "sourceUrl": "https://smctradetax.jk.gov.in/",
+          "quote": "Apply for new commercial trade licenses and register new business or shop premises with simplified online documentation."
+        }
+      ],
+      "office": {
+        "text": "Srinagar Municipal Corporation",
+        "textHi": "श्रीनगर नगर निगम",
+        "sourceUrl": "https://smctradetax.jk.gov.in/",
+        "quote": "Srinagar Municipal Corporation | Official e-Billing & Revenue Portal"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "J&K Single Window System (Information Wizard)",
+          "labelHi": "J&K सिंगल विंडो सिस्टम (Information Wizard)",
+          "url": "https://singlewindow.jk.gov.in/information_wizard",
+          "sourceUrl": "https://singlewindow.jk.gov.in/information_wizard",
+          "quote": "Registration under Trade Union Act | Pre-establishment Approvals | 30 |"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner, J&K (Registrar of Trade Unions)",
+        "textHi": "श्रम आयुक्त, J&K (ट्रेड यूनियनों के रजिस्ट्रार)",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Registration Certificate Labour Commissioner 30 days"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "J&K Public Services Guarantee Act 2011, SRO 467 of 16 Oct 2018 (registration certificate to a trade union, Labour Commissioner J&K)",
+        "basisHi": "J&K लोक सेवा गारंटी अधिनियम 2011, SRO 467 दिनांक 16 अक्टूबर 2018 (ट्रेड यूनियन को पंजीकरण प्रमाणपत्र, श्रम आयुक्त J&K)",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0675138001648635622.pdf",
+        "quote": "Registration Certificate Labour Commissioner 30 days"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "RTO / ARTO",
+          "labelHi": "RTO / ARTO कार्यालय",
+          "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0338773001655743880.pdf",
+          "quote": "Issuance of RTO/ARTO Fitness Certificate of vehicles"
+        }
+      ],
+      "office": {
+        "text": "RTO / ARTO concerned, Transport Department (designated officer for fitness certificates)",
+        "textHi": "संबंधित RTO / ARTO, परिवहन विभाग (फिटनेस प्रमाणपत्रों के लिए नामित अधिकारी)",
+        "sourceUrl": "https://singlewindow.jk.gov.in/uploads/files/act_0338773001655743880.pdf",
+        "quote": "Issuance of RTO/ARTO Fitness Certificate of vehicles"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Regional Transport Officer",
+          "labelHi": "क्षेत्रीय परिवहन अधिकारी",
+          "sourceUrl": "https://jkgad.nic.in/pdf/notified-ser-sro-224.pdf",
+          "quote": "Registration Regional Transport Officer concerned Vehicles"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Officer (RTO) concerned, Transport Department",
+        "textHi": "संबंधित क्षेत्रीय परिवहन अधिकारी (RTO), परिवहन विभाग",
+        "sourceUrl": "https://jkgad.nic.in/pdf/notified-ser-sro-224.pdf",
+        "quote": "Registration Regional Transport Officer concerned Vehicles"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jal Shakti (PHE) Department - J&K Water Billing Application",
+          "labelHi": "जल शक्ति (PHE) विभाग - J&K जल बिलिंग आवेदन",
+          "url": "https://jkphedwaterbilling.jk.gov.in/",
+          "sourceUrl": "https://jkphedwaterbilling.jk.gov.in/",
+          "quote": "Apply Online"
+        }
+      ],
+      "office": {
+        "text": "Jal Shakti (PHE) Department",
+        "textHi": "जल शक्ति (PHE) विभाग",
+        "sourceUrl": "https://jkphedwaterbilling.jk.gov.in/",
+        "quote": "Jal Shakti (PHE) Department"
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar offices, Department of Registration",
+        "textHi": "उप-रजिस्ट्रार कार्यालय, पंजीकरण विभाग",
+        "sourceUrl": "https://igr.jk.gov.in/services.html",
+        "quote": "The Registration Department through its network of offices offers the following services"
+      }
+    }
+  }
+}

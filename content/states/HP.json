@@ -1,0 +1,1340 @@
+{
+  "stateCode": "HP",
+  "name": {
+    "en": "Himachal Pradesh",
+    "hi": "हिमाचल प्रदेश"
+  },
+  "checkedOn": "2026-12-15",
+  "services": {
+    "ARMS_LICENSE": {
+      "localName": "Arms License",
+      "localNameHi": "शस्त्र लाइसेंस",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva - Arms License (District Administration)",
+          "labelHi": "HimSeva - शस्त्र लाइसेंस (जिला प्रशासन)",
+          "url": "https://himseva.hp.gov.in/",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+          "quote": "District Administration Name of Service | Service Description | Apply | Arms License | An Application for Issuance of Arms License"
+        }
+      ],
+      "office": {
+        "text": "District Administration (Deputy Commissioner / District Magistrate's office)",
+        "textHi": "जिला प्रशासन (उपायुक्त / जिला मजिस्ट्रेट कार्यालय)",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "District Administration Name of Service | Service Description | Apply | Arms License | An Application for Issuance of Arms License"
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of State Taxes and Excise, Himachal Pradesh",
+        "textHi": "राज्य कर एवं आबकारी विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://www.hptax.gov.in/public/setpdf/Excise%20Policy%202026_27.pdf",
+        "quote": "DEPARTMENT OF STATE TAXES AND EXCISE HIMACHAL PRADESH"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "localName": "Birth Registration and Certificate",
+      "localNameHi": "जन्म पंजीकरण और प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Birth Registration and Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - जन्म पंजीकरण और प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Birth_Registration_and_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Birth_Registration_and_Certificate.xhtml",
+          "quote": "Application for Birth Registration and Certificate"
+        }
+      ],
+      "office": {
+        "text": "Registrar of births and deaths: Registrar of the urban local body in towns (Municipal Corporation, Council or Nagar Panchayat); Gram Panchayat in rural areas",
+        "textHi": "जन्म एवं मृत्यु रजिस्ट्रार: कस्बों में शहरी स्थानीय निकाय (नगर निगम, परिषद या नगर पंचायत) का रजिस्ट्रार; ग्रामीण क्षेत्रों में ग्राम पंचायत",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/kya/Comprehensive%20Checklist%20and%20procedure-Birth%20Certificate%20.pdf",
+        "quote": "Registrar Urban Local Bodies (ULBs) (Municipal Corporation, Municipal Councils and Nagar Panchayats) will login to the portal"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Single Window Clearance System (Emerging Himachal) - Industries Department boiler registration",
+          "labelHi": "सिंगल विंडो क्लीयरेंस सिस्टम (Emerging Himachal) - उद्योग विभाग बॉयलर पंजीकरण",
+          "url": "https://emerginghimachal.hp.gov.in/",
+          "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/Registration_Renewal_of_Boilers_Comprehensive_Checklist_and_procedure-Final.pdf",
+          "quote": "online through Single Window System."
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Boilers, Department of Industries, Himachal Pradesh",
+        "textHi": "मुख्य बॉयलर निरीक्षक, उद्योग विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/Registration_Renewal_of_Boilers_Comprehensive_Checklist_and_procedure-Final.pdf",
+        "quote": "Chief Inspector of Boilers (CIB)"
+      },
+      "timeLimit": {
+        "days": 34,
+        "basis": "Himachal Pradesh Public Service Guarantee Act timeline listed on the Single Window Clearance System 'Know Your Approvals' page (undated)",
+        "basisHi": "हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा, जो सिंगल विंडो क्लीयरेंस सिस्टम के 'Know Your Approvals' पृष्ठ पर सूचीबद्ध है (बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "4 | Industries | Registration of Boilers under the Boilers Act, 1923 | Click | 34 |"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Avedan online building planning permission in urban local bodies (Town and Country Planning area or Municipal Corporation)",
+          "labelHi": "शहरी स्थानीय निकायों (नगर एवं ग्राम नियोजन क्षेत्र या नगर निगम) में e-Avedan ऑनलाइन भवन योजना अनुमति",
+          "url": "https://obpsud.hp.gov.in/",
+          "sourceUrl": "https://obpsud.hp.gov.in/",
+          "quote": "e-Avedan Online Builiding Planning Permission in Urban local Bodies"
+        }
+      ],
+      "office": {
+        "text": "Town and Country Planning Department (TCP) or the Municipal Corporation, Urban Development Department",
+        "textHi": "नगर एवं ग्राम नियोजन विभाग (TCP) या नगर निगम, शहरी विकास विभाग",
+        "sourceUrl": "https://obpsud.hp.gov.in/",
+        "quote": "Your application comes under which area? TCP MC"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Caste (SC/ST) Certificate",
+      "localNameHi": "जाति (SC/ST) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Caste (SC/ST) Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - जाति (SC/ST) प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "Application for Caste (SC/ST) Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Himachal Pradesh",
+        "textHi": "राजस्व विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "Modules under e-governance to Help the Citizens(MEGH): Revenue Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Character Certificate",
+      "localNameHi": "चरित्र प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Character Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - चरित्र प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Character_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Character_Certificate.xhtml",
+          "quote": "Application for Character Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Himachal Pradesh",
+        "textHi": "राजस्व विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "Modules under e-governance to Help the Citizens(MEGH): Revenue Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal (HimSeva's rate list adds a police verification charge when verification is done online)",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है (ऑनलाइन सत्यापन होने पर HimSeva की दर सूची में पुलिस सत्यापन शुल्क भी जुड़ता है)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Character_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Character_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Character_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 20,
+        "basis": "registration under the state cinema regulation rules, Deputy Commissioner's office; Himachal Pradesh Public Service Guarantee Act timeline listed on the Single Window Clearance System 'Know Your Approvals' page (undated)",
+        "basisHi": "राज्य सिनेमा विनियमन नियमों के तहत पंजीकरण, उपायुक्त कार्यालय; हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा, जो सिंगल विंडो क्लीयरेंस सिस्टम के 'Know Your Approvals' पृष्ठ पर सूचीबद्ध है (बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "19 | DC office | Registration under state cinema Regulations rules | | 20 Days |"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "localName": "Death Registration and Certificate",
+      "localNameHi": "मृत्यु पंजीकरण और प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Death Registration and Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - मृत्यु पंजीकरण और प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Death_Registration_and_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Death_Registration_and_Certificate.xhtml",
+          "quote": "Application for Death Registration and Certificate"
+        }
+      ],
+      "office": {
+        "text": "Panchayati Raj Department (rural areas) / Urban Development Department (towns)",
+        "textHi": "पंचायती राज विभाग (ग्रामीण क्षेत्र) / शहरी विकास विभाग (कस्बे)",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/psgServiceList.xhtml",
+        "quote": "Panchayati Raj Department / Urban Development Department"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile Certificate / Bonafide Himachali Certificate",
+      "localNameHi": "अधिवास प्रमाणपत्र / बोनाफाइड हिमाचली प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Domicile Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - अधिवास प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Domicile_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Domicile_Certificate.xhtml",
+          "quote": "Application for Domicile Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (after Patwari verification), Revenue Department",
+        "textHi": "तहसीलदार (पटवारी सत्यापन के बाद), राजस्व विभाग",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/kya/domicle.pdf",
+        "quote": "Tehsildar on the basis of recommendation of DA, Approves / Reject/ Sent back"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Domicile_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Domicile_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Domicile_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi - Transport Department, Government of Himachal Pradesh (learner licence, then driving licence)",
+          "labelHi": "Sarathi - परिवहन विभाग, हिमाचल प्रदेश सरकार (लर्नर लाइसेंस, फिर ड्राइविंग लाइसेंस)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "quote": "Apply for Driving Licence"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi HP - Learner Licence",
+          "labelHi": "Sarathi HP - लर्नर लाइसेंस",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "quote": "Apply for Learner Licence"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Licensing Authority: Regional Transport Office (RTO) or Registering & Licensing Authority (R&LA), Department of Transport",
+        "textHi": "अधिकार क्षेत्र वाला लाइसेंसिंग प्राधिकारी: क्षेत्रीय परिवहन कार्यालय (RTO) या पंजीयन एवं लाइसेंसिंग प्राधिकारी (R&LA), परिवहन विभाग",
+        "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+        "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "issue of learner's licence in Form 3, per class of vehicle (same in every state)",
+          "coversHi": "फॉर्म 3 में लर्नर लाइसेंस जारी करना, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | One hundred and fifty rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Fifty rupees"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "test or repeat test of competence to drive, per class of vehicle (same in every state)",
+          "coversHi": "वाहन चलाने की योग्यता की परीक्षा या दोबारा परीक्षा, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Three hundred rupees"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Issue of a driving licence | Two hundred rupees"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee when the licence is a smart card type in Form 7 (same in every state)",
+          "coversHi": "फॉर्म 7 में लाइसेंस स्मार्ट कार्ड प्रकार का होने पर अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Where a Smartcard Type driving licence is issued in Form 7, an additional fee of two hundred rupees shall be levied."
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi - Transport Department, Government of Himachal Pradesh",
+          "labelHi": "Sarathi - परिवहन विभाग, हिमाचल प्रदेश सरकार",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "quote": "Apply for DL Renewal"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Licensing Authority: Regional Transport Office (RTO) or Registering & Licensing Authority (R&LA), Department of Transport",
+        "textHi": "अधिकार क्षेत्र वाला लाइसेंसिंग प्राधिकारी: क्षेत्रीय परिवहन कार्यालय (RTO) या पंजीयन एवं लाइसेंसिंग प्राधिकारी (R&LA), परिवहन विभाग",
+        "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+        "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Renewal of driving licence | Two hundred rupees"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal when applied for after the grace period (same in every state); plus Rs 1000 for each year or part of a year of delay after the grace period",
+          "coversHi": "छूट अवधि के बाद आवेदन करने पर नवीनीकरण (हर राज्य में समान); साथ ही छूट अवधि के बाद देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1000",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Three hundred rupees."
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "additional late fee for each year or part thereof of delay, counted from the end of the grace period (same in every state)",
+          "coversHi": "छूट अवधि की समाप्ति से गिनकर देरी के प्रत्येक वर्ष या उसके हिस्से के लिए अतिरिक्त विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Additional fee at the rate of one thousand rupees for delay of each year or part thereof"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee when the licence is a smart card type in Form 7 (same in every state)",
+          "coversHi": "फॉर्म 7 में लाइसेंस स्मार्ट कार्ड प्रकार का होने पर अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Where a Smartcard Type driving licence is issued in Form 7, an additional fee of two hundred rupees shall be levied."
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Drugs Control Licensing Authority, Himachal Pradesh - Online Drugs Licensing System (HPODLS)",
+          "labelHi": "औषधि नियंत्रण लाइसेंसिंग प्राधिकरण, हिमाचल प्रदेश - ऑनलाइन औषधि लाइसेंसिंग प्रणाली (HPODLS)",
+          "url": "https://dcla.hp.gov.in/",
+          "sourceUrl": "https://dcla.hp.gov.in/",
+          "quote": "ONLINE DRUGS LICENSING SYSTEM HIMACHAL PRADESH"
+        }
+      ],
+      "office": {
+        "text": "Drugs Control Licensing Authority, Himachal Pradesh",
+        "textHi": "औषधि नियंत्रण लाइसेंसिंग प्राधिकरण, हिमाचल प्रदेश",
+        "sourceUrl": "https://dcla.hp.gov.in/",
+        "quote": "DRUGS CONTROL LICENSING AUTHORITY, HIMACHAL PRADESH"
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "Himachal Pradesh Public Service Guarantee Act limit stated on the DCLA home page",
+        "basisHi": "DCLA मुखपृष्ठ पर बताई गई हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा",
+        "sourceUrl": "https://dcla.hp.gov.in/",
+        "quote": "Time limit as per Public Service Guarantee Act 21 days"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Employment Exchange registration (EEMIS)",
+      "localNameHi": "रोज़गार कार्यालय पंजीकरण (EEMIS)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Himachal Pradesh Employment Exchange Management Information System - new registration",
+          "labelHi": "हिमाचल प्रदेश रोज़गार कार्यालय प्रबंधन सूचना प्रणाली - नया पंजीकरण",
+          "url": "https://eemis.hp.gov.in/",
+          "sourceUrl": "https://eemis.hp.gov.in/",
+          "quote": "Click Here For New Registration"
+        }
+      ],
+      "office": {
+        "text": "Employment Exchange whose area covers the applicant's contact address (Labour and Employment Department)",
+        "textHi": "वह रोज़गार कार्यालय जिसके क्षेत्र में आवेदक का संपर्क पता आता है (श्रम एवं रोज़गार विभाग)",
+        "sourceUrl": "https://eemis.hp.gov.in/",
+        "quote": "bonafide himachali can apply for registration based on their Contact address which comes with in the jurisdiction of concerned employment exchange"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Labour and Employment Department EEMIS home page, 'Time limit as per Public Service Guarantee Act' for registration (renewal also shows 30 days)",
+        "basisHi": "श्रम एवं रोज़गार विभाग EEMIS मुख पृष्ठ, पंजीकरण के लिए 'Time limit as per Public Service Guarantee Act' (नवीनीकरण में भी 30 दिन दिखते हैं)",
+        "sourceUrl": "https://eemis.hp.gov.in/",
+        "quote": "Time limit as per Public Service Guarantee Act | 30 days"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Economically Weaker Section Certificate",
+      "localNameHi": "आर्थिक रूप से कमज़ोर वर्ग प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Economically Weaker Section Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - आर्थिक रूप से कमज़ोर वर्ग प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Economically_Weaker_Section_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Economically_Weaker_Section_Certificate.xhtml",
+          "quote": "Application for Economically Weaker Section Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Himachal Pradesh",
+        "textHi": "राजस्व विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "Modules under e-governance to Help the Citizens(MEGH): Revenue Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Economically_Weaker_Section_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Economically_Weaker_Section_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Economically_Weaker_Section_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour & Employment Department licensing and registration portal (OFRIS is the factory registration system)",
+          "labelHi": "श्रम एवं रोजगार विभाग का लाइसेंसिंग और पंजीकरण पोर्टल (OFRIS कारखाना पंजीकरण प्रणाली है)",
+          "url": "https://labour.hp.gov.in/",
+          "sourceUrl": "https://labour.hp.gov.in/",
+          "quote": "Under the Factories Act,1948, registration and renewal of factories licenses is done"
+        }
+      ],
+      "timeLimit": {
+        "days": 20,
+        "basis": "Himachal Pradesh Public Service Guarantee Act timeline listed on the Single Window Clearance System 'Know Your Approvals' page (undated)",
+        "basisHi": "हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा, जो सिंगल विंडो क्लीयरेंस सिस्टम के 'Know Your Approvals' पृष्ठ पर सूचीबद्ध है (बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "3 | Labour | Registration of Factories under Factories Act, 1948 | Click | 20 Days |"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Single Window Clearance System (Emerging Himachal) - Fire NOC",
+          "labelHi": "सिंगल विंडो क्लीयरेंस सिस्टम (Emerging Himachal) - अग्निशमन NOC",
+          "url": "https://emerginghimachal.hp.gov.in/",
+          "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/fire/Checklist%20Procedure%20-Fire%20NOC.pdf",
+          "quote": "Applicant apply through Single Window Clearance"
+        }
+      ],
+      "office": {
+        "text": "Chief Fire Officer, H.P. (Fire Services Department)",
+        "textHi": "मुख्य अग्निशमन अधिकारी, H.P. (अग्निशमन सेवा विभाग)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/fire/Checklist%20Procedure%20-Fire%20NOC.pdf",
+        "quote": "The Chief Fire Officer, H.P. shall approve/reject the NOC."
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Himachal Pradesh Public Service Guarantee Act timeline (Fire Services checklist and Single Window list, undated)",
+        "basisHi": "हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा (अग्निशमन सेवा जाँच-सूची और सिंगल विंडो सूची, बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "2 | Fire | Apply for Fire NOC | Click | 30 days"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "localNameHi": "आय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Income Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - आय प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Income_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Income_Certificate.xhtml",
+          "quote": "Application for Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar (after Patwari verification), Revenue Department",
+        "textHi": "तहसीलदार (पटवारी सत्यापन के बाद), राजस्व विभाग",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/kya/income.pdf",
+        "quote": "Tehsildar on the basis of recommendation of DA, Approves / Reject"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Income_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Income_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Income_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sarathi - Transport Department, Government of Himachal Pradesh",
+          "labelHi": "Sarathi - परिवहन विभाग, हिमाचल प्रदेश सरकार",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "sourceUrl": "https://sarathi.parivahan.gov.in/sarathiservice/sarathiHomePublic.do?stCd=HP",
+          "quote": "Apply for International Driving Permit (IDP)"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Licensing Authority: Regional Transport Office (RTO) or Registering & Licensing Authority (R&LA), Department of Transport",
+        "textHi": "अधिकार क्षेत्र वाला लाइसेंसिंग प्राधिकारी: क्षेत्रीय परिवहन कार्यालय (RTO) या पंजीयन एवं लाइसेंसिंग प्राधिकारी (R&LA), परिवहन विभाग",
+        "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+        "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDoHOU5VIcd2Q%3D%3D",
+          "quote": "Issue of International Driving Permit | One thousand rupees"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Change of Land Use",
+      "localNameHi": "भूमि उपयोग परिवर्तन",
+      "scope": "STATE",
+      "office": {
+        "text": "Town and Country Planning Department (change of land use)",
+        "textHi": "नगर एवं ग्राम नियोजन विभाग (भूमि उपयोग परिवर्तन)",
+        "sourceUrl": "https://onlinepsg.hp.gov.in/site/services",
+        "quote": "Change of Land Use ii) site Inspection"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva - Online Land/Property Registration",
+          "labelHi": "HimSeva - ऑनलाइन भूमि/संपत्ति पंजीकरण",
+          "url": "https://himseva.hp.gov.in/",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+          "quote": "Online Land/Property Registration | Online Land/Property Registration"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department (registration of deeds and documents)",
+        "textHi": "राजस्व विभाग (विलेखों और दस्तावेज़ों का पंजीकरण)",
+        "sourceUrl": "https://onlinepsg.hp.gov.in/site/services",
+        "quote": "Registration of Deeds / Documents"
+      }
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Legal Heirs Certificate",
+      "localNameHi": "कानूनी वारिस प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Legal Heirs Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - कानूनी वारिस प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Legal_Heirs_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Legal_Heirs_Certificate.xhtml",
+          "quote": "Application for Legal Heirs Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Himachal Pradesh",
+        "textHi": "राजस्व विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "Modules under e-governance to Help the Citizens(MEGH): Revenue Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Legal_Heirs_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Legal_Heirs_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Legal_Heirs_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage Registration and Certificate",
+      "localNameHi": "विवाह पंजीकरण और प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Marriage Registration and Certificate",
+          "labelHi": "HimSeva (हिमाचल ऑनलाइन सेवा) - विवाह पंजीकरण और प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Marriage_Registration_and_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Marriage_Registration_and_Certificate.xhtml",
+          "quote": "Application for Marriage Registration and Certificate"
+        }
+      ],
+      "office": {
+        "text": "Registrar of the urban local body (Municipal Corporation, Council or Nagar Panchayat); for rural applicants after 90 days, SDM / Deputy Commissioner",
+        "textHi": "शहरी स्थानीय निकाय (नगर निगम, परिषद या नगर पंचायत) के रजिस्ट्रार; 90 दिन बाद ग्रामीण आवेदकों के लिए SDM / उपायुक्त",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/kya/Comprehensive%20Checklist%20and%20procedure-Marriage%20Certificate.pdf",
+        "quote": "Registrar Urban Local Bodies (ULBs) (Municipal Corporation, Municipal Councils and Nagar Panchayats) will approve/reject/send back with query"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Single Window Clearance System (Emerging Himachal) mining portal - letter of intent and mining lease for minor minerals",
+          "labelHi": "सिंगल विंडो क्लीयरेंस सिस्टम (Emerging Himachal) खनन पोर्टल - गौण खनिजों के लिए आशय पत्र और खनन पट्टा",
+          "url": "https://emerginghimachal.hp.gov.in/miningstone/",
+          "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/mining/Mining_Comprehensive%20Checklist%20and%20procedure.pdf",
+          "quote": "Applicant/ Lessee first apply though the Single Window Clearance System (http://emerginghimachal.hp.gov.in/miningstone/)."
+        }
+      ],
+      "office": {
+        "text": "State Geologist, Geological Wing, Department of Industries, Himachal Pradesh",
+        "textHi": "राज्य भूवैज्ञानिक, भूवैज्ञानिक शाखा, उद्योग विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/mining/Mining_Comprehensive%20Checklist%20and%20procedure.pdf",
+        "quote": "State geologist then recommend the application to SDM/ DMO for Joint Inspection"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Printing and Stationery Department (publication in the state gazette)",
+        "textHi": "मुद्रण एवं लेखन सामग्री विभाग (राज्य राजपत्र में प्रकाशन)",
+        "sourceUrl": "https://onlinepsg.hp.gov.in/site/services",
+        "quote": "Publication of correction / Change of name on applications received from citizens."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HPPCB Online Consent Management & Monitoring System (consent to establish and operate)",
+          "labelHi": "HPPCB ऑनलाइन सहमति प्रबंधन एवं निगरानी प्रणाली (स्थापना और संचालन की सहमति)",
+          "url": "https://hpocmms.nic.in/",
+          "sourceUrl": "https://hpocmms.nic.in/",
+          "quote": "Online Consent Management & Monitoring System"
+        }
+      ],
+      "office": {
+        "text": "Himachal Pradesh State Pollution Control Board",
+        "textHi": "हिमाचल प्रदेश राज्य प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://hpocmms.nic.in/",
+        "quote": "Himachal Pradesh State Pollution Control Board"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Himachal Pradesh Public Service Guarantee Act timeline listed on the Single Window Clearance System page for consent to operate (consent to establish is also listed at 15 days; undated)",
+        "basisHi": "हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा, जो संचालन की सहमति के लिए सिंगल विंडो क्लीयरेंस सिस्टम पृष्ठ पर सूचीबद्ध है (स्थापना की सहमति भी 15 दिन पर सूचीबद्ध है; बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "10 | HPPCB | Consent to operate under AIR Act,1981, WATER Act,1974 | Click | 15 Days"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Other Backward Classes Certificate",
+      "localNameHi": "अन्य पिछड़ा वर्ग प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Other Backward Classes Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - अन्य पिछड़ा वर्ग प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Other_Backward_Classes_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Other_Backward_Classes_Certificate.xhtml",
+          "quote": "Application for Other Backward Classes Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Himachal Pradesh",
+        "textHi": "राजस्व विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "Modules under e-governance to Help the Citizens(MEGH): Revenue Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Other_Backward_Classes_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Other_Backward_Classes_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Other_Backward_Classes_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "localName": "Completion Plan",
+      "localNameHi": "समापन योजना (कंप्लीशन प्लान)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-Avedan online building planning permission portal (completion plan after construction)",
+          "labelHi": "e-Avedan ऑनलाइन भवन योजना अनुमति पोर्टल (निर्माण के बाद समापन योजना)",
+          "url": "https://obpsud.hp.gov.in/",
+          "sourceUrl": "https://obpsud.hp.gov.in/",
+          "quote": "e-Avedan Online Builiding Planning Permission in Urban local Bodies"
+        }
+      ],
+      "timeLimit": {
+        "days": 60,
+        "basis": "Himachal Pradesh Public Service Guarantee Act timeline listed on the Single Window Clearance System 'Know Your Approvals' page for Urban Development/TCP (undated)",
+        "basisHi": "हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा, जो शहरी विकास/TCP के लिए सिंगल विंडो क्लीयरेंस सिस्टम के 'Know Your Approvals' पृष्ठ पर सूचीबद्ध है (बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "15 | UD/TCP | Completion Plan (after completion of building in all respect) | Click | 60 days"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Block-level Agriculture office (ADO/SMS), then the Deputy Director of Agriculture (or of Horticulture in Shimla, Kullu, Kinnaur, Lahaul & Spiti)",
+          "labelHi": "ब्लॉक स्तर का कृषि कार्यालय (ADO/SMS), फिर उप निदेशक कृषि (या शिमला, कुल्लू, किन्नौर, लाहौल एवं स्पीति में उद्यान विभाग के उप निदेशक)",
+          "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+          "quote": "4. Grant of 30 days ADO/SMS of the"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Department of Agriculture Sevottam Citizen's Charter 2024-25 (standard for 'Grant of license to sell, stock or exhibit for sale or distribute pesticides')",
+        "basisHi": "कृषि विभाग सेवोत्तम नागरिक चार्टर 2024-25 ('Grant of license to sell, stock or exhibit for sale or distribute pesticides' के लिए मानक)",
+        "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+        "quote": "4. Grant of 30 days ADO/SMS of the"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Revenue Department (attestation of affidavits and power of attorney)",
+        "textHi": "राजस्व विभाग (शपथपत्रों और मुख्तारनामे का सत्यापन)",
+        "sourceUrl": "https://onlinepsg.hp.gov.in/site/services",
+        "quote": "Attestation of Affidavits / Power of Attorney"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Online Mutation Request",
+      "localNameHi": "ऑनलाइन दाखिल-खारिज (म्यूटेशन) अनुरोध",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva - Online Mutation Request",
+          "labelHi": "HimSeva - ऑनलाइन दाखिल-खारिज (म्यूटेशन) अनुरोध",
+          "url": "https://himseva.hp.gov.in/",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+          "quote": "Online Mutation Request | An Application for Online Mutation Request"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department (entry of mutation)",
+        "textHi": "राजस्व विभाग (दाखिल-खारिज की प्रविष्टि)",
+        "sourceUrl": "https://onlinepsg.hp.gov.in/site/services",
+        "quote": "Entry of Mutation"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "localName": "Ration Card",
+      "localNameHi": "राशन कार्ड",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Himachal Pradesh ePDS portal - Apply Ration Card",
+          "labelHi": "हिमाचल प्रदेश ePDS पोर्टल - राशन कार्ड के लिए आवेदन करें",
+          "url": "https://epds.hp.gov.in/",
+          "sourceUrl": "https://epds.hp.gov.in/",
+          "quote": "Apply Ration Card"
+        }
+      ],
+      "office": {
+        "text": "Department of Food, Civil Supplies and Consumer Affairs",
+        "textHi": "खाद्य, नागरिक आपूर्ति एवं उपभोक्ता मामले विभाग",
+        "sourceUrl": "https://epds.hp.gov.in/",
+        "quote": "ePDS Transparency Portal, Department of Food Civil Supplies & Consumer Affairs , Himachal Pradesh"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Transport, Himachal Pradesh - Ownership Transfer page (links to the online application on Vahan)",
+          "labelHi": "परिवहन विभाग, हिमाचल प्रदेश - स्वामित्व हस्तांतरण पृष्ठ (Vahan पर ऑनलाइन आवेदन से जुड़ा)",
+          "url": "https://himachal.nic.in/transport/Content/MenuContent?qs=h%2Fyhm1mKjnAh59nMyFFpDw%3D%3D",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=h%2Fyhm1mKjnAh59nMyFFpDw%3D%3D",
+          "quote": "Click here to apply online"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Licensing Authority: Regional Transport Office (RTO) or Registering & Licensing Authority (R&LA), Department of Transport",
+        "textHi": "अधिकार क्षेत्र वाला लाइसेंसिंग प्राधिकारी: क्षेत्रीय परिवहन कार्यालय (RTO) या पंजीयन एवं लाइसेंसिंग प्राधिकारी (R&LA), परिवहन विभाग",
+        "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+        "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "percent",
+          "covers": "transfer of ownership: half of the fee for issue of a certificate of registration for that vehicle class (same in every state)",
+          "coversHi": "स्वामित्व का हस्तांतरण: उस वाहन श्रेणी के पंजीकरण प्रमाणपत्र जारी करने के शुल्क का आधा (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "6 | Transfer of ownership | Half of the fee mentioned against Serial No. 4"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "late fee per month or part of a month for delay in submitting the No Objection Certificate, motor cycles (same in every state)",
+          "coversHi": "अनापत्ति प्रमाणपत्र जमा करने में देरी पर प्रति माह या माह के हिस्से के लिए विलंब शुल्क, मोटर साइकिल (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "Rs. 300 for delay of each month or part thereof in case of motor cycles."
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "late fee per month or part of a month for delay in submitting the No Objection Certificate, other vehicles (same in every state)",
+          "coversHi": "अनापत्ति प्रमाणपत्र जमा करने में देरी पर प्रति माह या माह के हिस्से के लिए विलंब शुल्क, अन्य वाहन (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "Rs. 500 for each month of delay or part thereof for other vehicles."
+        }
+      ]
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HP RERA portal - registration of real estate project",
+          "labelHi": "HP RERA पोर्टल - रियल एस्टेट परियोजना का पंजीकरण",
+          "url": "https://hprera.nic.in/",
+          "sourceUrl": "https://hprera.nic.in/",
+          "quote": "Registration Real Estate Project User Guides Help/Support/Training Manual Apply Online"
+        }
+      ],
+      "office": {
+        "text": "Real Estate Regulatory Authority, Himachal Pradesh, Dharamshala",
+        "textHi": "रियल एस्टेट विनियामक प्राधिकरण, हिमाचल प्रदेश, धर्मशाला",
+        "sourceUrl": "https://hprera.nic.in/",
+        "quote": "Real Estate Regulatory Authority, Himachal Pradesh, Opposite Hotel Kunal (HPTDC Hotel), Dharamshala – 176215"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Caste (SC/ST) Certificate",
+      "localNameHi": "जाति (SC/ST) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Caste (SC/ST) Certificate",
+          "labelHi": "HimSeva (Himachal Online Seva) - जाति (SC/ST) प्रमाणपत्र",
+          "url": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "Application for Caste (SC/ST) Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Himachal Pradesh",
+        "textHi": "राजस्व विभाग, हिमाचल प्रदेश",
+        "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+        "quote": "Modules under e-governance to Help the Citizens(MEGH): Revenue Department"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "government fee for the application, paid on the HimSeva portal",
+          "coversHi": "आवेदन के लिए सरकारी शुल्क, HimSeva पोर्टल पर भुगतान किया जाता है",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "Application Govt Fee 20.00"
+        },
+        {
+          "amount": 23.6,
+          "unit": "INR",
+          "covers": "processing fee charged on the HimSeva portal",
+          "coversHi": "HimSeva पोर्टल पर लिया जाने वाला प्रसंस्करण शुल्क",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "Processing Fee 23.60"
+        },
+        {
+          "amount": 25,
+          "unit": "INR",
+          "covers": "Lok Mitra Kendra user charge (the centre's own charge, only if you apply through a centre; not the government fee)",
+          "coversHi": "लोक मित्र केंद्र उपयोगकर्ता शुल्क (केंद्र का अपना शुल्क, केवल तभी जब आप केंद्र के माध्यम से आवेदन करें; सरकारी शुल्क नहीं)",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/services/designForm/InfoPages/Caste_SC_ST_Certificate.xhtml",
+          "quote": "LMK User Charges (if applicable) 25.00"
+        }
+      ]
+    },
+    "SEED_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Block-level Agriculture office (SMS/ADO), then Directorate of Agriculture, Shimla, under the Department of Agriculture Citizen's Charter",
+          "labelHi": "ब्लॉक स्तर का कृषि कार्यालय (SMS/ADO), फिर कृषि निदेशालय, शिमला, कृषि विभाग के नागरिक चार्टर के तहत",
+          "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+          "quote": "3. Seed Dealer 45 days SMS/ADO of the"
+        }
+      ],
+      "office": {
+        "text": "Additional Director / Joint Director of Agriculture, Directorate of Agriculture, Shimla (after the block SMS/ADO)",
+        "textHi": "अतिरिक्त निदेशक / संयुक्त निदेशक कृषि, कृषि निदेशालय, शिमला (ब्लॉक SMS/ADO के बाद)",
+        "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+        "quote": "Additional Director of Agriculture, Directorate of"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "fresh seed dealer licence",
+          "coversHi": "बीज विक्रेता का नया लाइसेंस",
+          "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+          "quote": "Fresh dealer 1. Form A (with 2 photographs) Rs. 1000/-"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "renewal of seed dealer licence before expiry date",
+          "coversHi": "समाप्ति तिथि से पहले बीज विक्रेता लाइसेंस का नवीनीकरण",
+          "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+          "quote": "Renewal 1. Form C (with 2 photographs) Rs. 500/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 45,
+        "basis": "Department of Agriculture Sevottam Citizen's Charter 2024-25 (standard for 'Seed Dealer License')",
+        "basisHi": "कृषि विभाग सेवोत्तम नागरिक चार्टर 2024-25 ('Seed Dealer License' के लिए मानक)",
+        "sourceUrl": "https://agriculture.hp.gov.in/wp-content/uploads/2025/07/Citizen-Charter-2024-25new2.pdf",
+        "quote": "3. Seed Dealer 45 days"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen's Identity Card",
+      "localNameHi": "वरिष्ठ नागरिक पहचान पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "HimSeva (Himachal Online Seva) - Sr. Citizen ID Card",
+          "labelHi": "HimSeva (Himachal Online Seva) - वरिष्ठ नागरिक पहचान पत्र",
+          "url": "https://himseva.hp.gov.in/",
+          "sourceUrl": "https://himseva.hp.gov.in/pages/staticSite/serviceList.xhtml",
+          "quote": "Sr. Citizen ID Card | Application for Sr. Citizen ID Card"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Welfare Officer, Tehsil Welfare Officer or Lokmitra Kendra",
+          "labelHi": "जिला कल्याण अधिकारी, तहसील कल्याण अधिकारी या लोकमित्र केंद्र",
+          "sourceUrl": "http://esomsa.hp.gov.in/sites/default/files/Sr%20Citizen%20Card%20Notifications.pdf",
+          "quote": "shall be made by the Senior Citizen to the concerned District Welfare Officer or Tehsil Welfare Officer or Lokmitra Kendras"
+        }
+      ],
+      "office": {
+        "text": "District Welfare Officer or Tehsil Welfare Officer (Social Justice and Empowerment Department)",
+        "textHi": "जिला कल्याण अधिकारी या तहसील कल्याण अधिकारी (सामाजिक न्याय एवं अधिकारिता विभाग)",
+        "sourceUrl": "http://esomsa.hp.gov.in/sites/default/files/Sr%20Citizen%20Card%20Notifications.pdf",
+        "quote": "The District Welfare Officer or Tehsil Welfare Officer will be the competent Authority to issue the identity cards"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour & Employment Department licensing and registration portal",
+          "labelHi": "श्रम एवं रोजगार विभाग का लाइसेंसिंग और पंजीकरण पोर्टल",
+          "url": "https://labour.hp.gov.in/",
+          "sourceUrl": "https://services.hp.gov.in/EN-IN/",
+          "quote": "Registration of Shops & Commercial Establishments"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Himachal Pradesh Public Service Guarantee Act timeline listed on the Single Window Clearance System 'Know Your Approvals' page (undated)",
+        "basisHi": "हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम की समय-सीमा, जो सिंगल विंडो क्लीयरेंस सिस्टम के 'Know Your Approvals' पृष्ठ पर सूचीबद्ध है (बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/backoffice/approvalist/knowyourapprovals/serviceQuestionOptionServiceAll",
+        "quote": "10 | Labour | Registration under H.P. Shops And Commercial Establishments Acts, 1969 | Click | 15 Days"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Registration of Societies under the H.P. Societies Registration Act, 2006",
+      "localNameHi": "H.P. सोसायटी पंजीकरण अधिनियम, 2006 के तहत सोसायटियों का पंजीकरण",
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar Cooperative Societies, Department of Cooperation (Registering Authority for societies)",
+        "textHi": "सहकारी सभाओं के रजिस्ट्रार, सहकारिता विभाग (सोसायटियों के लिए पंजीकरण प्राधिकारी)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/Cooperation/Checklist%20Procedure%20-Registration%20of%20Societies.pdf",
+        "quote": "bye laws approved from the Registrar"
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "Department of Cooperation checklist, working days, timeline stops while the applicant answers objections; also listed as 21 days on the Single Window page (undated)",
+        "basisHi": "सहकारिता विभाग की जाँच-सूची, कार्य दिवस, आवेदक के आपत्तियों का उत्तर देने के दौरान समय-सीमा रुक जाती है; सिंगल विंडो पृष्ठ पर भी 21 दिन सूचीबद्ध (बिना तारीख)",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/Cooperation/Checklist%20Procedure%20-Registration%20of%20Societies.pdf",
+        "quote": "department has proposed a timeline of 21 working days provided that all documents must be submitted."
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "e-Stamping at authorised Stock Holding Corporation of India centres",
+          "labelHi": "स्टॉक होल्डिंग कॉर्पोरेशन ऑफ इंडिया के अधिकृत केंद्रों पर ई-स्टांपिंग",
+          "sourceUrl": "https://ipindia.gov.in/storage/uploads/reference/Sh7MKT43rxdkeFbrLfkImFMmldq31KFyJmgCco4X.pdf",
+          "quote": "e-Stamping is used in the state for payment of stamp"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Labour Department licensing portal (shop registration cum trade licence), forwarded to the municipal body",
+          "labelHi": "श्रम विभाग का लाइसेंसिंग पोर्टल (दुकान पंजीकरण सह व्यापार लाइसेंस), नगरपालिका निकाय को भेजा जाता है",
+          "url": "https://labour.hp.gov.in/",
+          "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/udd/Checklist_Procedure%20-Trade_License.pdf",
+          "quote": "Applicant has to go http://labour.hp.gov.in/ & has to login"
+        }
+      ],
+      "office": {
+        "text": "Municipal Corporation (Commissioner), Municipal Council (Executive Officer) or Nagar Panchayat (Secretary), Urban Development Department",
+        "textHi": "नगर निगम (आयुक्त), नगर परिषद (कार्यकारी अधिकारी) या नगर पंचायत (सचिव), शहरी विकास विभाग",
+        "sourceUrl": "https://emerginghimachal.hp.gov.in/themes/backend/uploads/notification/udd/Checklist_Procedure%20-Trade_License.pdf",
+        "quote": "Further Application is forwarded to Commissioner to"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Fitness test at the jurisdictional RTO; the department publishes a monthly fitness and driving test schedule",
+          "labelHi": "अधिकार क्षेत्र वाले RTO में फिटनेस परीक्षण; विभाग मासिक फिटनेस और ड्राइविंग परीक्षण कार्यक्रम प्रकाशित करता है",
+          "sourceUrl": "https://himachal.nic.in/transport",
+          "quote": "01-Dec-2026 - Fitness and driving test schedule for December, 2026"
+        }
+      ],
+      "office": {
+        "text": "Department of Transport, Himachal Pradesh (Directorate of Transport, Shimla; fitness tests at RTO offices)",
+        "textHi": "परिवहन विभाग, हिमाचल प्रदेश (परिवहन निदेशालय, शिमला; फिटनेस परीक्षण RTO कार्यालयों में)",
+        "sourceUrl": "https://himachal.nic.in/transport",
+        "quote": "Directorate of Transport,Parivahan Bhawan, Shimla -171004"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness for a motor vehicle (same in every state)",
+          "coversHi": "मोटर वाहन के लिए फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "11 | Grant or renewal of certificate of fitness for motor vehicle | Two hundred rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the certificate of fitness expires (same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन के लिए विलंब शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "Additional fee of fifty rupees for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Department of Transport, Himachal Pradesh: hire-purchase termination page (links to the online application)",
+          "labelHi": "परिवहन विभाग, हिमाचल प्रदेश: हायर-परचेज़ समाप्ति पृष्ठ (ऑनलाइन आवेदन से जुड़ा)",
+          "url": "https://himachal.nic.in/transport/Content/MenuContent?qs=h%2Fyhm1mKjnAaYTf7O4ndRQ%3D%3D",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=h%2Fyhm1mKjnAaYTf7O4ndRQ%3D%3D",
+          "quote": "Click here to apply online"
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Licensing Authority: Regional Transport Office (RTO) or Registering & Licensing Authority (R&LA), Department of Transport",
+        "textHi": "अधिकार क्षेत्र वाला लाइसेंसिंग प्राधिकारी: क्षेत्रीय परिवहन कार्यालय (RTO) या पंजीयन एवं लाइसेंसिंग प्राधिकारी (R&LA), परिवहन विभाग",
+        "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+        "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registering & Licensing Authority / Regional Transport Office (jurisdictional)",
+          "labelHi": "पंजीयन एवं लाइसेंसिंग प्राधिकारी / क्षेत्रीय परिवहन कार्यालय (अधिकार क्षेत्र वाला)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+          "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+        }
+      ],
+      "office": {
+        "text": "Jurisdictional Licensing Authority: Regional Transport Office (RTO) or Registering & Licensing Authority (R&LA), Department of Transport",
+        "textHi": "अधिकार क्षेत्र वाला लाइसेंसिंग प्राधिकारी: क्षेत्रीय परिवहन कार्यालय (RTO) या पंजीयन एवं लाइसेंसिंग प्राधिकारी (R&LA), परिवहन विभाग",
+        "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=3fyhxH9mXj2ll0wqa6FSmg%3D%3D",
+        "quote": "Applications can be submitted to the jurisdictional Licensing Authority, such as the Regional Transport Office (RTO) or the Registering & Licensing Authority (R&LA)."
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "issue of certificate of registration and new registration mark, motor cycle (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न जारी करना, मोटर साइकिल (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "(b) Motor cycle | Rs. 300"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "same, three wheeler / quadricycle / light motor vehicle, non transport (same in every state)",
+          "coversHi": "वही, तिपहिया / चौपहिया (क्वाड्रीसाइकिल) / हल्का मोटर वाहन, गैर-परिवहन (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "i) Non transport | Rs. 600"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "same, three wheeler / quadricycle / light motor vehicle, transport (same in every state)",
+          "coversHi": "वही, तिपहिया / चौपहिया (क्वाड्रीसाइकिल) / हल्का मोटर वाहन, परिवहन (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "ii) Transport | Rs. 1,000"
+        },
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "same, heavy goods vehicle (same in every state)",
+          "coversHi": "वही, भारी माल वाहन (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "(f) Heavy goods vehicle | Rs. 1,500"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee when the certificate is a smart card type in Form 23A (same in every state)",
+          "coversHi": "फॉर्म 23A में प्रमाणपत्र स्मार्ट कार्ड प्रकार का होने पर अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://himachal.nic.in/transport/Content/MenuContent?qs=+WcLOPiE4QDCG1Tkp6to4Q%3D%3D",
+          "quote": "Additional fee of two hundred rupees shall be levied if the certificate of registration is a smart card type issued or renewed in Form 23A."
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jal Shakti Vibhag - Apply Online (Water Connection)",
+          "labelHi": "जल शक्ति विभाग - ऑनलाइन आवेदन (पानी का कनेक्शन)",
+          "url": "https://iph.hp.gov.in/",
+          "sourceUrl": "https://iph.hp.gov.in/",
+          "quote": "Apply Online(Water Connection)"
+        }
+      ],
+      "office": {
+        "text": "Jal Shakti Vibhag (Irrigation and Public Health), Himachal Pradesh",
+        "textHi": "जल शक्ति विभाग (सिंचाई एवं जन स्वास्थ्य), हिमाचल प्रदेश",
+        "sourceUrl": "https://iph.hp.gov.in/",
+        "quote": "Welcome to Jal Shakti Vibhag"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "new domestic or government water connection, rural water supply",
+          "coversHi": "नया घरेलू या सरकारी पानी का कनेक्शन, ग्रामीण जल आपूर्ति",
+          "sourceUrl": "https://iph.hp.gov.in/",
+          "quote": "Domestic/Govt. Water Connection | New Water Connection Rural Water Supply | Rs.200"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "new domestic or government water connection, urban water supply",
+          "coversHi": "नया घरेलू या सरकारी पानी का कनेक्शन, शहरी जल आपूर्ति",
+          "sourceUrl": "https://iph.hp.gov.in/",
+          "quote": "Domestic/Govt. Water Connection | New Water Connection Urban Water Supply | Rs.1000"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "new commercial water connection, rural water supply",
+          "coversHi": "नया व्यावसायिक पानी का कनेक्शन, ग्रामीण जल आपूर्ति",
+          "sourceUrl": "https://iph.hp.gov.in/",
+          "quote": "Commercial Water Connection | New Water Connection Rural Water Supply | Rs.500"
+        },
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "new commercial water connection, urban water supply",
+          "coversHi": "नया व्यावसायिक पानी का कनेक्शन, शहरी जल आपूर्ति",
+          "sourceUrl": "https://iph.hp.gov.in/",
+          "quote": "Commercial Water Connection | New Water Connection Urban Water Supply | Rs.1500"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Jal Shakti Vibhag citizen dashboard: time limit prescribed under the HP Public Service Guarantee Act (domestic and commercial connections; also shown as 30 days for industrial commercial)",
+        "basisHi": "जल शक्ति विभाग नागरिक डैशबोर्ड: हिमाचल प्रदेश लोक सेवा गारंटी अधिनियम के तहत निर्धारित समय-सीमा (घरेलू और व्यावसायिक कनेक्शन; औद्योगिक व्यावसायिक के लिए 30 दिन भी दिखाया गया है)",
+        "sourceUrl": "https://iph.hp.gov.in/",
+        "quote": "Time Limit prescribed as per the HP Public Service Guarantee Act-30 days"
+      }
+    }
+  }
+}
