@@ -1,0 +1,639 @@
+{
+  "stateCode": "SK",
+  "name": {
+    "en": "Sikkim",
+    "hi": "सिक्किम"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Arms Section, Police Headquarters, Gangtok",
+          "labelHi": "शस्त्र अनुभाग, पुलिस मुख्यालय, गंगटोक",
+          "sourceUrl": "https://police.sikkim.gov.in/rti/rtidoc-SvSHVxwuU9N0hl8F4HFnrq30cjEIAdaQnhjL9tdq.pdf",
+          "quote": "Persons wishing to obtain an Arms License may apply to the Arms Section, Police Headquarters Gangtok."
+        }
+      ],
+      "office": {
+        "text": "Arms Section, Police Headquarters, Gangtok (the Director General of Police is the licensing authority)",
+        "textHi": "शस्त्र अनुभाग, पुलिस मुख्यालय, गंगटोक (पुलिस महानिदेशक लाइसेंस देने वाला प्राधिकारी है)",
+        "sourceUrl": "https://police.sikkim.gov.in/visitor/citizencharter",
+        "quote": "The Director General of Police is the Licensing Authority for Arms in the State."
+      }
+    },
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Excise Department, Government of Sikkim, Gangtok",
+        "textHi": "आबकारी विभाग, सिक्किम सरकार, गंगटोक",
+        "sourceUrl": "https://excise.sikkim.gov.in/",
+        "quote": "The Excise Department, under the Government of Sikkim enforces regulations and administers the Sikkim Excise Act, 1992."
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Scheduled Tribe / Scheduled Caste / OBC-MBC certificate",
+      "localNameHi": "अनुसूचित जनजाति / अनुसूचित जाति / OBC-MBC प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim GO portal (sso.sikkim.gov.in): sign in and choose this certificate under District Administrative Centre",
+          "labelHi": "Sikkim GO पोर्टल (sso.sikkim.gov.in): साइन इन करें और जिला प्रशासनिक केंद्र के अंतर्गत यह प्रमाणपत्र चुनें",
+          "url": "https://sso.sikkim.gov.in/",
+          "sourceUrl": "https://sso.sikkim.gov.in/",
+          "quote": "District Administrative Centre - Scheduled Tribe Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim eServices portal (this certificate is in its list of services)",
+          "labelHi": "Sikkim eServices पोर्टल (यह प्रमाणपत्र इसकी सेवाओं की सूची में है)",
+          "url": "https://eservices.sikkim.gov.in/",
+          "sourceUrl": "https://eservices.sikkim.gov.in/",
+          "quote": "Issue of ST Certificate Issue of SC Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administrative Centre / Office of the Sub-Divisional Magistrate, Land Revenue & Disaster Management Department",
+        "textHi": "जिला प्रशासनिक केंद्र / उप-विभागीय मजिस्ट्रेट का कार्यालय, भूमि राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://eservices.sikkim.gov.in/resources/homePage/11/pdf/SCCertificate.pdf",
+        "quote": "LAND REVENUE DISASTER MANAGEMENT DEPARTMENT [DISTRICT ADMINISTRATIVE CENTRE]"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Cooperation Department, Government of Sikkim",
+          "labelHi": "सहकारिता विभाग, सिक्किम सरकार",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dcooperation-department%2Fhistory",
+          "quote": "Sikkim Cooperative Societies Act 1978 followed by enforcement of Sikkim Cooperative Societies Rules of 1981"
+        }
+      ],
+      "office": {
+        "text": "Cooperation Department, Government of Sikkim (under the Sikkim Cooperative Societies Act, 1978 and Rules, 1981)",
+        "textHi": "सहकारिता विभाग, सिक्किम सरकार (सिक्किम सहकारी समिति अधिनियम, 1978 और नियम, 1981 के तहत)",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dcooperation-department%2Fhistory",
+        "quote": "Sikkim Cooperative Societies Act 1978 followed by enforcement of Sikkim Cooperative Societies Rules of 1981"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Certificate of Identification (COI)",
+      "localNameHi": "पहचान प्रमाणपत्र (COI)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Application to the District Collector (form on the Land Revenue department site)",
+          "labelHi": "जिला कलेक्टर को आवेदन (भूमि राजस्व विभाग की साइट पर फ़ॉर्म)",
+          "sourceUrl": "http://sikkimlrdm.gov.in/lrd/CitizensCharter.html",
+          "quote": "Certificate of Identification is issued to the citizens of the state as a proof of being domicile of the state."
+        }
+      ],
+      "office": {
+        "text": "District Collector of your district (the COI mainly covers Sikkim Subject families; other residents may need a Residential Certificate)",
+        "textHi": "आपके जिले के जिला कलेक्टर (COI मुख्यतः सिक्किम सब्जेक्ट परिवारों के लिए है; अन्य निवासियों को आवासीय प्रमाणपत्र की ज़रूरत पड़ सकती है)",
+        "sourceUrl": "http://sikkimlrdm.gov.in/Downloads/FormsPDF/form%201/COI.pdf",
+        "quote": "The District Collector"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Regional Transport Office (RTO) where the applicant lives or carries on business",
+          "labelHi": "आवेदक जहाँ रहता है या कारोबार करता है, वहाँ का क्षेत्रीय परिवहन कार्यालय (RTO कार्यालय)",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fvehicle-registration-and-license",
+          "quote": "The application must be made to the RTO in whose jurisdiction the applicant normally resides or carries on business."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Division, Transport Department, Government of Sikkim, through its four Regional Transport Offices (RTOs)",
+        "textHi": "मोटर वाहन प्रभाग, परिवहन विभाग, सिक्किम सरकार, अपने चार क्षेत्रीय परिवहन कार्यालयों (RTO) के माध्यम से",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fdriving-license",
+        "quote": "In the State of Sikkim driving licenses are being issued by the Motor Vehicles Department through its four Regional Transport Offices."
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Any Regional Transport Office (RTO) in India",
+          "labelHi": "भारत में कोई भी क्षेत्रीय परिवहन कार्यालय (RTO कार्यालय)",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fvehicle-registration-and-license",
+          "quote": "The license can be renewed through any RTO in the country irrespective of the place of its issue."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Division, Transport Department, Government of Sikkim, through its four Regional Transport Offices (RTOs)",
+        "textHi": "मोटर वाहन प्रभाग, परिवहन विभाग, सिक्किम सरकार, अपने चार क्षेत्रीय परिवहन कार्यालयों (RTO) के माध्यम से",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fdriving-license",
+        "quote": "In the State of Sikkim driving licenses are being issued by the Motor Vehicles Department through its four Regional Transport Offices."
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Health & Family Welfare Department, Government of Sikkim (Drugs licence, retail/wholesale)",
+        "textHi": "स्वास्थ्य एवं परिवार कल्याण विभाग, सिक्किम सरकार (औषधि लाइसेंस, खुदरा/थोक)",
+        "sourceUrl": "https://industries.sikkim.gov.in/visitors/schemedetails/30",
+        "quote": "13.Health & Family Welfare Department1. Grant Of Drugs License(Retail/Wholesale)"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Electrical Inspectorate, Power Department (Form EIS-C, Class A/B contractor licence)",
+          "labelHi": "विद्युत निरीक्षणालय, विद्युत विभाग (Form EIS-C, श्रेणी A/B ठेकेदार लाइसेंस)",
+          "sourceUrl": "https://power.sikkim.gov.in/visitor/implinkdown/23",
+          "quote": "Application for Grant /Renewal of Licence to Electrical Contractors for Class A/B – FORM EIS C"
+        }
+      ],
+      "office": {
+        "text": "Electrical Inspectorate, Power Department, Government of Sikkim",
+        "textHi": "विद्युत निरीक्षणालय, विद्युत विभाग, सिक्किम सरकार",
+        "sourceUrl": "https://power.sikkim.gov.in/visitor/implinkdown/23",
+        "quote": "Sikkim Electrical Inspectorate Rules 2018 (ELECTRICAL INSPECTORATE)"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim Power Department page on new connections (it links to the online Self Service Portal)",
+          "labelHi": "नए कनेक्शन पर Sikkim विद्युत विभाग का पेज (इसमें ऑनलाइन Self Service Portal का लिंक है)",
+          "url": "https://power.sikkim.gov.in/visitor/consumercor/7",
+          "sourceUrl": "https://power.sikkim.gov.in/visitor/consumercor/7",
+          "quote": "Consumers can apply online at Self Service Portal (powersikkim.in)"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Assistant Engineer of the area",
+          "labelHi": "क्षेत्र के सहायक अभियंता",
+          "sourceUrl": "https://power.sikkim.gov.in/visitor/consumercor/7",
+          "quote": "apply offline by physically submitting their connection application to Assistant Engineer(Area Name)"
+        }
+      ],
+      "office": {
+        "text": "Assistant Engineer (area), Power Department",
+        "textHi": "सहायक अभियंता (क्षेत्र), विद्युत विभाग",
+        "sourceUrl": "https://power.sikkim.gov.in/visitor/consumercor/7",
+        "quote": "apply offline by physically submitting their connection application to Assistant Engineer(Area Name)"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Employment Card",
+      "localNameHi": "रोज़गार कार्ड",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim Employment Card portal: register, then apply for the Employment Card",
+          "labelHi": "Sikkim Employment Card पोर्टल: पंजीकरण करें, फिर रोज़गार कार्ड के लिए आवेदन करें",
+          "url": "https://ec.sikkim.gov.in/",
+          "sourceUrl": "https://ec.sikkim.gov.in/",
+          "quote": "Register now to apply for Employment Card."
+        }
+      ],
+      "office": {
+        "text": "District Administrative Centre",
+        "textHi": "जिला प्रशासनिक केंद्र",
+        "sourceUrl": "https://sso.sikkim.gov.in/",
+        "quote": "District Administrative Centre- Employment Card"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non-Encumbrance Certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Revenue Section, District Collectorate (District Administrative Centre)",
+          "labelHi": "राजस्व अनुभाग, जिला कलेक्टरेट (जिला प्रशासनिक केंद्र)",
+          "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/revenue-section/",
+          "quote": "The section also issues Certificates like Non-encumbrance Certificate, Property Certificate and Search Certificate."
+        }
+      ],
+      "office": {
+        "text": "Revenue Officer, Land Revenue Section at the District Collectorate",
+        "textHi": "राजस्व अधिकारी, जिला कलेक्टरेट में भूमि राजस्व अनुभाग",
+        "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/revenue-section/",
+        "quote": "The section also issues Certificates like Non-encumbrance Certificate, Property Certificate and Search Certificate."
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim Fire NOC portal (sign in with a Sikkim GO account)",
+          "labelHi": "Sikkim Fire NOC पोर्टल (Sikkim GO खाते से साइन इन करें)",
+          "url": "https://firenoc.sikkim.gov.in/",
+          "sourceUrl": "https://firenoc.sikkim.gov.in/",
+          "quote": "Register in Sikkim SSO"
+        }
+      ],
+      "office": {
+        "text": "Sikkim Fire & Emergency Services (Home Department)",
+        "textHi": "सिक्किम अग्निशमन एवं आपातकालीन सेवाएँ (गृह विभाग)",
+        "sourceUrl": "https://industries.sikkim.gov.in/visitors/schemedetails/30",
+        "quote": "Sikkim Fire & Emergency ServicesRequest for issuance of No Objection CertificateShri V.K. Gurung, Additional CFO"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "localNameHi": "आय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim GO portal (sso.sikkim.gov.in): sign in and choose this certificate under District Administrative Centre",
+          "labelHi": "Sikkim GO पोर्टल (sso.sikkim.gov.in): साइन इन करें और जिला प्रशासनिक केंद्र के अंतर्गत यह प्रमाणपत्र चुनें",
+          "url": "https://sso.sikkim.gov.in/",
+          "sourceUrl": "https://sso.sikkim.gov.in/",
+          "quote": "District Administrative Centre - Income Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim eServices portal (this certificate is in its list of services)",
+          "labelHi": "Sikkim eServices पोर्टल (यह प्रमाणपत्र इसकी सेवाओं की सूची में है)",
+          "url": "https://eservices.sikkim.gov.in/",
+          "sourceUrl": "https://eservices.sikkim.gov.in/",
+          "quote": "Issuance of Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administrative Centre / Office of the Sub-Divisional Magistrate, Land Revenue & Disaster Management Department",
+        "textHi": "जिला प्रशासनिक केंद्र / उप-विभागीय मजिस्ट्रेट का कार्यालय, भूमि राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://eservices.sikkim.gov.in/resources/homePage/11/pdf/IncomeCertificate.pdf",
+        "quote": "LAND REVENUE DISASTER MANAGEMENT DEPARTMENT [DISTRICT ADMINISTRATIVE CENTRE]"
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Change in Land Use / Pattern",
+      "localNameHi": "भूमि उपयोग / स्वरूप में बदलाव",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Written application to the Sub-Divisional Magistrate or Revenue Officer of your area",
+          "labelHi": "आपके क्षेत्र के उप-विभागीय मजिस्ट्रेट या राजस्व अधिकारी को लिखित आवेदन",
+          "sourceUrl": "http://sikkimlrdm.gov.in/lrd/CitizensCharter.html",
+          "quote": "Submit application to the SDM/ Revenue Officer stating the requirement of change in Land Use/Pattern."
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Magistrate or Revenue Officer of your area (a revenue surveyor then checks the land)",
+        "textHi": "आपके क्षेत्र के उप-विभागीय मजिस्ट्रेट या राजस्व अधिकारी (फिर राजस्व सर्वेक्षक ज़मीन की जाँच करता है)",
+        "sourceUrl": "http://sikkimlrdm.gov.in/lrd/CitizensCharter.html",
+        "quote": "Submit application to the SDM/ Revenue Officer stating the requirement of change in Land Use/Pattern."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Written application to the Sub-Registrar (the Sub-Divisional Magistrate) at the District Collectorate. Land may be sold among Sikkim Subject or COI holders, and to Residential Certificate holders only with government approval.",
+          "labelHi": "जिला कलेक्टरेट में उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट) को लिखित आवेदन। ज़मीन सिक्किम सब्जेक्ट या COI धारकों के बीच बेची जा सकती है, और आवासीय प्रमाणपत्र धारकों को केवल सरकारी मंज़ूरी से।",
+          "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/registration-section/",
+          "quote": "A written application has to be submitted to the SDM (Sub-Registrar) with a request for registration"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (the Sub-Divisional Magistrate); in special cases the District Collector as Registrar",
+        "textHi": "उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट); विशेष मामलों में रजिस्ट्रार के रूप में जिला कलेक्टर",
+        "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/registration-section/",
+        "quote": "The various registrations carried out by the Office of the Registrar and Sub-Registrar are as follows:"
+      },
+      "fees": [
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "stamp duty, on the sale value or the notified block rate, whichever is higher (a registration fee of 4% to 8% is charged as well)",
+          "coversHi": "स्टांप शुल्क, बिक्री मूल्य या अधिसूचित ब्लॉक दर, जो भी अधिक हो, पर (4% से 8% पंजीकरण शुल्क भी लगता है)",
+          "sourceUrl": "http://sikkimlrdm.gov.in/lrd/CitizensCharter.html",
+          "quote": "and 1% stamp duty on the consideration value of land/property or notified blockrate which ever is higher"
+        }
+      ]
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "State Pollution Control Board Sikkim: consent page with the link to apply online",
+          "labelHi": "राज्य प्रदूषण नियंत्रण बोर्ड सिक्किम: सहमति पेज, जिसमें ऑनलाइन आवेदन का लिंक है",
+          "url": "https://spcb.sikkim.gov.in/Consent.html",
+          "sourceUrl": "https://spcb.sikkim.gov.in/Consent.html",
+          "quote": "OCCMS - Apply for Consent Online"
+        }
+      ],
+      "office": {
+        "text": "State Pollution Control Board Sikkim, Forest Secretariat, C Block, Deorali, Gangtok",
+        "textHi": "राज्य प्रदूषण नियंत्रण बोर्ड सिक्किम, वन सचिवालय, सी ब्लॉक, देवराली, गंगटोक",
+        "sourceUrl": "https://spcb.sikkim.gov.in/Consent.html",
+        "quote": "State Pollution Control Board Sikkim, Forest Secretariat, C Block, Deorali, Gangtok - 737102, East Sikkim, India"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC/MBC Certificate",
+      "localNameHi": "OBC/MBC प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim GO portal (sso.sikkim.gov.in): sign in and choose this certificate under District Administrative Centre",
+          "labelHi": "Sikkim GO पोर्टल (sso.sikkim.gov.in): साइन इन करें और जिला प्रशासनिक केंद्र के अंतर्गत यह प्रमाणपत्र चुनें",
+          "url": "https://sso.sikkim.gov.in/",
+          "sourceUrl": "https://sso.sikkim.gov.in/",
+          "quote": "District Administrative Centre - OBC Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim eServices portal (this certificate is in its list of services)",
+          "labelHi": "Sikkim eServices पोर्टल (यह प्रमाणपत्र इसकी सेवाओं की सूची में है)",
+          "url": "https://eservices.sikkim.gov.in/",
+          "sourceUrl": "https://eservices.sikkim.gov.in/",
+          "quote": "Issuance of OBC Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administrative Centre / Office of the Sub-Divisional Magistrate, Land Revenue & Disaster Management Department",
+        "textHi": "जिला प्रशासनिक केंद्र / उप-विभागीय मजिस्ट्रेट का कार्यालय, भूमि राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://eservices.sikkim.gov.in/resources/homePage/11/pdf/OBCCertificate.pdf",
+        "quote": "LAND REVENUE DISASTER MANAGEMENT DEPARTMENT [DISTRICT ADMINISTRATIVE CENTRE]"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar (Sub-Divisional Magistrate) at the District Collectorate",
+          "labelHi": "जिला कलेक्टरेट में उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट)",
+          "sourceUrl": "https://gangtokdistrict.nic.in/registration/",
+          "quote": "The above mentioned procedure would be applicable for registration of Power of Attorney, Partition Deed and Partnership Agreements also."
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Sub-Divisional Magistrate), with the District Collector's approval",
+        "textHi": "उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट), जिला कलेक्टर की मंज़ूरी से",
+        "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/registration-section/",
+        "quote": "the power of attorney deed is registered by the Sub-Registrar (S.D.M.)."
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "localName": "Profession Tax (Sikkim Tax on Professions, Trades, Callings and Employment Act, 2006)",
+      "localNameHi": "व्यवसाय कर (सिक्किम व्यवसाय, व्यापार, पेशा और रोज़गार कर अधिनियम, 2006)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Section Office (Profession Tax), Old Secretariat, Gangtok",
+          "labelHi": "अनुभाग कार्यालय (व्यवसाय कर), पुराना सचिवालय, गंगटोक",
+          "sourceUrl": "http://www.sikkimtax.gov.in/about-us/what-do-we-do/",
+          "quote": "Section Office, Old Secretariat, Gangtok headed by the Deputy Commissioner of Profession Tax."
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner of Profession Tax, Commercial Taxes Division (Finance, Revenue and Expenditure Department), Gangtok",
+        "textHi": "उपायुक्त, व्यवसाय कर, वाणिज्यिक कर प्रभाग (वित्त, राजस्व एवं व्यय विभाग), गंगटोक",
+        "sourceUrl": "http://www.sikkimtax.gov.in/about-us/what-do-we-do/",
+        "quote": "Section Office, Old Secretariat, Gangtok headed by the Deputy Commissioner of Profession Tax."
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Revenue Section, District Collectorate / Revenue Officer",
+          "labelHi": "राजस्व अनुभाग, जिला कलेक्टरेट / राजस्व अधिकारी",
+          "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/revenue-section/",
+          "quote": "The Land Revenue Section at the District Collectorate deals with Mutation and Acquisition of land and Land Bank Scheme"
+        }
+      ],
+      "office": {
+        "text": "Revenue Officer / Deputy Director (Land Revenue), District Collectorate",
+        "textHi": "राजस्व अधिकारी / उप निदेशक (भूमि राजस्व), जिला कलेक्टरेट",
+        "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/revenue-section/",
+        "quote": "The Land Revenue Section at the District Collectorate deals with Mutation and Acquisition of land and Land Bank Scheme"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Smoke testing units run by the Transport Department (Gangtok and Jorethang)",
+          "labelHi": "परिवहन विभाग की धुआँ जाँच इकाइयाँ (गंगटोक और जोरथांग)",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fpollution-controls",
+          "quote": "Two smoke Testing Units. One in Gangtok and one in Jorethang have already been operationalized"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Division, Transport Department, Government of Sikkim, through its four Regional Transport Offices (RTOs)",
+        "textHi": "मोटर वाहन प्रभाग, परिवहन विभाग, सिक्किम सरकार, अपने चार क्षेत्रीय परिवहन कार्यालयों (RTO) के माध्यम से",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fpollution-controls",
+        "quote": "Two smoke Testing Units. One in Gangtok and one in Jorethang have already been operationalized"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "RTO / registering authority",
+          "labelHi": "RTO कार्यालय / पंजीकरण प्राधिकारी",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fvehicle-registration-and-license",
+          "quote": "The new owner (transferor) must inform his RTO/R.A within 30 days and send the certificate of registration for the endorsement of ownership his name."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Division, Transport Department, Government of Sikkim, through its four Regional Transport Offices (RTOs)",
+        "textHi": "मोटर वाहन प्रभाग, परिवहन विभाग, सिक्किम सरकार, अपने चार क्षेत्रीय परिवहन कार्यालयों (RTO) के माध्यम से",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fmotor-vehicle-division",
+        "quote": "i. Registration of motor vehicles."
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Tribe / Scheduled Caste Certificate (also Primitive Tribe Certificate)",
+      "localNameHi": "अनुसूचित जनजाति / अनुसूचित जाति प्रमाणपत्र (आदिम जनजाति प्रमाणपत्र भी)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim GO portal (sso.sikkim.gov.in): sign in and choose Scheduled Tribe Certificate under District Administrative Centre",
+          "labelHi": "Sikkim GO पोर्टल (sso.sikkim.gov.in): साइन इन करें और जिला प्रशासनिक केंद्र के अंतर्गत अनुसूचित जनजाति प्रमाणपत्र चुनें",
+          "url": "https://sso.sikkim.gov.in/",
+          "sourceUrl": "https://sso.sikkim.gov.in/",
+          "quote": "District Administrative Centre - Scheduled Tribe Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim GO portal (sso.sikkim.gov.in): sign in and choose Scheduled Caste Certificate under District Administrative Centre",
+          "labelHi": "Sikkim GO पोर्टल (sso.sikkim.gov.in): साइन इन करें और जिला प्रशासनिक केंद्र के अंतर्गत अनुसूचित जाति प्रमाणपत्र चुनें",
+          "url": "https://sso.sikkim.gov.in/",
+          "sourceUrl": "https://sso.sikkim.gov.in/",
+          "quote": "District Administrative Centre - Scheduled Caste Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim eServices portal (this certificate is in its list of services)",
+          "labelHi": "Sikkim eServices पोर्टल (यह प्रमाणपत्र इसकी सेवाओं की सूची में है)",
+          "url": "https://eservices.sikkim.gov.in/",
+          "sourceUrl": "https://eservices.sikkim.gov.in/",
+          "quote": "Issue of ST Certificate Issue of SC Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administrative Centre / Office of the Sub-Divisional Magistrate, Land Revenue & Disaster Management Department",
+        "textHi": "जिला प्रशासनिक केंद्र / उप-विभागीय मजिस्ट्रेट का कार्यालय, भूमि राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://eservices.sikkim.gov.in/resources/homePage/11/pdf/SCCertificate.pdf",
+        "quote": "LAND REVENUE DISASTER MANAGEMENT DEPARTMENT [DISTRICT ADMINISTRATIVE CENTRE]"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate",
+      "localNameHi": "वरिष्ठ नागरिक प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim eServices portal (this certificate is in its list of services)",
+          "labelHi": "Sikkim eServices पोर्टल (यह प्रमाणपत्र इसकी सेवाओं की सूची में है)",
+          "url": "https://eservices.sikkim.gov.in/",
+          "sourceUrl": "https://eservices.sikkim.gov.in/",
+          "quote": "Issuance of Senior Citizen Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administrative Centre / Office of the Sub-Divisional Magistrate, Land Revenue & Disaster Management Department",
+        "textHi": "जिला प्रशासनिक केंद्र / उप-विभागीय मजिस्ट्रेट का कार्यालय, भूमि राजस्व एवं आपदा प्रबंधन विभाग",
+        "sourceUrl": "https://eservices.sikkim.gov.in/resources/homePage/11/pdf/SeniorCitizenCertificate.pdf",
+        "quote": "LAND REVENUE DISASTER MANAGEMENT DEPARTMENT [DISTRICT ADMINISTRATIVE CENTRE]"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sikkim Labour Department e-services page (it links to the online shop registration website)",
+          "labelHi": "सिक्किम श्रम विभाग का ई-सेवा पेज (इसमें ऑनलाइन दुकान पंजीकरण वेबसाइट का लिंक है)",
+          "url": "https://labour.sikkim.gov.in/ContentFor?id=25&ContentFor=ContentForParentMenu&menuid=16",
+          "sourceUrl": "https://labour.sikkim.gov.in/ContentFor?id=25&ContentFor=ContentForParentMenu&menuid=16",
+          "quote": "Online Application for Shop Registration and Renewal https://sikkimlabourshopregren.in"
+        }
+      ],
+      "office": {
+        "text": "Labour Department, Government of Sikkim (registration under the Sikkim Shops and Commercial Establishment Act, 1983)",
+        "textHi": "श्रम विभाग, सिक्किम सरकार (सिक्किम दुकान एवं वाणिज्यिक प्रतिष्ठान अधिनियम, 1983 के तहत पंजीकरण)",
+        "sourceUrl": "https://industries.sikkim.gov.in/visitors/schemedetails/30",
+        "quote": "1.Labour Department1. Registration under Sikkim Shops and Commercial Establishment Act, 1983"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar (Sub-Divisional Magistrate), paid at the time of registration",
+        "textHi": "उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट), पंजीकरण के समय भुगतान",
+        "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/registration-section/",
+        "quote": "The various registrations carried out by the Office of the Registrar and Sub-Registrar are as follows:"
+      },
+      "fees": [
+        {
+          "amount": 1,
+          "unit": "percent",
+          "covers": "stamp duty on the sale of land or property, on the sale value or the notified block rate, whichever is higher",
+          "coversHi": "ज़मीन या संपत्ति की बिक्री पर स्टांप शुल्क, बिक्री मूल्य या अधिसूचित ब्लॉक दर, जो भी अधिक हो, पर",
+          "sourceUrl": "http://sikkimlrdm.gov.in/lrd/CitizensCharter.html",
+          "quote": "and 1% stamp duty on the consideration value of land/property or notified blockrate which ever is higher"
+        }
+      ]
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Gangtok",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Gangtok district page on the e-Trade Licence (it links to the Gangtok Municipal Corporation trade licence website)",
+          "labelHi": "ई-ट्रेड लाइसेंस पर गंगटोक जिले का पेज (इसमें गंगटोक नगर निगम की ट्रेड लाइसेंस वेबसाइट का लिंक है)",
+          "url": "https://gangtokdistrict.nic.in/service/e-trade-licence/",
+          "sourceUrl": "https://gangtokdistrict.nic.in/service/e-trade-licence/",
+          "quote": "Visit : http://gmctradelicence.in/"
+        }
+      ],
+      "office": {
+        "text": "Gangtok Municipal Corporation, Bazaar Officer (e-trade licence)",
+        "textHi": "गंगटोक नगर निगम, बाज़ार अधिकारी (ई-ट्रेड लाइसेंस)",
+        "sourceUrl": "https://industries.sikkim.gov.in/visitors/schemedetails/30",
+        "quote": "8.Gangtok Municipal CorporationOnline e-trade LicenseShri Atish Rai, Bazaar officer"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "RTO (Motor Vehicles Division)",
+          "labelHi": "RTO कार्यालय (मोटर वाहन प्रभाग)",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fmotor-vehicle-division",
+          "quote": "iv. Issue of fitness certificate."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Division, Transport Department, Government of Sikkim, through its four Regional Transport Offices (RTOs)",
+        "textHi": "मोटर वाहन प्रभाग, परिवहन विभाग, सिक्किम सरकार, अपने चार क्षेत्रीय परिवहन कार्यालयों (RTO) के माध्यम से",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fmotor-vehicle-division",
+        "quote": "iv. Issue of fitness certificate."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registering authority / RTO where the owner lives or keeps the vehicle",
+          "labelHi": "पंजीकरण प्राधिकारी / RTO कार्यालय, जहाँ मालिक रहता है या वाहन रखता है",
+          "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fvehicle-registration-and-license",
+          "quote": "Every motor vehicle must be duly registered with the registering Authority in whose jurisdiction the owner of the vehicle normally resides"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicles Division, Transport Department, Government of Sikkim, through its four Regional Transport Offices (RTOs)",
+        "textHi": "मोटर वाहन प्रभाग, परिवहन विभाग, सिक्किम सरकार, अपने चार क्षेत्रीय परिवहन कार्यालयों (RTO) के माध्यम से",
+        "sourceUrl": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtransport-department%2Fmotor-vehicle-division",
+        "quote": "i. Registration of motor vehicles."
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Registrar (Sub-Divisional Magistrate) at the District Collectorate",
+          "labelHi": "जिला कलेक्टरेट में उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट)",
+          "sourceUrl": "https://gangtokdistrict.nic.in/registration/",
+          "quote": "The RC shall be the first point of contact for registration of Wills"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar (Sub-Divisional Magistrate), District Collectorate",
+        "textHi": "उप-रजिस्ट्रार (उप-विभागीय मजिस्ट्रेट), जिला कलेक्टरेट",
+        "sourceUrl": "https://namchi.nic.in/administrative-setup/collectorate/registration-section/",
+        "quote": "the will deed is registered by the Sub-Registrar (S.D.M.)."
+      }
+    }
+  }
+}

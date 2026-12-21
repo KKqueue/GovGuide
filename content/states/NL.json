@@ -1,0 +1,424 @@
+{
+  "stateCode": "NL",
+  "name": {
+    "en": "Nagaland",
+    "hi": "नागालैंड"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Civil Registration System portal (dc.crsorgi.gov.in): sign up and apply online",
+          "labelHi": "सिविल पंजीकरण प्रणाली पोर्टल (dc.crsorgi.gov.in): साइन अप करें और ऑनलाइन आवेदन करें",
+          "url": "https://dc.crsorgi.gov.in/",
+          "sourceUrl": "https://ipr.nagaland.gov.in/PRESS-CONFERENCE-ON-REGISTRATION-OF-BIRTHS-&-DEATHS-(AMENDMENT)-RULES-HELD",
+          "quote": "general public can sign up and apply for Birth or Death certificates within 21 days of occurrence of the event through the website dc.crsorgi.gov.in"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Births & Deaths / District Registrar",
+          "labelHi": "जन्म-मृत्यु रजिस्ट्रार / जिला रजिस्ट्रार",
+          "sourceUrl": "https://ipr.nagaland.gov.in/PRESS-CONFERENCE-ON-REGISTRATION-OF-BIRTHS-&-DEATHS-(AMENDMENT)-RULES-HELD",
+          "quote": "Registration Unit has been set up in the Directorate of Economics & Statistics"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births & Deaths; District Economics & Statistics Officer's office in each district (Directorate of Economics & Statistics, Kohima)",
+        "textHi": "जन्म-मृत्यु रजिस्ट्रार; प्रत्येक जिले में जिला अर्थ एवं सांख्यिकी अधिकारी का कार्यालय (अर्थ एवं सांख्यिकी निदेशालय, कोहिमा)",
+        "sourceUrl": "https://ipr.nagaland.gov.in/PRESS-CONFERENCE-ON-REGISTRATION-OF-BIRTHS-&-DEATHS-(AMENDMENT)-RULES-HELD",
+        "quote": "Registration Unit has been set up in the Directorate of Economics & Statistics"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Commissioner (Factories and Boilers), Labour Department, Kohima",
+        "textHi": "उपायुक्त (कारखाने और बॉयलर), श्रम विभाग, कोहिमा",
+        "sourceUrl": "https://ipr.nagaland.gov.in/nagaland-proposed-mandatory-online-registration-renewal-under-labour-related-services",
+        "quote": "Deputy Commissioner (Factories and Boilers), Labour Department, Kohima"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Kohima",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Kohima Municipal Council: construction permit",
+          "labelHi": "कोहिमा नगर परिषद: निर्माण अनुमति",
+          "sourceUrl": "https://kmc.nagaland.gov.in/index.php/public-information/",
+          "quote": "Information for obtaining Construction Permit under KMC jurisdiction"
+        }
+      ],
+      "office": {
+        "text": "Kohima Municipal Council, Old Assembly Secretariat, Kohima",
+        "textHi": "कोहिमा नगर परिषद, पुराना विधानसभा सचिवालय, कोहिमा",
+        "sourceUrl": "https://kmc.nagaland.gov.in/",
+        "quote": "KOHIMA MUNICIPAL COUNCIL OLD ASSEMBLY SECRETARIAT KOHIMA, NAGALAND"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Co-operative Societies, Kohima",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार, कोहिमा",
+          "sourceUrl": "https://rcs.nagaland.gov.in/functions/",
+          "quote": "Registration, supervision, assistance, counsel and control of registered cooperatives societies."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Co-operative Societies, Meriema, Below High Court, Kohima 797001",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, मेरिएमा, उच्च न्यायालय के नीचे, कोहिमा 797001",
+        "sourceUrl": "https://rcs.nagaland.gov.in/",
+        "quote": "Registrar of Co-operative Societies Meriema, Below High Court Kohima, Nagaland-797001"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Civil Registration System portal (dc.crsorgi.gov.in): sign up and apply online",
+          "labelHi": "सिविल पंजीकरण प्रणाली पोर्टल (dc.crsorgi.gov.in): साइन अप करें और ऑनलाइन आवेदन करें",
+          "url": "https://dc.crsorgi.gov.in/",
+          "sourceUrl": "https://ipr.nagaland.gov.in/PRESS-CONFERENCE-ON-REGISTRATION-OF-BIRTHS-&-DEATHS-(AMENDMENT)-RULES-HELD",
+          "quote": "general public can sign up and apply for Birth or Death certificates within 21 days of occurrence of the event through the website dc.crsorgi.gov.in"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Births & Deaths / District Registrar",
+          "labelHi": "जन्म-मृत्यु रजिस्ट्रार / जिला रजिस्ट्रार",
+          "sourceUrl": "https://ipr.nagaland.gov.in/PRESS-CONFERENCE-ON-REGISTRATION-OF-BIRTHS-&-DEATHS-(AMENDMENT)-RULES-HELD",
+          "quote": "Registration Unit has been set up in the Directorate of Economics & Statistics"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births & Deaths; District Economics & Statistics Officer's office in each district (Directorate of Economics & Statistics, Kohima)",
+        "textHi": "जन्म-मृत्यु रजिस्ट्रार; प्रत्येक जिले में जिला अर्थ एवं सांख्यिकी अधिकारी का कार्यालय (अर्थ एवं सांख्यिकी निदेशालय, कोहिमा)",
+        "sourceUrl": "https://ipr.nagaland.gov.in/PRESS-CONFERENCE-ON-REGISTRATION-OF-BIRTHS-&-DEATHS-(AMENDMENT)-RULES-HELD",
+        "quote": "Registration Unit has been set up in the Directorate of Economics & Statistics"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile Certificate (separate from the Indigenous Inhabitant Certificate)",
+      "localNameHi": "अधिवास प्रमाणपत्र (मूल निवासी प्रमाणपत्र से अलग)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nagaland Unified Services Portal: Domicile Certificate",
+          "labelHi": "नागालैंड यूनिफ़ाइड सर्विसेज़ पोर्टल: अधिवास प्रमाणपत्र",
+          "url": "https://services.nagaland.gov.in/services/40",
+          "sourceUrl": "https://services.nagaland.gov.in/services/40",
+          "quote": "DOMICILE_CERTIFICATE"
+        }
+      ],
+      "office": {
+        "text": "Home Department, Government of Nagaland",
+        "textHi": "गृह विभाग, नागालैंड सरकार",
+        "sourceUrl": "https://services.nagaland.gov.in/services/40",
+        "quote": "Home Department"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence issue, for each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस जारी करना, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test (competence to drive), each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट (गाड़ी चलाने की योग्यता), प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period, plus Rs 1000 for each year of delay (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण का आवेदन करने पर, देरी के हर वर्ष के लिए ₹1000 अतिरिक्त (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Rs. 300.00/- (Additional fee at the rate of Rupees One Thousand Only for delay of each year or part thereof"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Drug Control branch, Department of Health & Family Welfare",
+        "textHi": "औषधि नियंत्रण शाखा, स्वास्थ्य एवं परिवार कल्याण विभाग",
+        "sourceUrl": "https://nagahealth.nagaland.gov.in/",
+        "quote": "DRUG CONTROL"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Employment Exchanges (Regional Exchange Kohima, district exchanges)",
+          "labelHi": "रोज़गार कार्यालय (क्षेत्रीय कार्यालय कोहिमा, जिला कार्यालय)",
+          "sourceUrl": "https://desd.nagaland.gov.in/employment-exchange-2/",
+          "quote": "Employment Exchanges at Kohima, Mokokchung, Phek, Wokha and Dimapur are being upgraded to Model Career Centers"
+        }
+      ],
+      "office": {
+        "text": "Directorate of Employment, Skill Development & Entrepreneurship, Above High School Junction, ITI Kohima Complex, Kohima 797001",
+        "textHi": "रोज़गार, कौशल विकास एवं उद्यमिता निदेशालय, अबव हाई स्कूल जंक्शन, ITI कोहिमा परिसर, कोहिमा 797001",
+        "sourceUrl": "https://desd.nagaland.gov.in/employment-exchange-2/",
+        "quote": "Directorate of Employment, Skill Development & Entrepreneurship"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nagaland Labour Department website: 'Go to Registration' for shops, establishments and factories",
+          "labelHi": "नागालैंड श्रम विभाग की वेबसाइट: दुकानों, प्रतिष्ठानों और कारखानों के लिए 'Go to Registration'",
+          "url": "https://labour.nagaland.gov.in/",
+          "sourceUrl": "https://labour.nagaland.gov.in/",
+          "quote": "We offer comprehensive services for the registration of Shops & Establishments and Factories, including license issuance and renewal"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner (Factories and Boilers), Labour Department, Kohima",
+        "textHi": "उपायुक्त (कारखाने और बॉयलर), श्रम विभाग, कोहिमा",
+        "sourceUrl": "https://ipr.nagaland.gov.in/nagaland-proposed-mandatory-online-registration-renewal-under-labour-related-services",
+        "quote": "Deputy Commissioner (Factories and Boilers), Labour Department, Kohima"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "office": {
+        "text": "Fire & Emergency Services, Nagaland",
+        "textHi": "अग्निशमन एवं आपातकालीन सेवाएँ, नागालैंड",
+        "sourceUrl": "https://nagaland.gov.in/e-services",
+        "quote": "Fire NOC | Fire & Emergency Services | eodbnagaland.in"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Transport Office (RTO) for the area where you live",
+        "textHi": "आप जिस क्षेत्र में रहते हैं उसका जिला परिवहन कार्यालय (RTO कार्यालय)",
+        "sourceUrl": "https://parivahan.gov.in/en/content/international-driving-permit",
+        "quote": "The application shall be made in Form 4A or in writing to the RTO within whose jurisdiction the applicant resides"
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Department of Geology & Mining, Mining Section (coal prospecting and mining licences)",
+          "labelHi": "भूविज्ञान एवं खनन विभाग, खनन अनुभाग (कोयला खोज और खनन लाइसेंस)",
+          "sourceUrl": "https://dgm.nagaland.gov.in/mining/",
+          "quote": "The Mining Section shall examine the case and put up with observation and comments to the Director for approval."
+        }
+      ],
+      "office": {
+        "text": "Director, Department of Geology & Mining (Mining Section)",
+        "textHi": "निदेशक, भूविज्ञान एवं खनन विभाग (खनन अनुभाग)",
+        "sourceUrl": "https://dgm.nagaland.gov.in/mining/",
+        "quote": "The Mining Section shall examine the case and put up with observation and comments to the Director for approval."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Nagaland Pollution Control Board",
+        "textHi": "नागालैंड प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://npcb.nagaland.gov.in/",
+        "quote": "The Nagaland Pollution Control Board is a statutory body constituted on 19th February, 1991"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Tribe Certificate (also Backward Tribe Certificate)",
+      "localNameHi": "अनुसूचित जनजाति प्रमाणपत्र (पिछड़ी जनजाति प्रमाणपत्र भी)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nagaland Unified Services Portal: Scheduled Tribe Certificate",
+          "labelHi": "नागालैंड यूनिफ़ाइड सर्विसेज़ पोर्टल: अनुसूचित जनजाति प्रमाणपत्र",
+          "url": "https://services.nagaland.gov.in/services/1",
+          "sourceUrl": "https://services.nagaland.gov.in/services/1",
+          "quote": "Digitally Issued Indigenous Inhabitant Certificate is required."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Nagaland Unified Services Portal: Backward Tribe Certificate",
+          "labelHi": "नागालैंड यूनिफ़ाइड सर्विसेज़ पोर्टल: पिछड़ी जनजाति प्रमाणपत्र",
+          "url": "https://services.nagaland.gov.in/services/3",
+          "sourceUrl": "https://services.nagaland.gov.in/services/3",
+          "quote": "BT_CERTIFICATE"
+        }
+      ],
+      "office": {
+        "text": "Home Department, Government of Nagaland",
+        "textHi": "गृह विभाग, नागालैंड सरकार",
+        "sourceUrl": "https://services.nagaland.gov.in/services/1",
+        "quote": "Home Department"
+      },
+      "fees": [
+        {
+          "amount": 100,
+          "unit": "INR",
+          "covers": "cost of the Scheduled Tribe Certificate service, as shown on the Nagaland services portal",
+          "coversHi": "अनुसूचित जनजाति प्रमाणपत्र सेवा की लागत, जैसा नागालैंड सेवा पोर्टल पर दिखाया गया है",
+          "sourceUrl": "https://services.nagaland.gov.in/services/1",
+          "quote": "Cost of Service - Rs. 100/- only"
+        }
+      ]
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Nagaland Labour Department website: 'Go to Registration' for shops, establishments and factories",
+          "labelHi": "नागालैंड श्रम विभाग की वेबसाइट: दुकानों, प्रतिष्ठानों और कारखानों के लिए 'Go to Registration'",
+          "url": "https://labour.nagaland.gov.in/",
+          "sourceUrl": "https://ipr.nagaland.gov.in/mandatory-online-submission-of-applications-for-nagaland-shops-by-labour-commissioner",
+          "quote": "registration and renewal under the Nagaland Shops & Establishments Act, 1986 and the Factories Act, 1948 shall henceforth be submitted exclusively through the online portal"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner, Kohima (district Labour Offices help with the online system)",
+        "textHi": "श्रम आयुक्त, कोहिमा (ऑनलाइन प्रणाली में जिला श्रम कार्यालय मदद करते हैं)",
+        "sourceUrl": "https://labour.nagaland.gov.in/",
+        "quote": "Labour Commissioner, Kohima—797001, Nagaland"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Kohima",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Kohima Municipal Council: get the trade licence form and hand it in to the Council",
+          "labelHi": "कोहिमा नगर परिषद: ट्रेड लाइसेंस का फ़ॉर्म लें और परिषद में जमा करें",
+          "sourceUrl": "https://kmc.nagaland.gov.in/index.php/forms/",
+          "quote": "Following Forms are downloaded online and submitted to KMC."
+        }
+      ],
+      "office": {
+        "text": "Kohima Municipal Council, Old Assembly Secretariat, Kohima",
+        "textHi": "कोहिमा नगर परिषद, पुराना विधानसभा सचिवालय, कोहिमा",
+        "sourceUrl": "https://kmc.nagaland.gov.in/",
+        "quote": "KOHIMA MUNICIPAL COUNCIL OLD ASSEMBLY SECRETARIAT KOHIMA, NAGALAND"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (same in every state; test fee is separate; Rs 50 per day late fee after expiry)",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (हर राज्य में समान; टेस्ट शुल्क अलग है; समाप्ति के बाद प्रति दिन ₹50 विलंब शुल्क)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        }
+      ]
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate fee, motorcycle (same in every state; plus Rs 200 if smart card)",
+          "coversHi": "पंजीकरण प्रमाणपत्र शुल्क, मोटरसाइकिल (हर राज्य में समान; स्मार्ट कार्ड हो तो ₹200 अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only | 47(1) 52(1) 54(1) 76(1) and 78(1)"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate fee, non-transport three-wheeler/quadricycle/light motor vehicle (same in every state; plus Rs 200 if smart card)",
+          "coversHi": "पंजीकरण प्रमाणपत्र शुल्क, गैर-परिवहन तिपहिया/क्वाड्रीसाइकिल/हल्का मोटर वाहन (हर राज्य में समान; स्मार्ट कार्ड हो तो ₹200 अतिरिक्त)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only | 47(1) 52(1) 54(1) 76(1) and 78(1)"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee if the certificate is a smart card (same in every state)",
+          "coversHi": "प्रमाणपत्र स्मार्ट कार्ड होने पर अतिरिक्त शुल्क (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "PHED Nagaland: download the form for a new water connection",
+          "labelHi": "PHED नागालैंड: नए पानी कनेक्शन का फ़ॉर्म डाउनलोड करें",
+          "url": "https://phed.nagaland.gov.in/2022/05/25/application-form-for-new-water-connection/",
+          "sourceUrl": "https://phed.nagaland.gov.in/2022/05/25/application-form-for-new-water-connection/",
+          "quote": "Application form for new water connection"
+        }
+      ],
+      "office": {
+        "text": "Public Health Engineering Department (PHED), Government of Nagaland",
+        "textHi": "जन स्वास्थ्य अभियांत्रिकी विभाग (PHED), नागालैंड सरकार",
+        "sourceUrl": "https://phed.nagaland.gov.in/revenue.html",
+        "quote": "Application form for new Drinking Water Supply Connection"
+      }
+    }
+  }
+}

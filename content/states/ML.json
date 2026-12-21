@@ -1,0 +1,1006 @@
+{
+  "stateCode": "ML",
+  "name": {
+    "en": "Meghalaya",
+    "hi": "मेघालय"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Right to Public Services portal: find this service in the list of online services and click Apply",
+          "labelHi": "मेघालय लोक सेवा अधिकार पोर्टल: ऑनलाइन सेवाओं की सूची में यह सेवा खोजें और आवेदन करें पर क्लिक करें",
+          "url": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "quote": "Grant of New Arms License"
+        }
+      ],
+      "office": {
+        "text": "District Magistrate of your district",
+        "textHi": "आपके जिले के ज़िला मजिस्ट्रेट",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Grant of New Arms License | 90 days. | District Magistrate"
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "New licence (renewal is 60 days). Working days promised under the Meghalaya Right to Public Services Act",
+        "basisHi": "नया लाइसेंस (नवीनीकरण 60 दिन है)। मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Grant of New Arms License | 90 days. | District Magistrate"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registration Unit (Registrar of Births and Deaths)",
+          "labelHi": "पंजीकरण इकाई (जन्म और मृत्यु रजिस्ट्रार)",
+          "sourceUrl": "https://meghalaya.gov.in/services/content/40149",
+          "quote": "The citizens need to visit the Registration Units to obtain the Births & Deaths Certificate"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Shillong Municipal Board, Bishop Cotton Road, Shillong (for the city)",
+          "labelHi": "शिलांग नगर बोर्ड, बिशप कॉटन रोड, शिलांग (शहर के लिए)",
+          "sourceUrl": "https://smb.gov.in/other_menu/forms/forms.html",
+          "quote": "Shillong Municipal Board is the registering body for registrations of birth, death, trading licences, etc."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths for your area; in towns, the Chief Executive Officer or Executive Officer of the municipal body",
+        "textHi": "आपके क्षेत्र के जन्म और मृत्यु रजिस्ट्रार; कस्बों में नगर निकाय के मुख्य कार्यकारी अधिकारी या कार्यकारी अधिकारी",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Birth Certificate (Birth Registration) | 14 days | CEO/EO Urban Local Bodies"
+      },
+      "timeLimit": {
+        "days": 14,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Birth Certificate (Birth Registration) | 14 days | Registrar of Birth and Deaths"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Meghalaya single window portal: register, then apply online for this service",
+          "labelHi": "Invest Meghalaya सिंगल विंडो पोर्टल: पंजीकरण करें, फिर इस सेवा के लिए ऑनलाइन आवेदन करें",
+          "url": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services_boilers.html",
+          "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services_boilers.html",
+          "quote": "Registration and Renewal of Boilers under The Boilers Act, 1923"
+        }
+      ],
+      "office": {
+        "text": "Deputy Chief Inspector of Boilers & Factories, Labour Department, Meghalaya",
+        "textHi": "उप मुख्य बॉयलर और कारखाना निरीक्षक, श्रम विभाग, मेघालय",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Registration and Grant of Certificate for Boilers under the Boilers Act, 1923 | 120 days. | Deputy Chief Inspector of Boilers & Factories"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "localName": "Construction Permit / Building Permission",
+      "localNameHi": "निर्माण अनुमति / भवन निर्माण की अनुमति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Town Planning Officer (building authority: Shillong Municipal Board or Meghalaya Urban Development Authority, depending on area)",
+          "labelHi": "नगर नियोजन अधिकारी (भवन प्राधिकरण: क्षेत्र के अनुसार शिलांग नगर बोर्ड या मेघालय शहरी विकास प्राधिकरण)",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+          "quote": "Construction Permit | 30 days. | Town Planning Officer | Meghalaya Urban Development Authority | Offline"
+        }
+      ],
+      "office": {
+        "text": "Town Planning Officer of the building authority for your area (appeals go to the Meghalaya Urban Development Authority). Land under Autonomous District Councils or village authorities may follow other steps.",
+        "textHi": "आपके क्षेत्र के भवन प्राधिकरण के नगर नियोजन अधिकारी (अपील मेघालय शहरी विकास प्राधिकरण के पास जाती है)। स्वायत्त जिला परिषदों या ग्राम प्राधिकरणों के अधीन ज़मीन पर अन्य चरण हो सकते हैं।",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Construction Permit | 30 days. | Town Planning Officer | Meghalaya Urban Development Authority"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Construction Permit | 30 days. | Town Planning Officer"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "Scheduled Tribe / Scheduled Caste Certificate",
+      "localNameHi": "अनुसूचित जनजाति / अनुसूचित जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/login.do",
+          "quote": "Scheduled Tribe Certificate Service Delivery Timeline/SLA - 30 Days"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner's Office or Civil Sub Divisional Office of the district",
+        "textHi": "जिले का उपायुक्त कार्यालय या सिविल उप-मंडल कार्यालय",
+        "sourceUrl": "https://meghalaya.gov.in/services/content/31280",
+        "quote": "apply for caste Certificate from the respective Deputy Commissioner’s Offices and Civil Sub Divisional Offices of the State"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Police citizen portal: create a login, then choose Character Certificate Request under Citizen Services",
+          "labelHi": "मेघालय पुलिस नागरिक पोर्टल: लॉगिन बनाएँ, फिर नागरिक सेवाओं में चरित्र प्रमाणपत्र अनुरोध चुनें",
+          "url": "https://citizen.megpolice.gov.in/",
+          "sourceUrl": "https://citizen.megpolice.gov.in/",
+          "quote": "Select Character Certificate Request Under Citizen Services"
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Meghalaya single window portal: register, then apply online for this service",
+          "labelHi": "Invest Meghalaya सिंगल विंडो पोर्टल: पंजीकरण करें, फिर इस सेवा के लिए ऑनलाइन आवेदन करें",
+          "url": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "quote": "Cinematograph License & License for Screening a Films as applicable | Deputy Commissioner Office"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner (Municipal) at the Deputy Commissioner's office of your district",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में अतिरिक्त उपायुक्त (नगरपालिका)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Cinematograph License & License for Screening a Film (as applicable). | 60 days for license. 30 days for renewal. | Additional Deputy Commissioner - Municipal."
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Assistant Registrar of Cooperative Societies (district) or Sub-Registrar of Cooperative Societies (civil sub-division); appeal: Registrar of Cooperative Societies",
+        "textHi": "सहकारी समितियों के सहायक रजिस्ट्रार (जिला) या सहकारी समितियों के उप-रजिस्ट्रार (सिविल उप-मंडल); अपील: सहकारी समितियों के रजिस्ट्रार",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Registration of Cooperative Society. | 90 days. | i. Assistant Registrar of cooperative societies at the District Level"
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Registration of Cooperative Society. | 90 days."
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registration Unit (Registrar of Births and Deaths)",
+          "labelHi": "पंजीकरण इकाई (जन्म और मृत्यु रजिस्ट्रार)",
+          "sourceUrl": "https://meghalaya.gov.in/services/content/40149",
+          "quote": "The citizens need to visit the Registration Units to obtain the Births & Deaths Certificate"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Shillong Municipal Board, Bishop Cotton Road, Shillong (for the city)",
+          "labelHi": "शिलांग नगर बोर्ड, बिशप कॉटन रोड, शिलांग (शहर के लिए)",
+          "sourceUrl": "https://smb.gov.in/other_menu/forms/forms.html",
+          "quote": "Shillong Municipal Board is the registering body for registrations of birth, death, trading licences, etc."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths for your area; in towns, the Chief Executive Officer or Executive Officer of the municipal body",
+        "textHi": "आपके क्षेत्र के जन्म और मृत्यु रजिस्ट्रार; कस्बों में नगर निकाय के मुख्य कार्यकारी अधिकारी या कार्यकारी अधिकारी",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Death Certificate | 14 Days | CEO/EO Urban Local Bodies"
+      },
+      "timeLimit": {
+        "days": 14,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Death Certificate | 14 Days | Registrar of Birth and Deaths"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Permanent Residence Certificate (PRC)",
+      "localNameHi": "स्थायी निवास प्रमाणपत्र (PRC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/login.do",
+          "quote": "Permanent Residence Certificate Service Delivery Timeline/SLA - 90 Days"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner or Sub Divisional Officer (Civil) of your district, or an officer they authorise",
+        "textHi": "आपके जिले के उपायुक्त या उप-मंडल अधिकारी (सिविल), या उनके द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Permanent Residence Certificate (PRC) | 90 days. | Deputy Commissioner concerned or Officer specifically authorized by Deputy Commissioner / Sub Divisional Officer (Civil)."
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Permanent Driving License. | 30 days. | District Transport Officer concerned. | Commissioner of Transport."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence, for each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test (or repeat test), for each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट (या दोबारा टेस्ट), प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Permanent driving licence (after the learner's licence). Working days promised under the Meghalaya Right to Public Services Act",
+        "basisHi": "स्थायी ड्राइविंग लाइसेंस (लर्नर लाइसेंस के बाद)। मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Permanent Driving License. | 30 days. | District Transport Officer concerned."
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Renewal of Permanent Driving License | 10 days. | District Transport Officer concerned. | Commissioner of Transport."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period (a further Rs 1000 per year or part of a year of delay applies) (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण के लिए आवेदन (देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1000 अतिरिक्त लगता है) (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Renewal of Permanent Driving License | 10 days."
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Meghalaya single window portal: register, then apply online for this service",
+          "labelHi": "Invest Meghalaya सिंगल विंडो पोर्टल: पंजीकरण करें, फिर इस सेवा के लिए ऑनलाइन आवेदन करें",
+          "url": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "quote": "Licence for Retail and Wholesale Drug licence | Health & Family Welfare Department"
+        }
+      ],
+      "office": {
+        "text": "Drugs licensing authority, Health & Family Welfare Department, Meghalaya",
+        "textHi": "औषधि लाइसेंसिंग प्राधिकारी, स्वास्थ्य एवं परिवार कल्याण विभाग, मेघालय",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Granting and renewal of Retail Drug License. | 90 days. | Licensing Authority & Controlling Authority."
+      },
+      "timeLimit": {
+        "days": 90,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Granting and renewal of Retail Drug License. | 90 days."
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Energy Corporation (MeECL): Apply for New Service Connection",
+          "labelHi": "मेघालय ऊर्जा निगम (MeECL): नए सेवा कनेक्शन के लिए आवेदन",
+          "url": "https://meecl.nic.in/index.php/forms/",
+          "sourceUrl": "https://meecl.nic.in/index.php/forms/",
+          "quote": "Apply for New Service Connection"
+        }
+      ],
+      "office": {
+        "text": "Meghalaya Power Distribution Corporation Limited (MePDCL)",
+        "textHi": "मेघालय पावर डिस्ट्रीब्यूशन कॉर्पोरेशन लिमिटेड (MePDCL)",
+        "sourceUrl": "https://meghalaya.gov.in/sites/default/files/circulars/POWER_118_2020_166.pdf",
+        "quote": "all the applications under Meghalaya Power Distribution Corporation Limited (MePDCL) / Inspectorate of Electricity, Government of Meghalaya are to be submitted online"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Employment and Craftsmen Training, Meghalaya (online registration)",
+          "labelHi": "रोज़गार और शिल्पकार प्रशिक्षण निदेशालय, मेघालय (ऑनलाइन पंजीकरण)",
+          "url": "https://dectmeg.nic.in/employment_services/my_registration",
+          "sourceUrl": "https://dectmeg.nic.in/employment_services/my_registration",
+          "quote": "may visit www.dectmeg.nic.in for Online Registration or they may visit in person the local Employment Exchange"
+        }
+      ],
+      "office": {
+        "text": "Local Employment Exchange (Employment Exchange Officer); Directorate of Employment and Craftsmen Training",
+        "textHi": "स्थानीय रोज़गार कार्यालय (रोज़गार कार्यालय अधिकारी); रोज़गार और शिल्पकार प्रशिक्षण निदेशालय",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Employment Registration and Renewal | Same Day | All Employment Exchange Officers"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non-encumbrance Certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/resources/homePage/17/services.html",
+          "quote": "Non-encumbrance Certificate Service Delivery Timeline/SLA - 30 Days"
+        }
+      ],
+      "office": {
+        "text": "Sub-Registrar of your district",
+        "textHi": "आपके जिले के उप-रजिस्ट्रार",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Non-encumbrance. | 30 days. | Sub-registrar."
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "localName": "Income and Asset Certificate for Economically Weaker Section",
+      "localNameHi": "आर्थिक रूप से कमज़ोर वर्ग के लिए आय और संपत्ति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/resources/homePage/17/services.html",
+          "quote": "Application for Income and Asset Certificate for Economically Weaker Section Service Delivery Timeline/SLA - 30 Days"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Meghalaya single window portal: register, then apply online for this service",
+          "labelHi": "Invest Meghalaya सिंगल विंडो पोर्टल: पंजीकरण करें, फिर इस सेवा के लिए ऑनलाइन आवेदन करें",
+          "url": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services_boilers.html",
+          "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services_boilers.html",
+          "quote": "License to work as a Factory/Factory license"
+        }
+      ],
+      "office": {
+        "text": "Chief Inspector of Boilers & Factories (Labour Department)",
+        "textHi": "मुख्य बॉयलर और कारखाना निरीक्षक (श्रम विभाग)",
+        "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services_boilers.html",
+        "quote": "Chief Inspector of Boilers & Factories"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "localName": "Grant of Fire Safety Certificate / NOC from Fire Department",
+      "localNameHi": "अग्निशमन विभाग से अग्नि सुरक्षा प्रमाणपत्र / NOC जारी करना",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Meghalaya single window portal: register, then apply online for this service",
+          "labelHi": "Invest Meghalaya सिंगल विंडो पोर्टल: पंजीकरण करें, फिर इस सेवा के लिए ऑनलाइन आवेदन करें",
+          "url": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "quote": "Grant of Fire Safety Certificate | Fire and Emergency Service"
+        }
+      ],
+      "office": {
+        "text": "Superintendent of Police, Fire and Emergency Services, Meghalaya, Shillong (Home (Police) Department)",
+        "textHi": "पुलिस अधीक्षक, अग्निशमन और आपातकालीन सेवाएँ, मेघालय, शिलांग (गृह (पुलिस) विभाग)",
+        "sourceUrl": "https://meghalaya.gov.in/services/content/40164",
+        "quote": "Whom to Contact: Superintendent of Police, Fire and Emergency Services, Meghalaya, Shillong"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Fire no-objection certificate needed before building work starts. Working days promised under the Meghalaya Right to Public Services Act",
+        "basisHi": "निर्माण कार्य शुरू होने से पहले अग्नि अनापत्ति प्रमाणपत्र ज़रूरी है। मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "NOC from Fire Department (prior to commencement of construction activities). | 30 days. | Station Officer and above."
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/login.do",
+          "quote": "Income Certificate Service Delivery Timeline/SLA - 30 Days"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner of your district (appeals go to the Deputy Commissioner)",
+        "textHi": "आपके जिले के अतिरिक्त उपायुक्त (अपील उपायुक्त के पास जाती है)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "II. (With Police Verification) | 14 days. 30 Days. | Addl Deputy Commissioner"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of International Driving Permit | 7 days. | District Transport Officer concerned."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of International Driving Permit | 7 days."
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Right to Public Services portal: find this service in the list of online services and click Apply",
+          "labelHi": "मेघालय लोक सेवा अधिकार पोर्टल: ऑनलाइन सेवाओं की सूची में यह सेवा खोजें और आवेदन करें पर क्लिक करें",
+          "url": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "quote": "Change of Land Use | Revenue & Disaster Management"
+        }
+      ],
+      "office": {
+        "text": "Revenue & Disaster Management Department, Meghalaya. Land in Autonomous District Council areas may follow different rules.",
+        "textHi": "राजस्व और आपदा प्रबंधन विभाग, मेघालय। स्वायत्त जिला परिषद क्षेत्रों की ज़मीन पर नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+        "quote": "Change of Land Use | Revenue & Disaster Management"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (registration of sale, gift and other deeds)",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (बिक्री, उपहार और अन्य दस्तावेज़ों का पंजीकरण)",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+          "quote": "1. Deputy Commissioner concerned, or Officer specifically authorized by Deputy Commissioner."
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner (District Registrar) or Sub-Registrar of your district. Land in Autonomous District Council areas is held under customary law and may follow different rules.",
+        "textHi": "आपके जिले के उपायुक्त (ज़िला रजिस्ट्रार) या उप-रजिस्ट्रार। स्वायत्त जिला परिषद क्षेत्रों की ज़मीन प्रथागत कानून के तहत होती है और वहाँ नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "1. Deputy Commissioner concerned, or Officer specifically authorized by Deputy Commissioner."
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya (Registration of Marriage under the Meghalaya Compulsory Registration of Marriage Act, 2012)",
+          "labelHi": "e-District मेघालय (मेघालय विवाह अनिवार्य पंजीकरण अधिनियम, 2012 के तहत विवाह पंजीकरण)",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/resources/homePage/17/services.html",
+          "quote": "Marriage Certificate: Registration of Marriage under the Meghalaya Compulsory Registration of Marriage Act, 2012 Service Delivery Timeline/SLA - 30 Days"
+        }
+      ],
+      "office": {
+        "text": "District Registrar or Sub-Registrar of marriages (Registration Department, under the Inspector General of Registration)",
+        "textHi": "विवाह के ज़िला रजिस्ट्रार या उप-रजिस्ट्रार (पंजीकरण विभाग, पंजीकरण महानिरीक्षक के अधीन)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "O/O the Inspector General of Registration & Superintendent of Stamps(Head Office) & its Subordinate Offices (District Level, Registration Branch)."
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Mining and Geology Department, Meghalaya (minor minerals). Mining on Autonomous District Council or community land may need further permission.",
+        "textHi": "खनन और भूविज्ञान विभाग, मेघालय (गौण खनिज)। स्वायत्त जिला परिषद या सामुदायिक ज़मीन पर खनन के लिए और अनुमति चाहिए हो सकती है।",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Director of Mineral Resources for area greater than 5 ha. Divisional Mining Officer for an area upto 5 ha"
+      }
+    },
+    "NAME_CHANGE_GAZETTE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Right to Public Services portal: find this service in the list of online services and click Apply",
+          "labelHi": "मेघालय लोक सेवा अधिकार पोर्टल: ऑनलाइन सेवाओं की सूची में यह सेवा खोजें और आवेदन करें पर क्लिक करें",
+          "url": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "quote": "Printing of Affidavits of change of Names after receipts of NOC issued by their respective Deputy Commissioners/Sub-Divisional Officers (Civil)."
+        }
+      ],
+      "office": {
+        "text": "Printing & Stationery Department (after a No Objection Certificate from the Deputy Commissioner / SDO (Civil))",
+        "textHi": "मुद्रण और लेखन सामग्री विभाग (उपायुक्त / SDO (सिविल) से अनापत्ति प्रमाणपत्र मिलने के बाद)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+        "quote": "Deputy Commissioners/Sub-Divisional Officers (Civil). | Printing & Stationery Department"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent to Establish / Consent to Operate",
+      "localNameHi": "स्थापना की सहमति / संचालन की सहमति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya State Pollution Control Board online consent system",
+          "labelHi": "मेघालय राज्य प्रदूषण नियंत्रण बोर्ड की ऑनलाइन सहमति प्रणाली",
+          "url": "https://megocmms.nic.in/",
+          "sourceUrl": "https://megocmms.nic.in/",
+          "quote": "State Pollution Control Board Online Consent Management & Monitoring System"
+        }
+      ],
+      "office": {
+        "text": "Meghalaya State Pollution Control Board (Member Secretary)",
+        "textHi": "मेघालय राज्य प्रदूषण नियंत्रण बोर्ड (सदस्य सचिव)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Air (Prevention and Control of Pollution) Act, 1974. | 120 days. | Member Secretary."
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "The building authority that approved your building plan (Meghalaya Building Bye Laws 2021)",
+        "textHi": "वह भवन प्राधिकरण जिसने आपके भवन नक्शे को मंज़ूरी दी (मेघालय भवन उपनियम 2021)",
+        "sourceUrl": "https://meglaw.gov.in/rules/The_Meghalaya_Building_Bye_Laws_2021.pdf",
+        "quote": "Occupancy Certificate shall be mandatory for all buildings."
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Working days for the building authority to approve or refuse after your notice of completion (Meghalaya Building Bye Laws 2021)",
+        "basisHi": "आपके पूर्णता नोटिस के बाद भवन प्राधिकरण के मंज़ूर या अस्वीकार करने के कार्य दिवस (मेघालय भवन उपनियम 2021)",
+        "sourceUrl": "https://meglaw.gov.in/rules/The_Meghalaya_Building_Bye_Laws_2021.pdf",
+        "quote": "shall communicate the approval or refusal of the Occupancy Certificate within 15 working days"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Right to Public Services portal: find this service in the list of online services and click Apply",
+          "labelHi": "मेघालय लोक सेवा अधिकार पोर्टल: ऑनलाइन सेवाओं की सूची में यह सेवा खोजें और आवेदन करें पर क्लिक करें",
+          "url": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "quote": "Police Clearance Certificate"
+        }
+      ],
+      "office": {
+        "text": "Home (Police) Department",
+        "textHi": "गृह (पुलिस) विभाग",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+        "quote": "Police Clearance Certificate | Home Police"
+      }
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (registration of deeds)",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (दस्तावेज़ों का पंजीकरण)",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+          "quote": "1. Deputy Commissioner concerned, or Officer specifically authorized by Deputy Commissioner."
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner / District Registrar and Sub-Registrar (Registration branch)",
+        "textHi": "उपायुक्त / ज़िला रजिस्ट्रार और उप-रजिस्ट्रार (पंजीकरण शाखा)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "1. Deputy Commissioner concerned, or Officer specifically authorized by Deputy Commissioner."
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Right to Public Services portal: find this service in the list of online services and click Apply",
+          "labelHi": "मेघालय लोक सेवा अधिकार पोर्टल: ऑनलाइन सेवाओं की सूची में यह सेवा खोजें और आवेदन करें पर क्लिक करें",
+          "url": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "quote": "Mutation in undisputed Cases - Deletion and Inclusion"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner or Sub Divisional Officer (Civil) of your district (Revenue & Disaster Management Department). Land in Autonomous District Council areas may follow different rules.",
+        "textHi": "आपके जिले के उपायुक्त या उप-मंडल अधिकारी (सिविल) (राजस्व और आपदा प्रबंधन विभाग)। स्वायत्त जिला परिषद क्षेत्रों की ज़मीन पर नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "6 Months. | Deputy Commissioner concerned or Officer specifically authorized by Deputy Commissioner / Sub Divisional Officer (Civil)."
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Commissioner / Sub Divisional Officer (Civil), for the Food, Civil Supplies & Consumer Affairs Department",
+        "textHi": "उपायुक्त / उप-मंडल अधिकारी (सिविल), खाद्य, नागरिक आपूर्ति और उपभोक्ता मामले विभाग के लिए",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Sub Divisional Officer (Civil). | Principal Secretary/ Commissioner & Secretary/ Secretary, Food Civil Supplies & Consumer Department."
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office where the vehicle was registered",
+          "labelHi": "वह जिला परिवहन कार्यालय जहाँ वाहन पंजीकृत हुआ था",
+          "url": "https://megtransport.gov.in/howtoapply.html",
+          "sourceUrl": "https://megtransport.gov.in/howtoapply.html",
+          "quote": "Transfer of ownership of a vehicle can be applied in the concerned D.T.O. office where the vehicle was registered."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Transfer of Ownership of Vehicle. | 30 days. | District Transport Officer concerned."
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Transfer of Ownership of Vehicle. | 30 days."
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Tribe Certificate / Scheduled Caste Certificate",
+      "localNameHi": "अनुसूचित जनजाति प्रमाणपत्र / अनुसूचित जाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/login.do",
+          "quote": "Scheduled Tribe Certificate Service Delivery Timeline/SLA - 30 Days"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Right to Public Services portal: find this service in the list of online services and click Apply",
+          "labelHi": "मेघालय लोक सेवा अधिकार पोर्टल: ऑनलाइन सेवाओं की सूची में यह सेवा खोजें और आवेदन करें पर क्लिक करें",
+          "url": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/public/onlineservices",
+          "quote": "Schedule Caste Certificate"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner or Sub Divisional Officer (Civil) of your district, or an officer they authorise",
+        "textHi": "आपके जिले के उपायुक्त या उप-मंडल अधिकारी (सिविल), या उनके द्वारा अधिकृत अधिकारी",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Schedule Tribe Certificate | 30 days. | Deputy Commissioner concerned or Officer specifically authorized by Deputy Commissioner / Sub Divisional Officer (Civil)."
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate / Senior Citizen Card",
+      "localNameHi": "वरिष्ठ नागरिक प्रमाणपत्र / वरिष्ठ नागरिक कार्ड",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya",
+          "labelHi": "e-District मेघालय",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/login.do",
+          "quote": "Senior Citizen Card"
+        }
+      ],
+      "office": {
+        "text": "Additional Deputy Commissioner of your district (appeals go to the Deputy Commissioner)",
+        "textHi": "आपके जिले के अतिरिक्त उपायुक्त (अपील उपायुक्त के पास जाती है)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Senior Citizen Certificate | 15 days. | Addl. Deputy Commissioner"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Invest Meghalaya single window portal: register, then apply online for this service",
+          "labelHi": "Invest Meghalaya सिंगल विंडो पोर्टल: पंजीकरण करें, फिर इस सेवा के लिए ऑनलाइन आवेदन करें",
+          "url": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "sourceUrl": "https://investmeghalaya.gov.in/resources/homePage/17/megeodb/services.html",
+          "quote": "Registration of Shops and Establishment - FORM - A | Labour Department"
+        }
+      ],
+      "office": {
+        "text": "Deputy Labour Commissioner / Assistant Labour Commissioner (District Head Office), Office of the Labour Commissioner",
+        "textHi": "उप श्रम आयुक्त / सहायक श्रम आयुक्त (जिला मुख्य कार्यालय), श्रम आयुक्त का कार्यालय",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Registration under Meghalaya Shops and Establishment Act, 2003. | 10 days. | The Deputy Labour Commissioner and The Assistant Labour Commissioner (District Head Office)."
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya: apply online, or at the Deputy Commissioner's or Sub Divisional Officer's office",
+          "labelHi": "e-District मेघालय: ऑनलाइन आवेदन करें, या उपायुक्त या उप-मंडल अधिकारी के कार्यालय में",
+          "url": "https://megedistrict.gov.in/",
+          "sourceUrl": "https://megedistrict.gov.in/",
+          "quote": "Registration of Societies Service Delivery Timeline/SLA - 30 Days View Docs Apply Now"
+        }
+      ],
+      "office": {
+        "text": "Joint Registrar of Societies at the Deputy Commissioner's office of your district",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में संयुक्त सोसाइटी रजिस्ट्रार",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Registration of Societies | 30 days. | Jt. Registrar of Societies | Deputy Commissioner"
+      }
+    },
+    "TRADE_LICENSE": {
+      "localName": "Business Licence (Shillong Municipal Board)",
+      "localNameHi": "व्यवसाय लाइसेंस (शिलांग नगर बोर्ड)",
+      "scope": "CITY:Shillong",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Shillong Municipal Board: application for grant of Business License, addressed to the Chief Executive Officer",
+          "labelHi": "शिलांग नगर बोर्ड: व्यवसाय लाइसेंस जारी करने का आवेदन, मुख्य कार्यकारी अधिकारी के नाम",
+          "url": "https://smb.gov.in/other_menu/forms/files/businessLicense.pdf",
+          "sourceUrl": "https://smb.gov.in/other_menu/forms/files/businessLicense.pdf",
+          "quote": "The Chief Executive Officer, Shillong Municipal Board Shillong. Sub: Prayer for Grant of Business License."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "e-District Meghalaya: renew a Shillong Municipal Board business licence",
+          "labelHi": "e-District मेघालय: शिलांग नगर बोर्ड के व्यवसाय लाइसेंस का नवीनीकरण करें",
+          "url": "https://megedistrict.gov.in/getServiceDesc.html?serviceId=13470004",
+          "sourceUrl": "https://megedistrict.gov.in/getServiceDesc.html?serviceId=13470004",
+          "quote": "Renewal -Application for grant of Business License"
+        }
+      ],
+      "office": {
+        "text": "Chief Executive Officer, Shillong Municipal Board (for the municipal area only; Autonomous District Councils have their own trading licences)",
+        "textHi": "मुख्य कार्यकारी अधिकारी, शिलांग नगर बोर्ड (केवल नगरपालिका क्षेत्र के लिए; स्वायत्त जिला परिषदों के अपने ट्रेडिंग लाइसेंस हैं)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Business License and Renewal thereof by Shillong Municipal Board. | 7 days. | CEO, Shillong Municipal Board."
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Business License and Renewal thereof by Shillong Municipal Board. | 7 days."
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Certificate of Vehicle Fitness. | 15 days. | District Transport Officer concerned."
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Certificate of Vehicle Fitness. | 15 days."
+      }
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office: Form 35 with the no-objection letter from your lender",
+          "labelHi": "जिला परिवहन कार्यालय: फॉर्म 35 के साथ आपके ऋणदाता का अनापत्ति पत्र",
+          "url": "https://megtransport.gov.in/howtoapply.html",
+          "sourceUrl": "https://megtransport.gov.in/howtoapply.html",
+          "quote": "Form 35 duly filled up Registration Certificate Valid insurance No Objection Certificate from Financer"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Hypothecation Termination | 7 days. | District Transport Officer concerned."
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Hypothecation Termination | 7 days."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office (registering authority); documents and procedure on the department page",
+          "labelHi": "जिला परिवहन कार्यालय (पंजीकरण प्राधिकारी); दस्तावेज़ और प्रक्रिया विभाग के पृष्ठ पर",
+          "url": "https://megtransport.gov.in/howtoapply.html",
+          "sourceUrl": "https://megtransport.gov.in/howtoapply.html",
+          "quote": "Approval is to be obtained from the Registering Authority (D.T.O.) for new registration of a vehicle by producing all the above mentioned documents."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Meghalaya Transport Department website: use the Sarathi (licences) or Vahan (vehicles) links",
+          "labelHi": "मेघालय परिवहन विभाग की वेबसाइट: Sarathi (लाइसेंस) या Vahan (वाहन) लिंक का उपयोग करें",
+          "url": "https://megtransport.gov.in/",
+          "sourceUrl": "https://megtransport.gov.in/",
+          "quote": "All DTOs fully computerised with Vahan & Sarathi – apply online for faster service"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer of your district (Transport Department)",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (परिवहन विभाग)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Registration Certificate of Vehicle. | 21 days. | District Transport Officer concerned."
+      },
+      "timeLimit": {
+        "days": 21,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Issuance of Registration Certificate of Vehicle. | 21 days."
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Shillong",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Shillong Municipal Board online services (Water Connection for the Municipal Areas)",
+          "labelHi": "शिलांग नगर बोर्ड की ऑनलाइन सेवाएँ (नगरपालिका क्षेत्रों के लिए जल कनेक्शन)",
+          "url": "https://smb.gov.in/other_menu/online_services/online_services.html",
+          "sourceUrl": "https://smb.gov.in/other_menu/online_services/online_services.html",
+          "quote": "Water Connection for the Municipal Areas"
+        }
+      ],
+      "office": {
+        "text": "Chief Executive Officer, Shillong Municipal Board (for the municipal area only)",
+        "textHi": "मुख्य कार्यकारी अधिकारी, शिलांग नगर बोर्ड (केवल नगरपालिका क्षेत्र के लिए)",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Obtaining Water Connection from Shillong Municipal Board. | 7 days. | CEO, Shillong Municipal Board."
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Meghalaya Right to Public Services Act, counted from when the office gets your application",
+        "basisHi": "मेघालय लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, कार्यालय को आपका आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://www.mspsdc.meghalaya.gov.in/services_count.htm",
+        "quote": "Obtaining Water Connection from Shillong Municipal Board. | 7 days. | CEO, Shillong Municipal Board."
+      }
+    }
+  }
+}
