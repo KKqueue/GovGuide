@@ -1,0 +1,766 @@
+{
+  "stateCode": "MZ",
+  "name": {
+    "en": "Mizoram",
+    "hi": "मिज़ोरम"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar)), who forwards to the Home Department",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर)), जो इसे गृह विभाग को भेजता है",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "37 Arms Licence Deputy Subdivisional"
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar)); the Home Department decides",
+        "textHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर)); निर्णय गृह विभाग लेता है",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "37 Arms Licence Deputy Subdivisional"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar))",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर))",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "52 Birth Certificate Deputy Subdivisional 1. 7 working days Addl. Deputy Commissioner"
+        }
+      ],
+      "office": {
+        "text": "Subdivisional Officer (Sadar) at the Deputy Commissioner's office of your district (records are kept by the Economics & Statistics Directorate)",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में उप-मंडल अधिकारी (सदर) (रिकॉर्ड अर्थशास्त्र और सांख्यिकी निदेशालय रखता है)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "52 Birth Certificate Deputy Subdivisional 1. 7 working days Addl. Deputy Commissioner"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar))",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर))",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "50 Character Certificate Deputy Subdivisional i) 5 working days Addl. Deputy"
+        }
+      ],
+      "office": {
+        "text": "Subdivisional Officer (Sadar) at the Deputy Commissioner's office of your district",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में उप-मंडल अधिकारी (सदर)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "50 Character Certificate Deputy Subdivisional i) 5 working days Addl. Deputy"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Cooperative Societies, Zarkawt, Aizawl, or a district cooperation office",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार, ज़ारकॉट, आइज़ोल, या जिला सहकारिता कार्यालय",
+          "sourceUrl": "https://coop.mizoram.gov.in/uploads/attachments/2022/06/899db53dad78fc8772100954f243379e/citizen-charter-2022.pdf",
+          "quote": "Registrar of Cooperative Societies is appointed for entire State for the purpose of registration, regulation, control and supervision of Cooperatives"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Cooperative Societies, Cooperation Department, Mizoram",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, सहकारिता विभाग, मिज़ोरम",
+        "sourceUrl": "https://coop.mizoram.gov.in/uploads/attachments/2022/06/899db53dad78fc8772100954f243379e/citizen-charter-2022.pdf",
+        "quote": "Registrar of Cooperative Societies is appointed for entire State for the purpose of registration, regulation, control and supervision of Cooperatives"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar))",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर))",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "53 Death Certificate Deputy Subdivisional 1. 7 working days"
+        }
+      ],
+      "office": {
+        "text": "Subdivisional Officer (Sadar) at the Deputy Commissioner's office of your district (records are kept by the Economics & Statistics Directorate)",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में उप-मंडल अधिकारी (सदर) (रिकॉर्ड अर्थशास्त्र और सांख्यिकी निदेशालय रखता है)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "53 Death Certificate Deputy Subdivisional 1. 7 working days"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile Certificate (separate from the Residential Certificate)",
+      "localNameHi": "अधिवास प्रमाणपत्र (आवासीय प्रमाणपत्र से अलग)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Home Department, Government of Mizoram",
+          "labelHi": "गृह विभाग, मिज़ोरम सरकार",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "175 Domicile Certificate Home Department Under Secretary 5 working days from Joint Secretary-I Commissioner &"
+        }
+      ],
+      "office": {
+        "text": "Under Secretary, Home Department, Government of Mizoram",
+        "textHi": "अवर सचिव, गृह विभाग, मिज़ोरम सरकार",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "175 Domicile Certificate Home Department Under Secretary 5 working days from Joint Secretary-I Commissioner &"
+      },
+      "timeLimit": {
+        "days": 5,
+        "basis": "Working days promised under the Mizoram Right to Public Services Act, counted from when the complete application is received",
+        "basisHi": "मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, पूरा आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "175 Domicile Certificate Home Department Under Secretary 5 working days from Joint Secretary-I Commissioner &"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Mizoram Transport Department website: Online Services, Driving Licence Related (opens Sarathi)",
+          "labelHi": "मिज़ोरम परिवहन विभाग की वेबसाइट: Online Services, Driving Licence Related (Sarathi खुलता है)",
+          "url": "https://transport.mizoram.gov.in/",
+          "sourceUrl": "https://transport.mizoram.gov.in/",
+          "quote": "Online Services Motor Vehicles Related Driving Licence Related Check DL status"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Officer's office",
+          "labelHi": "जिला परिवहन अधिकारी का कार्यालय",
+          "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+          "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of your district, Transport Department, Mizoram",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, मिज़ोरम",
+        "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+        "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence, for each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test (same in every state)",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Learner’s licence test fee or repeat test fee, as the case may be | Rs. 50.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "test or repeat test of competence to drive, per vehicle class (same in every state)",
+          "coversHi": "ड्राइविंग की योग्यता का टेस्ट या दोबारा टेस्ट, प्रति वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Mizoram Transport Department website: Online Services, Driving Licence Related (opens Sarathi)",
+          "labelHi": "मिज़ोरम परिवहन विभाग की वेबसाइट: Online Services, Driving Licence Related (Sarathi खुलता है)",
+          "url": "https://transport.mizoram.gov.in/",
+          "sourceUrl": "https://transport.mizoram.gov.in/",
+          "quote": "Online Services Motor Vehicles Related Driving Licence Related Check DL status"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Officer's office",
+          "labelHi": "जिला परिवहन अधिकारी का कार्यालय",
+          "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+          "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of your district, Transport Department, Mizoram",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, मिज़ोरम",
+        "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+        "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal after the grace period, plus Rs 1000 for each year or part of a year of delay (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण, साथ में देरी के प्रत्येक वर्ष या वर्ष के हिस्से के लिए ₹1000 (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online National Drugs Licensing System (linked from the Mizoram Health Department website)",
+          "labelHi": "ऑनलाइन राष्ट्रीय औषधि लाइसेंसिंग प्रणाली (मिज़ोरम स्वास्थ्य विभाग की वेबसाइट से जुड़ी)",
+          "url": "https://statedrugs.gov.in/",
+          "sourceUrl": "https://health.mizoram.gov.in/",
+          "quote": "Online Drugs License Application"
+        }
+      ],
+      "office": {
+        "text": "Joint Director (Food & Drugs), Directorate of Health Services, Mizoram",
+        "textHi": "संयुक्त निदेशक (खाद्य एवं औषधि), स्वास्थ्य सेवा निदेशालय, मिज़ोरम",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/uploads/attachments/2024/09/84dc86f38fc921051e6e03758294b370/notification-of-public-services-under-mizoram-right-to-public-services-act-2015.pdf",
+        "quote": "63 Retail Drugs License FDA, DHS JD(F&D)"
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Secretary, Mizoram Electrical Licensing Board (Power & Electricity Department)",
+          "labelHi": "सचिव, मिज़ोरम विद्युत लाइसेंसिंग बोर्ड (विद्युत विभाग)",
+          "url": "https://power.mizoram.gov.in/page/the-mizoram-electrical-licensing-regulations-2017",
+          "sourceUrl": "https://power.mizoram.gov.in/uploads/attachments/2026/10/368c0dfd553d7127e11c70567cfac5b8/melr-2017.pdf",
+          "quote": "to receive applications of Contractor’s Licence, Supervisor’s Certificate, Workman’s Permit and process them"
+        }
+      ],
+      "office": {
+        "text": "Mizoram Electrical Licensing Board (Power & Electricity Department)",
+        "textHi": "मिज़ोरम विद्युत लाइसेंसिंग बोर्ड (विद्युत विभाग)",
+        "sourceUrl": "https://power.mizoram.gov.in/uploads/attachments/2026/10/368c0dfd553d7127e11c70567cfac5b8/melr-2017.pdf",
+        "quote": "to grant Licences to Electrical Contractors"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Divisional Officer (SDO) of the Power & Electricity Department for your area",
+          "labelHi": "आपके क्षेत्र के विद्युत विभाग के उप-मंडल अधिकारी (SDO)",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "185 Release of New SDO Concerned 30 working days EE concnerned SE Concnerned"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) of the Power & Electricity Department for your area",
+        "textHi": "आपके क्षेत्र के विद्युत विभाग के उप-मंडल अधिकारी (SDO)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "185 Release of New SDO Concerned 30 working days EE concnerned SE Concnerned"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Mizoram EmpEx (Employment Exchange portal): register as jobseeker",
+          "labelHi": "Mizoram EmpEx (रोज़गार कार्यालय पोर्टल): नौकरी चाहने वाले के रूप में पंजीकरण करें",
+          "url": "https://empex.mizoram.gov.in/",
+          "sourceUrl": "https://empex.mizoram.gov.in/",
+          "quote": "Register as Jobseeker/Hna Zawngtu"
+        }
+      ],
+      "office": {
+        "text": "District Employment Exchanges, Labour, Employment, Skill Development & Entrepreneurship (LESDE) Department",
+        "textHi": "जिला रोज़गार कार्यालय, श्रम, रोज़गार, कौशल विकास और उद्यमिता (LESDE) विभाग",
+        "sourceUrl": "https://lesde.mizoram.gov.in/page/employment-exchange-portal-empex",
+        "quote": "A total of 4 District Employment Exchange are tasked with management of the activities"
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Non-Encumbrance Certificate",
+      "localNameHi": "भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Land Revenue & Settlement Department: Settlement Officer in your district office or Asst. Director in the Directorate",
+          "labelHi": "भू-राजस्व और बंदोबस्त विभाग: आपके जिला कार्यालय में बंदोबस्त अधिकारी या निदेशालय में सहायक निदेशक",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "67 Non-Encumbrance Land Revenue & a) Asst. 2 working days from a) Director, Land Secretary, Land"
+        }
+      ],
+      "office": {
+        "text": "Settlement Officer at the district office, or the Assistant Director/Settlement Officer at the Directorate, Land Revenue & Settlement Department. Autonomous District Council areas may follow different rules.",
+        "textHi": "जिला कार्यालय में बंदोबस्त अधिकारी, या भू-राजस्व और बंदोबस्त विभाग के निदेशालय में सहायक निदेशक/बंदोबस्त अधिकारी। स्वायत्त जिला परिषद क्षेत्रों में नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "67 Non-Encumbrance Land Revenue & a) Asst. 2 working days from a) Director, Land Secretary, Land"
+      },
+      "timeLimit": {
+        "days": 2,
+        "basis": "Working days promised under the Mizoram Right to Public Services Act, counted from when the complete application is received",
+        "basisHi": "मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, पूरा आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "67 Non-Encumbrance Land Revenue & a) Asst. 2 working days from a) Director, Land Secretary, Land"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour, Employment, Skill Development & Entrepreneurship Department, Mizoram",
+        "textHi": "श्रम, रोज़गार, कौशल विकास और उद्यमिता विभाग, मिज़ोरम",
+        "sourceUrl": "https://lesde.mizoram.gov.in/post/business-reforms-action-points-2019-regarding-joint-inspection-of-the-factories",
+        "quote": "joint inspection of the factories by LESDE Department"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "office": {
+        "text": "Director, Fire & Emergency Services, Home Department, Mizoram (fire NOC for buildings 15 metres or taller)",
+        "textHi": "निदेशक, अग्निशमन और आपातकालीन सेवाएँ, गृह विभाग, मिज़ोरम (15 मीटर या उससे ऊँची इमारतों के लिए अग्नि NOC)",
+        "sourceUrl": "https://home.mizoram.gov.in/uploads/attachments/eeba6dabaafdd8a7d573aa5eaabca82b/fes-rules.pdf",
+        "quote": "Fire NOC for high rise buildings (15metres and above) may be issued by Director, Fire & Emergency Services"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar))",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर))",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "40 Income Certificate Deputy Subdivisional 7 working days from Addl. Deputy Deputy"
+        }
+      ],
+      "office": {
+        "text": "Subdivisional Officer (Sadar) at the Deputy Commissioner's office of your district",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में उप-मंडल अधिकारी (सदर)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "40 Income Certificate Deputy Subdivisional 7 working days from Addl. Deputy Deputy"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Mizoram Right to Public Services Act, counted from when the complete application is received",
+        "basisHi": "मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, पूरा आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "40 Income Certificate Deputy Subdivisional 7 working days from Addl. Deputy Deputy"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Officer's office where the applicant lives",
+          "labelHi": "आवेदक जहाँ रहता है, वहाँ का जिला परिवहन अधिकारी का कार्यालय",
+          "sourceUrl": "https://parivahan.gov.in/en/content/international-driving-permit",
+          "quote": "The application shall be made in Form 4A or in writing to the RTO within whose jurisdiction the applicant resides"
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of your district, Transport Department, Mizoram",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, मिज़ोरम",
+        "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+        "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+      },
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_CONVERSION_NA": {
+      "localName": "Diversion of Land Use",
+      "localNameHi": "भूमि उपयोग का परिवर्तन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-RAM portal, Land Revenue & Settlement Department (Form 8: Diversion of use of Land)",
+          "labelHi": "e-RAM पोर्टल, भू-राजस्व और बंदोबस्त विभाग (फॉर्म 8: भूमि के उपयोग का परिवर्तन)",
+          "url": "https://eram.mizoram.gov.in/",
+          "sourceUrl": "https://eram.mizoram.gov.in/",
+          "quote": "Form - 8: Application for Diversion of use of Land ₹20.00"
+        }
+      ],
+      "office": {
+        "text": "Settlement Officer at the district office, or the Assistant Director/Settlement Officer at the Directorate, Land Revenue & Settlement Department. Autonomous District Council areas may follow different rules.",
+        "textHi": "जिला कार्यालय में बंदोबस्त अधिकारी, या भू-राजस्व और बंदोबस्त विभाग के निदेशालय में सहायक निदेशक/बंदोबस्त अधिकारी। स्वायत्त जिला परिषद क्षेत्रों में नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "78 Diversion of Land Land Revenue & a) Asst. 30 working days a) Director, Land Secretary, Land"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "application form for diversion of use of land (Form 8), as shown on the e-RAM portal",
+          "coversHi": "भूमि उपयोग परिवर्तन का आवेदन पत्र (फॉर्म 8), जैसा e-RAM पोर्टल पर दिखता है",
+          "sourceUrl": "https://eram.mizoram.gov.in/",
+          "quote": "Form - 8: Application for Diversion of use of Land ₹20.00"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Land Revenue & Settlement Department: Asst. Director/Settlement Officer (Directorate) or Settlement Officer in district offices",
+          "labelHi": "भू-राजस्व और बंदोबस्त विभाग: सहायक निदेशक/बंदोबस्त अधिकारी (निदेशालय) या जिला कार्यालयों में बंदोबस्त अधिकारी",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "91 Property Registration Land Revenue & a) Asst. 5 working days from a) Director, Land Secretary, Land"
+        }
+      ],
+      "office": {
+        "text": "Settlement Officer at the district office, or the Assistant Director/Settlement Officer at the Directorate, Land Revenue & Settlement Department. Autonomous District Council areas may follow different rules.",
+        "textHi": "जिला कार्यालय में बंदोबस्त अधिकारी, या भू-राजस्व और बंदोबस्त विभाग के निदेशालय में सहायक निदेशक/बंदोबस्त अधिकारी। स्वायत्त जिला परिषद क्षेत्रों में नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "91 Property Registration Land Revenue & a) Asst. 5 working days from a) Director, Land Secretary, Land"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Joint Director (Mining & Mineral Industries), Geology & Mining Department",
+        "textHi": "संयुक्त निदेशक (खनन और खनिज उद्योग), भूविज्ञान और खनन विभाग",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/uploads/attachments/2024/09/84dc86f38fc921051e6e03758294b370/notification-of-public-services-under-mizoram-right-to-public-services-act-2015.pdf",
+        "quote": "116 Issue of Mining Lease Geology & Mining Joint Director (MMI)"
+      },
+      "timeLimit": {
+        "days": 180,
+        "basis": "Working days to issue a mining lease, promised under the Mizoram Right to Public Services Act",
+        "basisHi": "खनन पट्टा जारी करने के कार्य दिवस, मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/uploads/attachments/2024/09/84dc86f38fc921051e6e03758294b370/notification-of-public-services-under-mizoram-right-to-public-services-act-2015.pdf",
+        "quote": "116 Issue of Mining Lease Geology & Mining Joint Director (MMI) 180 working days from"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "localName": "Consent To Establish / Consent To Operate",
+      "localNameHi": "स्थापना की सहमति / संचालन की सहमति",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Mizoram Pollution Control Board: Consent to Establish page (checklist and forms)",
+          "labelHi": "मिज़ोरम प्रदूषण नियंत्रण बोर्ड: स्थापना की सहमति का पृष्ठ (चेकलिस्ट और फॉर्म)",
+          "url": "https://mpcb.mizoram.gov.in/page/consent-to-establish",
+          "sourceUrl": "https://mpcb.mizoram.gov.in/page/consent-to-establish",
+          "quote": "Consent To Establish"
+        }
+      ],
+      "office": {
+        "text": "Mizoram Pollution Control Board",
+        "textHi": "मिज़ोरम प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/page/consent-to-establish",
+        "quote": "Consent To Establish"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "office": {
+        "text": "Taxation Department, Government of Mizoram",
+        "textHi": "कराधान विभाग, मिज़ोरम सरकार",
+        "sourceUrl": "https://zotax.nic.in/files/tax_schedules/Final%20Profession%20Tax%20Slab%202024.pdf",
+        "quote": "GOVERNMENT OF MIZORAM TAXATION DEPARTMENT"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "localName": "Hmingthlak (Mutation) of Land Records / Transfer of Ownership of Land",
+      "localNameHi": "Hmingthlak (नामांतरण) भूमि रिकॉर्ड का / भूमि स्वामित्व का हस्तांतरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-RAM portal, Land Revenue & Settlement Department (Form 11: Transfer of Ownership of Land Holding)",
+          "labelHi": "e-RAM पोर्टल, भू-राजस्व और बंदोबस्त विभाग (फॉर्म 11: भूमि जोत के स्वामित्व का हस्तांतरण)",
+          "url": "https://eram.mizoram.gov.in/",
+          "sourceUrl": "https://eram.mizoram.gov.in/",
+          "quote": "Form - 11: Application for Transfer of Ownership of Land Holding ₹20.00"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Revenue Office / Settlement Officer",
+          "labelHi": "जिला राजस्व कार्यालय / बंदोबस्त अधिकारी",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "81 Mutation Land Revenue & a) Asst. 15 working days a) Director, Land Secretary, Land"
+        }
+      ],
+      "office": {
+        "text": "Settlement Officer at the district office, or the Assistant Director/Settlement Officer at the Directorate, Land Revenue & Settlement Department. Autonomous District Council areas may follow different rules.",
+        "textHi": "जिला कार्यालय में बंदोबस्त अधिकारी, या भू-राजस्व और बंदोबस्त विभाग के निदेशालय में सहायक निदेशक/बंदोबस्त अधिकारी। स्वायत्त जिला परिषद क्षेत्रों में नियम अलग हो सकते हैं।",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "81 Mutation Land Revenue & a) Asst. 15 working days a) Director, Land Secretary, Land"
+      },
+      "fees": [
+        {
+          "amount": 20,
+          "unit": "INR",
+          "covers": "application form for transfer of ownership of land holding (Form 11), as shown on the e-RAM portal",
+          "coversHi": "भूमि जोत के स्वामित्व के हस्तांतरण का आवेदन पत्र (फॉर्म 11), जैसा e-RAM पोर्टल पर दिखता है",
+          "sourceUrl": "https://eram.mizoram.gov.in/",
+          "quote": "Form - 11: Application for Transfer of Ownership of Land Holding ₹20.00"
+        },
+        {
+          "amount": 0.5,
+          "unit": "percent",
+          "covers": "mutation fee: 0.5% of the land's value, when the land is not passed on by inheritance",
+          "coversHi": "नामांतरण शुल्क: ज़मीन के मूल्य का 0.5%, जब ज़मीन विरासत से न मिली हो",
+          "sourceUrl": "https://landrevenue.mizoram.gov.in/page/citizen-charter",
+          "quote": "Mutation fee hi inrochun a nih loh chuan Land Valuation 0.5 % chawi a ngai a ni."
+        }
+      ]
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Civil Supplies Officer (DCSO) of your district, Food, Civil Supplies & Consumer Affairs Department",
+          "labelHi": "आपके जिले के जिला नागरिक आपूर्ति अधिकारी (DCSO), खाद्य, नागरिक आपूर्ति और उपभोक्ता मामले विभाग",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "59 Application of new FCS&CA Concerned DCSO 7 working days from Jt. Director, FCS&CA Director, FCS&CA"
+        }
+      ],
+      "office": {
+        "text": "District Civil Supplies Officer (DCSO) of your district, Food, Civil Supplies & Consumer Affairs Department",
+        "textHi": "आपके जिले के जिला नागरिक आपूर्ति अधिकारी (DCSO), खाद्य, नागरिक आपूर्ति और उपभोक्ता मामले विभाग",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "59 Application of new FCS&CA Concerned DCSO 7 working days from Jt. Director, FCS&CA Director, FCS&CA"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Mizoram Right to Public Services Act, counted from when the complete application is received",
+        "basisHi": "मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, पूरा आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "59 Application of new FCS&CA Concerned DCSO 7 working days from Jt. Director, FCS&CA Director, FCS&CA"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Officer's office",
+          "labelHi": "जिला परिवहन अधिकारी का कार्यालय",
+          "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+          "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of your district, Transport Department, Mizoram",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, मिज़ोरम",
+        "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+        "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Real Estate Regulatory Authority of Mizoram - registration forms (Form A for projects, Form G for agents)",
+          "labelHi": "मिज़ोरम रियल एस्टेट नियामक प्राधिकरण - पंजीकरण फॉर्म (परियोजनाओं के लिए फॉर्म A, एजेंटों के लिए फॉर्म G)",
+          "url": "https://udpa.mizoram.gov.in/page/registration",
+          "sourceUrl": "https://udpa.mizoram.gov.in/page/registration",
+          "quote": "FORM A - Application for registration of project."
+        }
+      ],
+      "office": {
+        "text": "Real Estate Regulatory Authority of Mizoram (under Urban Development & Poverty Alleviation Department)",
+        "textHi": "मिज़ोरम रियल एस्टेट नियामक प्राधिकरण (शहरी विकास और गरीबी उन्मूलन विभाग के अधीन)",
+        "sourceUrl": "https://udpa.mizoram.gov.in/uploads/qms/b3055dd446a36ab19761ad580f42a23e/mizoram-real-estate-regulation-development-rules-2019.pdf",
+        "quote": "Real Estate RegulatoryAuthority ofMizoram"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Tribal Certificate",
+      "localNameHi": "जनजातीय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner's office of your district (Subdivisional Officer (Sadar))",
+          "labelHi": "आपके जिले का उपायुक्त कार्यालय (उप-मंडल अधिकारी (सदर))",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "41 Tribal Certificate Deputy Subdivisional 7 working days from Addl. Deputy Deputy"
+        }
+      ],
+      "office": {
+        "text": "Subdivisional Officer (Sadar) at the Deputy Commissioner's office of your district",
+        "textHi": "आपके जिले के उपायुक्त कार्यालय में उप-मंडल अधिकारी (सदर)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "41 Tribal Certificate Deputy Subdivisional 7 working days from Addl. Deputy Deputy"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days promised under the Mizoram Right to Public Services Act, counted from when the complete application is received",
+        "basisHi": "मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए कार्य दिवस, पूरा आवेदन मिलने से गिने जाते हैं",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "41 Tribal Certificate Deputy Subdivisional 7 working days from Addl. Deputy Deputy"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "localName": "Registration of Establishments (Mizoram Shops & Establishment Rules, 2011)",
+      "localNameHi": "प्रतिष्ठानों का पंजीकरण (मिज़ोरम दुकान और प्रतिष्ठान नियम, 2011)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Directorate of Labour, Employment, Skill Development & Entrepreneurship, Aizawl",
+          "labelHi": "श्रम, रोज़गार, कौशल विकास और उद्यमिता निदेशालय, आइज़ोल",
+          "sourceUrl": "https://lesde.mizoram.gov.in/page/mizoram-shop-establishment-rules-2011",
+          "quote": "Directorate of LE&IT ah Registration tih vek tur a ni."
+        }
+      ],
+      "office": {
+        "text": "Labour, Employment, Skill Development & Entrepreneurship Department, Mizoram",
+        "textHi": "श्रम, रोज़गार, कौशल विकास और उद्यमिता विभाग, मिज़ोरम",
+        "sourceUrl": "https://lesde.mizoram.gov.in/page/mizoram-shop-establishment-rules-2011",
+        "quote": "Directorate of LE&IT ah Registration tih vek tur a ni."
+      },
+      "timeLimit": {
+        "days": 5,
+        "basis": "Working days for a new registration, promised under the Mizoram Right to Public Services Act",
+        "basisHi": "नए पंजीकरण के कार्य दिवस, मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/uploads/attachments/2024/09/84dc86f38fc921051e6e03758294b370/notification-of-public-services-under-mizoram-right-to-public-services-act-2015.pdf",
+        "quote": "Officer(Kolasib, 5 working days from"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "localName": "Society registration under the Mizoram Societies Registration Act, 2005",
+      "localNameHi": "मिज़ोरम सोसाइटी पंजीकरण अधिनियम, 2005 के तहत सोसाइटी का पंजीकरण",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar, Firms and Societies, Mizoram, Aizawl (Taxation Department) - application in Form I with memorandum and by-laws",
+          "labelHi": "रजिस्ट्रार, फर्म और सोसाइटी, मिज़ोरम, आइज़ोल (कराधान विभाग) - ज्ञापन और उपनियमों के साथ फॉर्म I में आवेदन",
+          "sourceUrl": "https://zotax.nic.in/files/F&S/Societies%20Registration%20Checklist2.pdf",
+          "quote": "Registrar, Firms and Societies, Mizoram, Aizawl hnenah theh luh tur."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Firms and Societies, Taxation Department, Mizoram",
+        "textHi": "फर्म और सोसाइटी रजिस्ट्रार, कराधान विभाग, मिज़ोरम",
+        "sourceUrl": "https://zotax.nic.in/files/RTI%20Manual%202022.pdf",
+        "quote": "Deputy Registrar of Firms and Societies"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Trade Unions (Joint Labour Commissioner), Labour, Employment, Skill Development & Entrepreneurship Department, Mizoram",
+        "textHi": "ट्रेड यूनियन रजिस्ट्रार (संयुक्त श्रम आयुक्त), श्रम, रोज़गार, कौशल विकास और उद्यमिता विभाग, मिज़ोरम",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/uploads/attachments/2024/09/84dc86f38fc921051e6e03758294b370/notification-of-public-services-under-mizoram-right-to-public-services-act-2015.pdf",
+        "quote": "96 Registration of Trade LESDE Joint Labour"
+      },
+      "timeLimit": {
+        "days": 7,
+        "basis": "Working days for a new registration, promised under the Mizoram Right to Public Services Act",
+        "basisHi": "नए पंजीकरण के कार्य दिवस, मिज़ोरम लोक सेवा अधिकार अधिनियम के तहत वादा किए गए",
+        "sourceUrl": "https://mpcb.mizoram.gov.in/uploads/attachments/2024/09/84dc86f38fc921051e6e03758294b370/notification-of-public-services-under-mizoram-right-to-public-services-act-2015.pdf",
+        "quote": "Registrar of Trade 7 working days from"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Officer's office",
+          "labelHi": "जिला परिवहन अधिकारी का कार्यालय",
+          "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+          "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of your district, Transport Department, Mizoram",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, मिज़ोरम",
+        "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+        "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Vahan citizen services - Transport Department, Government of Mizoram",
+          "labelHi": "Vahan नागरिक सेवाएँ - परिवहन विभाग, मिज़ोरम सरकार",
+          "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecd=Mzc2MzM2MzAzNjY0MzIzODM3NjIzNjY0MzY2MjM3NGQ1YQ==",
+          "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecd=Mzc2MzM2MzAzNjY0MzIzODM3NjIzNjY0MzY2MjM3NGQ1YQ==",
+          "quote": "Transport Department, Government of Mizoram"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Officer's office",
+          "labelHi": "जिला परिवहन अधिकारी का कार्यालय",
+          "sourceUrl": "https://transport.mizoram.gov.in/page/unit-offices",
+          "quote": "Work pertaining to Registration of Vehicles, Driving Licenses, taxation and issue/renewal of fitness certificate of transport vehicles are being attended at these offices."
+        }
+      ],
+      "office": {
+        "text": "District Transport Officer (DTO) of your district, Transport Department, Mizoram",
+        "textHi": "आपके जिले के जिला परिवहन अधिकारी (DTO), परिवहन विभाग, मिज़ोरम",
+        "sourceUrl": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml?statecd=Mzc2MzM2MzAzNjY0MzIzODM3NjIzNjY0MzY2MjM3NGQ1YQ==",
+        "quote": "AIZAWL DTO (MZ1) CHAMPHAI (MZ4) HNAHTHIAL (MZ11) KHAWZAWL (MZ10) KOLASIB (MZ5) LAWNGTLAI (MZ7) LUNGLEI (MZ2)"
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Sub-Divisional Officer of the Public Health Engineering Department of your sub-division",
+          "labelHi": "आपके उप-मंडल के जन स्वास्थ्य अभियांत्रिकी विभाग के उप-मंडल अधिकारी",
+          "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+          "quote": "32 Domestic Water Public Health Sub-Divisional 40 working days Executive Engineer Superintending"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Officer of the Public Health Engineering Department for your sub-division",
+        "textHi": "आपके उप-मंडल के जन स्वास्थ्य अभियांत्रिकी विभाग के उप-मंडल अधिकारी",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "32 Domestic Water Public Health Sub-Divisional 40 working days Executive Engineer Superintending"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Up to 10 working days to approve the connection, then up to 30 working days after you pay the charges (Mizoram Right to Public Services Act)",
+        "basisHi": "कनेक्शन मंज़ूर करने में अधिकतम 10 कार्य दिवस, फिर शुल्क भरने के बाद अधिकतम 30 कार्य दिवस (मिज़ोरम लोक सेवा अधिकार अधिनियम)",
+        "sourceUrl": "https://dpar.mizoram.gov.in/uploads/attachments/2025/09/26fb59348b90f8dba57aa535e2992b4e/pages-48-ex-770-list-notified-services-under-the-mizoram-right-to-public-rervices-act-2015-as-on-7112024.pdf",
+        "quote": "32 Domestic Water Public Health Sub-Divisional 40 working days Executive Engineer Superintending"
+      }
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "stateCode": "MN",
+  "name": {
+    "en": "Manipur",
+    "hi": "मणिपुर"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Director, Trade, Commerce & Industries (Chief Inspector of Factories and Boilers)",
+        "textHi": "निदेशक, व्यापार, वाणिज्य और उद्योग (मुख्य कारखाना और बॉयलर निरीक्षक)",
+        "sourceUrl": "https://dcimanipur.gov.in/en/",
+        "quote": "who is also the ex-officio Registrar of Firms and Chief Inspector of Factories and Boilers"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "SC, ST and OBC certificates (issued separately)",
+      "localNameHi": "SC, ST और OBC प्रमाणपत्र (अलग-अलग जारी होते हैं)",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) of your sub-division, Revenue Department, Manipur",
+        "textHi": "आपके उप-मंडल के उप-मंडल अधिकारी (SDO), राजस्व विभाग, मणिपुर",
+        "sourceUrl": "https://esebadepartment.mn.gov.in/Page/HelpInformation",
+        "quote": "For Revenue certificates, you typically choose an SDO office in your sub-division."
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Cooperative Societies, Manipur (Cooperation Department)",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, मणिपुर (सहकारिता विभाग)",
+        "sourceUrl": "https://rcsmanipur.gov.in/",
+        "quote": "effective implementation of the Manipur Co-operative Societies Act, 1976"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Permanent Resident Certificate (PRC) / Domicile Certificate",
+      "localNameHi": "स्थायी निवासी प्रमाणपत्र (PRC) / अधिवास प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) of your sub-division, Revenue Department, Manipur",
+        "textHi": "आपके उप-मंडल के उप-मंडल अधिकारी (SDO), राजस्व विभाग, मणिपुर",
+        "sourceUrl": "https://esebadepartment.mn.gov.in/Page/HelpInformation",
+        "quote": "For Revenue certificates, you typically choose an SDO office in your sub-division."
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (select Manipur)",
+          "labelHi": "Parivahan Sarathi (मणिपुर चुनें)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://ukhrul.nic.in/service/sarathi/",
+          "quote": "the District Transport Office may be visited or to apply online for the Learner License and Driving License services"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office of your district",
+          "labelHi": "आपके जिले का जिला परिवहन कार्यालय",
+          "sourceUrl": "https://ukhrul.nic.in/service/sarathi/",
+          "quote": "the District Transport Office may be visited or to apply online for the Learner License and Driving License services"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Parivahan Sarathi (select Manipur)",
+          "labelHi": "Parivahan Sarathi (मणिपुर चुनें)",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "sourceUrl": "https://ukhrul.nic.in/service/sarathi/",
+          "quote": "the District Transport Office may be visited or to apply online for the Learner License and Driving License services"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "District Transport Office of your district",
+          "labelHi": "आपके जिले का जिला परिवहन कार्यालय",
+          "sourceUrl": "https://ukhrul.nic.in/service/sarathi/",
+          "quote": "the District Transport Office may be visited or to apply online for the Learner License and Driving License services"
+        }
+      ]
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Manipur State Power Distribution Company Limited (MSPDCL)",
+        "textHi": "मणिपुर स्टेट पावर डिस्ट्रीब्यूशन कंपनी लिमिटेड (MSPDCL)",
+        "sourceUrl": "https://manipur.gov.in/wp-content/uploads/2014/04/documents_for_uploading_in_mnapur_govt._website1.pdf",
+        "quote": "Manipur State Power Distribution Company Ltd."
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "localName": "Registration in Employment Exchange",
+      "localNameHi": "रोज़गार कार्यालय में पंजीकरण",
+      "scope": "STATE",
+      "office": {
+        "text": "District Employment Exchange of your district",
+        "textHi": "आपके जिले का जिला रोज़गार कार्यालय",
+        "sourceUrl": "https://esebadepartment.mn.gov.in/Page/HelpInformation",
+        "quote": "Select your district first, then choose the appropriate office (e.g., District Employment Exchange, Imphal East)."
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Director, Trade, Commerce & Industries (Chief Inspector of Factories and Boilers)",
+        "textHi": "निदेशक, व्यापार, वाणिज्य और उद्योग (मुख्य कारखाना और बॉयलर निरीक्षक)",
+        "sourceUrl": "https://dcimanipur.gov.in/en/",
+        "quote": "who is also the ex-officio Registrar of Firms and Chief Inspector of Factories and Boilers"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Manipur Fire Service website: 'Online NOC / Fire Safety Certificate' link on the home page",
+          "labelHi": "मणिपुर अग्निशमन सेवा की वेबसाइट: होम पेज पर 'Online NOC / Fire Safety Certificate' लिंक",
+          "url": "https://manipurfireservice.gov.in/",
+          "sourceUrl": "https://manipurfireservice.gov.in/",
+          "quote": "Online NOC/Fire Safety Certificate"
+        }
+      ],
+      "office": {
+        "text": "Manipur Fire Service Directorate, Imphal",
+        "textHi": "मणिपुर अग्निशमन सेवा निदेशालय, इंफाल",
+        "sourceUrl": "https://manipurfireservice.gov.in/",
+        "quote": "Manipur Fire Service H.Q., Imphal"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) of your sub-division, Revenue Department, Manipur",
+        "textHi": "आपके उप-मंडल के उप-मंडल अधिकारी (SDO), राजस्व विभाग, मणिपुर",
+        "sourceUrl": "https://esebadepartment.mn.gov.in/Page/HelpInformation",
+        "quote": "For Revenue certificates, you typically choose an SDO office in your sub-division."
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registrar of your district (the Deputy Commissioner is the District Registrar). Land in the hill districts is mostly held under customary law, so the process there may differ.",
+        "textHi": "आपके जिले के उप-रजिस्ट्रार (उपायुक्त ज़िला रजिस्ट्रार होते हैं)। पहाड़ी जिलों की ज़मीन ज़्यादातर प्रथागत कानून के तहत होती है, इसलिए वहाँ प्रक्रिया अलग हो सकती है।",
+        "sourceUrl": "https://imphalwest.nic.in/sub-registrar/",
+        "quote": "Registration of documents that require registration under Indian Regitration Act."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Manipur Pollution Control Board, Imphal",
+        "textHi": "मणिपुर प्रदूषण नियंत्रण बोर्ड, इंफाल",
+        "sourceUrl": "https://manipcb.nic.in/",
+        "quote": "The Manipur Pollution Control Board (MPCB) is a statutory body constituted by the Government of Manipur"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "Other Backward Classes (OBC) Certificate",
+      "localNameHi": "अन्य पिछड़ा वर्ग (OBC) प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) of your sub-division, Revenue Department, Manipur",
+        "textHi": "आपके उप-मंडल के उप-मंडल अधिकारी (SDO), राजस्व विभाग, मणिपुर",
+        "sourceUrl": "https://esebadepartment.mn.gov.in/Page/HelpInformation",
+        "quote": "For Revenue certificates, you typically choose an SDO office in your sub-division."
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Taxes, Government of Manipur",
+        "textHi": "कर विभाग, मणिपुर सरकार",
+        "sourceUrl": "https://manipurtaxes.gov.in/en/",
+        "quote": "Acts (Professional Tax)"
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Consumer Affairs, Food and Public Distribution, Manipur",
+        "textHi": "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण विभाग, मणिपुर",
+        "sourceUrl": "https://nfsa.gov.in/State/MN",
+        "quote": "Department of Consumer Affair, Food and Public Distribution"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Caste (SC) Certificate and Scheduled Tribe (ST) Certificate",
+      "localNameHi": "अनुसूचित जाति (SC) प्रमाणपत्र और अनुसूचित जनजाति (ST) प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Divisional Officer (SDO) of your sub-division, Revenue Department, Manipur",
+        "textHi": "आपके उप-मंडल के उप-मंडल अधिकारी (SDO), राजस्व विभाग, मणिपुर",
+        "sourceUrl": "https://esebadepartment.mn.gov.in/Page/HelpInformation",
+        "quote": "For Revenue certificates, you typically choose an SDO office in your sub-division."
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Manipur Labour Department portal: registration under the Shops and Establishments Act",
+          "labelHi": "मणिपुर श्रम विभाग पोर्टल: दुकान और प्रतिष्ठान अधिनियम के तहत पंजीकरण",
+          "url": "https://manipurlabour.mn.gov.in/",
+          "sourceUrl": "https://manipurlabour.mn.gov.in/",
+          "quote": "Registration under The Shops and Establishment Act (including 365 days license)"
+        }
+      ],
+      "office": {
+        "text": "Office of Labour Commissioner, Manipur",
+        "textHi": "श्रम आयुक्त का कार्यालय, मणिपुर",
+        "sourceUrl": "https://manipurlabour.mn.gov.in/",
+        "quote": "The Office of Labour Commissioner is charged with the responsibilities of enforcement of 23 Central Labour Laws and 3 State enactments"
+      }
+    }
+  }
+}

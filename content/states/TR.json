@@ -1,0 +1,684 @@
+{
+  "stateCode": "TR",
+  "name": {
+    "en": "Tripura",
+    "hi": "त्रिपुरा"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "District Magistrate's office of your district (Home Department)",
+        "textHi": "आपके जिले का जिला मजिस्ट्रेट कार्यालय (गृह विभाग)",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Gun License Renewal | Home | DM Office"
+      }
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Factories & Boilers Organisation: Boiler License (Registration/Renewal), via SWAAGAT",
+          "labelHi": "कारखाना एवं बॉयलर संगठन: बॉयलर लाइसेंस (पंजीकरण/नवीनीकरण), SWAAGAT के माध्यम से",
+          "url": "https://factory.tripura.gov.in/",
+          "sourceUrl": "https://factory.tripura.gov.in/",
+          "quote": "Boiler License (Registration/Renewal)"
+        }
+      ],
+      "office": {
+        "text": "Factories & Boilers Organisation, Labour Department",
+        "textHi": "कारखाना एवं बॉयलर संगठन, श्रम विभाग",
+        "sourceUrl": "https://factory.tripura.gov.in/",
+        "quote": "Welcome To Factories & Boilers Organisation"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Agartala",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agartala Municipal Corporation online services (New Online Building Plan)",
+          "labelHi": "अगरतला नगर निगम की ऑनलाइन सेवाएँ (नया ऑनलाइन भवन नक्शा)",
+          "url": "https://agartalacity.tripura.gov.in/online_service",
+          "sourceUrl": "https://agartalacity.tripura.gov.in/online_service",
+          "quote": "New Online Building Plan"
+        }
+      ],
+      "office": {
+        "text": "Agartala Municipal Corporation",
+        "textHi": "अगरतला नगर निगम",
+        "sourceUrl": "https://agartalacity.tripura.gov.in/building-plan",
+        "quote": "Building Plan Work Flow & Fee Structure"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "localName": "SC / ST / OBC certificates (issued separately)",
+      "localNameHi": "SC / ST / OBC प्रमाणपत्र (अलग से जारी)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): SC Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): SC प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2910006",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2910006",
+          "quote": "Service Description Application Form Apply For Service SC Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): ST Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): ST प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2890010",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2890010",
+          "quote": "Service Description Application Form Apply For Service ST Certificate"
+        }
+      ]
+    },
+    "CINEMA_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Cinematograph Licence and Licence for Screening of Films",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): सिनेमैटोग्राफ़ लाइसेंस और फ़िल्म प्रदर्शन लाइसेंस",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9120001",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9120001",
+          "quote": "Cinematograph License and License for Screening of Films - EoDB"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department (district administration)",
+        "textHi": "राजस्व विभाग (जिला प्रशासन)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9120001",
+        "quote": "LINE DEPARTMENT - Revenue Department"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9120001",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Registration of Cooperative Societies",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): सहकारी समितियों का पंजीकरण",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=8690002",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=8690002",
+          "quote": "Registration of Cooperative Societies - EoDB"
+        }
+      ],
+      "office": {
+        "text": "Department of Cooperation (Registrar of Co-operative Societies)",
+        "textHi": "सहकारिता विभाग (सहकारी समितियों के रजिस्ट्रार)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=8690002",
+        "quote": "LINE DEPARTMENT - DEPARTMENT OF COOPERATION"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=8690002",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Permanent Resident of Tripura Certificate (PRTC)",
+      "localNameHi": "त्रिपुरा स्थायी निवासी प्रमाणपत्र (PRTC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Permanent Resident of Tripura Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): त्रिपुरा स्थायी निवासी प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2790001",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2790001",
+          "quote": "Service Description Application Form Apply For Service Permanent Resident of Tripura Certificate"
+        }
+      ],
+      "office": {
+        "text": "Office of the Sub-Divisional Magistrate (SDM), Revenue Department",
+        "textHi": "उप-विभागीय मजिस्ट्रेट (SDM) का कार्यालय, राजस्व विभाग",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Permanent Resident of Tripura Certificate (PRTC) | Revenue | O/o the SDM"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2790001",
+        "quote": "No of Days within which service will be delivered after application submission? 15 Day"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Transport Department (links to Sarathi)",
+          "labelHi": "त्रिपुरा परिवहन विभाग (Sarathi का लिंक)",
+          "url": "https://transport.tripura.gov.in/",
+          "sourceUrl": "https://transport.tripura.gov.in/",
+          "quote": "Sarathi 4.0 Move to sarathi"
+        }
+      ],
+      "office": {
+        "text": "Transport Commissioner's Organisation (Commissionerate of Transport), Paribahan Bhavan, Astabol, Northgate, Agartala; district transport offices (DTO) in each district",
+        "textHi": "परिवहन आयुक्त का कार्यालय (परिवहन आयुक्तालय), परिवहन भवन, अष्टबल, नॉर्थगेट, अगरतला; प्रत्येक जिले में जिला परिवहन कार्यालय (DTO)",
+        "sourceUrl": "https://transport.tripura.gov.in/dto_info.html",
+        "quote": "Address: Paribahan Bhavan,Astabol, Northgate,"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Transport Department (links to Sarathi)",
+          "labelHi": "त्रिपुरा परिवहन विभाग (Sarathi का लिंक)",
+          "url": "https://transport.tripura.gov.in/",
+          "sourceUrl": "https://transport.tripura.gov.in/",
+          "quote": "Sarathi 4.0 Move to sarathi"
+        }
+      ],
+      "office": {
+        "text": "Transport Commissioner's Organisation, Agartala, and district transport offices (DTO)",
+        "textHi": "परिवहन आयुक्त का कार्यालय, अगरतला, और जिला परिवहन कार्यालय (DTO)",
+        "sourceUrl": "https://transport.tripura.gov.in/",
+        "quote": "issuance of driving licenses, registration of motor vehicles, grant and renewal of permits"
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Drugs Control Administration, Tripura",
+        "textHi": "औषधि नियंत्रण प्रशासन, त्रिपुरा",
+        "sourceUrl": "https://dca.tripura.gov.in/about-us",
+        "quote": "To grant and retention of licenses of sale premises for Allopathy and Homeopathy Medicines."
+      }
+    },
+    "ELECTRICAL_CONTRACTOR": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Electrical Licensing Board, Power Department: send the renewal application to the Secretary, with the receipt for the fee paid at the treasury",
+          "labelHi": "विद्युत लाइसेंसिंग बोर्ड, विद्युत विभाग: नवीनीकरण आवेदन सचिव को भेजें, साथ में कोषागार में जमा शुल्क की रसीद",
+          "sourceUrl": "https://power.tripura.gov.in/renewal-el",
+          "quote": "Such Application shall be made to the Secretary and shall be accompanied by a Treasury Challan"
+        }
+      ],
+      "office": {
+        "text": "Secretary, Electrical Licensing Board, Power Department",
+        "textHi": "सचिव, विद्युत लाइसेंसिंग बोर्ड, विद्युत विभाग",
+        "sourceUrl": "https://power.tripura.gov.in/renewal-el",
+        "quote": "Such Application shall be made to the Secretary"
+      },
+      "fees": [
+        {
+          "amount": 5000,
+          "unit": "INR",
+          "covers": "renewal of an electrical contractor licence, if renewed on time (plus Rs 300 for testing instruments)",
+          "coversHi": "समय पर नवीकरण होने पर विद्युत ठेकेदार लाइसेंस का नवीनीकरण (साथ में परीक्षण उपकरणों के लिए ₹300)",
+          "sourceUrl": "https://power.tripura.gov.in/renewal-el",
+          "quote": "Renewal fees for License to Electrical Contractors: ₹5000/- plus fee for testing of instrument: ₹300/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "late fee for renewing within one month after the licence expires",
+          "coversHi": "लाइसेंस समाप्त होने के बाद एक महीने के भीतर नवीनीकरण पर विलंब शुल्क",
+          "sourceUrl": "https://power.tripura.gov.in/renewal-el",
+          "quote": "Penalty for late renewal of License to Electrical Contractors if renewed within a period of one month from the date of expiry: ₹200/-"
+        }
+      ]
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-division office of the Tripura State Electricity Corporation Ltd (TSECL)",
+        "textHi": "त्रिपुरा राज्य विद्युत निगम लिमिटेड (TSECL) का उप-विभाग कार्यालय",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Apply for New Electric Service Connection | TSECL | TSECL Sub division"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Employment Exchanges under the Directorate of Employment Services and Manpower Planning (Department of Labour)",
+        "textHi": "रोज़गार सेवा एवं जनशक्ति नियोजन निदेशालय (श्रम विभाग) के अंतर्गत रोज़गार कार्यालय",
+        "sourceUrl": "https://employment.tripura.gov.in/",
+        "quote": "register the names of job-seekers and their periodical renewal in the Employment Exchanges"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Chief Inspector of Factories & Boilers, Factories & Boilers Organisation, Labour Department",
+        "textHi": "मुख्य निरीक्षक, कारखाने एवं बॉयलर, कारखाना एवं बॉयलर संगठन, श्रम विभाग",
+        "sourceUrl": "https://factory.tripura.gov.in/sites/default/files/Facory-app-Fees-Procedure-Check-list-Timeline.pdf",
+        "quote": "Chief Inspector of Factories & Boilers will sign and upload the approval in SWAAGAT portal."
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Fire Safety Certificate (NOC)",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): अग्नि सुरक्षा प्रमाणपत्र (NOC)",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=10060014",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=10060014",
+          "quote": "Fire Safety Certificate NOC"
+        }
+      ],
+      "office": {
+        "text": "Home Department (Fire Service)",
+        "textHi": "गृह विभाग (अग्निशमन सेवा)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=10060014",
+        "quote": "LINE DEPARTMENT - Home Department (Fire Service)"
+      },
+      "timeLimit": {
+        "days": 28,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=10060014",
+        "quote": "No of Days within which service will be delivered after application submission? 28 Day"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate",
+      "localNameHi": "आय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Income Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): आय प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2920015",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2920015",
+          "quote": "Service Description Application Form Apply For Service Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Office of the Sub-Divisional Magistrate (SDM), Revenue Department",
+        "textHi": "उप-विभागीय मजिस्ट्रेट (SDM) का कार्यालय, राजस्व विभाग",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Income Certificate | Revenue | O/o the SDM"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2920015",
+        "quote": "No of Days within which service will be delivered after application submission? 15 Day"
+      }
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Sub-Registry office of the Revenue Department. Tribal council (TTAADC) areas may follow different rules.",
+        "textHi": "राजस्व विभाग का उप-रजिस्ट्री कार्यालय। जनजातीय परिषद (TTAADC) क्षेत्रों में अलग नियम लागू हो सकते हैं।",
+        "sourceUrl": "https://revenue.tripura.gov.in/",
+        "quote": "computerized land registration through Sub-Registries"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage Certificate (after recording of marriage)",
+      "localNameHi": "विवाह प्रमाणपत्र (विवाह दर्ज होने के बाद)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Marriage Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): विवाह प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2870001",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2870001",
+          "quote": "Service Description Application Form Apply For Service Marriage Certificate"
+        }
+      ],
+      "office": {
+        "text": "Office of the Sub-Divisional Magistrate (SDM), Revenue Department",
+        "textHi": "उप-विभागीय मजिस्ट्रेट (SDM) का कार्यालय, राजस्व विभाग",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Marriage Recording Certificate | Revenue | O/o the SDM"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2870001",
+        "quote": "No of Days within which service will be delivered after application submission? 15 Day"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): Mining Lease / Composite Licence / Reconnaissance Permit",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): खनन पट्टा / संयुक्त लाइसेंस / टोही परमिट",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9810002",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9810002",
+          "quote": "Mining Lease/ Composite License/ Non-Exclusive Reconnaissance Permit - EoDB"
+        }
+      ],
+      "office": {
+        "text": "Department of Industries & Commerce (Geology), Tripura. Tribal council (TTAADC) areas may follow different rules.",
+        "textHi": "उद्योग एवं वाणिज्य विभाग (भूविज्ञान), त्रिपुरा। जनजातीय परिषद (TTAADC) क्षेत्रों में अलग नियम लागू हो सकते हैं।",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9810002",
+        "quote": "LINE DEPARTMENT - Department of Industries & Commerce (STATE)"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=9810002",
+        "quote": "No of Days within which service will be delivered after application submission? 30 Day"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Tripura State Pollution Control Board (consent to establish / operate)",
+        "textHi": "त्रिपुरा राज्य प्रदूषण नियंत्रण बोर्ड (स्थापना / संचालन की सहमति)",
+        "sourceUrl": "https://tspcb.tripura.gov.in/storage/2024/07/Consent-Fees-Notification.pdf",
+        "quote": "Consent to Establish"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC Certificate (State) and OBC Certificate (Central)",
+      "localNameHi": "OBC प्रमाणपत्र (राज्य) और OBC प्रमाणपत्र (केंद्र)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): OBC Certificate (State)",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): OBC प्रमाणपत्र (राज्य)",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2900002",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2900002",
+          "quote": "Service Description Application Form Apply For Service OBC Certificate"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Magistrate (SDM) office of your sub-division (OBC Welfare Department)",
+        "textHi": "आपके उप-विभाग का उप-विभागीय मजिस्ट्रेट (SDM) कार्यालय (OBC कल्याण विभाग)",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Welfare of OBC | O/o the SDM"
+      },
+      "timeLimit": {
+        "days": 40,
+        "basis": "Delivery time shown on the Tripura e-District portal (government holidays not counted)",
+        "basisHi": "त्रिपुरा e-District पोर्टल पर दिखाया गया डिलीवरी समय (सरकारी छुट्टियाँ शामिल नहीं)",
+        "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2900002",
+        "quote": "No of Days within which service will be delivered after application submission? 40 Day"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Director of Agriculture (licensing authority), Directorate of Agriculture, Krishi Bhawan, Agartala",
+        "textHi": "उप कृषि निदेशक (लाइसेंस देने वाला प्राधिकारी), कृषि निदेशालय, कृषि भवन, अगरतला",
+        "sourceUrl": "https://agri.tripura.gov.in/sites/default/files/2022-03/CITEZENs-CHARTER_20210517_0001.pdf",
+        "quote": "Deputy Director Agriculture (Notified Authority) in the Directorate of Agriculture, Krishi Bhawan, Agartala"
+      }
+    },
+    "PROFESSIONAL_TAX": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Profession Tax portal (registration and enrolment)",
+          "labelHi": "त्रिपुरा व्यवसाय कर पोर्टल (पंजीकरण और नामांकन)",
+          "url": "https://ptax.tripura.gov.in/",
+          "sourceUrl": "https://ptax.tripura.gov.in/",
+          "quote": "We are providing services like Registration, Enrolment and Payment of Profession Tax through the Online Profession Tax Portal."
+        }
+      ],
+      "office": {
+        "text": "Commissionerate of Taxes & Excise, Government of Tripura",
+        "textHi": "कर एवं आबकारी आयुक्तालय, त्रिपुरा सरकार",
+        "sourceUrl": "https://ptax.tripura.gov.in/",
+        "quote": "Commissionerate of Taxes & Excise"
+      }
+    },
+    "PROPERTY_MUTATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Directorate of Land Records and Settlement, Tripura (mutation can be applied for online). Tribal council (TTAADC) areas may follow different rules.",
+        "textHi": "भूमि अभिलेख एवं बंदोबस्त निदेशालय, त्रिपुरा (दाखिल-खारिज के लिए ऑनलाइन आवेदन किया जा सकता है)। जनजातीय परिषद (TTAADC) क्षेत्रों में अलग नियम लागू हो सकते हैं।",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "Apply for online Mutation of Land Records | Land Records and Settlement | O/o the DLRS"
+      }
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Transport Department website: follow the link for pollution (PUC) certificates on Vahan",
+          "labelHi": "त्रिपुरा परिवहन विभाग की वेबसाइट: Vahan पर प्रदूषण (PUC) प्रमाणपत्र के लिंक पर जाएँ",
+          "url": "https://transport.tripura.gov.in/",
+          "sourceUrl": "https://transport.tripura.gov.in/",
+          "quote": "Vahan PUCC Move to PUCC"
+        }
+      ],
+      "office": {
+        "text": "Transport Department, Government of Tripura (list of PUC centres on its site)",
+        "textHi": "परिवहन विभाग, त्रिपुरा सरकार (इसकी साइट पर PUC केंद्रों की सूची)",
+        "sourceUrl": "https://transport.tripura.gov.in/",
+        "quote": "PUC Centers"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Transport Department (links to Vahan)",
+          "labelHi": "त्रिपुरा परिवहन विभाग (Vahan का लिंक)",
+          "url": "https://transport.tripura.gov.in/",
+          "sourceUrl": "https://transport.tripura.gov.in/",
+          "quote": "Vahan 4.0 Move to Vahan"
+        }
+      ],
+      "office": {
+        "text": "Transport Commissioner's Organisation, Agartala, and district transport offices (DTO)",
+        "textHi": "परिवहन आयुक्त का कार्यालय, अगरतला, और जिला परिवहन कार्यालय (DTO)",
+        "sourceUrl": "https://transport.tripura.gov.in/dto_info.html",
+        "quote": "Address: Paribahan Bhavan,Astabol, Northgate,"
+      }
+    },
+    "RERA_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura RERA online portal (project registration)",
+          "labelHi": "त्रिपुरा RERA ऑनलाइन पोर्टल (परियोजना पंजीकरण)",
+          "url": "https://reraonline.tripura.gov.in/",
+          "sourceUrl": "https://reraonline.tripura.gov.in/",
+          "quote": "PROJECT REGISTRATION"
+        }
+      ],
+      "office": {
+        "text": "Tripura Real Estate Regulatory Authority, Government of Tripura",
+        "textHi": "त्रिपुरा रियल एस्टेट नियामक प्राधिकरण, त्रिपुरा सरकार",
+        "sourceUrl": "https://rera.tripura.gov.in/services",
+        "quote": "published and managed by Tripura Real Estate Regulatory Authority, Government of Tripura."
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "SC Certificate / ST Certificate",
+      "localNameHi": "SC प्रमाणपत्र / ST प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): SC Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): SC प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2910006",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2910006",
+          "quote": "Service Description Application Form Apply For Service SC Certificate"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "Tripura e-District (Digital Seva): ST Certificate",
+          "labelHi": "त्रिपुरा e-District (Digital Seva): ST प्रमाणपत्र",
+          "url": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2890010",
+          "sourceUrl": "https://edistrict.tripura.gov.in/getServiceDesc.html?serviceId=2890010",
+          "quote": "Service Description Application Form Apply For Service ST Certificate"
+        }
+      ],
+      "office": {
+        "text": "Sub-Divisional Magistrate (SDM) office of your sub-division",
+        "textHi": "आपके उप-विभाग का उप-विभागीय मजिस्ट्रेट (SDM) कार्यालय",
+        "sourceUrl": "https://dit.tripura.gov.in/services",
+        "quote": "SC Certificate | Welfare of SC | O/o the SDM"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Directorate of Labour, Government of Tripura (online registrations are issued through the SWAAGAT portal)",
+        "textHi": "श्रम निदेशालय, त्रिपुरा सरकार (ऑनलाइन पंजीकरण SWAAGAT पोर्टल के माध्यम से जारी होते हैं)",
+        "sourceUrl": "https://labour.tripura.gov.in/",
+        "quote": "Various online Registrations and Licence is being issued through SWAAGAT Portal"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Registrar of Societies, Department of Cooperation, Palace Compound, Uttar Gate, Agartala",
+        "textHi": "सोसाइटी रजिस्ट्रार, सहकारिता विभाग, पैलेस कंपाउंड, उत्तर गेट, अगरतला",
+        "sourceUrl": "https://cooperation.tripura.gov.in/sites/default/files/Procedure%20for%20Reg.%20%26%20Amnd%20of%20NGO_0.pdf",
+        "quote": "the Registrar of Societies, Palace Compound, Uttar Gate, Agartala"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "CITY:Agartala",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Agartala Municipal Corporation online services (New Trade Licence)",
+          "labelHi": "अगरतला नगर निगम की ऑनलाइन सेवाएँ (नया ट्रेड लाइसेंस)",
+          "url": "https://agartalacity.tripura.gov.in/online_service",
+          "sourceUrl": "https://agartalacity.tripura.gov.in/online_service",
+          "quote": "New Trade Licence"
+        }
+      ],
+      "office": {
+        "text": "Agartala Municipal Corporation",
+        "textHi": "अगरतला नगर निगम",
+        "sourceUrl": "https://agartalacity.tripura.gov.in/trade-license",
+        "quote": "Trade License Work Flow & Fee Structure"
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Labour Office of your district",
+          "labelHi": "आपके जिले का जिला श्रम कार्यालय",
+          "sourceUrl": "https://labour.tripura.gov.in/sites/default/files/2023-10/Citizen-charters-labor.pdf",
+          "quote": "are to be submitted in the District Labour Office concerned"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner (Registrar), Labour Directorate, Shrama Bhavan, Office Lane, Agartala",
+        "textHi": "श्रम आयुक्त (रजिस्ट्रार), श्रम निदेशालय, श्रम भवन, ऑफिस लेन, अगरतला",
+        "sourceUrl": "https://labour.tripura.gov.in/sites/default/files/2023-10/Citizen-charters-labor.pdf",
+        "quote": "Trade Unions Act, Labour"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Transport Department (links to Vahan)",
+          "labelHi": "त्रिपुरा परिवहन विभाग (Vahan का लिंक)",
+          "url": "https://transport.tripura.gov.in/",
+          "sourceUrl": "https://transport.tripura.gov.in/",
+          "quote": "Vahan 4.0 Move to Vahan"
+        }
+      ],
+      "office": {
+        "text": "Transport Commissioner's Organisation, Agartala, and district transport offices (DTO)",
+        "textHi": "परिवहन आयुक्त का कार्यालय, अगरतला, और जिला परिवहन कार्यालय (DTO)",
+        "sourceUrl": "https://transport.tripura.gov.in/dto_info.html",
+        "quote": "Address: Paribahan Bhavan,Astabol, Northgate,"
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "grant or renewal of certificate of fitness (central rule fee, same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र जारी करना या नवीनीकरण (केंद्रीय नियम शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://transport.tripura.gov.in/fee_structure.html",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle: | Two Hundred Rupees"
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the fitness certificate expires (central rule fee, same in every state)",
+          "coversHi": "फिटनेस प्रमाणपत्र समाप्त होने के बाद देरी के हर दिन का विलंब शुल्क (केंद्रीय नियम शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://transport.tripura.gov.in/fee_structure.html",
+          "quote": "Additional fee of Fifty Rupees for each day of of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Tripura Transport Department (links to Vahan)",
+          "labelHi": "त्रिपुरा परिवहन विभाग (Vahan का लिंक)",
+          "url": "https://transport.tripura.gov.in/",
+          "sourceUrl": "https://transport.tripura.gov.in/",
+          "quote": "Vahan 4.0 Move to Vahan"
+        }
+      ],
+      "office": {
+        "text": "Transport Commissioner's Organisation, Agartala, and district transport offices (DTO)",
+        "textHi": "परिवहन आयुक्त का कार्यालय, अगरतला, और जिला परिवहन कार्यालय (DTO)",
+        "sourceUrl": "https://transport.tripura.gov.in/dto_info.html",
+        "quote": "Address: Paribahan Bhavan,Astabol, Northgate,"
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, motorcycle (central rule fee, same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, मोटरसाइकिल (केंद्रीय नियम शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://transport.tripura.gov.in/fee_structure.html",
+          "quote": "(b) Motorcycle | Three Hundred Rupees"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate and new registration mark, non-transport three wheeler / quadricycle / light motor vehicle (central rule fee, same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र और नया पंजीकरण चिह्न, गैर-परिवहन तिपहिया / क्वाड्रीसाइकिल / हल्का मोटर वाहन (केंद्रीय नियम शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://transport.tripura.gov.in/fee_structure.html",
+          "quote": "(i) Non-Transport | Six Hundred Rupees"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra fee if the registration certificate is a smart card (central rule fee, same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड होने पर अतिरिक्त शुल्क (केंद्रीय नियम शुल्क, हर राज्य में समान)",
+          "sourceUrl": "https://transport.tripura.gov.in/fee_structure.html",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "stateCode": "AR",
+  "name": {
+    "en": "Arunachal Pradesh",
+    "hi": "अरुणाचल प्रदेश"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Application Form For Registration Of Boilers License/ Boilers Manufactures, Under The Boilers Act 1923"
+        }
+      ],
+      "office": {
+        "text": "Department of Industries, Arunachal Pradesh",
+        "textHi": "उद्योग विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Department Of Industries"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Application Form for Erect, Re-Erect & Extension of a Building or Material Alteration in part of the Building"
+        }
+      ],
+      "office": {
+        "text": "Department of Town Planning and Urban Local Bodies, Arunachal Pradesh",
+        "textHi": "नगर नियोजन और शहरी स्थानीय निकाय विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Department Of Town Planning & Ulbs"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: apply online for this service (registration needed)",
+          "labelHi": "Arunachal eServices पोर्टल: इस सेवा के लिए ऑनलाइन आवेदन करें (पंजीकरण ज़रूरी)",
+          "url": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5830010",
+          "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5830010",
+          "quote": "Application for Issuing of Character Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administration (Deputy Commissioner's office)",
+        "textHi": "जिला प्रशासन (उपायुक्त कार्यालय)",
+        "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5830010",
+        "quote": "LINE DEPARTMENT - DISTRICT ADMINISTRATION"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Registration Of Cooperative Societies"
+        }
+      ],
+      "office": {
+        "text": "Cooperative Societies department, Arunachal Pradesh",
+        "textHi": "सहकारी समितियाँ विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Cooperative Societies"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Permanent Residence Certificate (PRC)",
+      "localNameHi": "स्थायी निवास प्रमाणपत्र (PRC)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: choose Permanent Residence Certificate (PRC) in the list of services",
+          "labelHi": "Arunachal eServices पोर्टल: सेवाओं की सूची में स्थायी निवास प्रमाणपत्र (PRC) चुनें",
+          "url": "https://eservice.arunachal.gov.in/resources/homePage/12/services.html",
+          "sourceUrl": "https://eservice.arunachal.gov.in/resources/homePage/12/services.html",
+          "quote": "Issuance of Permanent Residence Certficate (PRC)"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Application for Grant of Drug Sale License - Retail"
+        }
+      ],
+      "office": {
+        "text": "Health Department, Arunachal Pradesh",
+        "textHi": "स्वास्थ्य विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Health"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Apply to the Department of Power, Arunachal Pradesh (the electricity supplier)",
+          "labelHi": "अरुणाचल प्रदेश के विद्युत विभाग (बिजली आपूर्तिकर्ता) को आवेदन करें",
+          "sourceUrl": "https://www.arpdop.gov.in/dopap-portal/doc/file/2024-03-06-34-EOG-Notification-No-138-Electtricity-supply-Code-2024.pdf",
+          "quote": "The distribution licenses shall provide new connection and modify an existing"
+        }
+      ],
+      "office": {
+        "text": "Department of Power, Arunachal Pradesh",
+        "textHi": "विद्युत विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://www.arpdop.gov.in/dopap-portal/doc/file/2024-03-06-34-EOG-Notification-No-138-Electtricity-supply-Code-2024.pdf",
+        "quote": "The distribution licenses shall provide new connection and modify an existing"
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "registration and processing fee for a low-tension (LT) connection, not refundable (Rs 1,000 for high tension, Rs 5,000 for extra high tension)",
+          "coversHi": "लो-टेंशन (LT) कनेक्शन के लिए पंजीकरण और प्रोसेसिंग शुल्क, वापस नहीं होगा (हाई टेंशन के लिए ₹1,000, एक्स्ट्रा हाई टेंशन के लिए ₹5,000)",
+          "sourceUrl": "https://www.arpdop.gov.in/dopap-portal/doc/file/2024-03-06-34-EOG-Notification-No-138-Electtricity-supply-Code-2024.pdf",
+          "quote": "Per applicant  50 (for LT)"
+        }
+      ]
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Application For Registration And Grant Of Factory Licence And Notice Of Occupation"
+        }
+      ],
+      "office": {
+        "text": "Department of Industries, Arunachal Pradesh",
+        "textHi": "उद्योग विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Department Of Industries"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: apply online for this service (registration needed)",
+          "labelHi": "Arunachal eServices पोर्टल: इस सेवा के लिए ऑनलाइन आवेदन करें (पंजीकरण ज़रूरी)",
+          "url": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5820007",
+          "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5820007",
+          "quote": "Application for Issuing of Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administration (Deputy Commissioner's office)",
+        "textHi": "जिला प्रशासन (उपायुक्त कार्यालय)",
+        "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5820007",
+        "quote": "LINE DEPARTMENT - DISTRICT ADMINISTRATION"
+      }
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: apply online for this service (registration needed)",
+          "labelHi": "Arunachal eServices पोर्टल: इस सेवा के लिए ऑनलाइन आवेदन करें (पंजीकरण ज़रूरी)",
+          "url": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=4230007",
+          "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=4230007",
+          "quote": "Marriage Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administration",
+        "textHi": "जिला प्रशासन",
+        "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=4230007",
+        "quote": "LINE DEPARTMENT - DISTRICT ADMINISTRATION"
+      }
+    },
+    "MINING_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Department of Geology and Mining, Arunachal Pradesh",
+        "textHi": "भूविज्ञान और खनन विभाग, अरुणाचल प्रदेश",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Geology and Mining"
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Application For Consent To Establish Under Arunachal Pradesh State Pollution Control Board"
+        }
+      ],
+      "office": {
+        "text": "Arunachal Pradesh State Pollution Control Board",
+        "textHi": "अरुणाचल प्रदेश राज्य प्रदूषण नियंत्रण बोर्ड",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Arunachal Pradesh State Pollution Control Board"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: apply online for this service (registration needed)",
+          "labelHi": "Arunachal eServices पोर्टल: इस सेवा के लिए ऑनलाइन आवेदन करें (पंजीकरण ज़रूरी)",
+          "url": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=16190004",
+          "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=16190004",
+          "quote": "Police Clearance Certificate"
+        }
+      ]
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Schedule Tribe Certificate (APST)",
+      "localNameHi": "अनुसूचित जनजाति प्रमाणपत्र (APST)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: apply online for this service (registration needed)",
+          "labelHi": "Arunachal eServices पोर्टल: इस सेवा के लिए ऑनलाइन आवेदन करें (पंजीकरण ज़रूरी)",
+          "url": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5850025",
+          "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5850025",
+          "quote": "Application for Issuing of Schedule Tribe Certificate"
+        }
+      ],
+      "office": {
+        "text": "District Administration (Deputy Commissioner's office)",
+        "textHi": "जिला प्रशासन (उपायुक्त कार्यालय)",
+        "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=5850025",
+        "quote": "LINE DEPARTMENT - DISTRICT ADMINISTRATION"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Identity Card",
+      "localNameHi": "वरिष्ठ नागरिक पहचान पत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal eServices portal: apply online for this service (registration needed)",
+          "labelHi": "Arunachal eServices पोर्टल: इस सेवा के लिए ऑनलाइन आवेदन करें (पंजीकरण ज़रूरी)",
+          "url": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=30020001",
+          "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=30020001",
+          "quote": "Application for Senior Citizen Identity Card"
+        }
+      ],
+      "office": {
+        "text": "District Administration",
+        "textHi": "जिला प्रशासन",
+        "sourceUrl": "https://eservice.arunachal.gov.in/getServiceDesc.html?serviceId=30020001",
+        "quote": "LINE DEPARTMENT - DISTRICT ADMINISTRATION"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Arunachal Pradesh single window portal (EoDB): register your business, then apply for this service",
+          "labelHi": "अरुणाचल प्रदेश सिंगल विंडो पोर्टल (EoDB): अपना व्यवसाय पंजीकृत करें, फिर इस सेवा के लिए आवेदन करें",
+          "url": "https://eodb.arunachal.gov.in/services",
+          "sourceUrl": "https://eodb.arunachal.gov.in/services",
+          "quote": "Application For New Trade License"
+        }
+      ],
+      "office": {
+        "text": "Department of Trade and Commerce, Arunachal Pradesh (in Pasighat, the Municipal Corporation takes trade licence applications on the same portal)",
+        "textHi": "व्यापार और वाणिज्य विभाग, अरुणाचल प्रदेश (पासीघाट में ट्रेड लाइसेंस के आवेदन नगर निगम उसी पोर्टल पर लेता है)",
+        "sourceUrl": "https://eodb.arunachal.gov.in/services",
+        "quote": "Trade and Commerce"
+      }
+    }
+  }
+}
