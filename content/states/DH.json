@@ -1,0 +1,557 @@
+{
+  "stateCode": "DH",
+  "name": {
+    "en": "Dadra and Nagar Haveli and Daman and Diu",
+    "hi": "दादरा और नगर हवेली और दमन और दीव"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Daman",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Municipal Council services page: the 'Issuance of Birth & Death Certificate' link opens the national Civil Registration System (CRS) portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की नगर परिषद सेवा पृष्ठ: 'Issuance of Birth & Death Certificate' लिंक राष्ट्रीय नागरिक पंजीकरण प्रणाली (CRS) पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/municipal-council/",
+          "sourceUrl": "https://ddd.gov.in/service/municipal-council/",
+          "quote": "Issuance of Birth & Death Certificate"
+        }
+      ]
+    },
+    "BOILER_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Factories & Boilers services page: the 'Registration of Boilers under The Boilers Act, 1923' link opens the UT's single window portal",
+          "labelHi": "DNH&DD कारखाना और बॉयलर सेवा पृष्ठ: 'बॉयलर अधिनियम, 1923 के तहत बॉयलर का पंजीकरण' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/factories-boilers/",
+          "sourceUrl": "https://ddd.gov.in/service/factories-boilers/",
+          "quote": "Registration of Boilers under The Boilers Act, 1923"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Registration of Boilers under The Boilers Act, 30"
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Planning and Development Authority services page (areas outside the municipal councils): the 'Construction Permission' link opens the UT's single window portal",
+          "labelHi": "DNH&DD नियोजन और विकास प्राधिकरण सेवा पृष्ठ (नगर परिषदों के बाहर के क्षेत्र): 'निर्माण अनुमति' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/planning-development-authority/",
+          "sourceUrl": "https://ddd.gov.in/service/planning-development-authority/",
+          "quote": "Construction Permission (Incl. Storage of Construction Material)"
+        }
+      ],
+      "timeLimit": {
+        "days": 21,
+        "basis": "Building or development permission. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "भवन या विकास की अनुमति। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Building or development permission 21"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'Caste Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'Caste Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "Caste Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Co-operative Societies Department, DNH&DD Administration",
+        "textHi": "सहकारी समिति विभाग, DNH&DD प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/departments/",
+        "quote": "Co-Operative Societies"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Cooperative Registration of Societies 30"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "CITY:Daman",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Municipal Council services page: the 'Issuance of Birth & Death Certificate' link opens the national Civil Registration System (CRS) portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की नगर परिषद सेवा पृष्ठ: 'Issuance of Birth & Death Certificate' लिंक राष्ट्रीय नागरिक पंजीकरण प्रणाली (CRS) पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/municipal-council/",
+          "sourceUrl": "https://ddd.gov.in/service/municipal-council/",
+          "quote": "Issuance of Birth & Death Certificate"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'Domicile Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'Domicile Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "Domicile Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD transport services page: the 'Issue of NEW Driving License (DL)' link opens the national Parivahan website; choose your state there",
+          "labelHi": "DNH&DD परिवहन सेवा पृष्ठ: 'नया ड्राइविंग लाइसेंस (DL) जारी करना' लिंक राष्ट्रीय Parivahan वेबसाइट पर ले जाता है; वहाँ अपना राज्य चुनें",
+          "url": "https://ddd.gov.in/service/transport-services/",
+          "sourceUrl": "https://ddd.gov.in/service/transport-services/",
+          "quote": "Issue of NEW Driving License (DL)"
+        }
+      ],
+      "timeLimit": {
+        "days": 7,
+        "basis": "Counted from the day you pass the driving test. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "ड्राइविंग टेस्ट पास करने के दिन से गिने जाते हैं। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Issue of Driving License Within 7 days"
+      }
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 3,
+        "basis": "Counted from payment of the fee. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "शुल्क जमा करने से गिने जाते हैं। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Within 3 days 4 Renewal of Driving License from the date of payment of such fee."
+      }
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Drugs Control services page: the 'Retail Drug License (Pharmacy) (Registration and Renewal)' link opens the UT's single window portal",
+          "labelHi": "DNH&DD औषधि नियंत्रण सेवा पृष्ठ: 'खुदरा औषधि लाइसेंस (फार्मेसी) (पंजीकरण और नवीनीकरण)' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/drugs-control-department/",
+          "sourceUrl": "https://ddd.gov.in/service/drugs-control-department/",
+          "quote": "Retail Drug License (Pharmacy) (Registration and Renewal)"
+        }
+      ],
+      "office": {
+        "text": "Drugs Control Department, DNH&DD Administration",
+        "textHi": "औषधि नियंत्रण विभाग, DNH&DD प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/drugs-control-department/",
+        "quote": "Drugs Control Department"
+      },
+      "timeLimit": {
+        "days": 15,
+        "basis": "New retail pharmacy licence (a manufacturing licence is 28 days). Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "नई खुदरा फार्मेसी का लाइसेंस (विनिर्माण लाइसेंस 28 दिन में मिलता है)। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "License for Fresh Pharmacy 15"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD electricity services page: the 'LT Connection' link opens the electricity distribution company's (Torrent Power) portal",
+          "labelHi": "DNH&DD बिजली सेवा पृष्ठ: 'LT कनेक्शन' लिंक बिजली वितरण कंपनी (टोरेंट पावर) के पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/electricity-services/",
+          "sourceUrl": "https://ddd.gov.in/service/electricity-services/",
+          "quote": "LT Connection"
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "Nil Certificate for Encumbrance",
+      "localNameHi": "भार-मुक्त नील प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Civil Registrar cum Sub-Registrar services page: the 'Nil Certificate for Encumbrance' link opens the UT's single window portal",
+          "labelHi": "DNH&DD सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार सेवा पृष्ठ: 'भार-मुक्त नील प्रमाणपत्र' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/civil-registrar-cum-sub-registrar-crsr/",
+          "sourceUrl": "https://ddd.gov.in/service/civil-registrar-cum-sub-registrar-crsr/",
+          "quote": "Nil Certificate for Encumbrance"
+        }
+      ]
+    },
+    "EWS_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'EWS Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'EWS Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "EWS Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Factories & Boilers services page: the 'Registration of License under The Factories Act, 1948' link opens the UT's single window portal",
+          "labelHi": "DNH&DD कारखाना और बॉयलर सेवा पृष्ठ: 'कारखाना अधिनियम, 1948 के तहत लाइसेंस का पंजीकरण' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/factories-boilers/",
+          "sourceUrl": "https://ddd.gov.in/service/factories-boilers/",
+          "quote": "Registration of License under The Factories Act, 1948"
+        }
+      ],
+      "timeLimit": {
+        "days": 20,
+        "basis": "Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Registration of license under The Factories 20"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Fire & Emergency Services website: online services page (Provisional Fire NOC)",
+          "labelHi": "DNH&DD अग्निशमन और आपातकालीन सेवा वेबसाइट: ऑनलाइन सेवा पृष्ठ (अनंतिम अग्निशमन NOC)",
+          "url": "https://fes.ddd.gov.in/OnlineService/Page/65",
+          "sourceUrl": "https://fes.ddd.gov.in/OnlineService/Page/65",
+          "quote": "Provisional Fire NOC | Click Here | Fire & Emergency Services | 30 Days"
+        }
+      ],
+      "office": {
+        "text": "Station Fire Officer, Fire & Emergency Services, DNH&DD",
+        "textHi": "स्टेशन अग्निशमन अधिकारी, अग्निशमन और आपातकालीन सेवा, DNH&DD",
+        "sourceUrl": "https://fes.ddd.gov.in/OnlineService/Page/65",
+        "quote": "Station Fire Officer"
+      },
+      "timeLimit": {
+        "days": 30,
+        "basis": "Provisional fire NOC: working days in the DNH&DD Fire & Emergency Services services table (the Rules 2022 also give 30 days)",
+        "basisHi": "अनंतिम अग्निशमन NOC: DNH&DD अग्निशमन और आपातकालीन सेवा की सेवा तालिका में कार्य दिवस (नियम 2022 में भी 30 दिन दिए गए हैं)",
+        "sourceUrl": "https://fes.ddd.gov.in/OnlineService/Page/65",
+        "quote": "Provisional Fire NOC | Click Here | Fire & Emergency Services | 30 Days"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'Income Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'Income Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "Income Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 3,
+        "basis": "Counted from payment of the fee. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "शुल्क जमा करने से गिने जाते हैं। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Within 3 days 6 International Driving License from the date of payment of such fee."
+      }
+    },
+    "LAND_CONVERSION_NA": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Collectorate services page: the 'Change in Land Use (N.A.)' link opens the UT's single window portal",
+          "labelHi": "DNH&DD कलेक्टरेट सेवा पृष्ठ: 'भूमि उपयोग में परिवर्तन (N.A.)' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/collectorates/",
+          "sourceUrl": "https://ddd.gov.in/service/collectorates/",
+          "quote": "Change in Land Use (N.A.)"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Civil Registrar cum Sub-Registrar services page: the 'Property Registration' link opens the UT's single window portal",
+          "labelHi": "DNH&DD सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार सेवा पृष्ठ: 'संपत्ति पंजीकरण' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/civil-registrar-cum-sub-registrar-crsr/",
+          "sourceUrl": "https://ddd.gov.in/service/civil-registrar-cum-sub-registrar-crsr/",
+          "quote": "Property Registration"
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Heir Ship Certificate",
+      "localNameHi": "वारिस प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'Heir Ship Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'Heir Ship Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "Heir Ship Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "NCL (OBC Renewal) Certificate",
+      "localNameHi": "NCL (OBC नवीनीकरण) प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'NCL (OBC Renewal) Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'NCL (OBC Renewal) Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "NCL (OBC Renewal) Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Revenue services page: the 'OBC Certificate' link opens the UT's SUGAM portal",
+          "labelHi": "दादरा और नगर हवेली और दमन और दीव की राजस्व सेवा पृष्ठ: 'OBC Certificate' लिंक केंद्र शासित प्रदेश का SUGAM पोर्टल खोलता है",
+          "url": "https://ddd.gov.in/service/revenu-services/",
+          "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+          "quote": "OBC Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Dadra and Nagar Haveli and Daman and Diu Administration",
+        "textHi": "राजस्व विभाग, दादरा और नगर हवेली और दमन और दीव प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/service/revenu-services/",
+        "quote": "Location : Revenu Department | City : Daman | PIN Code : 396220"
+      }
+    },
+    "OCCUPANCY_CERTIFICATE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Planning and Development Authority services page (areas outside the municipal councils): the 'Occupancy Certificate / Part Occupancy Certificate' link opens the UT's single window portal",
+          "labelHi": "DNH&DD नियोजन और विकास प्राधिकरण सेवा पृष्ठ (नगर परिषदों के बाहर के क्षेत्र): 'अधिभोग प्रमाणपत्र / आंशिक अधिभोग प्रमाणपत्र' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/planning-development-authority/",
+          "sourceUrl": "https://ddd.gov.in/service/planning-development-authority/",
+          "quote": "Occupancy Certificate / Part Occupancy Certificate"
+        }
+      ],
+      "timeLimit": {
+        "days": 30,
+        "basis": "Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Occupancy Certificate 30"
+      }
+    },
+    "PESTICIDE_LICENSE": {
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 30,
+        "basis": "Licence under the Insecticides Act. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "कीटनाशक अधिनियम के तहत लाइसेंस। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Grant of License under Insecticide Act, 1968. 30"
+      }
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "timeLimit": {
+        "days": 3,
+        "basis": "Counted from payment of the fee. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "शुल्क जमा करने से गिने जाते हैं। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "11 Transfer Ownership of Vehicles Within 3 days after payment of fees."
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Labour services page: the 'Registration under Shops & Establishment Act' link opens the UT's single window portal",
+          "labelHi": "DNH&DD श्रम सेवा पृष्ठ: 'दुकान एवं प्रतिष्ठान अधिनियम के तहत पंजीकरण' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/labour-service/",
+          "sourceUrl": "https://ddd.gov.in/service/labour-service/",
+          "quote": "Registration under Shops & Establishment Act"
+        }
+      ],
+      "office": {
+        "text": "Labour & Employment Department, DNH&DD Administration",
+        "textHi": "श्रम और रोज़गार विभाग, DNH&DD प्रशासन",
+        "sourceUrl": "https://ddd.gov.in/departments/",
+        "quote": "Labour & Employment"
+      },
+      "timeLimit": {
+        "days": 3,
+        "basis": "Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Registration under the Shops & Establishment 3"
+      }
+    },
+    "SOCIETY_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD Collectorate services page: the 'Society Registration' link opens the UT's single window portal",
+          "labelHi": "DNH&DD कलेक्टरेट सेवा पृष्ठ: 'सोसाइटी पंजीकरण' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/collectorates/",
+          "sourceUrl": "https://ddd.gov.in/service/collectorates/",
+          "quote": "Society Registration"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Registration by the Civil Registrar cum Sub-Registrar. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "सिविल रजिस्ट्रार-सह-उप-रजिस्ट्रार द्वारा पंजीकरण। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Registration of societies under Societies 15"
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "VARIES",
+      "timeLimit": {
+        "days": 7,
+        "basis": "Commercial licence for shops and establishments (trade licence) from the Municipal Council. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "नगर परिषद से दुकानों और प्रतिष्ठानों का व्यावसायिक लाइसेंस (ट्रेड लाइसेंस)। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Commercial Licence for Shops and 7"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD transport services page: the 'Renewal of Fitness Certificate' link opens the national Parivahan website; choose your state there",
+          "labelHi": "DNH&DD परिवहन सेवा पृष्ठ: 'फिटनेस प्रमाणपत्र का नवीनीकरण' लिंक राष्ट्रीय Parivahan वेबसाइट पर ले जाता है; वहाँ अपना राज्य चुनें",
+          "url": "https://ddd.gov.in/service/transport-services/",
+          "sourceUrl": "https://ddd.gov.in/service/transport-services/",
+          "quote": "Renewal of Fitness Certificate"
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD transport services page: the 'Hypothecation Termination' link opens the national Parivahan website; choose your state there",
+          "labelHi": "DNH&DD परिवहन सेवा पृष्ठ: 'हाइपोथिकेशन समाप्ति' लिंक राष्ट्रीय Parivahan वेबसाइट पर ले जाता है; वहाँ अपना राज्य चुनें",
+          "url": "https://ddd.gov.in/service/transport-services/",
+          "sourceUrl": "https://ddd.gov.in/service/transport-services/",
+          "quote": "Hypothecation Termination"
+        }
+      ],
+      "timeLimit": {
+        "days": 3,
+        "basis": "Counted from payment of the fee. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "शुल्क जमा करने से गिने जाते हैं। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Termination of Hypothecation fromWithin 3 days"
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD transport services page: the 'Registration of New Vehicle' link opens the national Parivahan website; choose your state there",
+          "labelHi": "DNH&DD परिवहन सेवा पृष्ठ: 'नए वाहन का पंजीकरण' लिंक राष्ट्रीय Parivahan वेबसाइट पर ले जाता है; वहाँ अपना राज्य चुनें",
+          "url": "https://ddd.gov.in/service/transport-services/",
+          "sourceUrl": "https://ddd.gov.in/service/transport-services/",
+          "quote": "Registration of New Vehicle"
+        }
+      ],
+      "timeLimit": {
+        "days": 10,
+        "basis": "Counted from payment of the fee and taxes. Days promised under the DNH&DD Right of Citizens to Public Services Rules 2022 (public holidays not counted)",
+        "basisHi": "शुल्क और कर जमा करने से गिने जाते हैं। DNH&DD नागरिकों के लोक सेवाओं के अधिकार नियम 2022 के तहत वादा किए गए दिन (सार्वजनिक अवकाश नहीं गिने जाते)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2022/12/2022121693.pdf",
+        "quote": "Registration of Vehicle Within 10 days 8 after payment of fee and taxes."
+      }
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "scope": "CITY:Daman",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "DNH&DD PWD Daman & Diu services page: the 'New Water Connection' link opens the UT's single window portal",
+          "labelHi": "DNH&DD लोक निर्माण विभाग (दमन और दीव) सेवा पृष्ठ: 'नया पानी कनेक्शन' लिंक केंद्र शासित प्रदेश के सिंगल विंडो पोर्टल पर ले जाता है",
+          "url": "https://ddd.gov.in/service/pwd-daman-diu/",
+          "sourceUrl": "https://ddd.gov.in/service/pwd-daman-diu/",
+          "quote": "New Water Connection or Certificate of Non-Availability of Water"
+        }
+      ]
+    }
+  }
+}
