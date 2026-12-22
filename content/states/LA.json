@@ -1,0 +1,327 @@
+{
+  "stateCode": "LA",
+  "name": {
+    "en": "Ladakh",
+    "hi": "लद्दाख"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "BAR_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Excise Commissioner, UT Ladakh (a bar attached to a restaurant, club or banquet hall is a Type C licence, form LAEL-4, under the Excise Policy 2026-27)",
+        "textHi": "आबकारी आयुक्त, केंद्र शासित प्रदेश लद्दाख (आबकारी नीति 2026-27 के तहत रेस्तरां, क्लब या बैंक्वेट हॉल से जुड़ा बार टाइप C लाइसेंस है, फ़ॉर्म LAEL-4)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/06/202606022000354746.pdf",
+        "quote": "3.2.1. The Excise Commissioner shall grant new licenses for retail sale of liquor (Type ‘C’) in"
+      }
+    },
+    "BIRTH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Births and Deaths for your area (in Leh and Kargil towns the municipal Executive Officer; in rural areas the Block Medical Officer). Report the birth or death within 21 days.",
+          "labelHi": "आपके क्षेत्र के जन्म और मृत्यु रजिस्ट्रार (लेह और कारगिल शहरों में नगरपालिका के कार्यकारी अधिकारी; ग्रामीण क्षेत्रों में खंड चिकित्सा अधिकारी)। जन्म या मृत्यु की सूचना 21 दिन के भीतर दें।",
+          "sourceUrl": "https://ladakh.gov.in/registration-of-births-and-deaths-act-1969-to-be-implemented-in-ladakh/",
+          "quote": "The general public/ Citizen should inform about the event within 21 days to the registrar of their jurisdiction."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths: Executive Officer in Leh and Kargil town municipal limits; Block Medical Officer in rural areas (Health and Medical Education Department)",
+        "textHi": "जन्म और मृत्यु रजिस्ट्रार: लेह और कारगिल शहर की नगरपालिका सीमा में कार्यकारी अधिकारी; ग्रामीण क्षेत्रों में खंड चिकित्सा अधिकारी (स्वास्थ्य और चिकित्सा शिक्षा विभाग)",
+        "sourceUrl": "https://ladakh.gov.in/registration-of-births-and-deaths-act-1969-to-be-implemented-in-ladakh/",
+        "quote": "the respective Executive Officers have already been appointed as the Registrar in the Municipal limits of Leh and Kargil towns"
+      }
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Tehsildar of your area (Revenue Department)",
+        "textHi": "आपके क्षेत्र के तहसीलदार (राजस्व विभाग)",
+        "sourceUrl": "https://ladakh.gov.in/service/schedule-tribe-certificate/",
+        "quote": "The concerned Tehsildars in the region are mandated to issue Caste Certificate falling under their jurisdiction."
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Ladakh Police citizen portal: create an account, sign in, then choose Character Certificate under Citizen Services",
+          "labelHi": "लद्दाख पुलिस नागरिक पोर्टल: खाता बनाएँ, साइन इन करें, फिर नागरिक सेवाओं में चरित्र प्रमाणपत्र चुनें",
+          "url": "https://citizenportalpolice.ladakh.gov.in/citizen/",
+          "sourceUrl": "https://citizenportalpolice.ladakh.gov.in/citizen/",
+          "quote": "Character Certificate"
+        }
+      ],
+      "office": {
+        "text": "Ladakh Police",
+        "textHi": "लद्दाख पुलिस",
+        "sourceUrl": "https://police.ladakh.gov.in/",
+        "quote": "Ladakh Police Headquarters, Agling"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "office": {
+        "text": "Cooperative Department, UT Ladakh (Additional Registrar of Cooperative Societies; Deputy Registrars at Leh and Kargil)",
+        "textHi": "सहकारिता विभाग, केंद्र शासित प्रदेश लद्दाख (अतिरिक्त सहकारी समितियों के रजिस्ट्रार; लेह और कारगिल में उप रजिस्ट्रार)",
+        "sourceUrl": "https://ladakh.gov.in/cooperative/",
+        "quote": "Additional Registrar"
+      }
+    },
+    "DEATH_CERTIFICATE_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Births and Deaths for your area (in Leh and Kargil towns the municipal Executive Officer; in rural areas the Block Medical Officer). Report the birth or death within 21 days.",
+          "labelHi": "आपके क्षेत्र के जन्म और मृत्यु रजिस्ट्रार (लेह और कारगिल शहरों में नगरपालिका के कार्यकारी अधिकारी; ग्रामीण क्षेत्रों में खंड चिकित्सा अधिकारी)। जन्म या मृत्यु की सूचना 21 दिन के भीतर दें।",
+          "sourceUrl": "https://ladakh.gov.in/registration-of-births-and-deaths-act-1969-to-be-implemented-in-ladakh/",
+          "quote": "The general public/ Citizen should inform about the event within 21 days to the registrar of their jurisdiction."
+        }
+      ],
+      "office": {
+        "text": "Registrar of Births and Deaths: Executive Officer in Leh and Kargil town municipal limits; Block Medical Officer in rural areas (Health and Medical Education Department)",
+        "textHi": "जन्म और मृत्यु रजिस्ट्रार: लेह और कारगिल शहर की नगरपालिका सीमा में कार्यकारी अधिकारी; ग्रामीण क्षेत्रों में खंड चिकित्सा अधिकारी (स्वास्थ्य और चिकित्सा शिक्षा विभाग)",
+        "sourceUrl": "https://ladakh.gov.in/registration-of-births-and-deaths-act-1969-to-be-implemented-in-ladakh/",
+        "quote": "the respective Executive Officers have already been appointed as the Registrar in the Municipal limits of Leh and Kargil towns"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile Certificate (earlier: Ladakh Resident Certificate)",
+      "localNameHi": "अधिवास प्रमाणपत्र (पहले: लद्दाख निवासी प्रमाणपत्र)",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "UT Ladakh Domicile Certificate Portal: apply online",
+          "labelHi": "केंद्र शासित प्रदेश लद्दाख अधिवास प्रमाणपत्र पोर्टल: ऑनलाइन आवेदन करें",
+          "url": "https://domicile.ladakh.gov.in/",
+          "sourceUrl": "https://ladakh.gov.in/ladakh-sets-national-benchmark-with-48-hour-recruitment-results-launches-domicile-portal/",
+          "quote": "the launch of the Online Ladakh Domicile Certificate Portal (https://domicile.ladakh.gov.in)"
+        }
+      ],
+      "office": {
+        "text": "Tehsildar of your area (Revenue Department)",
+        "textHi": "आपके क्षेत्र के तहसीलदार (राजस्व विभाग)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2025/07/202507281659074124.pdf",
+        "quote": "Domicile Certiﬁcate          Annexure-VI or VIII   Tehsildar"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Ladakh UT services page: 'Apply for driving License' points you to the national Sarathi Parivahan website",
+          "labelHi": "लद्दाख केंद्र शासित प्रदेश सेवा पृष्ठ: 'ड्राइविंग लाइसेंस के लिए आवेदन करें' आपको राष्ट्रीय Sarathi Parivahan वेबसाइट पर ले जाता है",
+          "url": "https://ladakh.gov.in/services/",
+          "sourceUrl": "https://ladakh.gov.in/services/",
+          "quote": "Apply for driving License"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Officer, UT Ladakh (Assistant Regional Transport Officers at Leh and Kargil)",
+        "textHi": "क्षेत्रीय परिवहन अधिकारी, केंद्र शासित प्रदेश लद्दाख (लेह और कारगिल में सहायक क्षेत्रीय परिवहन अधिकारी)",
+        "sourceUrl": "https://ladakh.gov.in/transport-department/",
+        "quote": "To act as Licensing Authorities for issuance of Driving Licences."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner licence, each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving competence test, each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग दक्षता परीक्षा, प्रत्येक वाहन श्रेणी (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Regional Transport Office, UT Ladakh, or the Assistant Regional Transport Office at Leh or Kargil",
+          "labelHi": "क्षेत्रीय परिवहन कार्यालय, केंद्र शासित प्रदेश लद्दाख, या लेह या कारगिल का सहायक क्षेत्रीय परिवहन कार्यालय",
+          "sourceUrl": "https://ladakh.gov.in/transport-department/",
+          "quote": "Issue/renewal of driving licenses"
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Officer, UT Ladakh (Assistant Regional Transport Officers at Leh and Kargil)",
+        "textHi": "क्षेत्रीय परिवहन अधिकारी, केंद्र शासित प्रदेश लद्दाख (लेह और कारगिल में सहायक क्षेत्रीय परिवहन अधिकारी)",
+        "sourceUrl": "https://ladakh.gov.in/transport-department/",
+        "quote": "To act as Licensing Authorities for issuance of Driving Licences."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal after the grace period (plus Rs 1000 for each year of delay) (same in every state)",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण (देरी के प्रत्येक वर्ष के लिए ₹1000 अतिरिक्त) (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ]
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "District Employment and Counselling Centre (Employment Department), Leh or Kargil",
+          "labelHi": "जिला रोज़गार और परामर्श केंद्र (रोज़गार विभाग), लेह या कारगिल",
+          "sourceUrl": "https://ladakh.gov.in/employment/",
+          "quote": "This department conducts mobile registration of unemployed educated youths of various blocks of the District"
+        }
+      ],
+      "office": {
+        "text": "Employment Department, UT Ladakh (District Employment and Counselling Centres, Leh and Kargil)",
+        "textHi": "रोज़गार विभाग, केंद्र शासित प्रदेश लद्दाख (जिला रोज़गार और परामर्श केंद्र, लेह और कारगिल)",
+        "sourceUrl": "https://ladakh.gov.in/employment/",
+        "quote": "This department conducts mobile registration of unemployed educated youths of various blocks of the District"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour Department, UT Ladakh (Deputy Labour Commissioner; Assistant Labour Commissioners at Leh and Kargil)",
+        "textHi": "श्रम विभाग, केंद्र शासित प्रदेश लद्दाख (उप श्रम आयुक्त; लेह और कारगिल में सहायक श्रम आयुक्त)",
+        "sourceUrl": "https://ladakh.gov.in/labour-department/",
+        "quote": "the department is headed by the Deputy Labour commissioner and Assistant Labour commissioners respectively"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "office": {
+        "text": "Ladakh Pollution Control Committee (LPCC)",
+        "textHi": "लद्दाख प्रदूषण नियंत्रण समिति (LPCC)",
+        "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2025/10/20251013401645144.pdf",
+        "quote": "unit holders seeking Consent from the Ladakh Pollution Control Committee (LPCC) are"
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Tehsildar of your area (Revenue Department)",
+        "textHi": "आपके क्षेत्र के तहसीलदार (राजस्व विभाग)",
+        "sourceUrl": "https://ladakh.gov.in/service/schedule-tribe-certificate/",
+        "quote": "The concerned Tehsildars in the region are mandated to issue Caste Certificate falling under their jurisdiction."
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Ladakh Senior Citizen Card",
+      "localNameHi": "लद्दाख वरिष्ठ नागरिक कार्ड",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Ladakh Senior Citizen Card portal (Social Welfare Department): register and apply online",
+          "labelHi": "लद्दाख वरिष्ठ नागरिक कार्ड पोर्टल (समाज कल्याण विभाग): पंजीकरण करें और ऑनलाइन आवेदन करें",
+          "url": "https://socialwelfare.ladakh.gov.in/seniorcitizencard/index.php",
+          "sourceUrl": "https://socialwelfare.ladakh.gov.in/seniorcitizencard/index.php",
+          "quote": "1. The applicant must be 60 years of age or above."
+        }
+      ],
+      "office": {
+        "text": "Social Welfare Department, UT Ladakh",
+        "textHi": "समाज कल्याण विभाग, केंद्र शासित प्रदेश लद्दाख",
+        "sourceUrl": "https://socialwelfare.ladakh.gov.in/seniorcitizencard/index.php",
+        "quote": "Contents on this website is provided and maintained by Social Welfare Department, UT of Ladakh."
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour Department, UT Ladakh (Assistant Labour Commissioner of your district)",
+        "textHi": "श्रम विभाग, केंद्र शासित प्रदेश लद्दाख (आपके जिले के सहायक श्रम आयुक्त)",
+        "sourceUrl": "https://ladakh.gov.in/labour-department/",
+        "quote": "Ensuring registration, licensing and renewal of the shops & commercial establishments and contractors under various labour laws."
+      }
+    },
+    "TRADE_UNION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour Department, UT Ladakh (Deputy Labour Commissioner)",
+        "textHi": "श्रम विभाग, केंद्र शासित प्रदेश लद्दाख (उप श्रम आयुक्त)",
+        "sourceUrl": "https://ladakh.gov.in/labour-department/",
+        "quote": "regulating trade unions by registering the union’s employees"
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Regional Transport Office, UT Ladakh, or the Assistant Regional Transport Office at Leh or Kargil",
+          "labelHi": "क्षेत्रीय परिवहन कार्यालय, केंद्र शासित प्रदेश लद्दाख, या लेह या कारगिल का सहायक क्षेत्रीय परिवहन कार्यालय",
+          "sourceUrl": "https://ladakh.gov.in/transport-department/",
+          "quote": "Issue/renewal of fitness certificates in respect of commercial/non-commercial vehicles."
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Officer, UT Ladakh (Assistant Regional Transport Officers at Leh and Kargil)",
+        "textHi": "क्षेत्रीय परिवहन अधिकारी, केंद्र शासित प्रदेश लद्दाख (लेह और कारगिल में सहायक क्षेत्रीय परिवहन अधिकारी)",
+        "sourceUrl": "https://ladakh.gov.in/transport-department/",
+        "quote": "Issue/renewal of fitness certificates in respect of commercial/non-commercial vehicles."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Regional Transport Office, UT Ladakh, or the Assistant Regional Transport Office at Leh or Kargil",
+          "labelHi": "क्षेत्रीय परिवहन कार्यालय, केंद्र शासित प्रदेश लद्दाख, या लेह या कारगिल का सहायक क्षेत्रीय परिवहन कार्यालय",
+          "sourceUrl": "https://ladakh.gov.in/transport-department/",
+          "quote": "To act as Registration Authority for registration of vehicles."
+        }
+      ],
+      "office": {
+        "text": "Regional Transport Officer, UT Ladakh (Assistant Regional Transport Officers at Leh and Kargil)",
+        "textHi": "क्षेत्रीय परिवहन अधिकारी, केंद्र शासित प्रदेश लद्दाख (लेह और कारगिल में सहायक क्षेत्रीय परिवहन अधिकारी)",
+        "sourceUrl": "https://ladakh.gov.in/transport-department/",
+        "quote": "To act as Registration Authority for registration of vehicles."
+      }
+    }
+  }
+}

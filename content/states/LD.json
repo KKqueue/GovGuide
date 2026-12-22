@@ -1,0 +1,391 @@
+{
+  "stateCode": "LD",
+  "name": {
+    "en": "Lakshadweep",
+    "hi": "लक्षद्वीप"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "e-District Lakshadweep: choose 'Issue of Building Permit' in the list of services",
+          "labelHi": "e-District लक्षद्वीप: सेवाओं की सूची में 'भवन अनुमति जारी करना' चुनें",
+          "url": "https://edistrict.utl.gov.in/",
+          "sourceUrl": "https://edistrict.utl.gov.in/",
+          "quote": "19. Issue of Building Permit"
+        }
+      ]
+    },
+    "CASTE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Revenue Department, Collectorate Kavaratti",
+          "labelHi": "राजस्व विभाग, कलेक्टरेट कवरत्ती",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+          "quote": "issuance of Entry Permits, Caste Certificate, income and nativity certificates, trade licenses"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registrar of Cooperative Societies, Kavaratti",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार, कवरत्ती",
+          "sourceUrl": "https://pds.utl.gov.in/CitizenCharter.aspx",
+          "quote": "Registration of Co-Operative Societies"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Cooperative Societies, U.T. of Lakshadweep, Kavaratti",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, केंद्र शासित प्रदेश लक्षद्वीप, कवरत्ती",
+        "sourceUrl": "https://pds.utl.gov.in/CitizenCharter.aspx",
+        "quote": "Registrar of Cooperative Societies, U.T.of Lakshadweep, Kavaratti Island 682555"
+      }
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Domicile/Residence Certificate",
+      "localNameHi": "अधिवास/निवास प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Inspector, Department of Road Transport, Kavaratti (licensing authority for Lakshadweep)",
+          "labelHi": "मोटर वाहन निरीक्षक, सड़क परिवहन विभाग, कवरत्ती (लक्षद्वीप के लिए लाइसेंसिंग प्राधिकारी)",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-road-transport",
+          "quote": "The Motor Vehicle Inspector is the Licensing Authority in Lakshadweep Islands and Registration Authority in Kavaratti."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspector, Department of Road Transport, Kavaratti (the licensing authority for all islands)",
+        "textHi": "मोटर वाहन निरीक्षक, सड़क परिवहन विभाग, कवरत्ती (सभी द्वीपों के लिए लाइसेंसिंग प्राधिकारी)",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-road-transport",
+        "quote": "The Motor Vehicle Inspector is the Licensing Authority in Lakshadweep Islands and Registration Authority in Kavaratti."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence, each class of vehicle (same in every state)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of learner’s licence in Form 3 for each class of vehicle | Rs. 150.00/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Inspector, Department of Road Transport, Kavaratti (licensing authority for Lakshadweep)",
+          "labelHi": "मोटर वाहन निरीक्षक, सड़क परिवहन विभाग, कवरत्ती (लक्षद्वीप के लिए लाइसेंसिंग प्राधिकारी)",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-road-transport",
+          "quote": "The Motor Vehicle Inspector is the Licensing Authority in Lakshadweep Islands and Registration Authority in Kavaratti."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspector, Department of Road Transport, Kavaratti (the licensing authority for all islands)",
+        "textHi": "मोटर वाहन निरीक्षक, सड़क परिवहन विभाग, कवरत्ती (सभी द्वीपों के लिए लाइसेंसिंग प्राधिकारी)",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-road-transport",
+        "quote": "The Motor Vehicle Inspector is the Licensing Authority in Lakshadweep Islands and Registration Authority in Kavaratti."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal of driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस का नवीनीकरण (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal applied for after the grace period (same in every state); extra Rs 1000 for each year of delay",
+          "coversHi": "छूट अवधि के बाद नवीनीकरण का आवेदन (हर राज्य में समान); देरी के प्रत्येक वर्ष के लिए अतिरिक्त ₹1000",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Renewal of a driving licence for which application is made after the grace period | Rs. 300.00/-"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Department of Health Services, Kavaratti",
+          "labelHi": "स्वास्थ्य सेवा विभाग, कवरत्ती",
+          "sourceUrl": "https://lakshadweep.gov.in/health-services/",
+          "quote": "Whole Sale & Retail Drug Licence : Issue of whole sale & retails drug licence and its renewal"
+        }
+      ],
+      "office": {
+        "text": "Department of Health Services, IG Hospital Road, Kavaratti",
+        "textHi": "स्वास्थ्य सेवा विभाग, IG हॉस्पिटल रोड, कवरत्ती",
+        "sourceUrl": "https://lakshadweep.gov.in/health-services/",
+        "quote": "Department of Health Services, IG Hospital Road,"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Lakshadweep Electricity Department consumer portal: apply for a new connection",
+          "labelHi": "लक्षद्वीप बिजली विभाग उपभोक्ता पोर्टल: नए कनेक्शन के लिए आवेदन करें",
+          "url": "https://powerlak.gov.in/eBCMsConsumerPortal/frmOnlineServiceConnection_Welcome.aspx",
+          "sourceUrl": "https://powerlak.gov.in/eBCMsConsumerPortal/frmOnlineServiceConnection_Welcome.aspx",
+          "quote": "Apply for a new electricity connection or resume an existing application"
+        }
+      ],
+      "office": {
+        "text": "Department of Electricity, Lakshadweep: the Assistant Engineer or Junior Engineer of your island (Executive Engineer at Kavaratti)",
+        "textHi": "बिजली विभाग, लक्षद्वीप: आपके द्वीप के सहायक अभियंता या कनिष्ठ अभियंता (कवरत्ती में कार्यकारी अभियंता)",
+        "sourceUrl": "https://powerlak.gov.in/eBCMsConsumerPortal/frmCharter.aspx",
+        "quote": "or www.lakshadweep.nic.in to the Assistant Engineer /Junior Engineer of concerned"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "office": {
+        "text": "Labour, Employment and Training Department, Lakshadweep (Model Career Centre under the National Career Service)",
+        "textHi": "श्रम, रोज़गार और प्रशिक्षण विभाग, लक्षद्वीप (राष्ट्रीय करियर सेवा के तहत मॉडल करियर सेंटर)",
+        "sourceUrl": "https://lakshadweep.gov.in/departments/labour-employment-and-training/",
+        "quote": "Operation of the Model Career Centre under the National Career Service for job seekers and employers."
+      }
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Lakshadweep Revenue Department page: Encumbrance Certificate is listed among the certificates you can apply for on the national Service Plus portal (serviceonline.gov.in)",
+          "labelHi": "लक्षद्वीप राजस्व विभाग पृष्ठ: भार-मुक्त प्रमाणपत्र उन प्रमाणपत्रों में सूचीबद्ध है जिनके लिए आप राष्ट्रीय Service Plus पोर्टल (serviceonline.gov.in) पर आवेदन कर सकते हैं",
+          "url": "https://lakshadweep.gov.in/department-of-revenue/",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+          "quote": "Encumbrance Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Station Fire Officer of your area, Lakshadweep Fire and Emergency Services: apply for a Fire Safety Certificate",
+          "labelHi": "आपके क्षेत्र के स्टेशन अग्निशमन अधिकारी, लक्षद्वीप अग्निशमन और आपातकालीन सेवा: अग्नि सुरक्षा प्रमाणपत्र के लिए आवेदन करें",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/09/17885340199966.pdf",
+          "quote": "Station Fire Officer shall issue a Fire Safety Certificate"
+        }
+      ],
+      "office": {
+        "text": "Station Fire Officer, Lakshadweep Fire and Emergency Services (issues the Fire Safety Certificate after the Chief Fire Officer approves)",
+        "textHi": "स्टेशन अग्निशमन अधिकारी, लक्षद्वीप अग्निशमन और आपातकालीन सेवा (मुख्य अग्निशमन अधिकारी की मंज़ूरी के बाद अग्नि सुरक्षा प्रमाणपत्र जारी करते हैं)",
+        "sourceUrl": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/09/17885340199966.pdf",
+        "quote": "if the Chief Fire Officer/Director approves the grant of the Fire Safety Certificate, a fire officer not below the rank of"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "localName": "Income Certificate (Individual) / Income Certificate (Family)",
+      "localNameHi": "आय प्रमाणपत्र (व्यक्तिगत) / आय प्रमाणपत्र (परिवार)",
+      "scope": "STATE",
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LEGAL_HEIR_CERTIFICATE": {
+      "localName": "Heirship Certificate",
+      "localNameHi": "वारिस प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Revenue Department, Collectorate Kavaratti",
+          "labelHi": "राजस्व विभाग, कलेक्टरेट कवरत्ती",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+          "quote": "Certificates Currently Issued Manually"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "NOC_POLLUTION_CONTROL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Lakshadweep Pollution Control Committee website: download the consent application form for your industry's category",
+          "labelHi": "लक्षद्वीप प्रदूषण नियंत्रण समिति की वेबसाइट: अपने उद्योग की श्रेणी के लिए सहमति आवेदन फ़ॉर्म डाउनलोड करें",
+          "url": "https://lpcc.utl.gov.in/downloadable_forms",
+          "sourceUrl": "https://lpcc.utl.gov.in/downloadable_forms",
+          "quote": "Consent Form - Red Category"
+        }
+      ],
+      "office": {
+        "text": "Lakshadweep Pollution Control Committee",
+        "textHi": "लक्षद्वीप प्रदूषण नियंत्रण समिति",
+        "sourceUrl": "https://lpcc.utl.gov.in/",
+        "quote": "The Committee is responsible to manage, prevent and control water pollution, air pollution and preservation of the quality of air in U.T. of Lakshadweep."
+      }
+    },
+    "RATION_CARD_NEW_APPLICATION": {
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Collector or Block Development Officer of your island (the Food Supply Officer); Directorate of Food, Civil Supplies and Consumer Affairs, Kavaratti",
+        "textHi": "आपके द्वीप के उप कलेक्टर या खंड विकास अधिकारी (खाद्य आपूर्ति अधिकारी); खाद्य, नागरिक आपूर्ति और उपभोक्ता मामले निदेशालय, कवरत्ती",
+        "sourceUrl": "https://lakshadweep.gov.in/departments-new/food-civil-supplies-consumer-affairs/",
+        "quote": "Deputy Collectors /BDOs in the respective Island are the Food Supply Officers."
+      }
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "Scheduled Tribe (ST) Certificate",
+      "localNameHi": "अनुसूचित जनजाति (ST) प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "TRADE_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Revenue Department, Collectorate, Revenue Bhavan, Kavaratti (also offered on the national Service Plus portal)",
+          "labelHi": "राजस्व विभाग, कलेक्टरेट, राजस्व भवन, कवरत्ती (राष्ट्रीय Service Plus पोर्टल पर भी उपलब्ध)",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+          "quote": "trade licenses, and other revenue-related documents through both online and offline platforms."
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Collectorate, Kavaratti (headed by the Additional District Magistrate); the Deputy Collector or Block Development Officer on each island",
+        "textHi": "राजस्व विभाग, कलेक्टरेट, कवरत्ती (अध्यक्षता अतिरिक्त जिला मजिस्ट्रेट); प्रत्येक द्वीप पर उप कलेक्टर या खंड विकास अधिकारी",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-revenue/",
+        "quote": "The department is headquartered at Kavaratti and is headed by the Additional District Magistrate (ADM)."
+      }
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "fitness certificate, grant or renewal (same in every state); the fitness test fee is charged on top",
+          "coversHi": "फिटनेस प्रमाणपत्र, जारी करना या नवीनीकरण (हर राज्य में समान); फिटनेस टेस्ट शुल्क इसके ऊपर लगता है",
+          "sourceUrl": "https://parivahan.gov.in/index.php/en/content/fees-and-user-charges",
+          "quote": "Grant or renewal of certificate of fitness for motor vehicle | Rupees Two Hundred Only."
+        }
+      ]
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Registration Authority: the Motor Vehicle Inspector at Kavaratti; on other islands, the Sub Divisional Officer or Deputy Collector",
+          "labelHi": "पंजीकरण प्राधिकारी: कवरत्ती में मोटर वाहन निरीक्षक; अन्य द्वीपों पर उप-विभागीय अधिकारी या उप कलेक्टर",
+          "sourceUrl": "https://lakshadweep.gov.in/department-of-road-transport",
+          "quote": "Sub Divisional Officers/Deputy Collectors are functioning as ex-officio Registration Authority of vehicles in their respective Islands."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Inspector, Department of Road Transport, Kavaratti (on other islands the Sub Divisional Officer or Deputy Collector registers vehicles)",
+        "textHi": "मोटर वाहन निरीक्षक, सड़क परिवहन विभाग, कवरत्ती (अन्य द्वीपों पर उप-विभागीय अधिकारी या उप कलेक्टर वाहनों का पंजीकरण करते हैं)",
+        "sourceUrl": "https://lakshadweep.gov.in/department-of-road-transport",
+        "quote": "The Motor Vehicle Inspector is the Licensing Authority in Lakshadweep Islands and Registration Authority in Kavaratti."
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "registration certificate, motor cycle (same in every state; excl. GST)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, मोटर साइकिल (हर राज्य में समान; GST के बिना)",
+          "sourceUrl": "https://parivahan.gov.in/index.php/en/content/fees-and-user-charges",
+          "quote": "(b) Motor cycle | Rupees Three Hundred Only"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "registration certificate, light motor vehicle / three wheeler, non-transport (same in every state; excl. GST)",
+          "coversHi": "पंजीकरण प्रमाणपत्र, हल्का मोटर वाहन / तिपहिया, गैर-परिवहन (हर राज्य में समान; GST के बिना)",
+          "sourceUrl": "https://parivahan.gov.in/index.php/en/content/fees-and-user-charges",
+          "quote": "i) Non transport; | Rupees Six Hundred Only"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "extra if the registration certificate is a smart card (same in every state)",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/index.php/en/content/fees-and-user-charges",
+          "quote": "Additional fee of Two Hundred Rupees shall be levied if the certificate of registration is a smart card type"
+        }
+      ]
+    }
+  }
+}

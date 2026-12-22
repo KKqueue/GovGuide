@@ -1,0 +1,853 @@
+{
+  "stateCode": "AN",
+  "name": {
+    "en": "Andaman and Nicobar Islands",
+    "hi": "अंडमान और निकोबार द्वीपसमूह"
+  },
+  "checkedOn": "2026-12-21",
+  "services": {
+    "ARMS_LICENSE": {
+      "scope": "VARIES",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Deputy Commissioner (District Magistrate) of your district: apply in Form A",
+          "labelHi": "आपके ज़िले के उपायुक्त (ज़िला मजिस्ट्रेट): Form A में आवेदन करें",
+          "sourceUrl": "https://southandaman.nic.in/service/arms-license-registration/",
+          "quote": "Whom To Apply |\nDeputy Commissioner."
+        }
+      ],
+      "office": {
+        "text": "Deputy Commissioner (District Magistrate) of your district",
+        "textHi": "आपके ज़िले के उपायुक्त (ज़िला मजिस्ट्रेट)",
+        "sourceUrl": "https://nicobars.andaman.nic.in/service/arms-license-registration/",
+        "quote": "Whom To Apply |\nDeputy Commissioner."
+      }
+    },
+    "BUILDING_PLAN_APPROVAL": {
+      "scope": "CITY:Sri Vijaya Puram",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Sri Vijaya Puram Municipal Council website: use the 'Online Building Plan Approval System' link",
+          "labelHi": "श्री विजयपुरम नगर परिषद की वेबसाइट: 'Online Building Plan Approval System' लिंक का उपयोग करें",
+          "url": "https://pbmc.gov.in/",
+          "sourceUrl": "https://pbmc.gov.in/",
+          "quote": "Online Building Plan Approval System"
+        }
+      ],
+      "office": {
+        "text": "Sri Vijaya Puram Municipal Council",
+        "textHi": "श्री विजयपुरम नगर परिषद",
+        "sourceUrl": "https://pbmc.gov.in/aboutus",
+        "quote": "Secretary, Sri Vijaya Puram Municipal Council, South Andaman, Andaman & Nicobar Islands,"
+      }
+    },
+    "CHARACTER_CERTIFICATE": {
+      "localName": "Character Verification Certificate",
+      "localNameHi": "चरित्र सत्यापन प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Andaman and Nicobar Police",
+        "textHi": "अंडमान और निकोबार पुलिस",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "Application for Character Verification Certificate |\nPolice Department"
+      }
+    },
+    "COOPERATIVE_SOCIETY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Registrar of Cooperative Societies portal: Registration of New Cooperative Society (Section 8)",
+          "labelHi": "सहकारी समितियों के रजिस्ट्रार का पोर्टल: नई सहकारी समिति का पंजीकरण (धारा 8)",
+          "url": "https://rcs.andamannicobar.gov.in/",
+          "sourceUrl": "https://rcs.andamannicobar.gov.in/",
+          "quote": "Registration of New Cooperative Society (Section 8)"
+        }
+      ],
+      "office": {
+        "text": "Registrar of Cooperative Societies, A&N Islands, Sri Vijaya Puram",
+        "textHi": "सहकारी समितियों के रजिस्ट्रार, अंडमान और निकोबार द्वीपसमूह, श्री विजयपुरम",
+        "sourceUrl": "https://rcs.andamannicobar.gov.in/",
+        "quote": "The Registrar of Cooperative societies, A&N Islands shall function as statutory and administrative head of the Coop Department."
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "registration of a new cooperative society: no fee (the Registrar's portal says Nil)",
+          "coversHi": "नई सहकारी समिति का पंजीकरण: कोई शुल्क नहीं (रजिस्ट्रार के पोर्टल में शून्य लिखा है)",
+          "sourceUrl": "https://rcs.andamannicobar.gov.in/",
+          "quote": "Section 8 | Nil | Nil | Nil | Nil"
+        }
+      ]
+    },
+    "DOMICILE_CERTIFICATE": {
+      "localName": "Resident Certificate / Local Certificate",
+      "localNameHi": "निवास प्रमाणपत्र / स्थानीय प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Resident Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'निवास प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "Resident certificate is provided to the citizen by the government confirming and testifying their Residency in A&N Islands."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Local Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'स्थानीय प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "Local certificate is certification provided to the citizen by the government confirming and testifying that they are Local in A&N Islands."
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "Resident Certificate |\nRevenue Department"
+      }
+    },
+    "DRIVING_LICENSE_FRESH": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Department, Directorate of Transport (licensing authority); driving test held at Sri Vijaya Puram and island centres",
+          "labelHi": "मोटर वाहन विभाग, परिवहन निदेशालय (लाइसेंस देने वाला प्राधिकरण); ड्राइविंग टेस्ट श्री विजयपुरम और द्वीपों के केंद्रों पर होता है",
+          "sourceUrl": "https://transport.and.nic.in/",
+          "quote": "Issue of Driving Licence"
+        },
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Issue of Driving Licence' in the Transport list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: परिवहन सूची में 'Issue of Driving Licence' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "quote": "Issue of Driving Licence"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Department (MVD), Directorate of Transport, A&N Administration, Sri Vijaya Puram",
+        "textHi": "मोटर वाहन विभाग (MVD), परिवहन निदेशालय, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://transport.and.nic.in/",
+        "quote": "Motor Vehicle Department(MVD):For licence, Vehicle Registration, and Revenue collection related to that services."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "issue of a driving licence (same in every state)",
+          "coversHi": "ड्राइविंग लाइसेंस जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of a driving licence | Rs. 200.00/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "driving test or repeat test, each class of vehicle (same in every state)",
+          "coversHi": "ड्राइविंग टेस्ट या दोबारा टेस्ट, प्रत्येक वाहन श्रेणी के लिए (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "For test, or repeat test, as the case may be, of competence to drive (for each class of vehicle) | Rs. 300.00/-"
+        },
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "learner's licence, each class of vehicle (you get this first)",
+          "coversHi": "लर्नर लाइसेंस, प्रत्येक वाहन श्रेणी के लिए (यह पहले मिलता है)",
+          "sourceUrl": "https://transport.and.nic.in/learner.html",
+          "quote": "Fee Rs.150/- for each class of vehicle applied for."
+        },
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "learner's licence test or repeat test",
+          "coversHi": "लर्नर लाइसेंस टेस्ट या दोबारा टेस्ट",
+          "sourceUrl": "https://transport.and.nic.in/learner.html",
+          "quote": "Learner's Licence test fee or repeat test fee Rs. 50/-"
+        }
+      ]
+    },
+    "DRIVING_LICENSE_RENEWAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Department, Directorate of Transport: submit Form 9 and Form 1 with original licence",
+          "labelHi": "मोटर वाहन विभाग, परिवहन निदेशालय: मूल लाइसेंस के साथ Form 9 और Form 1 जमा करें",
+          "sourceUrl": "https://transport.and.nic.in/renewdl.html",
+          "quote": "Form-9 Application for Renewal of D/License with one passport size photograph affixed."
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Department (MVD), Directorate of Transport, A&N Administration, Sri Vijaya Puram",
+        "textHi": "मोटर वाहन विभाग (MVD), परिवहन निदेशालय, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://transport.and.nic.in/",
+        "quote": "Motor Vehicle Department(MVD):For licence, Vehicle Registration, and Revenue collection related to that services."
+      },
+      "fees": [
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "renewal if submitted within grace period of 30 days from expiry",
+          "coversHi": "समाप्ति से 30 दिन की छूट अवधि के भीतर आवेदन करने पर नवीनीकरण",
+          "sourceUrl": "https://transport.and.nic.in/renewdl.html",
+          "quote": "Fee Rs. 200/-(If submitted within grace period i.e 30 days from expiry Date)."
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "renewal if submitted after the grace period (plus Rs 1000 for each year of delay, up to 5 years)",
+          "coversHi": "छूट अवधि के बाद आवेदन करने पर नवीनीकरण (देरी के प्रत्येक वर्ष के लिए ₹1000 अतिरिक्त, अधिकतम 5 वर्ष तक)",
+          "sourceUrl": "https://transport.and.nic.in/renewdl.html",
+          "quote": "Fee Rs.300/- (If submitted after expiry of D/L) and Fee Rs. 1000/- as fine for each"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "smart card",
+          "coversHi": "स्मार्ट कार्ड",
+          "sourceUrl": "https://transport.and.nic.in/renewdl.html",
+          "quote": "Fee Rs. 200/- for Smart Card"
+        }
+      ]
+    },
+    "DRUG_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Directorate of Health Services Drug Licensing portal (retail and wholesale drug licences)",
+          "labelHi": "स्वास्थ्य सेवा निदेशालय का औषधि लाइसेंसिंग पोर्टल (खुदरा और थोक औषधि लाइसेंस)",
+          "url": "https://druglicense.andamannicobar.gov.in/",
+          "sourceUrl": "https://druglicense.andamannicobar.gov.in/",
+          "quote": "Drug licensing for sale of pharmaceutical products"
+        }
+      ],
+      "office": {
+        "text": "Director of Health Services, A&N Administration, Sri Vijaya Puram",
+        "textHi": "स्वास्थ्य सेवा निदेशक, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://druglicense.andamannicobar.gov.in/Apply_Drug_Licience.pdf",
+        "quote": "the Director of Health Services will issue the drug license which can be downloaded by the applicant directly itself."
+      },
+      "fees": [
+        {
+          "amount": 3000,
+          "unit": "INR",
+          "covers": "fresh retail licence or fresh wholesale licence (each)",
+          "coversHi": "नया खुदरा लाइसेंस या नया थोक लाइसेंस (प्रत्येक)",
+          "sourceUrl": "https://druglicense.andamannicobar.gov.in/",
+          "quote": "Fresh Retail / Wholesale Application | 15 Days | Drugs and Cosmetics Act, 1940 & Rules, 1945 | Rs. 3,000/-"
+        },
+        {
+          "amount": 6000,
+          "unit": "INR",
+          "covers": "fresh retail and wholesale licence together",
+          "coversHi": "नया खुदरा और थोक लाइसेंस एक साथ",
+          "sourceUrl": "https://druglicense.andamannicobar.gov.in/",
+          "quote": "Fresh Retail and Wholesale Application | 15 Days | Rs. 6,000/- | Rs. 6,000/-"
+        }
+      ],
+      "timeLimit": {
+        "days": 15,
+        "basis": "Days for a new retail or wholesale licence in the Directorate of Health Services drug licensing portal's turnaround table (renewal is 7 days)",
+        "basisHi": "स्वास्थ्य सेवा निदेशालय के औषधि लाइसेंसिंग पोर्टल की समय-सीमा तालिका में नए खुदरा या थोक लाइसेंस के दिन (नवीनीकरण 7 दिन है)",
+        "sourceUrl": "https://druglicense.andamannicobar.gov.in/",
+        "quote": "Fresh Retail / Wholesale Application | 15 Days"
+      }
+    },
+    "ELECTRICITY_NEW_CONNECTION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "A&N Electricity Department citizen portal: apply for a new connection",
+          "labelHi": "अंडमान और निकोबार विद्युत विभाग का नागरिक पोर्टल: नए कनेक्शन के लिए आवेदन करें",
+          "url": "https://nec.andamannicobar.gov.in/",
+          "sourceUrl": "https://nec.andamannicobar.gov.in/",
+          "quote": "Apply for a new meter connection for a residence or establishment."
+        }
+      ],
+      "office": {
+        "text": "Electricity Department, A&N Administration (head office: Superintending Engineer, Vidyut Bhawan, Sri Vijaya Puram)",
+        "textHi": "विद्युत विभाग, अंडमान और निकोबार प्रशासन (मुख्य कार्यालय: अधीक्षण अभियंता, विद्युत भवन, श्री विजयपुरम)",
+        "sourceUrl": "https://nec.andamannicobar.gov.in/",
+        "quote": "Head office: Office of the Superintending Engineer, Vidyut Bhawan, Sri Vijaya Puram, South Andaman 744101"
+      }
+    },
+    "EMPLOYMENT_EXCHANGE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Job Seeker Registration' in the Labour list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: श्रम सूची में 'Job Seeker Registration' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTg%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTg%3D",
+          "quote": "registration facility provided by the State / UT for the job seekers"
+        },
+        {
+          "mode": "OFFLINE",
+          "label": "Employment Exchange, Labour Department, A&N Administration (bring your original certificates)",
+          "labelHi": "रोज़गार कार्यालय, श्रम विभाग, अंडमान और निकोबार प्रशासन (अपने मूल प्रमाणपत्र साथ लाएँ)",
+          "sourceUrl": "https://labour.and.nic.in/webPages/EmploymentExchange.html",
+          "quote": "SUBMIT THE FOLLOWING CERTIFICATES FOR REGISTRATION IN ORIGINAL"
+        }
+      ]
+    },
+    "ENCUMBRANCE_CERTIFICATE": {
+      "localName": "No Dues & Non Encumbrance Certificate",
+      "localNameHi": "देय-रहित और भार-मुक्त प्रमाणपत्र",
+      "scope": "STATE",
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "No Dues & Non Encumbrance Certificate |\nRevenue Department"
+      }
+    },
+    "EWS_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Economically Weaker Section Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'आर्थिक रूप से कमज़ोर वर्ग प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "Economically Weaker Section Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "Economically Weaker Section Certificate |\nRevenue Department"
+      }
+    },
+    "FACTORY_LICENSE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "A&N Labour Department portal: download the Form-I application for a licence under the Factories Act",
+          "labelHi": "अंडमान और निकोबार श्रम विभाग का पोर्टल: कारखाना अधिनियम के तहत लाइसेंस के लिए Form-I आवेदन डाउनलोड करें",
+          "url": "https://labour.and.nic.in/labour/",
+          "sourceUrl": "https://labour.and.nic.in/labour/",
+          "quote": "Licence Under the Factories ACT (Form-I)"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner, Labour Department, A&N Administration, Supply Line, Sri Vijaya Puram (Port Blair)",
+        "textHi": "श्रम आयुक्त, श्रम विभाग, अंडमान और निकोबार प्रशासन, सप्लाई लाइन, श्री विजयपुरम (पोर्ट ब्लेयर)",
+        "sourceUrl": "https://labour.and.nic.in/labour/",
+        "quote": "Office of the Labour Commissioner, Supply Line, Port Blair,"
+      }
+    },
+    "FIRE_SAFETY_NOC": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "A&N Fire Service online services portal: Apply for New FCC (Fire Clearance Certificate)",
+          "labelHi": "अंडमान और निकोबार अग्निशमन सेवा का ऑनलाइन सेवा पोर्टल: नए FCC (अग्नि अनापत्ति प्रमाणपत्र) के लिए आवेदन करें",
+          "url": "https://andssw1.and.nic.in:8081/ospfire",
+          "sourceUrl": "https://andssw1.and.nic.in:8081/ospfire",
+          "quote": "Apply for New FCC"
+        }
+      ],
+      "office": {
+        "text": "Fire and Emergency Services, A&N Administration (Fire Station HQ, Aberdeen Bazar, Sri Vijaya Puram)",
+        "textHi": "अग्निशमन और आपातकालीन सेवाएँ, अंडमान और निकोबार प्रशासन (अग्निशमन स्टेशन मुख्यालय, एबरडीन बाज़ार, श्री विजयपुरम)",
+        "sourceUrl": "https://andssw1.and.nic.in:8081/ospfire",
+        "quote": "Fire Station (HQ), Aberdeen Bazar, Port Blair,"
+      }
+    },
+    "INCOME_CERTIFICATE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Income Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'आय प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "Income certificate is provided to the citizen by the government confirming and testifying their annual income."
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "Income Certificate |\nRevenue Department"
+      }
+    },
+    "INTERNATIONAL_DRIVING_PERMIT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Issue International Driving Permit' in the Transport list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: परिवहन सूची में 'Issue International Driving Permit' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "quote": "Issue International Driving Permit"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "issue of an International Driving Permit (same in every state)",
+          "coversHi": "अंतरराष्ट्रीय ड्राइविंग परमिट जारी करना (हर राज्य में समान)",
+          "sourceUrl": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+          "quote": "Issue of International Driving Permit | Rs. 1000.00/-"
+        }
+      ]
+    },
+    "LAND_REGISTRATION_PROPERTY_SALE": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "A&N online document registration website (NGDRS): sign in as a citizen and apply to register your document",
+          "labelHi": "अंडमान और निकोबार की ऑनलाइन दस्तावेज़ पंजीकरण वेबसाइट (NGDRS): नागरिक के रूप में साइन इन करें और अपने दस्तावेज़ के पंजीकरण के लिए आवेदन करें",
+          "url": "https://onlineregistrationani.gov.in/",
+          "sourceUrl": "https://southandaman.nic.in/service/online-document-registration/",
+          "quote": "Various services being offered by Sub Registrar Office to Register their Document Online."
+        }
+      ]
+    },
+    "MARRIAGE_CERTIFICATE_REGISTRATION": {
+      "localName": "Marriage Registration Certificate",
+      "localNameHi": "विवाह पंजीकरण प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Marriage Registration Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'विवाह पंजीकरण प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "Marriage Registration Certificate is provided to the citizen by the government under Special Marriage."
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "Marriage Registration Certificate |\nRevenue Department"
+      }
+    },
+    "NON_CREAMY_LAYER": {
+      "localName": "OBC/NCL Certificate",
+      "localNameHi": "OBC/NCL प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'OBC/NCL Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'OBC/NCL प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "OBC/NCL Certificate"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "OBC Certificate/ OBC - NCL certificate |\nRevenue Department"
+      }
+    },
+    "OBC_CERTIFICATE": {
+      "localName": "OBC/NCL Certificate",
+      "localNameHi": "OBC/NCL प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'OBC/NCL Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'OBC/NCL प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "OBC Certificate is a certification provided to the citizen by the government confirming and testifying that he/she belongs to Other Backward Class"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "OBC Certificate/ OBC - NCL certificate |\nRevenue Department"
+      }
+    },
+    "POLICE_CLEARANCE_CERTIFICATE": {
+      "localName": "Police Verification Certificate (Police Clearance Certificate)",
+      "localNameHi": "पुलिस सत्यापन प्रमाणपत्र (पुलिस क्लीयरेंस प्रमाणपत्र)",
+      "scope": "STATE",
+      "office": {
+        "text": "Deputy Superintendent of Police (CID), Andaman and Nicobar Police",
+        "textHi": "पुलिस उपाधीक्षक (CID), अंडमान और निकोबार पुलिस",
+        "sourceUrl": "https://police.andamannicobar.gov.in/index.php/en/about-us/citizen-charter.html",
+        "quote": "Dy. SP (CID)"
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "unit": "INR",
+          "covers": "Police Verification Certificate: no fee (the police citizen charter says Nil)",
+          "coversHi": "पुलिस सत्यापन प्रमाणपत्र: कोई शुल्क नहीं (पुलिस नागरिक चार्टर में शून्य लिखा है)",
+          "sourceUrl": "https://police.andamannicobar.gov.in/index.php/en/about-us/citizen-charter.html",
+          "quote": "any other permanent residence proof document. |\nNil |\n15 days |"
+        }
+      ]
+    },
+    "POWER_OF_ATTORNEY": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "A&N online document registration website (NGDRS): sign in as a citizen and apply to register your document",
+          "labelHi": "अंडमान और निकोबार की ऑनलाइन दस्तावेज़ पंजीकरण वेबसाइट (NGDRS): नागरिक के रूप में साइन इन करें और अपने दस्तावेज़ के पंजीकरण के लिए आवेदन करें",
+          "url": "https://onlineregistrationani.gov.in/",
+          "sourceUrl": "https://southandaman.nic.in/service/online-document-registration/",
+          "quote": "Sale Deed, Will , Gift Deed, Trust and Paternship Deed, Power of Attorney etc."
+        }
+      ]
+    },
+    "PUC_CERTIFICATE": {
+      "scope": "CITY:Sri Vijaya Puram",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Authorised smoke test (PUC) centres in Sri Vijaya Puram (Port Blair), listed on the Directorate of Transport website",
+          "labelHi": "श्री विजयपुरम (पोर्ट ब्लेयर) में अधिकृत धुआँ जाँच (PUC) केंद्र, जिनकी सूची परिवहन निदेशालय की वेबसाइट पर है",
+          "url": "https://transport.and.nic.in/smokecenter.html",
+          "sourceUrl": "https://transport.and.nic.in/smokecenter.html",
+          "quote": "List of smoke test centres available in Port Blair"
+        }
+      ]
+    },
+    "RC_TRANSFER": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Department, Directorate of Transport: Forms 29 and 30 with documents",
+          "labelHi": "मोटर वाहन विभाग, परिवहन निदेशालय: दस्तावेज़ों के साथ Form 29 और 30",
+          "url": "https://transport.and.nic.in/owner_chng.html",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "Form No.29 duly signed by transferer. Form No.30 duly signed by transferer and transferee."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Transfer of Ownership' in the Transport list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: परिवहन सूची में 'Transfer of Ownership' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "quote": "Transfer of Ownership"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Department (MVD), Directorate of Transport, A&N Administration, Sri Vijaya Puram",
+        "textHi": "मोटर वाहन विभाग (MVD), परिवहन निदेशालय, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://transport.and.nic.in/",
+        "quote": "Motor Vehicle Department(MVD):For licence, Vehicle Registration, and Revenue collection related to that services."
+      },
+      "fees": [
+        {
+          "amount": 150,
+          "unit": "INR",
+          "covers": "transfer of ownership, two wheeler",
+          "coversHi": "स्वामित्व हस्तांतरण, दोपहिया वाहन",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "Fee 1. Two wheeler Rs.150/-"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "transfer of ownership, three wheeler or LMV (non-transport)",
+          "coversHi": "स्वामित्व हस्तांतरण, तिपहिया वाहन या LMV (गैर-परिवहन)",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "2.Three Wheeler(NT)-Rs.300/-"
+        },
+        {
+          "amount": 500,
+          "unit": "INR",
+          "covers": "transfer of ownership, three wheeler or LMV (transport)",
+          "coversHi": "स्वामित्व हस्तांतरण, तिपहिया वाहन या LMV (परिवहन)",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "3.Three Wheeler(T)-Rs 500/-"
+        },
+        {
+          "amount": 750,
+          "unit": "INR",
+          "covers": "transfer of ownership, HGV or bus",
+          "coversHi": "स्वामित्व हस्तांतरण, HGV या बस",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "6. HGV/Bus Rs.750/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "smart card",
+          "coversHi": "स्मार्ट कार्ड",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "Fees ofRs.200/- for Smart Card"
+        },
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "late fee for each month of delay in submitting documents, motor cycles (Rs 500 per month for other vehicles)",
+          "coversHi": "दस्तावेज़ जमा करने में देरी के प्रत्येक महीने के लिए विलंब शुल्क, मोटर साइकिल (अन्य वाहनों के लिए प्रति माह ₹500)",
+          "sourceUrl": "https://transport.and.nic.in/owner_chng.html",
+          "quote": "an additional Fee of repees three hundred for delay of each month or part thereof in case of motor cycles"
+        }
+      ]
+    },
+    "SC_ST_CERTIFICATE": {
+      "localName": "ST Tribe Certificate",
+      "localNameHi": "ST जनजाति प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'ST Tribe Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'ST जनजाति प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "ST Tribe certificate is certification provided to the citizen by the government confirming and testifying that they are ST Tribe in A&N Islands"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "ST Tribe Certificate |\nRevenue Department"
+      }
+    },
+    "SENIOR_CITIZEN_CARD": {
+      "localName": "Senior Citizen Certificate",
+      "localNameHi": "वरिष्ठ नागरिक प्रमाणपत्र",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Senior Citizen Certificate' in the Revenue list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: राजस्व सूची में 'वरिष्ठ नागरिक प्रमाणपत्र' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MQ%3D%3D",
+          "quote": "Senior Citizen Certificate is a certification provided to the citizen by the government confirming and testifying that he/she is a Senior Citizen"
+        }
+      ],
+      "office": {
+        "text": "Revenue Department, Andaman and Nicobar Administration",
+        "textHi": "राजस्व विभाग, अंडमान और निकोबार प्रशासन",
+        "sourceUrl": "https://sovtech.andamannicobar.gov.in/eservicedetails",
+        "quote": "Senior Citizen Certificate |\nRevenue Department"
+      }
+    },
+    "SHOP_ESTABLISHMENT_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Online on the National Single Window System (NSWS): the A&N Labour Department says shop registration has moved there",
+          "labelHi": "नेशनल सिंगल विंडो सिस्टम (NSWS) पर ऑनलाइन: अंडमान और निकोबार श्रम विभाग के अनुसार दुकान पंजीकरण अब वहीं होता है",
+          "sourceUrl": "https://labour.and.nic.in/labour/",
+          "quote": "Online Registration Moved to NSWS"
+        }
+      ],
+      "office": {
+        "text": "Labour Commissioner, Labour Department, A&N Administration, Supply Line, Sri Vijaya Puram (Port Blair)",
+        "textHi": "श्रम आयुक्त, श्रम विभाग, अंडमान और निकोबार प्रशासन, सप्लाई लाइन, श्री विजयपुरम (पोर्ट ब्लेयर)",
+        "sourceUrl": "https://labour.and.nic.in/labour/",
+        "quote": "Office of the Labour Commissioner, Supply Line, Port Blair,"
+      }
+    },
+    "STAMP_DUTY_PAYMENT": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "A&N online document registration website (NGDRS): the stamp duty is worked out from the value you enter when you register the document",
+          "labelHi": "अंडमान और निकोबार की ऑनलाइन दस्तावेज़ पंजीकरण वेबसाइट (NGDRS): दस्तावेज़ पंजीकृत कराते समय आप जो मूल्य दर्ज करते हैं, उसी से स्टांप शुल्क निकाला जाता है",
+          "url": "https://onlineregistrationani.gov.in/",
+          "sourceUrl": "https://southandaman.nic.in/service/online-document-registration/",
+          "quote": "Stamp Duty will be calculated automatically based on Valuation/Consideration Amount."
+        }
+      ]
+    },
+    "VEHICLE_FITNESS": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Department, Directorate of Transport: bring the vehicle for the fitness inspection with the RC, insurance, road tax receipt and PUC",
+          "labelHi": "मोटर वाहन विभाग, परिवहन निदेशालय: RC, बीमा, रोड टैक्स की रसीद और PUC के साथ फिटनेस निरीक्षण के लिए वाहन लाएँ",
+          "url": "https://transport.and.nic.in/fitness.html",
+          "sourceUrl": "https://transport.and.nic.in/fitness.html",
+          "quote": "Registration Certificate in original. Valid Insurance. Road Tax up to date. Fitness Form."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Motor Vehicle Renewal of Fitness Certificate' in the Transport list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: परिवहन सूची में 'Motor Vehicle Renewal of Fitness Certificate' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "quote": "Motor Vehicle Renewal of Fitness Certificate"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Department (MVD), Directorate of Transport, A&N Administration, Sri Vijaya Puram",
+        "textHi": "मोटर वाहन विभाग (MVD), परिवहन निदेशालय, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://transport.and.nic.in/",
+        "quote": "Motor Vehicle Department(MVD):For licence, Vehicle Registration, and Revenue collection related to that services."
+      },
+      "fees": [
+        {
+          "amount": 50,
+          "unit": "INR",
+          "covers": "late fee for each day of delay after the fitness certificate expires",
+          "coversHi": "फिटनेस प्रमाणपत्र की अवधि समाप्त होने के बाद देरी के प्रत्येक दिन के लिए विलंब शुल्क",
+          "sourceUrl": "https://transport.and.nic.in/fitness.html",
+          "quote": "Additional fee of RS 50/- for each day of delay after expiry of certificate of fitness shall be levied."
+        }
+      ]
+    },
+    "VEHICLE_HP_REMOVAL": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Department, Directorate of Transport: removal of loan (hypothecation) from RC with Form 35 and bank NOC",
+          "labelHi": "मोटर वाहन विभाग, परिवहन निदेशालय: Form 35 और बैंक NOC के साथ RC से ऋण (हाइपोथेकेशन) हटवाना",
+          "url": "https://transport.and.nic.in/hpa.html",
+          "sourceUrl": "https://transport.and.nic.in/hpa.html",
+          "quote": "Form No.35 – 2 Nos. duly signed by the registered owner and concerned Bank Authority."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Hypothecation Termination' in the Transport list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: परिवहन सूची में 'Hypothecation Termination' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "quote": "Hypothecation Termination"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Department (MVD), Directorate of Transport, A&N Administration, Sri Vijaya Puram",
+        "textHi": "मोटर वाहन विभाग (MVD), परिवहन निदेशालय, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://transport.and.nic.in/",
+        "quote": "Motor Vehicle Department(MVD):For licence, Vehicle Registration, and Revenue collection related to that services."
+      }
+    },
+    "VEHICLE_REGISTRATION_NEW": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "OFFLINE",
+          "label": "Motor Vehicle Department, Directorate of Transport: apply with the documents and bring the vehicle for inspection",
+          "labelHi": "मोटर वाहन विभाग, परिवहन निदेशालय: दस्तावेज़ों के साथ आवेदन करें और निरीक्षण के लिए वाहन लाएँ",
+          "url": "https://transport.and.nic.in/new_reg.html",
+          "sourceUrl": "https://transport.and.nic.in/new_reg.html",
+          "quote": "The application along with above documents shall be produced before the Registering Authority along with Vehicle for inspection."
+        },
+        {
+          "mode": "ONLINE",
+          "label": "ANI e-Seva portal: find 'Issue of New Registration Certificate of Motor Vehicle' in the Transport list and click Apply Online",
+          "labelHi": "ANI e-Seva पोर्टल: परिवहन सूची में 'Issue of New Registration Certificate of Motor Vehicle' खोजें और Apply Online पर क्लिक करें",
+          "url": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "sourceUrl": "https://anieseva.andamannicobar.gov.in/services_list_depart1.php?id=MTk%3D",
+          "quote": "Issue of New Registration Certificate of Motor Veh"
+        }
+      ],
+      "office": {
+        "text": "Motor Vehicle Department (MVD), Directorate of Transport, A&N Administration, Sri Vijaya Puram",
+        "textHi": "मोटर वाहन विभाग (MVD), परिवहन निदेशालय, अंडमान और निकोबार प्रशासन, श्री विजयपुरम",
+        "sourceUrl": "https://transport.and.nic.in/",
+        "quote": "Motor Vehicle Department(MVD):For licence, Vehicle Registration, and Revenue collection related to that services."
+      },
+      "fees": [
+        {
+          "amount": 300,
+          "unit": "INR",
+          "covers": "new registration, two wheeler",
+          "coversHi": "नया पंजीकरण, दोपहिया वाहन",
+          "sourceUrl": "https://transport.and.nic.in/new_reg.html",
+          "quote": "Fees 1. Two wheeler Rs.300/-"
+        },
+        {
+          "amount": 600,
+          "unit": "INR",
+          "covers": "new registration, three wheeler or LMV for private (non-transport) use (the central fee for transport vehicles is Rs 1,000)",
+          "coversHi": "नया पंजीकरण, तिपहिया वाहन या निजी (गैर-परिवहन) उपयोग के लिए LMV (परिवहन वाहनों के लिए केंद्रीय शुल्क ₹1,000 है)",
+          "sourceUrl": "https://transport.and.nic.in/new_reg.html",
+          "quote": "2. Three Wheeler - Rs.600/- 3. LMV - Rs. 600/-"
+        },
+        {
+          "amount": 1000,
+          "unit": "INR",
+          "covers": "new registration, medium goods or passenger vehicle",
+          "coversHi": "नया पंजीकरण, मध्यम माल या यात्री वाहन",
+          "sourceUrl": "https://transport.and.nic.in/new_reg.html",
+          "quote": "4. Medium Goods/ Passenger Vehicle - Rs.1000/-"
+        },
+        {
+          "amount": 1500,
+          "unit": "INR",
+          "covers": "new registration, heavy goods or passenger vehicle",
+          "coversHi": "नया पंजीकरण, भारी माल या यात्री वाहन",
+          "sourceUrl": "https://transport.and.nic.in/new_reg.html",
+          "quote": "5. Heavy Goods/ Passenger Vehicle - Rs.1500/-"
+        },
+        {
+          "amount": 200,
+          "unit": "INR",
+          "covers": "additional fee if the registration certificate is a smart card",
+          "coversHi": "पंजीकरण प्रमाणपत्र स्मार्ट कार्ड हो तो अतिरिक्त शुल्क",
+          "sourceUrl": "https://transport.and.nic.in/new_reg.html",
+          "quote": "Additional fee of two hundred rupees shall be levied if the certificate of registration is a smartcard type issued."
+        }
+      ]
+    },
+    "WATER_SUPPLY_NEW_CONNECTION": {
+      "localName": "Water Tap Connection",
+      "localNameHi": "पानी के नल का कनेक्शन",
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "Jal Seva portal of the Andaman Public Works Department: apply for a new water tap connection",
+          "labelHi": "अंडमान लोक निर्माण विभाग का जल सेवा पोर्टल: पानी के नए नल कनेक्शन के लिए आवेदन करें",
+          "url": "https://jalseva.andamannicobar.gov.in/",
+          "sourceUrl": "https://jalseva.andamannicobar.gov.in/",
+          "quote": "Apply for new water tap connection with required documents."
+        }
+      ],
+      "office": {
+        "text": "Andaman Public Works Department (APWD), water supply division for your area (Construction Division-I serves Sri Vijaya Puram, Swaraj Dweep and Shaheed Dweep)",
+        "textHi": "अंडमान लोक निर्माण विभाग (APWD), आपके क्षेत्र का जल आपूर्ति प्रभाग (निर्माण प्रभाग-I श्री विजयपुरम, स्वराज द्वीप और शहीद द्वीप को सेवा देता है)",
+        "sourceUrl": "https://jalseva.andamannicobar.gov.in/",
+        "quote": "Construction Division serving Sri Vijaya Puram (formerly Port Blair), Swaraj Dweep and Shaheed Dweep with comprehensive urban water supply and distribution systems."
+      }
+    },
+    "WILL_REGISTRATION": {
+      "scope": "STATE",
+      "apply": [
+        {
+          "mode": "ONLINE",
+          "label": "A&N online document registration website (NGDRS): sign in as a citizen and apply to register your document",
+          "labelHi": "अंडमान और निकोबार की ऑनलाइन दस्तावेज़ पंजीकरण वेबसाइट (NGDRS): नागरिक के रूप में साइन इन करें और अपने दस्तावेज़ के पंजीकरण के लिए आवेदन करें",
+          "url": "https://onlineregistrationani.gov.in/",
+          "sourceUrl": "https://southandaman.nic.in/service/online-document-registration/",
+          "quote": "Sale Deed, Will , Gift Deed, Trust and Paternship Deed, Power of Attorney etc."
+        }
+      ]
+    }
+  }
+}
